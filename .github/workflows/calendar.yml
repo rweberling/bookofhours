@@ -1,5 +1,5 @@
-# The calendar (scripts/build_calendar.py): calendar.ics at the root of
-# the site, served by GitHub Pages at earthlyhours.com/calendar.ics.
+# The calendar (scripts/build_calendar.py): the site's .ics, at the
+# unlisted path in data/syndication.json (calendar.file), served by Pages.
 # Rebuilt whenever the days, the posts or the records they name change,
 # and committed if it changed (the same data gives the same file, so an
 # unchanged calendar makes no commit). Also weekly, and by hand ("Run
@@ -43,7 +43,7 @@ jobs:
       - name: Build the calendar and commit it if it changed
         run: |
           python3 scripts/build_calendar.py
-          git add calendar.ics
+          git add "$(python3 scripts/build_calendar.py --path)"
           git diff --cached --quiet && { echo 'The calendar is unchanged.'; exit 0; }
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""The calendar: the book's year as a subscribable .ics, at earthlyhours.com/calendar.ics.
+"""The calendar: the book's year as a subscribable .ics, served by Pages.
 
 Usage:
-  python3 scripts/build_calendar.py                write calendar.ics (the site's copy)
+  python3 scripts/build_calendar.py                write the site's copy (its path: syndication.json, calendar.file)
+  python3 scripts/build_calendar.py --path         print that path
   python3 scripts/build_calendar.py --out FILE     write the calendar to FILE instead
   python3 scripts/build_calendar.py --show         print the events as plain text
 
@@ -27,12 +28,14 @@ November 2026. Unlike the pages and feeds, the calendar shows each day as
 soon as it is added, about ten days ahead: calendars are for looking
 ahead. It has no images (calendar apps don't show them).
 
-The file is part of the site (calendar.ics at the root, public like
-year.xml): .github/workflows/calendar.yml rebuilds and commits it when the
-data changes, and GitHub Pages serves it. Supporters reach it through the
-DFOS page (an honor system, Ryan, 28 November 2026: the cards and essays
-are free on the site anyway). The output is the same for the same data, so
-an unchanged calendar makes no commit.
+The file is part of the site, at an unlisted address (data/syndication.json,
+"calendar"/"file"; Ryan, 28 November 2026): only buyers get the link, with
+their DFOS purchase, and no page, feed or sitemap names it. It isn't secret
+(the repository is public), an honor system: the cards and essays are free
+on the site anyway. .github/workflows/calendar.yml rebuilds and commits it
+when the data changes, and GitHub Pages serves it. The output is the same
+for the same data, so an unchanged calendar makes no commit. Don't move it:
+every subscriber's link would break.
 """
 
 import argparse
@@ -209,13 +212,20 @@ def build(config):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
-    ap.add_argument('--out', default=str(HERE.parent / 'calendar.ics'))
+    ap.add_argument('--out')
+    ap.add_argument('--path', action='store_true')
     ap.add_argument('--show', action='store_true')
     args = ap.parse_args()
     config = load('syndication').get('calendar') or {}
+    if args.path:
+        print(config['file'])
+        return
     text = build(config)
     if not args.show:
-        Path(args.out).write_text(text, encoding='utf-8', newline='')
+        out = Path(args.out) if args.out else HERE.parent / config['file']
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(text, encoding='utf-8', newline='')
+        args.out = out.relative_to(HERE.parent) if not args.out else args.out
         print(f'{args.out}: {text.count("BEGIN:VEVENT")} events')
     else:
         unfolded = text.replace('\r\n ', '')

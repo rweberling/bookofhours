@@ -100,15 +100,16 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   repeating yearly, each day shown as soon as it is added; each event a
   pointer to its page (Ryan, 28 November 2026): the second name, the
   reading's opening (open rights only), who and when, the link; no
-  images. Public, like
-  `year.xml` (Ryan, 28 November 2026: no secrets or private path; the
-  DFOS purchase is an honor system, since the cards and essays are free
-  on the site): `calendar.ics` at the repo root, served by Pages at
-  https://earthlyhours.com/calendar.ics. `.github/workflows/calendar.yml`
-  rebuilds and commits it when the data changes (no secret, the
-  workflow's own token). `python3 scripts/build_calendar.py` writes it;
-  `--out FILE`, `--show`; settings in `data/syndication.json`
-  ("calendar"). The old private Worker (`workers/calendar.js`,
+  images. Served like
+  `year.xml`, but unlisted (Ryan, 28 November 2026): a file at the path
+  in `data/syndication.json` ("calendar"/"file"), served by Pages; only
+  buyers get its link, with their DFOS purchase. Never name or link that
+  path on a page, feed, sitemap, llms.txt or the editions page, and never
+  move it (subscribers' links would break). Not secret (the repo is
+  public): an honor system, the cards and essays being free on the site.
+  `.github/workflows/calendar.yml` rebuilds and commits it when the data
+  changes (no secret, the workflow's own token). `python3
+  scripts/build_calendar.py` writes it; `--path`, `--out FILE`, `--show`. The old private Worker (`workers/calendar.js`,
   calendar.earthlyhours.com) is retired. When the year is complete, the
   finished file replaces the subscription on DFOS.
 - Substack import: `python3 scripts/import_substack.py --fetch --write`
