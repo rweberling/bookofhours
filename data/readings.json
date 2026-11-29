@@ -6760,5 +6760,45 @@
       "weather": ["snow", "cold"],
       "seasons": ["winter"]
     }
+  },
+  {
+    "id": "r-0164",
+    "shownIn": "days",
+    "text": "<p>The second of January was first designated as a meteoric epoch in 1839, by the late Edward C. Herrick, Esq., of New Haven, Connecticut.</p><p>7. 1862. A shower of meteors was seen at New Haven, Connecticut, on the morning of January 2d. About four o’clock, as many as three per minute were seen by one observer.</p><p>8. 1863. On the morning of January 2d, Mr. Stillman Masterman, at Weld, Franklin County, Maine, saw meteors falling at the rate of 48 per hour. On the morning of the 1st, also, they were unusually numerous.</p>",
+    "citation": {
+      "display": "Daniel Kirkwood, from “<a href=\"https://archive.org/details/biostor-202633/page/n0/mode/1up\" target=\"_blank\">On the Meteors of January 2nd</a>” (1873), p. 501",
+      "bibliography": "Kirkwood, Daniel. \"On the Meteors of January 2nd.\" <em>Proceedings of the American Philosophical Society</em>, vol. 13, 1873, pp. 501–502.",
+      "title": "On the Meteors of January 2nd",
+      "written": "1873-11-21",
+      "locator": {
+        "page": "501",
+        "url": "https://archive.org/details/biostor-202633/page/n0/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": {
+        "id": "e-0243",
+        "type": "article",
+        "title": "On the Meteors of January 2nd",
+        "contributors": [{ "id": "a-daniel-kirkwood", "name": "Daniel Kirkwood", "role": "author" }],
+        "container": "Proceedings of the American Philosophical Society",
+        "volume": "13",
+        "pages": "501–502",
+        "issued": "1873",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "internetArchive": "biostor-202633" }
+      }
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0015",
+          "basis": "grounded",
+          "note": "Kirkwood's list of the January 2nd showers, the Quadrantids, from Herrick's naming of them at New Haven; items 1–6 (in Europe) and his footnote marks are left out."
+        }
+      ]
+    }
   }
 ]

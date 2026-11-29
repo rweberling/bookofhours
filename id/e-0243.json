@@ -1,0 +1,35 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0243/",
+  "id": "e-0243",
+  "type": "article",
+  "title": "On the Meteors of January 2nd",
+  "contributors": [
+    {
+      "id": "a-daniel-kirkwood",
+      "name": "Daniel Kirkwood",
+      "role": "author"
+    }
+  ],
+  "container": "Proceedings of the American Philosophical Society",
+  "volume": "13",
+  "pages": "501–502",
+  "issued": "1873",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "biostor-202633"
+  },
+  "citedBy": [
+    "r-0164"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0164/",
+        "id": "r-0164",
+        "name": "Daniel Kirkwood, “On the Meteors of January 2nd”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0015/",
+  "id": "ph-0015",
+  "name": "Quadrantids",
+  "latin": "Quadrans Muralis",
+  "wikidata": null,
+  "hashtags": [
+    "quadrantids",
+    "meteors",
+    "astronomy"
+  ],
+  "gloss": {
+    "text": "Quadrans Muralis, the mural quadrant: a constellation Jérôme Lalande drew between Boötes and Draco in 1795, for the wall-mounted instrument astronomers measured the stars with. The International Astronomical Union left it off its list of constellations in 1922, but the shower, which seems to fall from where it was, kept its name.",
+    "source": {
+      "label": "NASA Science: Quadrantids",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/"
+    }
+  },
+  "records": [
+    "r-0164",
+    "i-0199"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0164/",
+        "id": "r-0164",
+        "name": "Daniel Kirkwood, “On the Meteors of January 2nd”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0199/",
+        "id": "i-0199",
+        "name": "Sidney Hall, Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

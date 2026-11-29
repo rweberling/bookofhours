@@ -6817,5 +6817,35 @@
       "weather": ["overcast", "wind"],
       "seasons": []
     }
+  },
+  {
+    "id": "i-0199",
+    "shownIn": "days",
+    "file": "images/days_hall_quadrans_muralis.jpg",
+    "caption": "Sidney Hall, <a href=\"https://hdl.loc.gov/loc.pnp/cph.3g10076\" target=\"_blank\"><em>Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis</em></a>, plate 10 of <em>Urania’s Mirror</em> (1824), hand-coloured etching on card: the mural quadrant, the constellation that names the Quadrantids, hangs above the herdsman’s raised hand",
+    "alt": "A hand-coloured star card. A muscular, red-bearded man in a red loincloth and red boots strides across it holding a spear in one hand and, in the raised other, the leashes of two grey hounds leaping toward the upper right, one wearing a crown on a red heart. Lower right, a mass of flowing golden hair is strewn with stars. Top left, a pinkish wooden quadrant, a quarter-circle measuring instrument, floats in the sky. Stars are drawn as black points pierced with light; dotted lines mark the boundaries, with names around the edges: Draco, Hercules, Corona Borealis, Serpens, Virgo, Leo, Ursa Major. Titled Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis, Pl. 10.",
+    "bibliography": "Hall, Sidney. <em>Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis</em>. Plate 10 in <em>Urania’s Mirror; or, A View of the Heavens</em>, Samuel Leigh, 1824, hand-coloured etching on card, Library of Congress Prints and Photographs Division.",
+    "creator": { "id": "a-sidney-hall", "name": "Sidney Hall" },
+    "title": "Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis",
+    "date": "1824",
+    "institution": "Library of Congress",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Library of Congress",
+        "url": "https://hdl.loc.gov/loc.pnp/cph.3g10076"
+      }
+    ],
+    "source": {
+      "url": "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Bootes,_Canes_Venatici,_Coma_Berenices,_and_Quadrans_Muralis_-_original.tif",
+      "retrieved": "2026-11-29"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0015"]
+    }
   }
 ]

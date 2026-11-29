@@ -510,6 +510,34 @@
         }
       ]
     },
+    "images/days_hall_quadrans_muralis.jpg": {
+      "bytes": 1174666,
+      "width": 2955,
+      "height": 2097,
+      "sha256": "6a102d2687d0151f9b6b903ee69afdf7d4c8fc49185e1fc199c59863420f0676",
+      "settings": "89e48fac760f",
+      "credit": "aa05746ffe4a",
+      "copies": [
+        {
+          "file": "images/web/days_hall_quadrans_muralis-800.webp",
+          "width": 800,
+          "height": 568,
+          "bytes": 67164
+        },
+        {
+          "file": "images/web/days_hall_quadrans_muralis-1600.webp",
+          "width": 1600,
+          "height": 1135,
+          "bytes": 173568
+        },
+        {
+          "file": "images/web/days_hall_quadrans_muralis-2400.webp",
+          "width": 2400,
+          "height": 1703,
+          "bytes": 289966
+        }
+      ]
+    },
     "images/days_havell_long_tailed_duck.jpg": {
       "bytes": 2323462,
       "width": 3840,
