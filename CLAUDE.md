@@ -406,7 +406,14 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   logs, almanacs, patents, instructions, records, the sea-ice bulletin),
   experimental poetry and nonfiction, philosophy. Tilt each week
   slightly more toward plants than animals (trees, shrubs, mosses,
-  lichens, fungi, seeds and fruit; Ryan, 28 November 2026). Contemporary pieces
+  lichens, fungi, seeds and fruit; Ryan, 28 November 2026). Each week's
+  ten also includes at least one piece of philosophy in the public domain
+  or under Creative Commons (older translations count), and at least one
+  piece of contemporary science or art that can be used freely: US federal
+  government work (NASA, NOAA, USGS, the Weather Service: public domain
+  whatever its date) or a Creative Commons licence (Ryan, 29 November
+  2026); the in-copyright contemporary pieces below are then the few
+  worth asking for. Contemporary pieces
   are in copyright: nominate them anyway, a short passage or one image,
   with the rights marked "needs Ryan" (excerpt use, or the artist's
   permission), so he can choose which are worth asking for. The week's shortlist of
