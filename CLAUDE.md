@@ -95,7 +95,7 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   `data/syndication.json` ("arena") keeps the channel and block IDs. No
   shop or support links there (Are.na's terms are non-commercial).
 - The calendar (`scripts/build_calendar.py`, sold on DFOS as a
-  subscription to the year, $3 or pay what you want from $2; the plan's
+  subscription to the year, $5 (Ryan, 29 November 2026); the plan's
   "The days, everywhere"): every card and essay as an all-day event
   repeating yearly, each day shown as soon as it is added; each event a
   pointer to its page (Ryan, 28 November 2026): the second name, the
