@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-11-28 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-11-29 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -7,7 +7,14 @@
   <atom:link href="https://earthlyhours.com/year.xml" rel="self" type="application/rss+xml"/>
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 28 Nov 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>29 November: Turkey Tail</title>
+    <link>https://earthlyhours.com/seasons.html?day=11-29</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=11-29#2026</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_sowerby_turkey_tail-1600.webp&quot; alt=&quot;A hand-coloured engraving of a broken branch, mossy green, crowded with thin, fan-shaped brackets banded in rings of orange, brown, grey and cream, with a cluster of pale grey brackets at its foot. Below, the engraved name Boletus versicolor and, in a later hand in pencil, Polystictus versicolor.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;James Sowerby, Boletus versicolor (turkey tail), plate 229 from Coloured Figures of English Fungi or Mushrooms (1799), hand-coloured engraving; the pencilled name below, Polystictus versicolor, is a later reader’s&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;The following notes relate to observations made during a year’s collecting on the sporophores or fruiting bodies of &lt;em&gt;Polyporus versicolor&lt;/em&gt; L., in various parts of New Jersey. Eighty percent of some fifty species of polypores found in New Jersey were observed to be infested by insects and &lt;em&gt;Polyporus versicolor&lt;/em&gt; appeared to attract the largest number of species all of which belonged to the Coleoptera.&lt;/p&gt;&lt;p&gt;. . . It is difficult to explain why &lt;em&gt;versicolor&lt;/em&gt; harbors so many insects unless it is the qualities of the context which attract them. Other polypores having a much thicker and fleshier context attract considerably fewer species. Altogether twenty-four species of Coleoptera, representing thirteen families, were found associated with &lt;em&gt;versicolor&lt;/em&gt; . . .&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Harry B. Weiss, “Coleoptera Associated with Polyporus versicolor L. in New Jersey”, Psyche 27 (December 1920), pp. 137–138&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/seasons.html?day=11-29&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>28 November: Winterberry</title>
     <link>https://earthlyhours.com/seasons.html?day=11-28</link>
@@ -56,13 +63,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/lectio-terra/fen-and-wetland/#2026</guid>
     <pubDate>Sun, 22 Nov 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/lectio-terra/224028638.week-45-fen-and-wetland-charles-kinglsey-1-c2755d3b943e-1600.webp&quot; alt=&quot;A wide, soft-toned photograph taken at water level: white water lilies and their dark pads float on still water in front of a dense wall of tall reeds, with a few trees beyond under a pale sky.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Charles Kingsley, Amy Lowell, Arielle Kaplan, John Clare&lt;/em&gt;&lt;/p&gt;&lt;p&gt;While fall may be the season of the woodlands, the transition into winter can shift plant and animal activity toward the lower, tighter structure of all those water-adjacent landforms: fens, marshlands, bogs, mires and quagmires, swamps, sloughs, and swales—not to mention bayous, pocosins, and the many other regional variations of wetlands. If you’ve never stopped to wonder how these terms relate…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/lectio-terra/fen-and-wetland/&quot;&gt;Read the post&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Lectio Terra: Eastern Grey Squirrel</title>
-    <link>https://earthlyhours.com/lectio-terra/eastern-grey-squirrel/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/lectio-terra/eastern-grey-squirrel/#2026</guid>
-    <pubDate>Sun, 15 Nov 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/lectio-terra/224393775.week-44-eastern-grey-squirrel-meriwether-1-f3411bb05b73-1600.webp&quot; alt=&quot;A woodcut of a squirrel crouched low and stretched long, ears pricked and teeth bared, its huge feathery tail streaming back over its body and two nuts under its forepaws, beneath the heading &amp;quot;Of the SQVIRREL.&amp;quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Meriwether Lewis, John Burroughs, Ralph Waldo Emerson&lt;/em&gt;&lt;/p&gt;&lt;p&gt;My brother called them “joeys” and “jojos” as a child, for reasons that escape me. Maybe he was thinking of young marsupials or mispronouncing the word “chipmunk.” At any rate, squirrels were one of the first forms of wildlife detectable through our family’s windows, in our backyard, or at the playgrounds we frequented. Like many suburban households, our closest neighbors were likely not people…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/lectio-terra/eastern-grey-squirrel/&quot;&gt;Read the post&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
