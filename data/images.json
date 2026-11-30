@@ -7128,6 +7128,38 @@
       "weather": [],
       "seasons": ["winter"],
       "phenomena": ["ph-0018"]
+    },
+    "draft": true
+  },
+  {
+    "id": "i-0206",
+    "shownIn": "days",
+    "file": "images/days_stieglitz_first_snow.jpg",
+    "caption": "Alfred Stieglitz, <a href=\"https://www.artic.edu/artworks/66515\" target=\"_blank\"><em>First Snow and the Little House</em></a> (1923), gelatin silver print",
+    "alt": "A black-and-white photograph of a small white clapboard house with a hipped roof, a brick chimney and one door, deep in fresh snow, its roof thick with it. A tall pole and wires stand before it, snow-laden trees crowd behind, and wooded hills rise into a pale sky.",
+    "bibliography": "Stieglitz, Alfred. <em>First Snow and the Little House</em>. 1923, gelatin silver print, Art Institute of Chicago, 1949.769.",
+    "creator": { "id": "a-alfred-stieglitz", "name": "Alfred Stieglitz", "wikidata": "Q313055" },
+    "title": "First Snow and the Little House",
+    "date": "1923",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "1949.769",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/66515"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/179b246d-f513-85ce-ef93-568b2b2e6268/full/3000,/0/default.jpg",
+      "retrieved": "2026-11-30"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0018"]
     }
   }
 ]

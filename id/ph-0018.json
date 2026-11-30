@@ -18,7 +18,7 @@
   },
   "records": [
     "r-0170",
-    "i-0205"
+    "i-0206"
   ],
   "related": {
     "records": [
@@ -28,9 +28,9 @@
         "name": "John Greenleaf Whittier, “Snow-Bound: A Winter Idyl”"
       },
       {
-        "@id": "https://earthlyhours.com/id/i-0205/",
-        "id": "i-0205",
-        "name": "Currier & Ives, Winter Morning in the Country"
+        "@id": "https://earthlyhours.com/id/i-0206/",
+        "id": "i-0206",
+        "name": "Alfred Stieglitz, First Snow and the Little House"
       }
     ]
   },

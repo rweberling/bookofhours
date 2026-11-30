@@ -1014,6 +1014,34 @@
         }
       ]
     },
+    "images/days_stieglitz_first_snow.jpg": {
+      "bytes": 1065959,
+      "width": 3000,
+      "height": 2359,
+      "sha256": "fada3aa894a283f196cd00161bd5fd7094c0396477c871dbc8e48f85e0fb9a12",
+      "settings": "89e48fac760f",
+      "credit": "4f48de5a8974",
+      "copies": [
+        {
+          "file": "images/web/days_stieglitz_first_snow-800.webp",
+          "width": 800,
+          "height": 629,
+          "bytes": 29314
+        },
+        {
+          "file": "images/web/days_stieglitz_first_snow-1600.webp",
+          "width": 1600,
+          "height": 1258,
+          "bytes": 81510
+        },
+        {
+          "file": "images/web/days_stieglitz_first_snow-2400.webp",
+          "width": 2400,
+          "height": 1887,
+          "bytes": 145156
+        }
+      ]
+    },
     "images/days_theobald_winter_moth.jpg": {
       "bytes": 203943,
       "width": 1107,
