@@ -2922,7 +2922,14 @@
       "title": "Hough’s Encyclopaedia of American Woods",
       "issued": "1957",
       "identifiers": { "hathitrust": "003143342", "oclc": "1268560", "lccn": "57010592" },
-      "contributors": [{ "id": "a-e-s-harrar", "name": "E. S. Harrar", "role": "author" }],
+      "contributors": [
+        {
+          "id": "a-e-s-harrar",
+          "name": "E. S. Harrar",
+          "role": "author",
+          "wikidata": "Q133650274"
+        }
+      ],
       "publisher": "Robert Speller & Sons"
     },
     "locator": {
@@ -2932,7 +2939,7 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "published 1957; copyright not renewed (HathiTrust's copyright review, pdus)",
     "rightsNotePrivate": true,
-    "creator": { "id": "a-e-s-harrar", "name": "E. S. Harrar" }
+    "creator": { "id": "a-e-s-harrar", "name": "E. S. Harrar", "wikidata": "Q133650274" }
   },
   {
     "id": "i-0088",
@@ -3396,7 +3403,11 @@
       "size": [1437, 1182]
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-harvard-college-observatory", "name": "Harvard College Observatory" },
+    "creator": {
+      "id": "a-harvard-college-observatory",
+      "name": "Harvard College Observatory",
+      "wikidata": "Q637936"
+    },
     "title": "Plate a03507",
     "date": "1899-05-02",
     "institution": "Harvard College Observatory"
@@ -3452,7 +3463,14 @@
       "id": "e-0187",
       "type": "article",
       "title": "The Observed Motion and Duration of the Radiant Point of the Perseids",
-      "contributors": [{ "id": "a-w-f-denning", "name": "W. F. Denning", "role": "author" }],
+      "contributors": [
+        {
+          "id": "a-w-f-denning",
+          "name": "W. F. Denning",
+          "role": "author",
+          "wikidata": "Q594112"
+        }
+      ],
       "container": "Monthly Notices of the Royal Astronomical Society",
       "volume": "62",
       "issue": "2",
@@ -3464,7 +3482,7 @@
       "url": "https://ui.adsabs.harvard.edu/scan/manifest/1901MNRAS..62..161D",
       "label": "NASA ADS"
     },
-    "creator": { "id": "a-w-f-denning", "name": "W. F. Denning" }
+    "creator": { "id": "a-w-f-denning", "name": "W. F. Denning", "wikidata": "Q594112" }
   },
   {
     "id": "i-0104",
@@ -3488,7 +3506,14 @@
       "id": "e-0188",
       "type": "article",
       "title": "The August Perseïds, 1877",
-      "contributors": [{ "id": "a-w-f-denning", "name": "W. F. Denning", "role": "author" }],
+      "contributors": [
+        {
+          "id": "a-w-f-denning",
+          "name": "W. F. Denning",
+          "role": "author",
+          "wikidata": "Q594112"
+        }
+      ],
       "container": "The Observatory",
       "volume": "1",
       "pages": "164–166",
@@ -3498,7 +3523,7 @@
       "url": "https://ui.adsabs.harvard.edu/scan/manifest/1877Obs.....1..164D",
       "label": "NASA ADS"
     },
-    "creator": { "id": "a-w-f-denning", "name": "W. F. Denning" }
+    "creator": { "id": "a-w-f-denning", "name": "W. F. Denning", "wikidata": "Q594112" }
   },
   {
     "id": "i-0105",
@@ -3902,7 +3927,7 @@
     "date": "1889",
     "institution": "The Metropolitan Museum of Art",
     "creator": [
-      { "id": "a-w-duke-sons-and-co", "name": "W. Duke, Sons & Co." },
+      { "id": "a-w-duke-sons-and-co", "name": "W. Duke, Sons & Co.", "wikidata": "Q66734555" },
       { "id": "a-knapp-and-company", "name": "Knapp & Company" }
     ]
   },
@@ -4055,7 +4080,7 @@
       "label": "Internet Archive"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-p-j-redoute", "name": "P. J. Redouté" }
+    "creator": { "id": "a-p-j-redoute", "name": "P. J. Redouté", "wikidata": "Q551638" }
   },
   {
     "id": "i-0120",
@@ -5580,7 +5605,7 @@
     "caption": "Allen &amp; Ginter, <a href=\"https://www.metmuseum.org/art/collection/search/407803\" target=\"_blank\"><em>Cranberry</em></a>, from the Fruits series (N12), a cigarette card (1891)",
     "alt": "A small colour-printed card: a child's face in a white ruffled bonnet with pink ribbons, beside a sprig of cranberry with small leaves and red berries tied with an orange ribbon; below, “Cranberry.”",
     "bibliography": "Allen &amp; Ginter. <em>Cranberry</em>, from the Fruits series (N12) for Allen &amp; Ginter Cigarettes Brands. 1891, commercial colour lithograph, The Metropolitan Museum of Art, New York, The Jefferson R. Burdick Collection, 63.350.201.12.13.",
-    "creator": { "id": "a-allen-and-ginter", "name": "Allen & Ginter" },
+    "creator": { "id": "a-allen-and-ginter", "name": "Allen & Ginter", "wikidata": "Q4731490" },
     "title": "Cranberry, from the Fruits series (N12) for Allen & Ginter Cigarettes Brands",
     "date": "1891",
     "institution": "The Metropolitan Museum of Art",
@@ -5820,7 +5845,7 @@
     "alt": "A hand-coloured print of three long-tailed ducks: a dark-backed male with long needle tail feathers stands on a brown rock, a second male rests beside him, and a brown female swims below with ducklings, against pale water and a distant shore.",
     "bibliography": "Havell, Robert, after John James Audubon. <em>Long-tailed Duck</em>, from <em>The Birds of America</em>. 1836, hand-coloured engraving and aquatint, National Gallery of Art, Washington, 1945.8.312.",
     "creator": [
-      { "id": "a-robert-havell", "name": "Robert Havell" },
+      { "id": "a-robert-havell", "name": "Robert Havell", "wikidata": "Q2157495" },
       { "id": "a-john-james-audubon", "name": "John James Audubon", "wikidata": "Q182882" }
     ],
     "title": "Long-tailed Duck",
@@ -6112,7 +6137,7 @@
     "caption": "Pierre-Joseph Redouté (drawing) and Bessin (engraving), <em>White Oak</em>, plate 1 from François André Michaux, <a href=\"https://archive.org/details/northamericansyl01michin/page/n33/mode/1up\" target=\"_blank\"><em>The North American Sylva</em></a>, vol. 1 (1819), colour-printed stipple engraving",
     "alt": "A botanical plate of a white oak twig: large, deeply lobed green leaves with rounded fingers, and at the base two brown acorns sitting in warty grey cups. Engraved below: White Oak, Quercus alba.",
     "bibliography": "Redouté, Pierre-Joseph, and Bessin. <em>White Oak, Quercus alba</em>. Plate 1 in François André Michaux, <em>The North American Sylva</em>, vol. 1, C. d’Hautel, 1819.",
-    "creator": { "id": "a-p-j-redoute", "name": "P. J. Redouté" },
+    "creator": { "id": "a-p-j-redoute", "name": "P. J. Redouté", "wikidata": "Q551638" },
     "title": "White Oak, Quercus alba",
     "date": "1819",
     "institution": "University of Pittsburgh Library System",
@@ -6253,7 +6278,7 @@
     "caption": "<em>Lomentaria baileyana</em> and <em>Nitophyllum andersonii</em>, plate XI from A. B. Hervey, <a href=\"https://archive.org/details/seamossescollect001herv/page/n222/mode/1up\" target=\"_blank\"><em>Sea Mosses: A Collector’s Guide</em></a> (1881), colour plate",
     "alt": "A colour plate of two pressed red seaweeds in soft coral pink on a white page: above, a fine, loosely tangled, much-branched tuft labelled Lomentaria Baileyana; below, a broader, flat, branching frond labelled Nitophyllum Andersonii. Plate XI.",
     "bibliography": "Hervey, A. B. Plate XI. In <em>Sea Mosses: A Collector’s Guide and an Introduction to the Study of Marine Algae</em>, S. E. Cassino, 1881.",
-    "creator": { "id": "a-a-b-hervey", "name": "A. B. Hervey" },
+    "creator": { "id": "a-a-b-hervey", "name": "A. B. Hervey", "wikidata": "Q5670534" },
     "title": "Plate XI",
     "date": "1881",
     "institution": "California Academy of Sciences Library",
@@ -6266,7 +6291,9 @@
       "id": "e-0229",
       "type": "book",
       "title": "Sea Mosses: A Collector’s Guide and an Introduction to the Study of Marine Algae",
-      "contributors": [{ "id": "a-a-b-hervey", "name": "A. B. Hervey", "role": "author" }],
+      "contributors": [
+        { "id": "a-a-b-hervey", "name": "A. B. Hervey", "role": "author", "wikidata": "Q5670534" }
+      ],
       "publisher": "S. E. Cassino",
       "issued": "1881",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
@@ -6295,7 +6322,7 @@
     "caption": "“The Christmas Bird Census,” the first returns, from <a href=\"https://archive.org/details/sim_bird-lore_january-february-1901_3_1/page/n38/mode/1up\" target=\"_blank\"><em>Bird-Lore</em></a> 3 (January–February 1901), p. 29: New Brunswick, Toronto, Keene, Belmont and Cambridge, and the Arnold Arboretum",
     "alt": "A printed magazine page headed The Christmas Bird Census, listing counts by place in small type: Scotch Lake, New Brunswick; Toronto; Keene, N.H.; Belmont and Cambridge, Mass.; Boston, Mass. (Arnold Arboretum). Each entry gives the hours, the weather, the wind and the temperature, then each bird and its number, a total, and the observer's name.",
     "bibliography": "“The Christmas Bird Census.” <em>Bird-Lore</em>, vol. 3, no. 1, 1901, p. 29.",
-    "creator": { "id": "a-bird-lore", "name": "Bird-Lore" },
+    "creator": { "id": "a-bird-lore", "name": "Bird-Lore", "wikidata": "Q51447762" },
     "title": "The Christmas Bird Census",
     "date": "1901",
     "institution": "Internet Archive",
@@ -6674,7 +6701,7 @@
     "caption": "Allen &amp; Ginter, <a href=\"https://www.metmuseum.org/art/collection/search/421835\" target=\"_blank\"><em>Beaver</em></a>, from the Quadrupeds series (N41), a cigarette card (1890)",
     "alt": "A colour-printed card headed “Allen & Ginter, Richmond Straight Cut No 1 Cigarettes”: a tawny beaver with a dark, scaly tail drags a branch in its teeth across a heap of sticks by a pond, framed by pines and a waterfall; in a small roundel below, a beaver sits on its lodge at dusk; lettered “Beaver.”",
     "bibliography": "Allen &amp; Ginter. <em>Beaver</em>, from the Quadrupeds series (N41) for Allen &amp; Ginter Cigarettes. 1890, commercial colour lithograph by Lindner, Eddy &amp; Claus, The Metropolitan Museum of Art, New York, The Jefferson R. Burdick Collection, 63.350.202.41.4.",
-    "creator": { "id": "a-allen-and-ginter", "name": "Allen & Ginter" },
+    "creator": { "id": "a-allen-and-ginter", "name": "Allen & Ginter", "wikidata": "Q4731490" },
     "title": "Beaver, from Quadrupeds series (N41) for Allen & Ginter Cigarettes",
     "date": "1890",
     "institution": "The Metropolitan Museum of Art",
@@ -6825,7 +6852,7 @@
     "caption": "Sidney Hall, <a href=\"https://hdl.loc.gov/loc.pnp/cph.3g10076\" target=\"_blank\"><em>Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis</em></a>, plate 10 of <em>Urania’s Mirror</em> (1824), hand-coloured etching on card: the mural quadrant, the constellation that names the Quadrantids, hangs above the herdsman’s raised hand",
     "alt": "A hand-coloured star card. A muscular, red-bearded man in a red loincloth and red boots strides across it holding a spear in one hand and, in the raised other, the leashes of two grey hounds leaping toward the upper right, one wearing a crown on a red heart. Lower right, a mass of flowing golden hair is strewn with stars. Top left, a pinkish wooden quadrant, a quarter-circle measuring instrument, floats in the sky. Stars are drawn as black points pierced with light; dotted lines mark the boundaries, with names around the edges: Draco, Hercules, Corona Borealis, Serpens, Virgo, Leo, Ursa Major. Titled Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis, Pl. 10.",
     "bibliography": "Hall, Sidney. <em>Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis</em>. Plate 10 in <em>Urania’s Mirror; or, A View of the Heavens</em>, Samuel Leigh, 1824, hand-coloured etching on card, Library of Congress Prints and Photographs Division.",
-    "creator": { "id": "a-sidney-hall", "name": "Sidney Hall" },
+    "creator": { "id": "a-sidney-hall", "name": "Sidney Hall", "wikidata": "Q7509106" },
     "title": "Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis",
     "date": "1824",
     "institution": "Library of Congress",

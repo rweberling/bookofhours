@@ -1202,7 +1202,12 @@
             "role": "author",
             "wikidata": "Q76483"
           },
-          { "id": "a-jessie-lemont", "name": "Jessie Lemont", "role": "translator" }
+          {
+            "id": "a-jessie-lemont",
+            "name": "Jessie Lemont",
+            "role": "translator",
+            "wikidata": "Q21914478"
+          }
         ],
         "issued": "1918",
         "original-date": "1918",
@@ -5786,7 +5791,14 @@
         "id": "e-0215",
         "type": "book",
         "title": "A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States",
-        "contributors": [{ "id": "a-edward-howe-forbush", "name": "Edward Howe Forbush", "role": "author" }],
+        "contributors": [
+          {
+            "id": "a-edward-howe-forbush",
+            "name": "Edward Howe Forbush",
+            "role": "author",
+            "wikidata": "Q5343521"
+          }
+        ],
         "publisher": "Massachusetts State Board of Agriculture",
         "issued": "1912",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
@@ -6250,7 +6262,9 @@
         "id": "e-0229",
         "type": "book",
         "title": "Sea Mosses: A Collector’s Guide and an Introduction to the Study of Marine Algae",
-        "contributors": [{ "id": "a-a-b-hervey", "name": "A. B. Hervey", "role": "author" }],
+        "contributors": [
+          { "id": "a-a-b-hervey", "name": "A. B. Hervey", "role": "author", "wikidata": "Q5670534" }
+        ],
         "publisher": "S. E. Cassino",
         "issued": "1881",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
@@ -6779,7 +6793,14 @@
         "id": "e-0243",
         "type": "article",
         "title": "On the Meteors of January 2nd",
-        "contributors": [{ "id": "a-daniel-kirkwood", "name": "Daniel Kirkwood", "role": "author" }],
+        "contributors": [
+          {
+            "id": "a-daniel-kirkwood",
+            "name": "Daniel Kirkwood",
+            "role": "author",
+            "wikidata": "Q458736"
+          }
+        ],
         "container": "Proceedings of the American Philosophical Society",
         "volume": "13",
         "pages": "501–502",

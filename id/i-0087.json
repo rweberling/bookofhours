@@ -46,7 +46,8 @@
       {
         "id": "a-e-s-harrar",
         "name": "E. S. Harrar",
-        "role": "author"
+        "role": "author",
+        "wikidata": "Q133650274"
       }
     ],
     "publisher": "Robert Speller & Sons"
@@ -58,7 +59,8 @@
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "creator": {
     "id": "a-e-s-harrar",
-    "name": "E. S. Harrar"
+    "name": "E. S. Harrar",
+    "wikidata": "Q133650274"
   },
   "related": {
     "about": [

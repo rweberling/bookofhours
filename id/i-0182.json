@@ -8,7 +8,8 @@
   "bibliography": "Hervey, A. B. Plate XI. In <em>Sea Mosses: A Collector’s Guide and an Introduction to the Study of Marine Algae</em>, S. E. Cassino, 1881.",
   "creator": {
     "id": "a-a-b-hervey",
-    "name": "A. B. Hervey"
+    "name": "A. B. Hervey",
+    "wikidata": "Q5670534"
   },
   "title": "Plate XI",
   "date": "1881",
@@ -26,7 +27,8 @@
       {
         "id": "a-a-b-hervey",
         "name": "A. B. Hervey",
-        "role": "author"
+        "role": "author",
+        "wikidata": "Q5670534"
       }
     ],
     "publisher": "S. E. Cassino",

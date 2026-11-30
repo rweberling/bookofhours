@@ -35,7 +35,8 @@
       {
         "id": "a-w-f-denning",
         "name": "W. F. Denning",
-        "role": "author"
+        "role": "author",
+        "wikidata": "Q594112"
       }
     ],
     "container": "The Observatory",
@@ -49,7 +50,8 @@
   },
   "creator": {
     "id": "a-w-f-denning",
-    "name": "W. F. Denning"
+    "name": "W. F. Denning",
+    "wikidata": "Q594112"
   },
   "related": {
     "about": [
