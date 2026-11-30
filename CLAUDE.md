@@ -264,7 +264,10 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   says so in its report.
 - Each card's page ends with the letters form itself (the site's own,
   `subscribeForm()` in `shared.js`; no DFOS link) and a line on the days
-  and the calendar, linking into the site (Ryan, 30 November 2026).
+  and the calendar (Ryan, 30 November 2026). Wherever the calendar is
+  offered, its link goes straight to the DFOS product for purchase
+  (https://otherwise.dfos.com/p/daily-calendar-feed), until there is a
+  way to pay on the site itself.
 - The cards carry no year, so the pages name the relevant December
   solstice: `postcards.js` updates it in the browser, and the build script
   writes the same line for readers without JavaScript. Both hold a table
