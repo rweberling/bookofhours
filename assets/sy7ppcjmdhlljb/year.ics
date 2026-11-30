@@ -11,6 +11,20 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:dy-0026@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270102
+RRULE:FREQ=YEARLY
+SUMMARY:Quadrantids
+DESCRIPTION:Quadrans Muralis\n\n“The second of January was first designat
+ ed as a meteoric epoch in 1839\, by the late Edward C. Herrick\, Esq.\, of
+  New Haven\, Connecticut. 7. 1862. A shower of meteors was seen at New Hav
+ en…”\n\nWords: Daniel Kirkwood\, 1873 · Image: Sidney Hall\, 1824\n\n
+ Read the day: https://earthlyhours.com/seasons.html?day=01-02
+URL:https://earthlyhours.com/seasons.html?day=01-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:lt-0001-first@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20260227
