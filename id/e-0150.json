@@ -17,15 +17,29 @@
       "wikidata": "Q2986883"
     }
   ],
+  "type": "book",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "citedBy": [
-    "i-0119"
+    "r-0165",
+    "i-0119",
+    "i-0200"
   ],
   "related": {
     "citedBy": [
       {
+        "@id": "https://earthlyhours.com/id/r-0165/",
+        "id": "r-0165",
+        "name": "François André Michaux, “Bear Oak”"
+      },
+      {
         "@id": "https://earthlyhours.com/id/i-0119/",
         "id": "i-0119",
         "name": "P. J. Redouté, “ Red Oak. Quercus rubra . ” From François André Michaux. The North American sylva, or A …"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0200/",
+        "id": "i-0200",
+        "name": "P. J. Redouté, Bear’s Oak, Quercus banisteri"
       }
     ]
   },

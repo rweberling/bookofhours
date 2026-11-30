@@ -9,6 +9,7 @@
   ],
   "vocabulary": "seasons",
   "subjects": [
+    "ph-0015",
     "sp-0001",
     "sp-0038",
     "sp-0046",
@@ -30,6 +31,12 @@
   ],
   "related": {
     "subjects": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0015/",
+        "id": "ph-0015",
+        "name": "Quadrantids",
+        "scientific": "Quadrans Muralis"
+      },
       {
         "@id": "https://earthlyhours.com/id/sp-0001/",
         "id": "sp-0001",

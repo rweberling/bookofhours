@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0247/",
+  "id": "e-0247",
+  "type": "book",
+  "title": "The Ferns of North America, vol. 1",
+  "contributors": [
+    {
+      "id": "a-daniel-cady-eaton",
+      "name": "Daniel Cady Eaton",
+      "role": "author"
+    }
+  ],
+  "publisher": "S. E. Cassino",
+  "issued": "1879",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "fernsofnorthamer01eato"
+  },
+  "citedBy": [
+    "i-0203"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0203/",
+        "id": "i-0203",
+        "name": "Daniel Cady Eaton, Aspidium acrostichoides (Christmas-fern)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

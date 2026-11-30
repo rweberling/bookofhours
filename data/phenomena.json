@@ -165,5 +165,29 @@
         "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/"
       }
     }
+  },
+  {
+    "id": "ph-0016",
+    "name": "The Longest Nights",
+    "latin": "Bruma",
+    "wikidata": null,
+    "hashtags": ["longestnight", "solstice", "darkness"],
+    "gloss": {
+      "text": "<em>Bruma</em>, the Romans’ word for the winter solstice and for midwinter itself, from <em>brevissima (dies)</em>, “the shortest day”.",
+      "source": {
+        "label": "Lewis and Short, <em>A Latin Dictionary</em>: <em>bruma</em>",
+        "url": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=bruma"
+      }
+    }
+  },
+  {
+    "id": "ph-0017",
+    "name": "The Days Lengthen",
+    "latin": "Dies crescentes",
+    "wikidata": null,
+    "hashtags": ["solstice", "daylight", "sun"],
+    "gloss": {
+      "text": "<em>Dies crescentes</em>, “the growing days”: a plain Latin coinage for the weeks after the winter solstice, when each day gains a little light, by seconds at first."
+    }
   }
 ]

@@ -1,0 +1,35 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0017/",
+  "id": "ph-0017",
+  "name": "The Days Lengthen",
+  "latin": "Dies crescentes",
+  "wikidata": null,
+  "hashtags": [
+    "solstice",
+    "daylight",
+    "sun"
+  ],
+  "gloss": {
+    "text": "<em>Dies crescentes</em>, “the growing days”: a plain Latin coinage for the weeks after the winter solstice, when each day gains a little light, by seconds at first."
+  },
+  "records": [
+    "r-0167",
+    "i-0202"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0167/",
+        "id": "r-0167",
+        "name": "Lucretius, “Of the Nature of Things”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0202/",
+        "id": "i-0202",
+        "name": "NASA EPIC Team, The Earth on the December solstice (epic_1b_20251221152854)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

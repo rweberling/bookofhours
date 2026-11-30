@@ -1,0 +1,73 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0200/",
+  "id": "i-0200",
+  "shownIn": "days",
+  "file": "images/days_michaux_bear_oak.jpg",
+  "caption": "Pierre-Joseph Redouté, <em>Bear’s Oak, Quercus banisteri</em>, plate XXI from François André Michaux, <a href=\"https://archive.org/details/northamericansyl01michin/page/n138/mode/1up\" target=\"_blank\"><em>The North American Sylva</em></a> (1819), colour-printed engraving",
+  "alt": "A colour engraving of an oak branch with dark green, three- and five-lobed leaves, some turned to show their pale grey undersides, and a cluster of small brown acorns in scaly cups low on the stem. Beneath, the caption Bear's Oak, Quercus banisteri.",
+  "bibliography": "Redouté, Pierre-Joseph. <em>Bear’s Oak, Quercus banisteri</em>. Plate XXI in François André Michaux, <em>The North American Sylva</em>, vol. 1, 1819.",
+  "creator": {
+    "id": "a-p-j-redoute",
+    "name": "P. J. Redouté",
+    "wikidata": "Q551638"
+  },
+  "title": "Bear’s Oak, Quercus banisteri",
+  "date": "1819",
+  "source": {
+    "url": "https://archive.org/download/northamericansyl01michin/page/n138_w3000.jpg",
+    "retrieved": "2026-11-30"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0150",
+    "type": "book",
+    "title": "The North American sylva, or A description of the forest trees of the United States, Canada and Nova Scotia",
+    "issued": "1819",
+    "identifiers": {
+      "internetArchive": "northamericansyl01michin",
+      "oclc": "4598632",
+      "openlibrary": "OL24158910M",
+      "lccn": "agr28000778"
+    },
+    "contributors": [
+      {
+        "id": "a-francois-andre-michaux",
+        "name": "François André Michaux",
+        "role": "author",
+        "wikidata": "Q2986883"
+      }
+    ],
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  "locator": {
+    "url": "https://archive.org/details/northamericansyl01michin/page/n138/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0047"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0047/",
+        "id": "sp-0047",
+        "name": "Bear Oak",
+        "scientific": "Quercus ilicifolia"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0150/",
+      "id": "e-0150",
+      "name": "The North American sylva, or A description of the forest trees of the United States, Canada and Nova Scotia"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

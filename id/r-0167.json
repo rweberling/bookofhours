@@ -1,0 +1,74 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0167/",
+  "id": "r-0167",
+  "shownIn": "days",
+  "text": "Likewise, days may wax<br>Whilst the nights wane, and daylight minished be<br>Whilst nights do take their augmentatiòns,<br><br>For this it is that nights in winter time<br>Do linger long, ere comes the many-rayed<br>Round Badge of the day.",
+  "citation": {
+    "display": "Lucretius, translated by William Ellery Leonard, from <a href=\"https://archive.org/details/ofnatureofthings00lucrrich/page/n236/mode/2up\" target=\"_blank\"><em>Of the Nature of Things</em></a> (1916), book V, pp. 215–216",
+    "bibliography": "Lucretius. <em>Of the Nature of Things: A Metrical Translation</em>. Translated by William Ellery Leonard, J. M. Dent; E. P. Dutton, 1916, book V, pp. 215–216.",
+    "title": "Of the Nature of Things",
+    "written": "-0054~",
+    "locator": {
+      "page": "215–216",
+      "url": "https://archive.org/details/ofnatureofthings00lucrrich/page/n236/mode/2up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0245",
+      "type": "book",
+      "title": "Of the Nature of Things: A Metrical Translation",
+      "contributors": [
+        {
+          "id": "a-lucretius",
+          "name": "Lucretius",
+          "role": "author"
+        },
+        {
+          "id": "a-william-ellery-leonard",
+          "name": "William Ellery Leonard",
+          "role": "translator"
+        }
+      ],
+      "publisher": "J. M. Dent; E. P. Dutton",
+      "issued": "1916",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "ofnatureofthings00lucrrich"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0017",
+        "basis": "grounded",
+        "note": "Lucretius on why days and nights wax and wane; two passages, his first and second explanations, 25 lines apart."
+      }
+    ]
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0017/",
+        "id": "ph-0017",
+        "name": "The Days Lengthen",
+        "scientific": "Dies crescentes"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0245/",
+      "id": "e-0245",
+      "name": "Of the Nature of Things: A Metrical Translation"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

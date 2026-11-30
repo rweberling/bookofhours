@@ -1,0 +1,66 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0166/",
+  "id": "r-0166",
+  "shownIn": "days",
+  "text": "<p>But the Quincunx of Heaven runs low, and ’tis time to close the five ports of knowledge; We are unwilling to spin out our awaking thoughts into the phantasmes of sleep, which often continueth præcogitations; making Cables of Cobwebbes and Wildernesses of handsome Groves.</p>",
+  "citation": {
+    "display": "Thomas Browne, from <a href=\"https://archive.org/details/hydriotaphiaurne00browuoft/page/n229/mode/2up\" target=\"_blank\"><em>The Garden of Cyrus</em></a> (1658), ch. V, p. 200",
+    "bibliography": "Browne, Thomas. <em>Hydriotaphia, Urne-Buriall … Together with The Garden of Cyrus</em>. Hen. Brome, 1658, p. 200.",
+    "title": "The Garden of Cyrus",
+    "written": "1658",
+    "locator": {
+      "page": "200",
+      "url": "https://archive.org/details/hydriotaphiaurne00browuoft/page/n229/mode/2up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0244",
+      "type": "book",
+      "title": "Hydriotaphia, Urne-Buriall, or, A Discourse of the Sepulchrall Urnes Lately Found in Norfolk. Together with The Garden of Cyrus",
+      "contributors": [
+        {
+          "id": "a-thomas-browne",
+          "name": "Thomas Browne",
+          "role": "author"
+        }
+      ],
+      "publisher": "Hen. Brome",
+      "issued": "1658",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "hydriotaphiaurne00browuoft"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0016",
+        "basis": "grounded",
+        "note": "Browne closes his book for the night; the card stands two nights before the solstice. His Quincunx of Heaven, the Hyades, sets about midnight in spring, not December."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0016/",
+        "id": "ph-0016",
+        "name": "The Longest Nights",
+        "scientific": "Bruma"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0244/",
+      "id": "e-0244",
+      "name": "Hydriotaphia, Urne-Buriall, or, A Discourse of the Sepulchrall Urnes Lately Found in Norfolk. Together with The Garden of Cyrus"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

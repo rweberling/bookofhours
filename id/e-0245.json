@@ -1,0 +1,38 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0245/",
+  "id": "e-0245",
+  "type": "book",
+  "title": "Of the Nature of Things: A Metrical Translation",
+  "contributors": [
+    {
+      "id": "a-lucretius",
+      "name": "Lucretius",
+      "role": "author"
+    },
+    {
+      "id": "a-william-ellery-leonard",
+      "name": "William Ellery Leonard",
+      "role": "translator"
+    }
+  ],
+  "publisher": "J. M. Dent; E. P. Dutton",
+  "issued": "1916",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "ofnatureofthings00lucrrich"
+  },
+  "citedBy": [
+    "r-0167"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0167/",
+        "id": "r-0167",
+        "name": "Lucretius, “Of the Nature of Things”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

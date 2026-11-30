@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0026/",
+  "id": "dy-0026",
+  "date": "01-02",
+  "subject": "ph-0015",
+  "reading": "r-0164",
+  "image": "i-0199",
+  "related": {
+    "url": "https://earthlyhours.com/seasons.html?day=01-02",
+    "week": 2,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0015/",
+      "id": "ph-0015",
+      "name": "Quadrantids",
+      "scientific": "Quadrans Muralis"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0164/",
+      "id": "r-0164",
+      "name": "Daniel Kirkwood, “On the Meteors of January 2nd”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0199/",
+      "id": "i-0199",
+      "name": "Sidney Hall, Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

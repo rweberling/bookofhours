@@ -28,6 +28,7 @@
   },
   "edition": {
     "id": "e-0150",
+    "type": "book",
     "title": "The North American sylva, or A description of the forest trees of the United States, Canada and Nova Scotia",
     "issued": "1819",
     "identifiers": {
@@ -43,7 +44,8 @@
         "role": "author",
         "wikidata": "Q2986883"
       }
-    ]
+    ],
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
   },
   "locator": {
     "url": "https://archive.org/details/northamericansyl01michin/page/n173/mode/2up",

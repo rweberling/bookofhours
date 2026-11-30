@@ -4058,6 +4058,7 @@
     },
     "edition": {
       "id": "e-0150",
+      "type": "book",
       "title": "The North American sylva, or A description of the forest trees of the United States, Canada and Nova Scotia",
       "issued": "1819",
       "identifiers": {
@@ -4073,7 +4074,8 @@
           "role": "author",
           "wikidata": "Q2986883"
         }
-      ]
+      ],
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
     },
     "locator": {
       "url": "https://archive.org/details/northamericansyl01michin/page/n173/mode/2up",
@@ -6873,6 +6875,194 @@
       "weather": [],
       "seasons": ["winter"],
       "phenomena": ["ph-0015"]
+    }
+  },
+  {
+    "id": "i-0200",
+    "shownIn": "days",
+    "file": "images/days_michaux_bear_oak.jpg",
+    "caption": "Pierre-Joseph Redouté, <em>Bear’s Oak, Quercus banisteri</em>, plate XXI from François André Michaux, <a href=\"https://archive.org/details/northamericansyl01michin/page/n138/mode/1up\" target=\"_blank\"><em>The North American Sylva</em></a> (1819), colour-printed engraving",
+    "alt": "A colour engraving of an oak branch with dark green, three- and five-lobed leaves, some turned to show their pale grey undersides, and a cluster of small brown acorns in scaly cups low on the stem. Beneath, the caption Bear's Oak, Quercus banisteri.",
+    "bibliography": "Redouté, Pierre-Joseph. <em>Bear’s Oak, Quercus banisteri</em>. Plate XXI in François André Michaux, <em>The North American Sylva</em>, vol. 1, 1819.",
+    "creator": { "id": "a-p-j-redoute", "name": "P. J. Redouté", "wikidata": "Q551638" },
+    "title": "Bear’s Oak, Quercus banisteri",
+    "date": "1819",
+    "source": {
+      "url": "https://archive.org/download/northamericansyl01michin/page/n138_w3000.jpg",
+      "retrieved": "2026-11-30"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": {
+      "id": "e-0150",
+      "type": "book",
+      "title": "The North American sylva, or A description of the forest trees of the United States, Canada and Nova Scotia",
+      "issued": "1819",
+      "identifiers": {
+        "internetArchive": "northamericansyl01michin",
+        "oclc": "4598632",
+        "openlibrary": "OL24158910M",
+        "lccn": "agr28000778"
+      },
+      "contributors": [
+        {
+          "id": "a-francois-andre-michaux",
+          "name": "François André Michaux",
+          "role": "author",
+          "wikidata": "Q2986883"
+        }
+      ],
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    },
+    "locator": {
+      "url": "https://archive.org/details/northamericansyl01michin/page/n138/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0047"]
+    }
+  },
+  {
+    "id": "i-0201",
+    "shownIn": "days",
+    "file": "images/days_browne_quincunx.jpg",
+    "caption": "The quincunx, facing the title page of Thomas Browne’s <a href=\"https://archive.org/details/hydriotaphiaurne00browuoft/page/n115/mode/1up\" target=\"_blank\"><em>The Garden of Cyrus</em></a> (1658), with its motto from Quintilian: “What is more beautiful than the quincunx, which, from whatever side you look at it, is straight?”",
+    "alt": "A printed diagram: five rows of small open circles joined by straight lines into a lattice of diamonds, each circle at a crossing. Below, in italic script: Quid Quincunce speciosius, qui, in quam cunq; partem spectaueris, rectus est: Quintilian.",
+    "bibliography": "Browne, Thomas. Frontispiece to <em>The Garden of Cyrus</em>. In <em>Hydriotaphia, Urne-Buriall … Together with The Garden of Cyrus</em>, Hen. Brome, 1658.",
+    "creator": { "id": "a-thomas-browne", "name": "Thomas Browne" },
+    "title": "The quincunx (Quid Quincunce speciosius)",
+    "date": "1658",
+    "institution": "University of Toronto, Robarts Library",
+    "source": {
+      "url": "https://archive.org/download/hydriotaphiaurne00browuoft/page/n115_w3000.jpg",
+      "retrieved": "2026-11-30"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": {
+      "id": "e-0244",
+      "type": "book",
+      "title": "Hydriotaphia, Urne-Buriall, or, A Discourse of the Sepulchrall Urnes Lately Found in Norfolk. Together with The Garden of Cyrus",
+      "contributors": [{ "id": "a-thomas-browne", "name": "Thomas Browne", "role": "author" }],
+      "publisher": "Hen. Brome",
+      "issued": "1658",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": { "internetArchive": "hydriotaphiaurne00browuoft" }
+    },
+    "locator": {
+      "url": "https://archive.org/details/hydriotaphiaurne00browuoft/page/n115/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0016"]
+    }
+  },
+  {
+    "id": "i-0202",
+    "shownIn": "days",
+    "file": "images/days_epic_solstice_2025.jpg",
+    "caption": "NASA EPIC team, <a href=\"https://epic.gsfc.nasa.gov/\" target=\"_blank\">the Earth on the December solstice</a>, 21 December 2025, 15:24 UTC, photographed by NASA’s EPIC camera on NOAA’s DSCOVR spacecraft, a million miles away: Antarctica wholly in the light, the north tipped away from the sun",
+    "alt": "The whole Earth as a sunlit globe on black. South America is at the centre, with the white swirl of cloud over the southern ocean and the ice of Antarctica fully lit at the bottom; Africa's western bulge shows at the upper right edge, and the top of the globe, the northern hemisphere, is thinner and darker.",
+    "bibliography": "NASA EPIC Team. <em>epic_1b_20251221152854</em>. Natural-colour image, Earth Polychromatic Imaging Camera, DSCOVR, 21 Dec. 2025.",
+    "creator": { "id": "a-nasa-epic-team", "name": "NASA EPIC Team" },
+    "title": "The Earth on the December solstice (epic_1b_20251221152854)",
+    "date": "2025-12-21",
+    "institution": "NASA Goddard Space Flight Center",
+    "source": {
+      "url": "https://epic.gsfc.nasa.gov/archive/natural/2025/12/21/png/epic_1b_20251221152854.png",
+      "retrieved": "2026-11-30"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "links": [{ "role": "cited", "label": "NASA EPIC", "url": "https://epic.gsfc.nasa.gov/" }],
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0017"]
+    }
+  },
+  {
+    "id": "i-0203",
+    "shownIn": "days",
+    "file": "images/days_eaton_christmas_fern.jpg",
+    "caption": "<em>Aspidium acrostichoides</em> (Christmas-fern), plate XXXIV from Daniel Cady Eaton, <a href=\"https://archive.org/details/fernsofnorthamer01eato/page/n337/mode/1up\" target=\"_blank\"><em>The Ferns of North America</em></a> (1879), vol. 1, chromolithograph",
+    "alt": "A colour plate of a whole Christmas fern: a crown of long, ladder-like green fronds rising from a scaly brown rootstock with wiry roots, the upper parts of some fronds narrowed and rusty brown with spores. Faint outline sketches of fronds at the left.",
+    "bibliography": "Eaton, Daniel Cady. <em>Aspidium acrostichoides</em>. Plate XXXIV in <em>The Ferns of North America</em>, vol. 1, S. E. Cassino, 1879.",
+    "creator": { "id": "a-daniel-cady-eaton", "name": "Daniel Cady Eaton" },
+    "title": "Aspidium acrostichoides (Christmas-fern)",
+    "date": "1879",
+    "source": {
+      "url": "https://archive.org/download/fernsofnorthamer01eato/page/n337_w3000.jpg",
+      "retrieved": "2026-11-30"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": {
+      "id": "e-0247",
+      "type": "book",
+      "title": "The Ferns of North America, vol. 1",
+      "contributors": [{ "id": "a-daniel-cady-eaton", "name": "Daniel Cady Eaton", "role": "author" }],
+      "publisher": "S. E. Cassino",
+      "issued": "1879",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": { "internetArchive": "fernsofnorthamer01eato" }
+    },
+    "locator": {
+      "url": "https://archive.org/details/fernsofnorthamer01eato/page/n337/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0048"]
+    }
+  },
+  {
+    "id": "i-0204",
+    "shownIn": "days",
+    "file": "images/days_bigelow_bayberry.jpg",
+    "caption": "Jacob Bigelow, <em>Myrica cerifera</em> (wax myrtle, or bayberry), plate XLIII from <a href=\"https://archive.org/details/2543055RX3.nlm.nih.gov/page/n40/mode/1up\" target=\"_blank\"><em>American Medical Botany</em></a> (1820), vol. 3, colour-printed engraving",
+    "alt": "A colour engraving of a bayberry twig: dark green, narrow, glossy leaves fanning out at the top, and a stem crowded with small round grey-green berries; two catkin-bearing side shoots, and small numbered details of flower and fruit along the bottom.",
+    "bibliography": "Bigelow, Jacob. <em>Myrica cerifera</em>. Plate XLIII in <em>American Medical Botany</em>, vol. 3, Cummings and Hilliard, 1820.",
+    "creator": { "id": "a-jacob-bigelow", "name": "Jacob Bigelow", "wikidata": "Q1236142" },
+    "title": "Myrica cerifera",
+    "date": "1820",
+    "institution": "National Library of Medicine",
+    "source": {
+      "url": "https://archive.org/download/2543055RX3.nlm.nih.gov/page/n40_w3000.jpg",
+      "retrieved": "2026-11-30"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": {
+      "id": "e-0249",
+      "type": "book",
+      "title": "American Medical Botany, vol. 3",
+      "contributors": [
+        {
+          "id": "a-jacob-bigelow",
+          "name": "Jacob Bigelow",
+          "role": "author",
+          "wikidata": "Q1236142"
+        }
+      ],
+      "publisher": "Cummings and Hilliard",
+      "issued": "1820",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": { "internetArchive": "2543055RX3.nlm.nih.gov" }
+    },
+    "locator": {
+      "url": "https://archive.org/details/2543055RX3.nlm.nih.gov/page/n40/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0049"]
     }
   }
 ]

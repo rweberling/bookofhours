@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0049/",
+  "id": "sp-0049",
+  "name": "Bayberry",
+  "scientific": "Morella pensylvanica",
+  "rank": "species",
+  "hashtags": [
+    "bayberry",
+    "candles",
+    "shrubs"
+  ],
+  "gloss": {
+    "text": "Kalm and Bigelow called it <em>Myrica cerifera</em>, the “wax-bearing” myrtle; the northern bayberry of the New England coast is now <em>Morella pensylvanica</em>, “of Pennsylvania”. Kalm records the English names Candleberry-tree and Bayberry-bush.",
+    "source": {
+      "label": "Kalm, <em>Travels into North America</em> (1770), p. 192",
+      "url": "https://archive.org/details/bim_eighteenth-century_travels-into-north-ameri_kalm-pehr_1770_1/page/n207/mode/1up"
+    }
+  },
+  "records": [
+    "r-0169",
+    "i-0204"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0169/",
+        "id": "r-0169",
+        "name": "Pehr Kalm, “Travels into North America”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0204/",
+        "id": "i-0204",
+        "name": "Jacob Bigelow, Myrica cerifera"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

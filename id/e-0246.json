@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0246/",
+  "id": "e-0246",
+  "type": "book",
+  "title": "How to Know the Ferns: A Guide to the Names, Haunts, and Habits of Our Common Ferns",
+  "contributors": [
+    {
+      "id": "a-frances-theodora-parsons",
+      "name": "Frances Theodora Parsons",
+      "role": "author"
+    }
+  ],
+  "publisher": "Charles Scribner’s Sons",
+  "issued": "1900",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "howtoknowfernsgu00pars_0"
+  },
+  "citedBy": [
+    "r-0168"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0168/",
+        "id": "r-0168",
+        "name": "Frances Theodora Parsons, “Christmas Fern”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

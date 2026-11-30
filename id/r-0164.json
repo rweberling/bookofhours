@@ -62,7 +62,20 @@
       "@id": "https://earthlyhours.com/id/e-0243/",
       "id": "e-0243",
       "name": "On the Meteors of January 2nd"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0026/",
+      "id": "dy-0026",
+      "date": "01-02",
+      "url": "https://earthlyhours.com/seasons.html?day=01-02"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0199/",
+        "id": "i-0199",
+        "name": "Sidney Hall, Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"

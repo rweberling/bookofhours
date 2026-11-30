@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0048/",
+  "id": "sp-0048",
+  "name": "Christmas Fern",
+  "scientific": "Polystichum acrostichoides",
+  "rank": "species",
+  "hashtags": [
+    "christmasfern",
+    "ferns",
+    "evergreens"
+  ],
+  "gloss": {
+    "text": "<em>Polystichum</em>, “many rows”, for the rows of fruit-dots under the fronds; <em>acrostichoides</em>, “like <em>Acrostichum</em>”, another fern genus. Its common name is, as Eaton wrote, from “decorating our homes and churches at Christmas-time”.",
+    "source": {
+      "label": "Eaton, <em>The Ferns of North America</em> (1879), p. 258",
+      "url": "https://archive.org/details/fernsofnorthamer01eato/page/n339/mode/1up"
+    }
+  },
+  "records": [
+    "r-0168",
+    "i-0203"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0168/",
+        "id": "r-0168",
+        "name": "Frances Theodora Parsons, “Christmas Fern”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0203/",
+        "id": "i-0203",
+        "name": "Daniel Cady Eaton, Aspidium acrostichoides (Christmas-fern)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

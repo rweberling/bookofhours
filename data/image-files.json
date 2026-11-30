@@ -370,6 +370,34 @@
         }
       ]
     },
+    "images/days_bigelow_bayberry.jpg": {
+      "bytes": 605903,
+      "width": 2258,
+      "height": 3606,
+      "sha256": "d7fb1a008696f889b796ada43052b912a575d5c866fcc2bb5418142655a4e140",
+      "settings": "89e48fac760f",
+      "credit": "a418ca45a8cf",
+      "copies": [
+        {
+          "file": "images/web/days_bigelow_bayberry-800.webp",
+          "width": 800,
+          "height": 1278,
+          "bytes": 50552
+        },
+        {
+          "file": "images/web/days_bigelow_bayberry-1600.webp",
+          "width": 1600,
+          "height": 2555,
+          "bytes": 131900
+        },
+        {
+          "file": "images/web/days_bigelow_bayberry-2400.webp",
+          "width": 2258,
+          "height": 3606,
+          "bytes": 215708
+        }
+      ]
+    },
     "images/days_birdlore_christmas_census.jpg": {
       "bytes": 1130644,
       "width": 2025,
@@ -395,6 +423,34 @@
           "width": 2025,
           "height": 3185,
           "bytes": 318792
+        }
+      ]
+    },
+    "images/days_browne_quincunx.jpg": {
+      "bytes": 388762,
+      "width": 1639,
+      "height": 1998,
+      "sha256": "ca5dfaaaec955bf2c997ce1192b9db5c1c8d1d3d975fb4352882b674487a2a08",
+      "settings": "89e48fac760f",
+      "credit": "ecbe036db4e1",
+      "copies": [
+        {
+          "file": "images/web/days_browne_quincunx-800.webp",
+          "width": 800,
+          "height": 975,
+          "bytes": 46804
+        },
+        {
+          "file": "images/web/days_browne_quincunx-1600.webp",
+          "width": 1600,
+          "height": 1950,
+          "bytes": 111046
+        },
+        {
+          "file": "images/web/days_browne_quincunx-2400.webp",
+          "width": 1639,
+          "height": 1998,
+          "bytes": 116298
         }
       ]
     },
@@ -426,6 +482,34 @@
         }
       ]
     },
+    "images/days_eaton_christmas_fern.jpg": {
+      "bytes": 1122764,
+      "width": 2963,
+      "height": 4076,
+      "sha256": "6044a851ca664b183b06ece4b84b688907f48da94d0f04f302a53d104514c019",
+      "settings": "89e48fac760f",
+      "credit": "90c4d7d8f17b",
+      "copies": [
+        {
+          "file": "images/web/days_eaton_christmas_fern-800.webp",
+          "width": 800,
+          "height": 1101,
+          "bytes": 85166
+        },
+        {
+          "file": "images/web/days_eaton_christmas_fern-1600.webp",
+          "width": 1600,
+          "height": 2201,
+          "bytes": 211214
+        },
+        {
+          "file": "images/web/days_eaton_christmas_fern-2400.webp",
+          "width": 2400,
+          "height": 3302,
+          "bytes": 341364
+        }
+      ]
+    },
     "images/days_emerton_tetragnatha_web.jpg": {
       "bytes": 1196702,
       "width": 1918,
@@ -451,6 +535,34 @@
           "width": 1918,
           "height": 1927,
           "bytes": 755704
+        }
+      ]
+    },
+    "images/days_epic_solstice_2025.jpg": {
+      "bytes": 531479,
+      "width": 2048,
+      "height": 2048,
+      "sha256": "95a7a67da38619d712fa6d85960545fa2c17341fa3fb3aa04b4d926e8412d31f",
+      "settings": "89e48fac760f",
+      "credit": "4ab467e26681",
+      "copies": [
+        {
+          "file": "images/web/days_epic_solstice_2025-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 55526
+        },
+        {
+          "file": "images/web/days_epic_solstice_2025-1600.webp",
+          "width": 1600,
+          "height": 1600,
+          "bytes": 125012
+        },
+        {
+          "file": "images/web/days_epic_solstice_2025-2400.webp",
+          "width": 2048,
+          "height": 2048,
+          "bytes": 166654
         }
       ]
     },
@@ -703,6 +815,34 @@
           "width": 2079,
           "height": 3400,
           "bytes": 442020
+        }
+      ]
+    },
+    "images/days_michaux_bear_oak.jpg": {
+      "bytes": 1060779,
+      "width": 2332,
+      "height": 3685,
+      "sha256": "a36a604c3789f92cdb5e622dc86d6177bfa7e52dc4f4587772012d1cdd2c3716",
+      "settings": "89e48fac760f",
+      "credit": "2a161dfd6fa5",
+      "copies": [
+        {
+          "file": "images/web/days_michaux_bear_oak-800.webp",
+          "width": 800,
+          "height": 1264,
+          "bytes": 100632
+        },
+        {
+          "file": "images/web/days_michaux_bear_oak-1600.webp",
+          "width": 1600,
+          "height": 2528,
+          "bytes": 287070
+        },
+        {
+          "file": "images/web/days_michaux_bear_oak-2400.webp",
+          "width": 2332,
+          "height": 3685,
+          "bytes": 467010
         }
       ]
     },

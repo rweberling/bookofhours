@@ -1,0 +1,70 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0201/",
+  "id": "i-0201",
+  "shownIn": "days",
+  "file": "images/days_browne_quincunx.jpg",
+  "caption": "The quincunx, facing the title page of Thomas Browne’s <a href=\"https://archive.org/details/hydriotaphiaurne00browuoft/page/n115/mode/1up\" target=\"_blank\"><em>The Garden of Cyrus</em></a> (1658), with its motto from Quintilian: “What is more beautiful than the quincunx, which, from whatever side you look at it, is straight?”",
+  "alt": "A printed diagram: five rows of small open circles joined by straight lines into a lattice of diamonds, each circle at a crossing. Below, in italic script: Quid Quincunce speciosius, qui, in quam cunq; partem spectaueris, rectus est: Quintilian.",
+  "bibliography": "Browne, Thomas. Frontispiece to <em>The Garden of Cyrus</em>. In <em>Hydriotaphia, Urne-Buriall … Together with The Garden of Cyrus</em>, Hen. Brome, 1658.",
+  "creator": {
+    "id": "a-thomas-browne",
+    "name": "Thomas Browne"
+  },
+  "title": "The quincunx (Quid Quincunce speciosius)",
+  "date": "1658",
+  "institution": "University of Toronto, Robarts Library",
+  "source": {
+    "url": "https://archive.org/download/hydriotaphiaurne00browuoft/page/n115_w3000.jpg",
+    "retrieved": "2026-11-30"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0244",
+    "type": "book",
+    "title": "Hydriotaphia, Urne-Buriall, or, A Discourse of the Sepulchrall Urnes Lately Found in Norfolk. Together with The Garden of Cyrus",
+    "contributors": [
+      {
+        "id": "a-thomas-browne",
+        "name": "Thomas Browne",
+        "role": "author"
+      }
+    ],
+    "publisher": "Hen. Brome",
+    "issued": "1658",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "hydriotaphiaurne00browuoft"
+    }
+  },
+  "locator": {
+    "url": "https://archive.org/details/hydriotaphiaurne00browuoft/page/n115/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0016"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0016/",
+        "id": "ph-0016",
+        "name": "The Longest Nights",
+        "scientific": "Bruma"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0244/",
+      "id": "e-0244",
+      "name": "Hydriotaphia, Urne-Buriall, or, A Discourse of the Sepulchrall Urnes Lately Found in Norfolk. Together with The Garden of Cyrus"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

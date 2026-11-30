@@ -6821,5 +6821,227 @@
         }
       ]
     }
+  },
+  {
+    "id": "r-0165",
+    "shownIn": "days",
+    "text": "<p>It usually grows in compact masses, which are traversed with difficulty, though no higher than the waist. As the individuals which compose them are of an uniform height, they form so even a surface that at a distance the ground appears to be covered with grass instead of shrubs.</p>",
+    "citation": {
+      "display": "François André Michaux, “Bear Oak,” from <a href=\"https://archive.org/details/northamericansyl01michin/page/n140/mode/1up\" target=\"_blank\"><em>The North American Sylva</em></a> (1819), vol. 1, p. 83",
+      "bibliography": "Michaux, François André. \"Bear Oak.\" <em>The North American Sylva, or a Description of the Forest Trees of the United States, Canada and Nova Scotia</em>, vol. 1, 1819, p. 83.",
+      "title": "Bear Oak",
+      "written": "1819",
+      "locator": {
+        "page": "83",
+        "url": "https://archive.org/details/northamericansyl01michin/page/n140/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": {
+        "id": "e-0150",
+        "title": "The North American sylva, or A description of the forest trees of the United States, Canada and Nova Scotia",
+        "issued": "1819",
+        "identifiers": {
+          "internetArchive": "northamericansyl01michin",
+          "oclc": "4598632",
+          "openlibrary": "OL24158910M",
+          "lccn": "agr28000778"
+        },
+        "contributors": [
+          {
+            "id": "a-francois-andre-michaux",
+            "name": "François André Michaux",
+            "role": "author",
+            "wikidata": "Q2986883"
+          }
+        ],
+        "type": "book",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      }
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0047",
+          "basis": "grounded",
+          "note": "Michaux's bear oak, the waist-high scrub oak of the barrens."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0166",
+    "shownIn": "days",
+    "text": "<p>But the Quincunx of Heaven runs low, and ’tis time to close the five ports of knowledge; We are unwilling to spin out our awaking thoughts into the phantasmes of sleep, which often continueth præcogitations; making Cables of Cobwebbes and Wildernesses of handsome Groves.</p>",
+    "citation": {
+      "display": "Thomas Browne, from <a href=\"https://archive.org/details/hydriotaphiaurne00browuoft/page/n229/mode/2up\" target=\"_blank\"><em>The Garden of Cyrus</em></a> (1658), ch. V, p. 200",
+      "bibliography": "Browne, Thomas. <em>Hydriotaphia, Urne-Buriall … Together with The Garden of Cyrus</em>. Hen. Brome, 1658, p. 200.",
+      "title": "The Garden of Cyrus",
+      "written": "1658",
+      "locator": {
+        "page": "200",
+        "url": "https://archive.org/details/hydriotaphiaurne00browuoft/page/n229/mode/2up",
+        "label": "Internet Archive"
+      },
+      "edition": {
+        "id": "e-0244",
+        "type": "book",
+        "title": "Hydriotaphia, Urne-Buriall, or, A Discourse of the Sepulchrall Urnes Lately Found in Norfolk. Together with The Garden of Cyrus",
+        "contributors": [{ "id": "a-thomas-browne", "name": "Thomas Browne", "role": "author" }],
+        "publisher": "Hen. Brome",
+        "issued": "1658",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "internetArchive": "hydriotaphiaurne00browuoft" }
+      }
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0016",
+          "basis": "grounded",
+          "note": "Browne closes his book for the night; the card stands two nights before the solstice. His Quincunx of Heaven, the Hyades, sets about midnight in spring, not December."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0167",
+    "shownIn": "days",
+    "text": "Likewise, days may wax<br>Whilst the nights wane, and daylight minished be<br>Whilst nights do take their augmentatiòns,<br><br>For this it is that nights in winter time<br>Do linger long, ere comes the many-rayed<br>Round Badge of the day.",
+    "citation": {
+      "display": "Lucretius, translated by William Ellery Leonard, from <a href=\"https://archive.org/details/ofnatureofthings00lucrrich/page/n236/mode/2up\" target=\"_blank\"><em>Of the Nature of Things</em></a> (1916), book V, pp. 215–216",
+      "bibliography": "Lucretius. <em>Of the Nature of Things: A Metrical Translation</em>. Translated by William Ellery Leonard, J. M. Dent; E. P. Dutton, 1916, book V, pp. 215–216.",
+      "title": "Of the Nature of Things",
+      "written": "-0054~",
+      "locator": {
+        "page": "215–216",
+        "url": "https://archive.org/details/ofnatureofthings00lucrrich/page/n236/mode/2up",
+        "label": "Internet Archive"
+      },
+      "edition": {
+        "id": "e-0245",
+        "type": "book",
+        "title": "Of the Nature of Things: A Metrical Translation",
+        "contributors": [
+          { "id": "a-lucretius", "name": "Lucretius", "role": "author" },
+          {
+            "id": "a-william-ellery-leonard",
+            "name": "William Ellery Leonard",
+            "role": "translator"
+          }
+        ],
+        "publisher": "J. M. Dent; E. P. Dutton",
+        "issued": "1916",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "internetArchive": "ofnatureofthings00lucrrich" }
+      }
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0017",
+          "basis": "grounded",
+          "note": "Lucretius on why days and nights wax and wane; two passages, his first and second explanations, 25 lines apart."
+        }
+      ]
+    },
+    "display": { "verse": true }
+  },
+  {
+    "id": "r-0168",
+    "shownIn": "days",
+    "text": "<p>Of our evergreen ferns this is the best fitted to serve as a decoration in winter. No other fern has such deep-green, highly polished fronds. They need only a mixture of red berries to become a close rival to the holly at Christmas-time.</p>",
+    "citation": {
+      "display": "Frances Theodora Parsons, “Christmas Fern,” from <a href=\"https://archive.org/details/howtoknowfernsgu00pars_0/page/n119/mode/1up\" target=\"_blank\"><em>How to Know the Ferns</em></a> (1900), p. 96",
+      "bibliography": "Parsons, Frances Theodora. \"Christmas Fern.\" <em>How to Know the Ferns: A Guide to the Names, Haunts, and Habits of Our Common Ferns</em>, Charles Scribner’s Sons, 1900, p. 96.",
+      "title": "Christmas Fern",
+      "written": "1899",
+      "locator": {
+        "page": "96",
+        "url": "https://archive.org/details/howtoknowfernsgu00pars_0/page/n119/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": {
+        "id": "e-0246",
+        "type": "book",
+        "title": "How to Know the Ferns: A Guide to the Names, Haunts, and Habits of Our Common Ferns",
+        "contributors": [
+          {
+            "id": "a-frances-theodora-parsons",
+            "name": "Frances Theodora Parsons",
+            "role": "author"
+          }
+        ],
+        "publisher": "Charles Scribner’s Sons",
+        "issued": "1900",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "internetArchive": "howtoknowfernsgu00pars_0" }
+      }
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0048",
+          "basis": "grounded",
+          "note": "The Christmas fern as winter decoration, a rival to the holly."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0169",
+    "shownIn": "days",
+    "text": "<p>From this tallow they make candles in many parts of this province, but they usually mix some common tallow with it. Candles of this kind, do not easily bend, nor melt in summer as common candles do; they burn better and slower, nor do they cause any smoak, but rather yield an agreeable smell, when they are extinguished.</p>",
+    "citation": {
+      "display": "Pehr Kalm, translated by John Reinhold Forster, 13 October 1748, from <a href=\"https://archive.org/details/bim_eighteenth-century_travels-into-north-ameri_kalm-pehr_1770_1/page/n208/mode/1up\" target=\"_blank\"><em>Travels into North America</em></a> (1770), vol. 1, p. 193",
+      "bibliography": "Kalm, Pehr. <em>Travels into North America</em>. Translated by John Reinhold Forster, vol. 1, William Eyres, 1770, p. 193.",
+      "title": "Travels into North America",
+      "written": "1748-10-13",
+      "locator": {
+        "page": "193",
+        "url": "https://archive.org/details/bim_eighteenth-century_travels-into-north-ameri_kalm-pehr_1770_1/page/n208/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": {
+        "id": "e-0248",
+        "type": "book",
+        "title": "Travels into North America, vol. 1",
+        "contributors": [
+          { "id": "a-pehr-kalm", "name": "Pehr Kalm", "role": "author" },
+          {
+            "id": "a-johann-reinhold-forster",
+            "name": "John Reinhold Forster",
+            "role": "translator"
+          }
+        ],
+        "publisher": "William Eyres",
+        "issued": "1770",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "internetArchive": "bim_eighteenth-century_travels-into-north-ameri_kalm-pehr_1770_1" }
+      }
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0049",
+          "basis": "grounded",
+          "note": "Candles of bayberry wax, made near Philadelphia in 1748."
+        }
+      ]
+    }
   }
 ]

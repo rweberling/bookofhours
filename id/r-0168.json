@@ -1,0 +1,66 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0168/",
+  "id": "r-0168",
+  "shownIn": "days",
+  "text": "<p>Of our evergreen ferns this is the best fitted to serve as a decoration in winter. No other fern has such deep-green, highly polished fronds. They need only a mixture of red berries to become a close rival to the holly at Christmas-time.</p>",
+  "citation": {
+    "display": "Frances Theodora Parsons, “Christmas Fern,” from <a href=\"https://archive.org/details/howtoknowfernsgu00pars_0/page/n119/mode/1up\" target=\"_blank\"><em>How to Know the Ferns</em></a> (1900), p. 96",
+    "bibliography": "Parsons, Frances Theodora. \"Christmas Fern.\" <em>How to Know the Ferns: A Guide to the Names, Haunts, and Habits of Our Common Ferns</em>, Charles Scribner’s Sons, 1900, p. 96.",
+    "title": "Christmas Fern",
+    "written": "1899",
+    "locator": {
+      "page": "96",
+      "url": "https://archive.org/details/howtoknowfernsgu00pars_0/page/n119/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0246",
+      "type": "book",
+      "title": "How to Know the Ferns: A Guide to the Names, Haunts, and Habits of Our Common Ferns",
+      "contributors": [
+        {
+          "id": "a-frances-theodora-parsons",
+          "name": "Frances Theodora Parsons",
+          "role": "author"
+        }
+      ],
+      "publisher": "Charles Scribner’s Sons",
+      "issued": "1900",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "howtoknowfernsgu00pars_0"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0048",
+        "basis": "grounded",
+        "note": "The Christmas fern as winter decoration, a rival to the holly."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0048/",
+        "id": "sp-0048",
+        "name": "Christmas Fern",
+        "scientific": "Polystichum acrostichoides"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0246/",
+      "id": "e-0246",
+      "name": "How to Know the Ferns: A Guide to the Names, Haunts, and Habits of Our Common Ferns"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

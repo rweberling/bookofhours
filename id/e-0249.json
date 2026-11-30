@@ -1,0 +1,34 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0249/",
+  "id": "e-0249",
+  "type": "book",
+  "title": "American Medical Botany, vol. 3",
+  "contributors": [
+    {
+      "id": "a-jacob-bigelow",
+      "name": "Jacob Bigelow",
+      "role": "author",
+      "wikidata": "Q1236142"
+    }
+  ],
+  "publisher": "Cummings and Hilliard",
+  "issued": "1820",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "2543055RX3.nlm.nih.gov"
+  },
+  "citedBy": [
+    "i-0204"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0204/",
+        "id": "i-0204",
+        "name": "Jacob Bigelow, Myrica cerifera"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

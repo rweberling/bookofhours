@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0244/",
+  "id": "e-0244",
+  "type": "book",
+  "title": "Hydriotaphia, Urne-Buriall, or, A Discourse of the Sepulchrall Urnes Lately Found in Norfolk. Together with The Garden of Cyrus",
+  "contributors": [
+    {
+      "id": "a-thomas-browne",
+      "name": "Thomas Browne",
+      "role": "author"
+    }
+  ],
+  "publisher": "Hen. Brome",
+  "issued": "1658",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "hydriotaphiaurne00browuoft"
+  },
+  "citedBy": [
+    "r-0166",
+    "i-0201"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0166/",
+        "id": "r-0166",
+        "name": "Thomas Browne, “The Garden of Cyrus”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0201/",
+        "id": "i-0201",
+        "name": "Thomas Browne, The quincunx (Quid Quincunce speciosius)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

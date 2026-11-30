@@ -510,5 +510,47 @@
         "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Isidore/12*.html"
       }
     }
+  },
+  {
+    "id": "sp-0047",
+    "name": "Bear Oak",
+    "scientific": "Quercus ilicifolia",
+    "rank": "species",
+    "hashtags": ["scruboak", "oaks", "pinebarrens"],
+    "gloss": {
+      "text": "<em>Ilicifolia</em>, “holly-leaved”, for the bristle-tipped lobes of its leaves. Michaux knew it as <em>Quercus banisteri</em>, a name given “in honour of Banister, an English writer, by whom it was first introduced to notice”.",
+      "source": {
+        "label": "Michaux, <em>The North American Sylva</em> (1819), p. 82",
+        "url": "https://archive.org/details/northamericansyl01michin/page/n137/mode/1up"
+      }
+    }
+  },
+  {
+    "id": "sp-0048",
+    "name": "Christmas Fern",
+    "scientific": "Polystichum acrostichoides",
+    "rank": "species",
+    "hashtags": ["christmasfern", "ferns", "evergreens"],
+    "gloss": {
+      "text": "<em>Polystichum</em>, “many rows”, for the rows of fruit-dots under the fronds; <em>acrostichoides</em>, “like <em>Acrostichum</em>”, another fern genus. Its common name is, as Eaton wrote, from “decorating our homes and churches at Christmas-time”.",
+      "source": {
+        "label": "Eaton, <em>The Ferns of North America</em> (1879), p. 258",
+        "url": "https://archive.org/details/fernsofnorthamer01eato/page/n339/mode/1up"
+      }
+    }
+  },
+  {
+    "id": "sp-0049",
+    "name": "Bayberry",
+    "scientific": "Morella pensylvanica",
+    "rank": "species",
+    "hashtags": ["bayberry", "candles", "shrubs"],
+    "gloss": {
+      "text": "Kalm and Bigelow called it <em>Myrica cerifera</em>, the “wax-bearing” myrtle; the northern bayberry of the New England coast is now <em>Morella pensylvanica</em>, “of Pennsylvania”. Kalm records the English names Candleberry-tree and Bayberry-bush.",
+      "source": {
+        "label": "Kalm, <em>Travels into North America</em> (1770), p. 192",
+        "url": "https://archive.org/details/bim_eighteenth-century_travels-into-north-ameri_kalm-pehr_1770_1/page/n207/mode/1up"
+      }
+    }
   }
 ]

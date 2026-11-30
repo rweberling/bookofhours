@@ -1,0 +1,72 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0204/",
+  "id": "i-0204",
+  "shownIn": "days",
+  "file": "images/days_bigelow_bayberry.jpg",
+  "caption": "Jacob Bigelow, <em>Myrica cerifera</em> (wax myrtle, or bayberry), plate XLIII from <a href=\"https://archive.org/details/2543055RX3.nlm.nih.gov/page/n40/mode/1up\" target=\"_blank\"><em>American Medical Botany</em></a> (1820), vol. 3, colour-printed engraving",
+  "alt": "A colour engraving of a bayberry twig: dark green, narrow, glossy leaves fanning out at the top, and a stem crowded with small round grey-green berries; two catkin-bearing side shoots, and small numbered details of flower and fruit along the bottom.",
+  "bibliography": "Bigelow, Jacob. <em>Myrica cerifera</em>. Plate XLIII in <em>American Medical Botany</em>, vol. 3, Cummings and Hilliard, 1820.",
+  "creator": {
+    "id": "a-jacob-bigelow",
+    "name": "Jacob Bigelow",
+    "wikidata": "Q1236142"
+  },
+  "title": "Myrica cerifera",
+  "date": "1820",
+  "institution": "National Library of Medicine",
+  "source": {
+    "url": "https://archive.org/download/2543055RX3.nlm.nih.gov/page/n40_w3000.jpg",
+    "retrieved": "2026-11-30"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0249",
+    "type": "book",
+    "title": "American Medical Botany, vol. 3",
+    "contributors": [
+      {
+        "id": "a-jacob-bigelow",
+        "name": "Jacob Bigelow",
+        "role": "author",
+        "wikidata": "Q1236142"
+      }
+    ],
+    "publisher": "Cummings and Hilliard",
+    "issued": "1820",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "2543055RX3.nlm.nih.gov"
+    }
+  },
+  "locator": {
+    "url": "https://archive.org/details/2543055RX3.nlm.nih.gov/page/n40/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0049"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0049/",
+        "id": "sp-0049",
+        "name": "Bayberry",
+        "scientific": "Morella pensylvanica"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0249/",
+      "id": "e-0249",
+      "name": "American Medical Botany, vol. 3"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

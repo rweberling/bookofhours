@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0047/",
+  "id": "sp-0047",
+  "name": "Bear Oak",
+  "scientific": "Quercus ilicifolia",
+  "rank": "species",
+  "hashtags": [
+    "scruboak",
+    "oaks",
+    "pinebarrens"
+  ],
+  "gloss": {
+    "text": "<em>Ilicifolia</em>, “holly-leaved”, for the bristle-tipped lobes of its leaves. Michaux knew it as <em>Quercus banisteri</em>, a name given “in honour of Banister, an English writer, by whom it was first introduced to notice”.",
+    "source": {
+      "label": "Michaux, <em>The North American Sylva</em> (1819), p. 82",
+      "url": "https://archive.org/details/northamericansyl01michin/page/n137/mode/1up"
+    }
+  },
+  "records": [
+    "r-0165",
+    "i-0200"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0165/",
+        "id": "r-0165",
+        "name": "François André Michaux, “Bear Oak”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0200/",
+        "id": "i-0200",
+        "name": "P. J. Redouté, Bear’s Oak, Quercus banisteri"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

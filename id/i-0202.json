@@ -1,0 +1,50 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0202/",
+  "id": "i-0202",
+  "shownIn": "days",
+  "file": "images/days_epic_solstice_2025.jpg",
+  "caption": "NASA EPIC team, <a href=\"https://epic.gsfc.nasa.gov/\" target=\"_blank\">the Earth on the December solstice</a>, 21 December 2025, 15:24 UTC, photographed by NASA’s EPIC camera on NOAA’s DSCOVR spacecraft, a million miles away: Antarctica wholly in the light, the north tipped away from the sun",
+  "alt": "The whole Earth as a sunlit globe on black. South America is at the centre, with the white swirl of cloud over the southern ocean and the ice of Antarctica fully lit at the bottom; Africa's western bulge shows at the upper right edge, and the top of the globe, the northern hemisphere, is thinner and darker.",
+  "bibliography": "NASA EPIC Team. <em>epic_1b_20251221152854</em>. Natural-colour image, Earth Polychromatic Imaging Camera, DSCOVR, 21 Dec. 2025.",
+  "creator": {
+    "id": "a-nasa-epic-team",
+    "name": "NASA EPIC Team"
+  },
+  "title": "The Earth on the December solstice (epic_1b_20251221152854)",
+  "date": "2025-12-21",
+  "institution": "NASA Goddard Space Flight Center",
+  "source": {
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2025/12/21/png/epic_1b_20251221152854.png",
+    "retrieved": "2026-11-30"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "links": [
+    {
+      "role": "cited",
+      "label": "NASA EPIC",
+      "url": "https://epic.gsfc.nasa.gov/"
+    }
+  ],
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0017"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0017/",
+        "id": "ph-0017",
+        "name": "The Days Lengthen",
+        "scientific": "Dies crescentes"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

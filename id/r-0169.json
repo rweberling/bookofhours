@@ -1,0 +1,71 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0169/",
+  "id": "r-0169",
+  "shownIn": "days",
+  "text": "<p>From this tallow they make candles in many parts of this province, but they usually mix some common tallow with it. Candles of this kind, do not easily bend, nor melt in summer as common candles do; they burn better and slower, nor do they cause any smoak, but rather yield an agreeable smell, when they are extinguished.</p>",
+  "citation": {
+    "display": "Pehr Kalm, translated by John Reinhold Forster, 13 October 1748, from <a href=\"https://archive.org/details/bim_eighteenth-century_travels-into-north-ameri_kalm-pehr_1770_1/page/n208/mode/1up\" target=\"_blank\"><em>Travels into North America</em></a> (1770), vol. 1, p. 193",
+    "bibliography": "Kalm, Pehr. <em>Travels into North America</em>. Translated by John Reinhold Forster, vol. 1, William Eyres, 1770, p. 193.",
+    "title": "Travels into North America",
+    "written": "1748-10-13",
+    "locator": {
+      "page": "193",
+      "url": "https://archive.org/details/bim_eighteenth-century_travels-into-north-ameri_kalm-pehr_1770_1/page/n208/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0248",
+      "type": "book",
+      "title": "Travels into North America, vol. 1",
+      "contributors": [
+        {
+          "id": "a-pehr-kalm",
+          "name": "Pehr Kalm",
+          "role": "author"
+        },
+        {
+          "id": "a-johann-reinhold-forster",
+          "name": "John Reinhold Forster",
+          "role": "translator"
+        }
+      ],
+      "publisher": "William Eyres",
+      "issued": "1770",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "bim_eighteenth-century_travels-into-north-ameri_kalm-pehr_1770_1"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0049",
+        "basis": "grounded",
+        "note": "Candles of bayberry wax, made near Philadelphia in 1748."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0049/",
+        "id": "sp-0049",
+        "name": "Bayberry",
+        "scientific": "Morella pensylvanica"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0248/",
+      "id": "e-0248",
+      "name": "Travels into North America, vol. 1"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

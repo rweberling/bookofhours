@@ -44,6 +44,19 @@
         "name": "Quadrantids",
         "scientific": "Quadrans Muralis"
       }
+    ],
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0026/",
+      "id": "dy-0026",
+      "date": "01-02",
+      "url": "https://earthlyhours.com/seasons.html?day=01-02"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0164/",
+        "id": "r-0164",
+        "name": "Daniel Kirkwood, “On the Meteors of January 2nd”"
+      }
     ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",

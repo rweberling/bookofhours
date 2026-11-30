@@ -1,0 +1,69 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0203/",
+  "id": "i-0203",
+  "shownIn": "days",
+  "file": "images/days_eaton_christmas_fern.jpg",
+  "caption": "<em>Aspidium acrostichoides</em> (Christmas-fern), plate XXXIV from Daniel Cady Eaton, <a href=\"https://archive.org/details/fernsofnorthamer01eato/page/n337/mode/1up\" target=\"_blank\"><em>The Ferns of North America</em></a> (1879), vol. 1, chromolithograph",
+  "alt": "A colour plate of a whole Christmas fern: a crown of long, ladder-like green fronds rising from a scaly brown rootstock with wiry roots, the upper parts of some fronds narrowed and rusty brown with spores. Faint outline sketches of fronds at the left.",
+  "bibliography": "Eaton, Daniel Cady. <em>Aspidium acrostichoides</em>. Plate XXXIV in <em>The Ferns of North America</em>, vol. 1, S. E. Cassino, 1879.",
+  "creator": {
+    "id": "a-daniel-cady-eaton",
+    "name": "Daniel Cady Eaton"
+  },
+  "title": "Aspidium acrostichoides (Christmas-fern)",
+  "date": "1879",
+  "source": {
+    "url": "https://archive.org/download/fernsofnorthamer01eato/page/n337_w3000.jpg",
+    "retrieved": "2026-11-30"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0247",
+    "type": "book",
+    "title": "The Ferns of North America, vol. 1",
+    "contributors": [
+      {
+        "id": "a-daniel-cady-eaton",
+        "name": "Daniel Cady Eaton",
+        "role": "author"
+      }
+    ],
+    "publisher": "S. E. Cassino",
+    "issued": "1879",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "fernsofnorthamer01eato"
+    }
+  },
+  "locator": {
+    "url": "https://archive.org/details/fernsofnorthamer01eato/page/n337/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0048"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0048/",
+        "id": "sp-0048",
+        "name": "Christmas Fern",
+        "scientific": "Polystichum acrostichoides"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0247/",
+      "id": "e-0247",
+      "name": "The Ferns of North America, vol. 1"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}
