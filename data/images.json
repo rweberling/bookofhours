@@ -371,7 +371,7 @@
       "title": "The Power of Movement in Plants",
       "publisher": "John Murray",
       "issued": "1880",
-      "identifiers": { "hathitrust": "008595207", "oclc": "1221788" }
+      "identifiers": { "hathitrust": "008595207", "oclc": "1221788", "doi": "10.5962/bhl.title.102319" }
     },
     "locator": {
       "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433007351665&seq=293&view=1up",
@@ -1146,7 +1146,7 @@
       "id": "e-0123",
       "title": "An Illustrated Manual of British Birds",
       "issued": "1889",
-      "identifiers": { "hathitrust": "100448239", "oclc": "78616471" },
+      "identifiers": { "hathitrust": "100448239", "oclc": "78616471", "doi": "10.5962/bhl.title.13544" },
       "contributors": [
         {
           "id": "a-howard-saunders",
@@ -1554,7 +1554,8 @@
         "oclc": "4326630",
         "lccn": "agr17000751",
         "openlibrary": "OL23639558M",
-        "internetArchive": "monographofgenus00mawg"
+        "internetArchive": "monographofgenus00mawg",
+        "doi": "10.5962/bhl.title.15481"
       }
     },
     "locator": {
@@ -1964,7 +1965,12 @@
       "id": "e-0135",
       "title": "Mosses With Hand-lens And Microscope: a Non-technical Hand-book of the More Common Mosses of the Northeastern United States",
       "issued": "1900",
-      "identifiers": { "hathitrust": "010668807", "oclc": "1027478", "lccn": "01029714" },
+      "identifiers": {
+        "hathitrust": "010668807",
+        "oclc": "1027478",
+        "lccn": "01029714",
+        "doi": "10.5962/bhl.title.33189"
+      },
       "contributors": [
         { "id": "a-a-j-grout", "name": "A. J. Grout", "role": "author", "wikidata": "Q21338717" }
       ]
@@ -2029,7 +2035,7 @@
       "id": "e-0137",
       "title": "The Origin of Continents and Oceans",
       "issued": "1924",
-      "identifiers": { "hathitrust": "001272669", "oclc": "3010882" },
+      "identifiers": { "hathitrust": "001272669", "oclc": "3010882", "wikidata": "Q3027316" },
       "contributors": [
         {
           "id": "a-alfred-wegener",
@@ -2494,7 +2500,8 @@
         "hathitrust": "001506820",
         "oclc": "3724581",
         "lccn": "agr15001070",
-        "internetArchive": "illustratedcatal00thompso"
+        "internetArchive": "illustratedcatal00thompso",
+        "doi": "10.5962/bhl.title.9342"
       }
     },
     "locator": {
@@ -2602,7 +2609,8 @@
         "internetArchive": "bogtrottingfo00nile",
         "lccn": "04010080",
         "hathitrust": "001496940",
-        "oclc": "2532378"
+        "oclc": "2532378",
+        "doi": "10.5962/bhl.title.15665"
       }
     },
     "locator": {
@@ -2686,7 +2694,8 @@
         "internetArchive": "bogtrottingfo00nile",
         "lccn": "04010080",
         "hathitrust": "001496940",
-        "oclc": "2532378"
+        "oclc": "2532378",
+        "doi": "10.5962/bhl.title.15665"
       }
     },
     "locator": {
@@ -2836,7 +2845,12 @@
       "title": "The Silva of North America, vol. 4",
       "publisher": "Houghton Mifflin",
       "issued": "1892",
-      "identifiers": { "hathitrust": "001494765", "oclc": "1439327", "lccn": "99000211" },
+      "identifiers": {
+        "hathitrust": "001494765",
+        "oclc": "1439327",
+        "lccn": "99000211",
+        "wikidata": "Q6145180"
+      },
       "contributors": [
         {
           "id": "a-charles-sprague-sargent",
@@ -2874,7 +2888,7 @@
       "id": "e-0141",
       "title": "Atlas of United States Trees, vol. 4",
       "issued": "1976",
-      "identifiers": { "hathitrust": "009818689", "lccn": "79653298" },
+      "identifiers": { "hathitrust": "009818689", "lccn": "79653298", "wikidata": "Q138452652" },
       "contributors": [
         {
           "id": "a-elbert-l-little-jr",
@@ -3266,7 +3280,8 @@
       "contributors": [{ "id": "a-joseph-j-white-inc", "name": "Joseph J. White, Inc.", "role": "author" }],
       "publisher": "Joseph J. White, Inc.",
       "issued": "1925",
-      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": { "doi": "10.5962/bhl.title.134115" }
     }
   },
   {
@@ -3293,7 +3308,8 @@
       "identifiers": {
         "internetArchive": "floraconspicuase00morr",
         "openlibrary": "OL13520643M",
-        "lccn": "11032777"
+        "lccn": "11032777",
+        "doi": "10.5962/bhl.title.7623"
       },
       "contributors": [
         {
@@ -3593,7 +3609,8 @@
       "identifiers": {
         "oclc": "25882386",
         "openlibrary": "OL25591928M",
-        "internetArchive": "planteetsesappl00Gras"
+        "internetArchive": "planteetsesappl00Gras",
+        "doi": "10.5962/bhl.title.79486"
       }
     },
     "locator": {
@@ -3982,7 +3999,7 @@
       "id": "e-0148",
       "title": "Atlas of United States Trees, vol. 1",
       "issued": "1971",
-      "identifiers": { "internetArchive": "CAT87209954", "lccn": "79653298" },
+      "identifiers": { "internetArchive": "CAT87209954", "lccn": "79653298", "wikidata": "Q138452652" },
       "contributors": [
         {
           "id": "a-elbert-l-little-jr",
@@ -4022,7 +4039,11 @@
       "id": "e-0149",
       "title": "The Natural History of Carolina, Florida and the Bahama Islands",
       "issued": "1729",
-      "identifiers": { "internetArchive": "naturalhistoryCC1V1Cate", "lccn": "agr02000176" },
+      "identifiers": {
+        "internetArchive": "naturalhistoryCC1V1Cate",
+        "lccn": "agr02000176",
+        "doi": "10.5962/bhl.title.62015"
+      },
       "contributors": [
         {
           "id": "a-mark-catesby",
@@ -4065,7 +4086,8 @@
         "internetArchive": "northamericansyl01michin",
         "oclc": "4598632",
         "openlibrary": "OL24158910M",
-        "lccn": "agr28000778"
+        "lccn": "agr28000778",
+        "doi": "10.5962/bhl.title.42243"
       },
       "contributors": [
         {
@@ -4166,7 +4188,12 @@
       "title": "The Silva of North America, vol. 7",
       "publisher": "Houghton Mifflin",
       "issued": "1895",
-      "identifiers": { "hathitrust": "001494765", "oclc": "1439327", "lccn": "99000211" },
+      "identifiers": {
+        "hathitrust": "001494765",
+        "oclc": "1439327",
+        "lccn": "99000211",
+        "wikidata": "Q6145180"
+      },
       "contributors": [
         {
           "id": "a-charles-sprague-sargent",
@@ -4796,7 +4823,7 @@
       ],
       "publisher": "J. Edwards",
       "issued": "1797",
-      "identifiers": { "lccn": "agr04003607", "openlibrary": "OL234364M" }
+      "identifiers": { "lccn": "agr04003607", "openlibrary": "OL234364M", "doi": "10.5962/bhl.title.201" }
     },
     "locator": {
       "page": "Tab. 4",
@@ -5053,7 +5080,11 @@
       "id": "e-0153",
       "title": "A Flora of the State of New-York",
       "issued": "1843",
-      "identifiers": { "internetArchive": "mobot31753002739826" },
+      "identifiers": {
+        "internetArchive": "mobot31753002739826",
+        "doi": "10.5962/bhl.title.41405",
+        "wikidata": "Q21082392"
+      },
       "type": "book",
       "volume": "1",
       "contributors": [
@@ -5825,7 +5856,8 @@
       "identifiers": {
         "internetArchive": "cankerworms1238port",
         "oclc": "16724242",
-        "openlibrary": "OL33119774M"
+        "openlibrary": "OL33119774M",
+        "doi": "10.5962/bhl.title.64635"
       }
     },
     "locator": {
@@ -6522,7 +6554,8 @@
         "internetArchive": "bestonoutermost2",
         "oclc": "2228380",
         "openlibrary": "OL6720059M",
-        "lccn": "28023978"
+        "lccn": "28023978",
+        "wikidata": "Q16931647"
       }
     },
     "locator": {

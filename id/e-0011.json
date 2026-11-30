@@ -22,6 +22,9 @@
   "original-date": "1982",
   "rights": "http://rightsstatements.org/vocab/InC/1.0/",
   "rightsNote": "translation in copyright",
+  "identifiers": {
+    "wikidata": "Q2632627"
+  },
   "citedBy": [
     "r-0011"
   ],

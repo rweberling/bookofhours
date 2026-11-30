@@ -28,7 +28,10 @@
       ],
       "issued": "1621",
       "original-date": "1621",
-      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "wikidata": "Q469755"
+      }
     }
   },
   "tags": {

@@ -120,9 +120,14 @@ Then each kind has its own:
   (WorldCat), `lccn`, `openlibrary`, `isbn` (none before about 1970),
   `internetArchive`; and `wikidata` for the work. `python3
   scripts/link_editions.py [--write]` reads the identifiers off the cited
-  copies (HathiTrust, Internet Archive, DOIs), only ever adding, and lists
+  copies (HathiTrust, Internet Archive, DOIs), and for an older book with
+  no DOI the Biodiversity Heritage Library's (`10.5962/bhl.title.N`, found
+  through Crossref when title and year agree), only ever adding, and lists
   records whose copies share a catalogue record, for a person to decide
-  whether they're one edition. `check_data.py` checks each identifier's
+  whether they're one edition. `python3 scripts/link_works.py [--write]`
+  links an edition to its work on Wikidata: the one work by its linked
+  author with the same main title (or, for an article, the item with its
+  DOI), never an item for a single edition, copy or poem. `check_data.py` checks each identifier's
   form. Citations stay hand-written in the house style.
 - **Links: the book, and the page.** Each link has one job. An edition
   says where to find the book as a whole: its `identifiers` lead to its

@@ -33,7 +33,10 @@
       "title": "Mountain Interval",
       "publisher": "Henry Holt and Company",
       "issued": "1916",
-      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "wikidata": "Q6925009"
+      }
     }
   },
   "lectio": {

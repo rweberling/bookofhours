@@ -21,6 +21,9 @@
   "original-date": "0150~",
   "rights": "http://rightsstatements.org/vocab/InC/1.0/",
   "rightsNote": "translation in copyright (Batchelor, Verses from the Center, 2000)",
+  "identifiers": {
+    "wikidata": "Q1210327"
+  },
   "citedBy": [
     "r-0003"
   ],

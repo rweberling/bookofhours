@@ -17,6 +17,12 @@ cites, so nothing is guessed:
   a link with a DOI in it (doi.org/10..., a publisher's /doi/10...)
       -> the DOI, checked against Crossref
 
+Then, for a book from before 1931 with no DOI, the Biodiversity Heritage
+Library's DOI for it (10.5962/bhl.title.N), found through Crossref by
+title and author: taken only when the main title and the year agree and
+one candidate does (BHL scans most older natural history; its DOI names
+the edition it scanned).
+
 They go in the edition's "identifiers". A reading's edition is its
 citation.edition; an image from a printed volume gets an edition of its
 own (the next e- number), holding just these identifiers and the
@@ -145,6 +151,35 @@ def identify(url):
     return None
 
 
+def _words(text):
+    import unicodedata
+    text = unicodedata.normalize('NFKD', re.sub(r'<[^>]+>', '', text or '')).encode('ascii', 'ignore').decode().lower()
+    text = re.split(r'[:;.(]|, or,? ', text)[0]
+    text = re.sub(r',?\s*vol(ume)?\.?\s*[0-9ivxlc]+$', '', text.strip())
+    return re.sub(r'[^a-z0-9 ]+', ' ', text).split()
+
+
+def bhl_doi(edition):
+    """BHL's DOI for an older book, found through Crossref, or None."""
+    year = re.match(r'\d{4}', str(edition.get('issued') or ''))
+    if not year or int(year.group(0)) > 1930 or edition.get('type') not in (None, 'book'):
+        return None
+    title = _words(edition.get('title'))
+    if len(title) < 2:
+        return None
+    names = [c.get('name', '') for c in edition.get('contributors') or []]
+    query = ' '.join(title + [n.split()[-1] for n in names[:1] if n.split()])
+    data = get_json('https://api.crossref.org/works?' + urllib.parse.urlencode(
+        {'query.bibliographic': query, 'filter': 'prefix:10.5962', 'rows': 5}))
+    hits = []
+    for item in ((data or {}).get('message') or {}).get('items') or []:
+        issued = ((item.get('issued') or {}).get('date-parts') or [[None]])[0][0]
+        if str(issued) == year.group(0) and _words((item.get('title') or [''])[0]) == title \
+                and item.get('DOI', '').lower().startswith('10.5962/bhl.title.'):
+            hits.append(item['DOI'].lower())
+    return hits[0] if len(set(hits)) == 1 else None
+
+
 def main(args):
     write = '--write' in args
     readings, images = load('readings'), load('images')
@@ -197,6 +232,26 @@ def main(args):
             print(f'{img["id"]} ({edition["id"]}): {", ".join(f"{k} {v}" for k, v in new.items())}')
         if 'hathitrust' in have:
             by_record[have['hathitrust']].append(f'{img["id"]} {edition["id"]}')
+
+    # BHL DOIs, once per edition, on every copy that shares its e- ID.
+    copies = defaultdict(list)
+    for r in readings:
+        if not r.get('draft') and (r.get('citation') or {}).get('edition'):
+            copies[r['citation']['edition']['id']].append((r['id'], r['citation']['edition']))
+    for img in images:
+        if not img.get('draft') and img.get('edition'):
+            copies[img['edition']['id']].append((img['id'], img['edition']))
+    for eid, held in sorted(copies.items()):
+        edition = held[0][1]
+        if (edition.get('identifiers') or {}).get('doi'):
+            continue
+        doi = bhl_doi(edition)
+        if not doi:
+            continue
+        for _, copy in held:
+            copy.setdefault('identifiers', {})['doi'] = doi
+        added += 1
+        print(f'{", ".join(o for o, _ in held)} ({eid}): doi {doi} (BHL)')
 
     shared = {k: v for k, v in by_record.items() if len({x.split()[1] for x in v}) > 1}
     print(f'\n{added} edition(s) given identifiers; {made} new edition(s) for images from printed volumes.')

@@ -27,6 +27,9 @@
   "original-date": null,
   "rights": "http://rightsstatements.org/vocab/InC/1.0/",
   "rightsNote": "translation in copyright",
+  "identifiers": {
+    "wikidata": "Q4785097"
+  },
   "citedBy": [
     "r-0024"
   ],

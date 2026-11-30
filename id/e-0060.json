@@ -21,6 +21,9 @@
   "issued": "1953",
   "rights": "http://rightsstatements.org/vocab/InC/1.0/",
   "rightsNote": "translation in copyright",
+  "identifiers": {
+    "wikidata": "Q772496"
+  },
   "citedBy": [
     "r-0060"
   ],

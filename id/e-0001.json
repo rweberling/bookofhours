@@ -15,6 +15,9 @@
   "issued": "1927",
   "original-date": "1927",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "wikidata": "Q478016"
+  },
   "citedBy": [
     "r-0001"
   ],

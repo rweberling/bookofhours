@@ -31,7 +31,10 @@
       "publisher": "Harper Perennial",
       "issued": "1990",
       "original-date": "1935",
-      "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+      "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+      "identifiers": {
+        "wikidata": "Q24255909"
+      }
     }
   },
   "lectio": {

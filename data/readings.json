@@ -22,7 +22,8 @@
         "publisher": "Hogarth Press",
         "issued": "1927",
         "original-date": "1927",
-        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "wikidata": "Q478016" }
       }
     },
     "suggestedEdition": { "isbn": "9780156030472", "note": "Annotated edition, edited by Mark Hussey" },
@@ -100,7 +101,8 @@
         "issued": null,
         "original-date": "0150~",
         "rights": "http://rightsstatements.org/vocab/InC/1.0/",
-        "rightsNote": "translation in copyright (Batchelor, Verses from the Center, 2000)"
+        "rightsNote": "translation in copyright (Batchelor, Verses from the Center, 2000)",
+        "identifiers": { "wikidata": "Q1210327" }
       }
     },
     "tags": {
@@ -144,7 +146,8 @@
           "isbn": "9780882680767",
           "oclc": "18163478",
           "hathitrust": "001547988",
-          "lccn": "88020051"
+          "lccn": "88020051",
+          "wikidata": "Q3525726"
         }
       }
     },
@@ -190,7 +193,8 @@
           "isbn": "9780811219686",
           "openlibrary": "OL25223653M",
           "oclc": "759908624",
-          "lccn": "2012005502"
+          "lccn": "2012005502",
+          "wikidata": "Q9558465"
         }
       }
     },
@@ -258,7 +262,7 @@
         "original-date": "1961",
         "rights": "http://rightsstatements.org/vocab/InC/1.0/",
         "rightsNote": "in copyright",
-        "identifiers": { "lccn": "61014238" }
+        "identifiers": { "lccn": "61014238", "wikidata": "Q7514348" }
       }
     },
     "suggestedEdition": { "isbn": "9780819573650" },
@@ -430,7 +434,8 @@
         "issued": "2002",
         "original-date": "1982",
         "rights": "http://rightsstatements.org/vocab/InC/1.0/",
-        "rightsNote": "translation in copyright"
+        "rightsNote": "translation in copyright",
+        "identifiers": { "wikidata": "Q2632627" }
       }
     },
     "suggestedEdition": {
@@ -508,7 +513,8 @@
           "openlibrary": "OL16479300M",
           "lccn": "43036789",
           "internetArchive": "leavesofgrassinc00whitrich",
-          "oclc": "1248323"
+          "oclc": "1248323",
+          "wikidata": "Q132042"
         }
       },
       "locator": {
@@ -557,7 +563,7 @@
         "issued": "1906",
         "original-date": "1906",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "hathitrust": "100326276", "oclc": "2233259" }
+        "identifiers": { "hathitrust": "100326276", "oclc": "2233259", "wikidata": "Q138976623" }
       }
     },
     "tags": {
@@ -593,7 +599,8 @@
           "openlibrary": "OL13537656M",
           "oclc": "1577294",
           "lccn": "43007996",
-          "internetArchive": "fourquartets00eliorich"
+          "internetArchive": "fourquartets00eliorich",
+          "wikidata": "Q2468448"
         }
       }
     },
@@ -686,7 +693,8 @@
         "identifiers": {
           "internetArchive": "fragmentsofworko00hera",
           "openlibrary": "OL21854788M",
-          "lccn": "11010817"
+          "lccn": "11010817",
+          "wikidata": "Q4406485"
         },
         "publisher": "N. Murray"
       }
@@ -806,7 +814,12 @@
         "original-date": "1947",
         "rights": "http://rightsstatements.org/vocab/InC/1.0/",
         "rightsNote": "translation in copyright",
-        "identifiers": { "isbn": "9780415290012", "openlibrary": "OL3563189M", "lccn": "2002031674" }
+        "identifiers": {
+          "isbn": "9780415290012",
+          "openlibrary": "OL3563189M",
+          "lccn": "2002031674",
+          "wikidata": "Q16569918"
+        }
       }
     },
     "suggestedEdition": { "isbn": "9780415290012" },
@@ -917,7 +930,8 @@
         ],
         "issued": "1621",
         "original-date": "1621",
-        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "wikidata": "Q469755" }
       }
     },
     "tags": {
@@ -959,7 +973,8 @@
         "issued": "1999",
         "original-date": null,
         "rights": "http://rightsstatements.org/vocab/InC/1.0/",
-        "rightsNote": "translation in copyright"
+        "rightsNote": "translation in copyright",
+        "identifiers": { "wikidata": "Q4785097" }
       }
     },
     "suggestedEdition": { "isbn": "9780674008021" },
@@ -1076,7 +1091,7 @@
         "issued": "1914",
         "original-date": "1914",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "openlibrary": "OL53657461M", "oclc": "1013448044" }
+        "identifiers": { "openlibrary": "OL53657461M", "oclc": "1013448044", "wikidata": "Q7699617" }
       }
     },
     "tags": {
@@ -1126,7 +1141,8 @@
           "isbn": "9780918172020",
           "oclc": "3379869",
           "lccn": "77075035",
-          "openlibrary": "OL8340612M"
+          "openlibrary": "OL8340612M",
+          "wikidata": "Q1368382"
         }
       }
     },
@@ -1304,7 +1320,7 @@
         "rights": "http://rightsstatements.org/vocab/InC/1.0/",
         "rightsNote": "in copyright — estate aggressively enforces",
         "rightsNotePrivate": true,
-        "identifiers": { "openlibrary": "OL16635912M" }
+        "identifiers": { "openlibrary": "OL16635912M", "wikidata": "Q1770069" }
       }
     },
     "suggestedEdition": { "isbn": "9780802144485" },
@@ -1405,7 +1421,12 @@
         "issued": null,
         "original-date": "1894",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "hathitrust": "006511871", "oclc": "10656322", "lccn": "14015252" }
+        "identifiers": {
+          "hathitrust": "006511871",
+          "oclc": "10656322",
+          "lccn": "14015252",
+          "wikidata": "Q94993153"
+        }
       }
     },
     "display": { "weatherUnset": true },
@@ -1478,7 +1499,12 @@
         "id": "e-0037",
         "type": "book",
         "title": "Sharp Eyes: A Rambler’s Calendar",
-        "identifiers": { "hathitrust": "007679974", "oclc": "7688631" },
+        "identifiers": {
+          "hathitrust": "007679974",
+          "oclc": "7688631",
+          "doi": "10.5962/bhl.title.24641",
+          "wikidata": "Q112121061"
+        },
         "contributors": [
           {
             "id": "a-william-hamilton-gibson",
@@ -1618,7 +1644,12 @@
         "id": "e-0040",
         "type": "book",
         "title": "The Birds of North and Middle America: A Descriptive Catalog, part 4",
-        "identifiers": { "hathitrust": "001501611", "oclc": "857360", "lccn": "11035036" },
+        "identifiers": {
+          "hathitrust": "001501611",
+          "oclc": "857360",
+          "lccn": "11035036",
+          "wikidata": "Q56633702"
+        },
         "contributors": [
           {
             "id": "a-robert-ridgway",
@@ -1819,7 +1850,8 @@
         "title": "Mountain Interval",
         "publisher": "Henry Holt and Company",
         "issued": "1916",
-        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "wikidata": "Q6925009" }
       }
     },
     "lectio": { "post": "lt-0004", "place": 2 },
@@ -2049,7 +2081,7 @@
         "issued": "2000",
         "rights": "http://rightsstatements.org/vocab/InC/1.0/",
         "rightsNote": "translation in copyright",
-        "identifiers": { "lccn": "99088479", "openlibrary": "OL59678M" }
+        "identifiers": { "lccn": "99088479", "openlibrary": "OL59678M", "wikidata": "Q931696" }
       }
     },
     "suggestedEdition": { "isbn": "9780300186123" },
@@ -2143,7 +2175,8 @@
         "publisher": "Harper Perennial",
         "issued": "1990",
         "original-date": "1935",
-        "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "identifiers": { "wikidata": "Q24255909" }
       }
     },
     "lectio": { "post": "lt-0008", "place": 1 },
@@ -2463,7 +2496,8 @@
         "publisher": "Basil Blackwell",
         "issued": "1953",
         "rights": "http://rightsstatements.org/vocab/InC/1.0/",
-        "rightsNote": "translation in copyright"
+        "rightsNote": "translation in copyright",
+        "identifiers": { "wikidata": "Q772496" }
       }
     },
     "suggestedEdition": { "isbn": "9781405159289" },
@@ -2929,7 +2963,8 @@
           "lccn": "09030641",
           "openlibrary": "OL7013712M",
           "internetArchive": "experimentsongen00redi",
-          "hathitrust": "005760042"
+          "hathitrust": "005760042",
+          "doi": "10.5962/bhl.title.8123"
         }
       }
     },
@@ -2974,7 +3009,8 @@
           "internetArchive": "bogtrottingfo00nile",
           "lccn": "04010080",
           "hathitrust": "001496940",
-          "oclc": "2532378"
+          "oclc": "2532378",
+          "doi": "10.5962/bhl.title.15665"
         }
       }
     },
@@ -3176,7 +3212,7 @@
         "publisher": "Scribner",
         "issued": "2024",
         "rights": "http://rightsstatements.org/vocab/InC/1.0/",
-        "identifiers": { "isbn": "9781668072240" }
+        "identifiers": { "isbn": "9781668072240", "wikidata": "Q139586693" }
       }
     },
     "suggestedEdition": { "isbn": "9781668072240" },
@@ -3427,7 +3463,8 @@
         "contributors": [{ "id": "a-joseph-j-white-inc", "name": "Joseph J. White, Inc.", "role": "author" }],
         "publisher": "Joseph J. White, Inc.",
         "issued": "1925",
-        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "doi": "10.5962/bhl.title.134115" }
       }
     },
     "lectio": { "post": "lt-0021", "place": 1 },
@@ -3630,7 +3667,8 @@
         "identifiers": {
           "internetArchive": "fragmentsofworko00hera",
           "openlibrary": "OL21854788M",
-          "lccn": "11010817"
+          "lccn": "11010817",
+          "wikidata": "Q4406485"
         },
         "contributors": [
           { "id": "a-heraclitus", "name": "Heraclitus", "role": "author", "wikidata": "Q41155" },
@@ -3954,7 +3992,8 @@
           "hathitrust": "100134106",
           "lccn": "26011357",
           "openlibrary": "OL23751429M",
-          "internetArchive": "poeticalworksof00cowp"
+          "internetArchive": "poeticalworksof00cowp",
+          "wikidata": "Q19096731"
         }
       }
     },
@@ -4079,7 +4118,8 @@
           "internetArchive": "ruralhours00coop",
           "oclc": "3339732",
           "openlibrary": "OL6947305M",
-          "lccn": "04030235"
+          "lccn": "04030235",
+          "wikidata": "Q42195223"
         },
         "contributors": [
           {
@@ -4169,7 +4209,7 @@
         "type": "book",
         "title": "The Golden Bough: A Study in Magic and Religion",
         "links": [],
-        "identifiers": { "hathitrust": "100323859", "oclc": "263836", "lccn": "22021418" },
+        "identifiers": { "hathitrust": "100323859", "oclc": "263836", "lccn": "22021418", "wikidata": "Q651283" },
         "contributors": [
           {
             "id": "a-james-george-frazer",
@@ -4699,7 +4739,8 @@
           "isbn": "9780525510314",
           "oclc": "1127137515",
           "lccn": "2019049709",
-          "openlibrary": "OL28089723M"
+          "openlibrary": "OL28089723M",
+          "wikidata": "Q98686638"
         }
       }
     },
@@ -4781,7 +4822,8 @@
           "oclc": "38885897",
           "lccn": "98017015",
           "openlibrary": "OL357130M",
-          "internetArchive": "humancondition0000aren_d6m2"
+          "internetArchive": "humancondition0000aren_d6m2",
+          "wikidata": "Q2006866"
         }
       }
     },
@@ -4849,7 +4891,12 @@
         "id": "e-0116",
         "type": "book",
         "title": "Poems of the Past and the Present",
-        "identifiers": { "hathitrust": "000433137", "oclc": "52928563", "lccn": "02011001" },
+        "identifiers": {
+          "hathitrust": "000433137",
+          "oclc": "52928563",
+          "lccn": "02011001",
+          "wikidata": "Q30672652"
+        },
         "contributors": [
           {
             "id": "a-thomas-hardy",
@@ -5494,7 +5541,8 @@
         "identifiers": {
           "internetArchive": "keyintolanguageo02will",
           "oclc": "725882625",
-          "openlibrary": "OL25273820M"
+          "openlibrary": "OL25273820M",
+          "wikidata": "Q4657544"
         }
       }
     },
@@ -5659,7 +5707,8 @@
         "identifiers": {
           "internetArchive": "toadstoolsmushro00mcil",
           "openlibrary": "OL24870552M",
-          "lccn": "07040811"
+          "lccn": "07040811",
+          "doi": "10.5962/bhl.title.1638"
         }
       }
     },
@@ -6499,7 +6548,8 @@
           "internetArchive": "bestonoutermost2",
           "oclc": "2228380",
           "openlibrary": "OL6720059M",
-          "lccn": "28023978"
+          "lccn": "28023978",
+          "wikidata": "Q16931647"
         }
       }
     },
@@ -6727,7 +6777,11 @@
         "publisher": "John Murray",
         "issued": "1863",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "internetArchive": "naturalistonrive01bate", "lccn": "49032931" }
+        "identifiers": {
+          "internetArchive": "naturalistonrive01bate",
+          "lccn": "49032931",
+          "wikidata": "Q7753268"
+        }
       }
     },
     "tags": {

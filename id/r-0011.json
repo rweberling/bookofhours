@@ -32,7 +32,10 @@
       "issued": "2002",
       "original-date": "1982",
       "rights": "http://rightsstatements.org/vocab/InC/1.0/",
-      "rightsNote": "translation in copyright"
+      "rightsNote": "translation in copyright",
+      "identifiers": {
+        "wikidata": "Q2632627"
+      }
     }
   },
   "suggestedEdition": {

@@ -30,7 +30,9 @@
     "title": "A Flora of the State of New-York",
     "issued": "1843",
     "identifiers": {
-      "internetArchive": "mobot31753002739826"
+      "internetArchive": "mobot31753002739826",
+      "doi": "10.5962/bhl.title.41405",
+      "wikidata": "Q21082392"
     },
     "type": "book",
     "volume": "1",

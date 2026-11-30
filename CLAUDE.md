@@ -67,7 +67,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   `build_sources.py` (needs Chrome; see below).
 - Species registry IDs: `python3 scripts/link_species.py [--write]`.
   Edition identifiers (DOI, HathiTrust, OCLC and the like, read off the
-  cited scans): `python3 scripts/link_editions.py [--write]`. People to
+  cited scans, and BHL's DOIs for older books): `python3
+  scripts/link_editions.py [--write]`. Editions to their works on Wikidata:
+  `python3 scripts/link_works.py [--write]`. People to
   Wikidata (confident matches only; the query service may allow only one
   request a minute): `python3 scripts/link_people.py [--write]`.
 - Bluesky (`scripts/syndicate.py`, run by `.github/workflows/syndicate.yml`
