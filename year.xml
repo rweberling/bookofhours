@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-11-29 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-11-30 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -7,7 +7,14 @@
   <atom:link href="https://earthlyhours.com/year.xml" rel="self" type="application/rss+xml"/>
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 29 Nov 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>30 November: American Beaver</title>
+    <link>https://earthlyhours.com/seasons.html?day=11-30</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=11-30#2026</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_allen_ginter_beaver-1600.webp&quot; alt=&quot;A colour-printed card headed “Allen &amp;amp; Ginter, Richmond Straight Cut No 1 Cigarettes”: a tawny beaver with a dark, scaly tail drags a branch in its teeth across a heap of sticks by a pond, framed by pines and a waterfall; in a small roundel below, a beaver sits on its lodge at dusk; lettered “Beaver.”&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Allen &amp;amp; Ginter, Beaver, from the Quadrupeds series (N41), a cigarette card (1890)&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;In preparing for the winter, their greatest efforts in tree cutting are made. They commence in the latter part of September, and continue through October and into November the several employments of cutting and storing their winter wood, and of repairing their lodges and dams. These months are the season of their active labors, which are only arrested by the early snows and the formation of ice in their ponds.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Lewis H. Morgan, The American Beaver and His Works (1868), p. 168&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/seasons.html?day=11-30&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>29 November: Turkey Tail</title>
     <link>https://earthlyhours.com/seasons.html?day=11-29</link>
