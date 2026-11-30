@@ -189,5 +189,19 @@
     "gloss": {
       "text": "<em>Dies crescentes</em>, “the growing days”: a plain Latin coinage for the weeks after the winter solstice, when each day gains a little light, by seconds at first."
     }
+  },
+  {
+    "id": "ph-0018",
+    "name": "The First Snowstorm",
+    "latin": "The hoary meteor",
+    "wikidata": null,
+    "hashtags": ["snowstorm", "snow", "winter"],
+    "gloss": {
+      "text": "Whittier’s name for the falling snow in <em>Snow-Bound</em>: “All day the hoary meteor fell”. <em>Meteor</em> in its old sense, anything that happens in the air, which is why the study of weather is meteorology; <em>hoary</em>, grey-white, like frost or an old man’s hair.",
+      "source": {
+        "label": "Whittier, <em>Snow-Bound</em> (1866), p. 12",
+        "url": "https://archive.org/details/snowboundwinteri01whit/page/n23/mode/1up"
+      }
+    }
   }
 ]

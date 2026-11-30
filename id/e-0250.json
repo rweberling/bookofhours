@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0250/",
+  "id": "e-0250",
+  "type": "book",
+  "title": "Snow-Bound: A Winter Idyl",
+  "contributors": [
+    {
+      "id": "a-john-greenleaf-whittier",
+      "name": "John Greenleaf Whittier",
+      "role": "author"
+    }
+  ],
+  "publisher": "Ticknor and Fields",
+  "issued": "1866",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "snowboundwinteri01whit"
+  },
+  "citedBy": [
+    "r-0170"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0170/",
+        "id": "r-0170",
+        "name": "John Greenleaf Whittier, “Snow-Bound: A Winter Idyl”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

@@ -1,0 +1,69 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0170/",
+  "id": "r-0170",
+  "shownIn": "days",
+  "text": "The sun that brief December day<br>Rose cheerless over hills of gray,<br>And, darkly circled, gave at noon<br>A sadder light than waning moon.<br>Slow tracing down the thickening sky<br>Its mute and ominous prophecy,<br>A portent seeming less than threat,<br>It sank from sight before it set.",
+  "citation": {
+    "display": "John Greenleaf Whittier, from <a href=\"https://archive.org/details/snowboundwinteri01whit/page/n20/mode/1up\" target=\"_blank\"><em>Snow-Bound: A Winter Idyl</em></a> (1866), p. 9",
+    "bibliography": "Whittier, John Greenleaf. <em>Snow-Bound: A Winter Idyl</em>. Ticknor and Fields, 1866, p. 9.",
+    "title": "Snow-Bound: A Winter Idyl",
+    "written": "1866",
+    "locator": {
+      "page": "9",
+      "url": "https://archive.org/details/snowboundwinteri01whit/page/n20/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0250",
+      "type": "book",
+      "title": "Snow-Bound: A Winter Idyl",
+      "contributors": [
+        {
+          "id": "a-john-greenleaf-whittier",
+          "name": "John Greenleaf Whittier",
+          "role": "author"
+        }
+      ],
+      "publisher": "Ticknor and Fields",
+      "issued": "1866",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "snowboundwinteri01whit"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0018",
+        "basis": "grounded",
+        "note": "The poem's opening: the December day before the storm, on Whittier's boyhood farm at Haverhill, Massachusetts."
+      }
+    ]
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0018/",
+        "id": "ph-0018",
+        "name": "The First Snowstorm",
+        "scientific": "The hoary meteor"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0250/",
+      "id": "e-0250",
+      "name": "Snow-Bound: A Winter Idyl"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

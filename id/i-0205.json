@@ -1,0 +1,51 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0205/",
+  "id": "i-0205",
+  "shownIn": "days",
+  "file": "images/days_currier_ives_winter_morning.jpg",
+  "caption": "Currier &amp; Ives, <a href=\"https://www.metmuseum.org/art/collection/search/380483\" target=\"_blank\"><em>Winter Morning in the Country</em></a> (1873), hand-coloured lithograph",
+  "alt": "A hand-coloured print of a farm the morning after snow: a white clapboard farmhouse and a barn under snow-laden roofs and bare trees, figures at work by the barn door and a woman on the porch, and in front a sleigh with two men, rugged against the cold and carrying tall milk cans, drawn at a gallop by a bay and a black horse past a split-rail fence.",
+  "bibliography": "Currier &amp; Ives. <em>Winter Morning in the Country</em>. 1873, hand-coloured lithograph, Metropolitan Museum of Art, 63.550.120.",
+  "creator": {
+    "id": "a-currier-ives",
+    "name": "Currier & Ives"
+  },
+  "title": "Winter Morning in the Country",
+  "date": "1873",
+  "institution": "Metropolitan Museum of Art",
+  "shelfmark": "63.550.120",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/380483"
+    }
+  ],
+  "source": {
+    "url": "https://images.metmuseum.org/CRDImages/dp/original/DT9292.jpg",
+    "retrieved": "2026-11-30"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0018"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0018/",
+        "id": "ph-0018",
+        "name": "The First Snowstorm",
+        "scientific": "The hoary meteor"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

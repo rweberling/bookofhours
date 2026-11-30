@@ -482,6 +482,34 @@
         }
       ]
     },
+    "images/days_currier_ives_winter_morning.jpg": {
+      "bytes": 4624856,
+      "width": 3811,
+      "height": 2666,
+      "sha256": "3b9eae089cbc20de3ac01a72cd46ecb80ef26f332d05fc1f4f7162b5d686fd90",
+      "settings": "89e48fac760f",
+      "credit": "7a1be4806c78",
+      "copies": [
+        {
+          "file": "images/web/days_currier_ives_winter_morning-800.webp",
+          "width": 800,
+          "height": 560,
+          "bytes": 113618
+        },
+        {
+          "file": "images/web/days_currier_ives_winter_morning-1600.webp",
+          "width": 1600,
+          "height": 1119,
+          "bytes": 493852
+        },
+        {
+          "file": "images/web/days_currier_ives_winter_morning-2400.webp",
+          "width": 2400,
+          "height": 1679,
+          "bytes": 1173726
+        }
+      ]
+    },
     "images/days_eaton_christmas_fern.jpg": {
       "bytes": 1122764,
       "width": 2963,
