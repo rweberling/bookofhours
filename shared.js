@@ -1142,13 +1142,15 @@ function pageCard() {
   return form;
 }
 function showSubscribe() {
-  if (!document.querySelector('main .subscribe') && lettersCardWanted()) {
-    // Postcard pages: straight after the links to the original, where
-    // someone who came by the QR code is still reading.
-    const postcard = document.querySelector('.postcard-links');
+  // Postcard pages: the form itself, always there (no ×), under the line
+  // that asks for it, until someone has signed up in this browser (Ryan,
+  // 30 November 2026). Other pages: the card, which can be put away.
+  const follow = document.querySelector('.postcard-follow');
+  if (follow) {
+    if (!document.querySelector('main .subscribe') && !lettersState().subscribed) follow.after(subscribeForm());
+  } else if (!document.querySelector('main .subscribe') && lettersCardWanted()) {
     const footer = document.querySelector('main.hours-page > .page-footer, main.season-reading > .page-footer');
-    if (postcard) postcard.after(pageCard());
-    else if (footer) footer.before(pageCard());
+    if (footer) footer.before(pageCard());
   }
   // "Letters from Otherwise" in the menu (partials/nav.html), and any
   // link to #letters, open the form in a pane of its own: on every page,
