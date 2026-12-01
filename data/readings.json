@@ -4575,7 +4575,7 @@
         "container": "Plant Perspectives",
         "contributors": [{ "id": "a-cole-swanson", "name": "Cole Swanson", "role": "author" }],
         "issued": "2025-02",
-        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "rights": "https://creativecommons.org/licenses/by/4.0/",
         "identifiers": { "doi": "10.3197/whppp.63845494909751" }
       }
     },
@@ -5630,7 +5630,8 @@
           "oclc": "56934244",
           "openlibrary": "OL6590313M",
           "lccn": "16019656"
-        }
+        },
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
       }
     },
     "lectio": { "post": "lt-0035", "place": 1 },
@@ -5649,7 +5650,8 @@
       "display": "John Burroughs. From “<a href=\"https://hdl.handle.net/2027/coo.31924024557864?urlappend=%3Bseq=23\" rel=\"noopener\" target=\"_blank\">Squirrels</a>.” <em>Squirrels and Other Fur-Bearers</em>. 1875. Boston and New York: Houghton, Mifflin and Company, 1900. 7-8.",
       "edition": {
         "id": "e-0208",
-        "identifiers": { "hathitrust": "001503354", "oclc": "610486", "lccn": "00005916" }
+        "identifiers": { "hathitrust": "001503354", "oclc": "610486", "lccn": "00005916" },
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
       }
     },
     "lectio": { "post": "lt-0035", "place": 2 },
@@ -5668,7 +5670,8 @@
       "display": "Ralph Waldo Emerson. “<a href=\"https://hdl.handle.net/2027/hvd.hn227q?urlappend=%3Bseq=123%3Bownerid=27021597765718572-129\" rel=\"noopener\" target=\"_blank\">Fable</a>.” Boston: James Munroe and Company, 1847. 115.",
       "edition": {
         "id": "e-0209",
-        "identifiers": { "hathitrust": "009596582", "oclc": "10318677", "lccn": "01000584" }
+        "identifiers": { "hathitrust": "009596582", "oclc": "10318677", "lccn": "01000584" },
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
       }
     },
     "lectio": { "post": "lt-0035", "place": 3 },

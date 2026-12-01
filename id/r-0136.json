@@ -2,6 +2,7 @@
   "@id": "https://earthlyhours.com/id/r-0136/",
   "id": "r-0136",
   "shownIn": "seasons",
+  "text": "The mountain and the squirrel<br>Had a quarrel;<br>And the former called the latter ‘Little Prig.’<br>Bun replied,<br>‘You are doubtless very big;<br>But all sorts of things and weather<br>Must be taken in together,<br>To make up a year<br>And a sphere.<br>And I think it no disgrace<br>To occupy my place.<br>If I'm not so large as you,<br>You are not so small as I,<br>And not half so spry.<br>I'll not deny you make<br>A very pretty squirrel track;<br>Talents differ; all is well and wisely put;<br>If I cannot carry forests on my back,<br>Neither can you crack a nut.’",
   "citation": {
     "display": "Ralph Waldo Emerson. “<a href=\"https://hdl.handle.net/2027/hvd.hn227q?urlappend=%3Bseq=123%3Bownerid=27021597765718572-129\" rel=\"noopener\" target=\"_blank\">Fable</a>.” Boston: James Munroe and Company, 1847. 115.",
     "edition": {
@@ -10,7 +11,8 @@
         "hathitrust": "009596582",
         "oclc": "10318677",
         "lccn": "01000584"
-      }
+      },
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
     }
   },
   "lectio": {
@@ -30,7 +32,6 @@
   "display": {
     "verse": true
   },
-  "firstLine": "The mountain and the squirrel …",
   "related": {
     "about": [
       {
