@@ -1195,6 +1195,21 @@ URL:https://earthlyhours.com/seasons.html?day=12-08
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dy-0027@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261209
+RRULE:FREQ=YEARLY
+SUMMARY:Bear Oak
+DESCRIPTION:Quercus ilicifolia\n\n“It usually grows in compact masses\, w
+ hich are traversed with difficulty\, though no higher than the waist. As t
+ he individuals which compose them are of an uniform height\, they form so 
+ even a surface…”\n\nWords: François André Michaux\, 1819 · Image: P
+ . J. Redouté\, 1819\n\nRead the day: https://earthlyhours.com/seasons.htm
+ l?day=12-09
+URL:https://earthlyhours.com/seasons.html?day=12-09
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dy-0004@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -1222,6 +1237,21 @@ DESCRIPTION:Clangula hyemalis\n\n“When wintry winds lash the dark water i
   Havell and John James Audubon\, 1836\n\nRead the day: https://earthlyhour
  s.com/seasons.html?day=12-11
 URL:https://earthlyhours.com/seasons.html?day=12-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0032@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261212
+RRULE:FREQ=YEARLY
+SUMMARY:The First Snowstorm
+DESCRIPTION:The hoary meteor\n\n“The sun that brief December day Rose che
+ erless over hills of gray\, And\, darkly circled\, gave at noon A sadder l
+ ight than waning moon. Slow tracing down the thickening sky Its mute and o
+ minous…”\n\nWords: John Greenleaf Whittier\, 1866 · Image: Alfred Sti
+ eglitz\, 1923\n\nRead the day: https://earthlyhours.com/seasons.html?day=1
+ 2-12
+URL:https://earthlyhours.com/seasons.html?day=12-12
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1299,6 +1329,20 @@ URL:https://earthlyhours.com/seasons.html?day=12-18
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dy-0028@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261219
+RRULE:FREQ=YEARLY
+SUMMARY:The Longest Nights
+DESCRIPTION:Bruma\n\n“But the Quincunx of Heaven runs low\, and ’tis ti
+ me to close the five ports of knowledge\; We are unwilling to spin out our
+  awaking thoughts into the phantasmes of sleep\, which often continueth…
+ ”\n\nWords: Thomas Browne\, 1658 · Image: Thomas Browne\, 1658\n\nRead 
+ the day: https://earthlyhours.com/seasons.html?day=12-19
+URL:https://earthlyhours.com/seasons.html?day=12-19
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dy-0022@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261220
@@ -1322,6 +1366,49 @@ DESCRIPTION:The year's eve: the day that stands outside the fifty-two weeks
   of The Earthly Book of Hours\, before the year turns at the winter solsti
  ce.
 URL:https://earthlyhours.com/seasons.html?day=12-20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0029@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261222
+RRULE:FREQ=YEARLY
+SUMMARY:The Days Lengthen
+DESCRIPTION:Dies crescentes\n\n“Likewise\, days may wax Whilst the nights
+  wane\, and daylight minished be Whilst nights do take their augmentatiòn
+ s\, For this it is that nights in winter time Do linger long\, ere comes t
+ he many-rayed…”\n\nWords: Lucretius\, 0054 · Image: NASA EPIC Team\, 
+ 2025\n\nRead the day: https://earthlyhours.com/seasons.html?day=12-22
+URL:https://earthlyhours.com/seasons.html?day=12-22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0030@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261223
+RRULE:FREQ=YEARLY
+SUMMARY:Christmas Fern
+DESCRIPTION:Polystichum acrostichoides\n\n“Of our evergreen ferns this is
+  the best fitted to serve as a decoration in winter. No other fern has suc
+ h deep-green\, highly polished fronds. They need only a mixture of red ber
+ ries to become a close…”\n\nWords: Frances Theodora Parsons\, 1899 · 
+ Image: Daniel Cady Eaton\, 1879\n\nRead the day: https://earthlyhours.com/
+ seasons.html?day=12-23
+URL:https://earthlyhours.com/seasons.html?day=12-23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0031@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261224
+RRULE:FREQ=YEARLY
+SUMMARY:Bayberry
+DESCRIPTION:Morella pensylvanica\n\n“From this tallow they make candles i
+ n many parts of this province\, but they usually mix some common tallow wi
+ th it. Candles of this kind\, do not easily bend\, nor melt in summer as c
+ ommon candles do…”\n\nWords: Pehr Kalm\, 1748 · Image: Jacob Bigelow\
+ , 1820\n\nRead the day: https://earthlyhours.com/seasons.html?day=12-24
+URL:https://earthlyhours.com/seasons.html?day=12-24
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
