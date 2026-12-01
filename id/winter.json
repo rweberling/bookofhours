@@ -9,6 +9,9 @@
   ],
   "vocabulary": "seasons",
   "subjects": [
+    "ph-0017",
+    "sp-0048",
+    "sp-0049",
     "ph-0015",
     "sp-0001",
     "sp-0038",
@@ -20,17 +23,38 @@
     "sp-0037",
     "ph-0008",
     "sp-0040",
+    "sp-0047",
     "sp-0033",
     "sp-0035",
+    "ph-0018",
     "ph-0010",
     "ph-0011",
     "sp-0042",
     "sp-0041",
     "ph-0012",
+    "ph-0016",
     "ph-0013"
   ],
   "related": {
     "subjects": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0017/",
+        "id": "ph-0017",
+        "name": "The Days Lengthen",
+        "scientific": "Dies crescentes"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0048/",
+        "id": "sp-0048",
+        "name": "Christmas Fern",
+        "scientific": "Polystichum acrostichoides"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0049/",
+        "id": "sp-0049",
+        "name": "Bayberry",
+        "scientific": "Morella pensylvanica"
+      },
       {
         "@id": "https://earthlyhours.com/id/ph-0015/",
         "id": "ph-0015",
@@ -105,6 +129,12 @@
         "wikidata": "Q469555"
       },
       {
+        "@id": "https://earthlyhours.com/id/sp-0047/",
+        "id": "sp-0047",
+        "name": "Bear Oak",
+        "scientific": "Quercus ilicifolia"
+      },
+      {
         "@id": "https://earthlyhours.com/id/sp-0033/",
         "id": "sp-0033",
         "name": "Late Oyster",
@@ -117,6 +147,12 @@
         "name": "Long-tailed Duck",
         "scientific": "Clangula hyemalis",
         "wikidata": "Q26597"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0018/",
+        "id": "ph-0018",
+        "name": "The First Snowstorm",
+        "scientific": "The hoary meteor"
       },
       {
         "@id": "https://earthlyhours.com/id/ph-0010/",
@@ -149,6 +185,12 @@
         "id": "ph-0012",
         "name": "The Sun Standing Still",
         "scientific": "Solstitium"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0016/",
+        "id": "ph-0016",
+        "name": "The Longest Nights",
+        "scientific": "Bruma"
       },
       {
         "@id": "https://earthlyhours.com/id/ph-0013/",

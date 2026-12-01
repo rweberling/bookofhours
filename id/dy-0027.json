@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0027/",
+  "id": "dy-0027",
+  "date": "12-09",
+  "subject": "sp-0047",
+  "reading": "r-0165",
+  "image": "i-0200",
+  "related": {
+    "url": "https://earthlyhours.com/seasons.html?day=12-09",
+    "week": 51,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/sp-0047/",
+      "id": "sp-0047",
+      "name": "Bear Oak",
+      "scientific": "Quercus ilicifolia"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0165/",
+      "id": "r-0165",
+      "name": "François André Michaux, “Bear Oak”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0200/",
+      "id": "i-0200",
+      "name": "P. J. Redouté, Bear’s Oak, Quercus banisteri"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

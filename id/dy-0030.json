@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0030/",
+  "id": "dy-0030",
+  "date": "12-23",
+  "subject": "sp-0048",
+  "reading": "r-0168",
+  "image": "i-0203",
+  "related": {
+    "url": "https://earthlyhours.com/seasons.html?day=12-23",
+    "week": 1,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/sp-0048/",
+      "id": "sp-0048",
+      "name": "Christmas Fern",
+      "scientific": "Polystichum acrostichoides"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0168/",
+      "id": "r-0168",
+      "name": "Frances Theodora Parsons, “Christmas Fern”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0203/",
+      "id": "i-0203",
+      "name": "Daniel Cady Eaton, Aspidium acrostichoides (Christmas-fern)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

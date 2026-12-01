@@ -45,6 +45,19 @@
         "name": "The First Snowstorm",
         "scientific": "The hoary meteor"
       }
+    ],
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0032/",
+      "id": "dy-0032",
+      "date": "12-12",
+      "url": "https://earthlyhours.com/seasons.html?day=12-12"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0170/",
+        "id": "r-0170",
+        "name": "John Greenleaf Whittier, “Snow-Bound: A Winter Idyl”"
+      }
     ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",

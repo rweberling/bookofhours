@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0028/",
+  "id": "dy-0028",
+  "date": "12-19",
+  "subject": "ph-0016",
+  "reading": "r-0166",
+  "image": "i-0201",
+  "related": {
+    "url": "https://earthlyhours.com/seasons.html?day=12-19",
+    "week": 52,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0016/",
+      "id": "ph-0016",
+      "name": "The Longest Nights",
+      "scientific": "Bruma"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0166/",
+      "id": "r-0166",
+      "name": "Thomas Browne, “The Garden of Cyrus”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0201/",
+      "id": "i-0201",
+      "name": "Thomas Browne, The quincunx (Quid Quincunce speciosius)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

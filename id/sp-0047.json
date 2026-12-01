@@ -21,6 +21,21 @@
     "i-0200"
   ],
   "related": {
+    "seasons": [
+      {
+        "@id": "https://earthlyhours.com/id/winter/",
+        "id": "winter",
+        "name": "Winter"
+      }
+    ],
+    "days": [
+      {
+        "@id": "https://earthlyhours.com/id/dy-0027/",
+        "id": "dy-0027",
+        "date": "12-09",
+        "url": "https://earthlyhours.com/seasons.html?day=12-09"
+      }
+    ],
     "records": [
       {
         "@id": "https://earthlyhours.com/id/r-0165/",

@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0031/",
+  "id": "dy-0031",
+  "date": "12-24",
+  "subject": "sp-0049",
+  "reading": "r-0169",
+  "image": "i-0204",
+  "related": {
+    "url": "https://earthlyhours.com/seasons.html?day=12-24",
+    "week": 1,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/sp-0049/",
+      "id": "sp-0049",
+      "name": "Bayberry",
+      "scientific": "Morella pensylvanica"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0169/",
+      "id": "r-0169",
+      "name": "Pehr Kalm, “Travels into North America”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0204/",
+      "id": "i-0204",
+      "name": "Jacob Bigelow, Myrica cerifera"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

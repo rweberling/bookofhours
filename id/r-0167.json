@@ -67,7 +67,20 @@
       "@id": "https://earthlyhours.com/id/e-0245/",
       "id": "e-0245",
       "name": "Of the Nature of Things: A Metrical Translation"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0029/",
+      "id": "dy-0029",
+      "date": "12-22",
+      "url": "https://earthlyhours.com/seasons.html?day=12-22"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0202/",
+        "id": "i-0202",
+        "name": "NASA EPIC Team, The Earth on the December solstice (epic_1b_20251221152854)"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"

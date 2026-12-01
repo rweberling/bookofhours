@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0032/",
+  "id": "dy-0032",
+  "date": "12-12",
+  "subject": "ph-0018",
+  "reading": "r-0170",
+  "image": "i-0206",
+  "related": {
+    "url": "https://earthlyhours.com/seasons.html?day=12-12",
+    "week": 51,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0018/",
+      "id": "ph-0018",
+      "name": "The First Snowstorm",
+      "scientific": "The hoary meteor"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0170/",
+      "id": "r-0170",
+      "name": "John Greenleaf Whittier, “Snow-Bound: A Winter Idyl”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0206/",
+      "id": "i-0206",
+      "name": "Alfred Stieglitz, First Snow and the Little House"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

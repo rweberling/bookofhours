@@ -59,7 +59,20 @@
       "@id": "https://earthlyhours.com/id/e-0244/",
       "id": "e-0244",
       "name": "Hydriotaphia, Urne-Buriall, or, A Discourse of the Sepulchrall Urnes Lately Found in Norfolk. Together with The Garden of Cyrus"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0028/",
+      "id": "dy-0028",
+      "date": "12-19",
+      "url": "https://earthlyhours.com/seasons.html?day=12-19"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0201/",
+        "id": "i-0201",
+        "name": "Thomas Browne, The quincunx (Quid Quincunce speciosius)"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"

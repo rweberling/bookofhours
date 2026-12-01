@@ -64,7 +64,20 @@
       "@id": "https://earthlyhours.com/id/e-0248/",
       "id": "e-0248",
       "name": "Travels into North America, vol. 1"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0031/",
+      "id": "dy-0031",
+      "date": "12-24",
+      "url": "https://earthlyhours.com/seasons.html?day=12-24"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0204/",
+        "id": "i-0204",
+        "name": "Jacob Bigelow, Myrica cerifera"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"

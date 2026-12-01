@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0029/",
+  "id": "dy-0029",
+  "date": "12-22",
+  "subject": "ph-0017",
+  "reading": "r-0167",
+  "image": "i-0202",
+  "related": {
+    "url": "https://earthlyhours.com/seasons.html?day=12-22",
+    "week": 1,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0017/",
+      "id": "ph-0017",
+      "name": "The Days Lengthen",
+      "scientific": "Dies crescentes"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0167/",
+      "id": "r-0167",
+      "name": "Lucretius, “Of the Nature of Things”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0202/",
+      "id": "i-0202",
+      "name": "NASA EPIC Team, The Earth on the December solstice (epic_1b_20251221152854)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}
