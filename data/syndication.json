@@ -620,6 +620,12 @@
   "calendar": {
     "start": "2026-11-22",
     "description": "The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with its reading, and each week its Lectio Terra essay. From The Earthly Book of Hours, earthlyhours.com.",
-    "file": "assets/sy7ppcjmdhlljb/year.ics"
+    "file": "assets/sy7ppcjmdhlljb/year.ics",
+    "essaysAhead": [
+      { "date": "2026-12-06", "subject": "Orion" },
+      { "date": "2026-12-13", "subject": "Bay Scallop" },
+      { "date": "2026-12-21", "subject": "Snowy Owl" },
+      { "date": "2027-01-03", "subject": "" }
+    ]
   }
 }

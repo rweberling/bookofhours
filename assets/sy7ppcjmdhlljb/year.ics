@@ -25,6 +25,17 @@ URL:https://earthlyhours.com/seasons.html?day=01-02
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:essay-ahead-20270103@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270103
+SUMMARY:Lectio Terra: this week's essay
+DESCRIPTION:This week's Lectio Terra essay. It comes out on this day and ta
+ kes this place in the calendar once it is published.\n\nThe week: https://
+ earthlyhours.com/seasons.html?day=01-03
+URL:https://earthlyhours.com/seasons.html?day=01-03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:lt-0001-first@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20260227
@@ -1166,6 +1177,17 @@ URL:https://earthlyhours.com/seasons.html?day=12-05
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:essay-ahead-20261206@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261206
+SUMMARY:Lectio Terra: Orion
+DESCRIPTION:This week's Lectio Terra essay: Orion. It comes out on this day
+  and takes this place in the calendar once it is published.\n\nThe week: h
+ ttps://earthlyhours.com/seasons.html?day=12-06
+URL:https://earthlyhours.com/seasons.html?day=12-06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dy-0010@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261207
@@ -1252,6 +1274,17 @@ DESCRIPTION:The hoary meteor\n\n“The sun that brief December day Rose che
  eglitz\, 1923\n\nRead the day: https://earthlyhours.com/seasons.html?day=1
  2-12
 URL:https://earthlyhours.com/seasons.html?day=12-12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:essay-ahead-20261213@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261213
+SUMMARY:Lectio Terra: Bay Scallop
+DESCRIPTION:This week's Lectio Terra essay: Bay Scallop. It comes out on th
+ is day and takes this place in the calendar once it is published.\n\nThe w
+ eek: https://earthlyhours.com/seasons.html?day=12-13
+URL:https://earthlyhours.com/seasons.html?day=12-13
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1366,6 +1399,17 @@ DESCRIPTION:The year's eve: the day that stands outside the fifty-two weeks
   of The Earthly Book of Hours\, before the year turns at the winter solsti
  ce.
 URL:https://earthlyhours.com/seasons.html?day=12-20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:essay-ahead-20261221@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:Lectio Terra: Snowy Owl
+DESCRIPTION:This week's Lectio Terra essay: Snowy Owl. It comes out on this
+  day and takes this place in the calendar once it is published.\n\nThe wee
+ k: https://earthlyhours.com/seasons.html?day=12-21
+URL:https://earthlyhours.com/seasons.html?day=12-21
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

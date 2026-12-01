@@ -102,7 +102,10 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   repeating yearly, each day shown as soon as it is added; each event a
   pointer to its page (Ryan, 28 November 2026): the second name, the
   reading's opening (open rights only), who and when, the link; no
-  images. Served like
+  images. Each coming essay's day holds a placeholder ("Lectio Terra:
+  Orion", or "this week's essay" with no subject yet) until its post is
+  published, when the essay's own event takes its place (Ryan, 1 December
+  2026), from `calendar.essaysAhead` in `data/syndication.json`. Served like
   `year.xml`, but unlisted (Ryan, 28 November 2026): a file at the path
   in `data/syndication.json` ("calendar"/"file"), served by Pages; only
   buyers get its link, with their DFOS purchase. Never name or link that
@@ -457,7 +460,10 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   week's, on its Sunday, with an empty subject; never moving or changing
   one Ryan set), shows the week's
   essay on its day candidates, and says in the email which coming essays
-  have no subject. Never copy them to the Sheet or count them as
+  have no subject. It also copies the coming essays (publication date and
+  subject, as on the desk; drop the weeks already past) into
+  `calendar.essaysAhead` in `data/syndication.json`, for the calendar's
+  placeholders, and does the same in any session where Ryan changes one. Never copy them to the Sheet or count them as
   candidates.
 - The days ahead (Ryan, 15 November 2026): from the Sunday after
   Thanksgiving (29 November) Ryan's essay email lists the six days that

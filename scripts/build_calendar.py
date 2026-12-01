@@ -21,6 +21,14 @@ Every day of the book's year is an all-day event that repeats each year:
              keeps the same rule): its subject's second name, the opening
              of its headnote, its readers, and its page.
   the year's eve, 20 December, outside the weeks.
+  an essay ahead  a placeholder on each coming essay's Sunday, from the
+             list the weekly run copies off the review desk
+             (syndication.json, calendar.essaysAhead: date and subject):
+             "Lectio Terra: <subject>", or "this week's essay" with no
+             subject yet, not repeating (Ryan, 1 December 2026: so a
+             subscriber's week has no hole on its Sunday). It drops out by
+             itself once a post is published in that week, and the real
+             essay takes its place.
 
 A card starts on its first date on or after the calendar's "start"
 (data/syndication.json, "calendar"), so the first cards are in late
@@ -50,7 +58,7 @@ sys.path.insert(0, str(HERE))
 from datafile import creator_names, load  # noqa: E402
 from syndicate import OPEN_RIGHTS, plain  # noqa: E402
 from build_lectio_pages import posts, readers, subject_name, subjects, summary  # noqa: E402
-from weeks import essay_day  # noqa: E402
+from weeks import essay_day, week_of  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
 NAME = 'The Earthly Book of Hours'
@@ -185,6 +193,20 @@ def events(config):
         again = essay_day(entry)
         out.append((again, event(entry['id'], date(first.year + 1, *map(int, again.split('-'))),
                                  title, notes, url)))
+    published = [date.fromisoformat(e['published']) for _, e in posts(load('lectio-data'))
+                 if e.get('page') and e.get('published')]
+    for ahead in config.get('essaysAhead', []):
+        day = date.fromisoformat(ahead['date'])
+        week = week_of(day.month, day.day)
+        if any(abs((p - day).days) <= 6 and week_of(p.month, p.day) == week for p in published):
+            continue  # the essay is out: its own event stands in this week
+        name = ahead.get('subject') or ''
+        title = f'Lectio Terra: {name}' if name else "Lectio Terra: this week's essay"
+        notes = (f"This week's Lectio Terra essay{': ' + name if name else ''}. It comes out on this day "
+                 'and takes this place in the calendar once it is published.\n\n'
+                 f'The week: {SITE}/seasons.html?day={day:%m-%d}')
+        out.append((f'{day:%m-%d}', event(f'essay-ahead-{day:%Y%m%d}', day, title, notes,
+                                          f'{SITE}/seasons.html?day={day:%m-%d}', repeat=False)))
     out.append(('12-20', event('years-eve', first_on_or_after('12-20', start),
                                "The Year's Eve", YEARS_EVE, f'{SITE}/seasons.html?day=12-20')))
     out.sort(key=lambda e: (e[0], e[1][1]))
