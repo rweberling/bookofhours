@@ -20,7 +20,8 @@ Every day of the book's year is an all-day event that repeats each year:
              unless another was pinned (weeks.essay_day; the Seasons page
              keeps the same rule): its subject's second name, the opening
              of its headnote, its readers, and its page.
-  the year's eve, 20 December, outside the weeks.
+  the year's eve, 20 December, outside the weeks, unless a card stands
+             on that day (the Solstice Eve card, from 2026).
   an essay ahead  a placeholder on each coming essay's Sunday, from the
              list the weekly run copies off the review desk
              (syndication.json, calendar.essaysAhead: date and subject):
@@ -207,8 +208,9 @@ def events(config):
                  f'The week: {SITE}/seasons.html?day={day:%m-%d}')
         out.append((f'{day:%m-%d}', event(f'essay-ahead-{day:%Y%m%d}', day, title, notes,
                                           f'{SITE}/seasons.html?day={day:%m-%d}', repeat=False)))
-    out.append(('12-20', event('years-eve', first_on_or_after('12-20', start),
-                               "The Year's Eve", YEARS_EVE, f'{SITE}/seasons.html?day=12-20')))
+    if not any(d == '12-20' for d, _ in out):  # a card on the eve stands in for it
+        out.append(('12-20', event('years-eve', first_on_or_after('12-20', start),
+                                   "The Year's Eve", YEARS_EVE, f'{SITE}/seasons.html?day=12-20')))
     out.sort(key=lambda e: (e[0], e[1][1]))
     return [e for _, e in out]
 

@@ -1390,18 +1390,6 @@ URL:https://earthlyhours.com/seasons.html?day=12-20
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:years-eve@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261220
-RRULE:FREQ=YEARLY
-SUMMARY:The Year's Eve
-DESCRIPTION:The year's eve: the day that stands outside the fifty-two weeks
-  of The Earthly Book of Hours\, before the year turns at the winter solsti
- ce.
-URL:https://earthlyhours.com/seasons.html?day=12-20
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:essay-ahead-20261221@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261221
