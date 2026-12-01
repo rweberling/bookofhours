@@ -25,7 +25,13 @@
       ],
       "publisher": "Alfred A. Knopf",
       "issued": "1982",
-      "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+      "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+      "identifiers": {
+        "hathitrust": "000765620",
+        "oclc": "7924408",
+        "lccn": "81017210",
+        "openlibrary": "OL4271045M"
+      }
     }
   },
   "lectio": {

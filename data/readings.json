@@ -3116,7 +3116,8 @@
           {
             "id": "a-felice-cardinal-dascoli",
             "name": "Felice Cardinal d’Ascoli",
-            "role": "author"
+            "role": "author",
+            "wikidata": "Q3068086"
           },
           {
             "id": "a-maurice-a-finocchiaro",
@@ -3367,7 +3368,7 @@
         "type": "book",
         "title": "The Journal of Major John Norton, 1816",
         "contributors": [
-          { "id": "a-john-norton", "name": "John Norton", "role": "author" },
+          { "id": "a-john-norton", "name": "John Norton", "role": "author", "wikidata": "Q6250676" },
           {
             "id": "a-carl-f-klinck",
             "name": "Carl F. Klinck",
@@ -3821,7 +3822,13 @@
         ],
         "publisher": "Alfred A. Knopf",
         "issued": "1982",
-        "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "identifiers": {
+          "hathitrust": "000765620",
+          "oclc": "7924408",
+          "lccn": "81017210",
+          "openlibrary": "OL4271045M"
+        }
       }
     },
     "lectio": { "post": "lt-0025", "place": 1 },

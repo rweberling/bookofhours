@@ -22,7 +22,12 @@
   "edition": {
     "id": "e-0218",
     "title": "Illustrations of British Fungi (Hymenomycetes), vol. 2",
-    "issued": "1881/1891"
+    "issued": "1881/1891",
+    "identifiers": {
+      "hathitrust": "001497492",
+      "oclc": "6388296",
+      "lccn": "01018108"
+    }
   },
   "locator": {
     "url": "https://www.biodiversitylibrary.org/page/2894556",

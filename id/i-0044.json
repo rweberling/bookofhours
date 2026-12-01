@@ -46,7 +46,11 @@
         "name": "Nordstrom Nurseries",
         "role": "author"
       }
-    ]
+    ],
+    "identifiers": {
+      "oclc": "1289070375",
+      "internetArchive": "CAT31393429"
+    }
   },
   "locator": {
     "url": "https://www.biodiversitylibrary.org/item/313311",
