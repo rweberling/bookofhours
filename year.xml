@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-11-30 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-01 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -7,7 +7,14 @@
   <atom:link href="https://earthlyhours.com/year.xml" rel="self" type="application/rss+xml"/>
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 30 Nov 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>1 December: Skim Ice</title>
+    <link>https://earthlyhours.com/seasons.html?day=12-01</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-01#2026</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_thin_ice_rescue_1917-1600.webp&quot; alt=&quot;A black-and-white photograph of three men in caps and long coats standing on a frozen, snow-dusted pond. One holds a long pole angled up over his shoulder; at their feet lie a short ladder and a long wooden beam on a sled-like frame, with a coil of rope. Houses and telegraph poles line the far shore, and a pale sun shows through the haze.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Central News Photo Service, A Life Saving Appliance to Protect Those Who Like to Skate on Thin Ice (1917), photograph: George Hanlon, foreman of parks for the borough of Queens, with his apparatus for reaching skaters who have fallen through&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;We have thus made ourselves acquainted with the beautiful snow-flowers self-constructed by the molecules of water in calm cold air. Do the molecules show this architectural power when ordinary water is frozen? What, for example, is the structure of the ice over which we skate in winter? Quite as wonderful as the flowers of the snow. The observation is rare, if not new, but I have seen in water slowly freezing six-rayed ice-stars formed, and floating free on the surface. A six-rayed star, moreover, is typical of the construction of all our lake ice. It is built up of such forms wonderfully interlaced.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;John Tyndall, from The Forms of Water in Clouds and Rivers, Ice and Glaciers (1872), § 96, p. 35&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/seasons.html?day=12-01&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>30 November: American Beaver</title>
     <link>https://earthlyhours.com/seasons.html?day=11-30</link>
