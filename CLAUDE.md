@@ -37,8 +37,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
 
 - **Build:** `python3 scripts/build.py` brings every built file up to date
   with the data, running only the steps that are due, in order (image web
-  copies, shared parts, postcard pages, post pages and feed, sitemap,
-  Sources page). `--check` only says what's due.
+  copies, shared parts, postcard pages, post pages and feed, day pages,
+  the year's feed, record pages, sitemap, Sources page). `--check` only says what's due.
 - **Check, before every push:** `scripts/check.sh` (about two minutes): the
   built files are current, the data is whole (`check_data.py`), and the
   pages work in a browser (`check_pages.js`: verse, footnotes, citations,
@@ -52,12 +52,19 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   file and makes an unreadable diff.
 - The build's parts, if one is wanted alone: `build_images.py` (web
   copies), `build_shared.py` (menu, head and frame, from `partials/`),
-  `build_postcards.py`, `build_records.py` (a page and JSON copy for every
+  `build_postcards.py`, `build_days.py` (a page for each released day,
+  `days/MM-DD/`: seasons.html with the card and its week written in, its
+  own title, description, canonical and link-preview tags, and its share
+  card `days/MM-DD/card.jpg`, the day's wide keep card drawn by
+  `scripts/day_card.js` in Chromium at noon Boston time on the day's date;
+  a card is redrawn only when what it's drawn from changes, its digest in
+  the og:image's `?v=` and in `days/cards.json`; `--pages` skips the
+  cards), `build_records.py` (a page and JSON copy for every
   record at `id/<id>/`, and for each vocabulary term, `id/hush/`; open to
   search and in the sitemap since 16 November 2026, a day's pieces only
   once the day is released; each released day has its own page too,
   `id/dy-NNNN/`: its date and week, subject, reading and image, the one
-  plain page search engines and chatbots can read a card from), `build_lectio_pages.py [lt-NNNN | --all]` (post
+  plain page that names the day's own page, `days/MM-DD/`, as canonical), `build_lectio_pages.py [lt-NNNN | --all]` (post
   pages, one per post, and the RSS feed `feed.xml`, the essays alone,
   dated by each post's first publication), `build_year_feed.py`
   (`year.xml`, "The Year": the last 14 days, each day's card and each
@@ -173,7 +180,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   card, the reading on its card) or Seasons (species, first figure
   whole, the headnote's opening, the readers). Links: Hours
   `/?r=<reading>&i=<image>` (reopened in its watch, held as if wandered
-  to), Weather `weather.html?r=…&i=…`, Seasons the post's own page.
+  to), Weather `weather.html?r=…&i=…`, Seasons the post's own page, or
+  the day's (`/days/MM-DD/`; a day keeps as the Hours do, image and
+  reading, and the same card is the day page's link preview).
   Print is the page's own printout. The iPhone home-screen app can't
   print: there Hours and Weather share a PDF drawn by `keep.js` (its
   share sheet has Print) and Seasons offers no print. Safari opens the
@@ -193,8 +202,17 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   year), a subject (`sp-`/`ph-`), one reading and one image, ordinary
   records shown in `"days"` and tagged with the subject. No headnote for
   now. `data/README.md` ("The days") has the fields.
-- `seasons.html` opens on today's card when there is one (`?day=MM-DD`
-  for another day), with the week above: its number and dates, its essay
+- Each released day has its own page, `days/MM-DD/` (no year: the card
+  returns every year; built by `build_days.py`, since 2 December 2026),
+  the address the calendar, `year.xml`, the sitemap, Sources and the
+  record pages give. `seasons.html` ("Today") and `seasons.html?day=MM-DD`
+  (links already out, kept for good) go on to it in the browser; a day
+  with no card shows the season's essays; a draft is shown only on
+  `seasons.html?day=MM-DD&preview`, drawn by `seasons.js` with the same
+  markup (`dayCardHTML()`; `check_pages.js` holds the two together). An
+  essay's day (`essayDayKey()`) has no day page: it goes to the essay's
+  own page, which shows the same week. Each day page shows the card with
+  the week above: its number and dates, its essay
   (the post published within the week) and its seven days. On the
   essay's own day it opens the essay with the same header. With no card
   it shows the season's essays as before. On a day (or an essay's day),
