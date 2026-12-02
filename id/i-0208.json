@@ -1,0 +1,42 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0208/",
+  "id": "i-0208",
+  "shownIn": "weather",
+  "file": "images/weather_fan_qi_snow_bamboo_egrets.jpg",
+  "caption": "Fan Qi, <a href=\"https://clevelandart.org/art/1975.22.10\" target=\"_blank\"><em>Album of Miscellaneous Subjects</em>, leaf 10</a> (early 1650s): bamboo under snow, icicles and egrets by frozen water",
+  "alt": "A small painting on silk in muted browns, greens and white: bamboo stems bowed under snow, long pale icicles hanging from the leaves, and below, on a snowy bank, three white egrets hunched together beside a dark frozen pool. A short inscription and two red seals at the right.",
+  "bibliography": "Fan Qi. <em>Album of Miscellaneous Subjects</em>, leaf 10. Early 1650s, album leaf, ink and colour on silk, Cleveland Museum of Art, 1975.22.10.",
+  "creator": {
+    "id": "a-fan-qi",
+    "name": "Fan Qi"
+  },
+  "title": "Album of Miscellaneous Subjects, Leaf 10",
+  "date": "1650~/1655~",
+  "institution": "Cleveland Museum of Art",
+  "shelfmark": "1975.22.10",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1975.22.10"
+    }
+  ],
+  "source": {
+    "url": "https://openaccess-cdn.clevelandart.org/1975.22.10/1975.22.10_print.jpg",
+    "retrieved": "2026-12-02"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [
+      "ice",
+      "snow",
+      "cold"
+    ],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

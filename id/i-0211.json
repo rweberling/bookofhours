@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0211/",
+  "id": "i-0211",
+  "shownIn": "weather",
+  "file": "images/weather_caillebotte_paris_street_rainy_day.jpg",
+  "caption": "Gustave Caillebotte, <a href=\"https://www.artic.edu/artworks/20684\" target=\"_blank\"><em>Paris Street; Rainy Day</em></a> (1877)",
+  "alt": "A large painting of a wide Paris crossing in light rain: pale stone buildings, a green lamppost, and people under dark umbrellas; a well-dressed couple walks toward us at the right, and the paving stones in front shine wet.",
+  "bibliography": "Caillebotte, Gustave. <em>Paris Street; Rainy Day</em>. 1877, oil on canvas, Art Institute of Chicago, 1964.336.",
+  "creator": {
+    "id": "a-gustave-caillebotte",
+    "name": "Gustave Caillebotte",
+    "wikidata": "Q295144"
+  },
+  "title": "Paris Street; Rainy Day",
+  "date": "1877",
+  "institution": "Art Institute of Chicago",
+  "shelfmark": "1964.336",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/20684"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/f8fd76e9-c396-5678-36ed-6a348c904d27/full/3000,/0/default.jpg",
+    "retrieved": "2026-12-02"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [
+      "puddles",
+      "rain",
+      "overcast"
+    ],
+    "seasons": []
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

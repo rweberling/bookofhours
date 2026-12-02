@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0207/",
+  "id": "i-0207",
+  "shownIn": "weather",
+  "file": "images/weather_pissarro_hoarfrost.jpg",
+  "caption": "Camille Pissarro, <a href=\"https://commons.wikimedia.org/wiki/File:Hoarfrost,_Peasant_Girl_Making_a_Fire_by_Camille_Pissarro.jpg\" target=\"_blank\"><em>Hoarfrost, Peasant Girl Making a Fire</em></a> (<em>Gelée blanche, jeune paysanne faisant du feu</em>, 1888), private collection",
+  "alt": "A painting in small flecks of colour: a frosted meadow, pale green and white, running back to a line of bare poplars, with cows grazing in the distance. In front a peasant woman in a headscarf and blue apron pokes a long stick into a smoking bonfire of brush, and a boy in a cap stands warming his hands in the white smoke.",
+  "bibliography": "Pissarro, Camille. <em>Hoarfrost, Peasant Girl Making a Fire</em>. 1888, oil on canvas, private collection.",
+  "creator": {
+    "id": "a-camille-pissarro",
+    "name": "Camille Pissarro"
+  },
+  "title": "Hoarfrost, Peasant Girl Making a Fire",
+  "date": "1888",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Hoarfrost,_Peasant_Girl_Making_a_Fire_by_Camille_Pissarro.jpg"
+    }
+  ],
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoarfrost,_Peasant_Girl_Making_a_Fire_by_Camille_Pissarro.jpg",
+    "retrieved": "2026-12-02"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [
+      "frost",
+      "cold"
+    ],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

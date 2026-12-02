@@ -5,10 +5,22 @@
   "group": "What Falls",
   "vocabulary": "weather",
   "records": [
+    "r-0171",
+    "r-0173",
     "i-0158"
   ],
   "related": {
     "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0171/",
+        "id": "r-0171",
+        "name": "Charles Dickens, “In Chancery”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0173/",
+        "id": "r-0173",
+        "name": "Ernest Dowson, “After Paul Verlaine — I”"
+      },
       {
         "@id": "https://earthlyhours.com/id/i-0158/",
         "id": "i-0158",

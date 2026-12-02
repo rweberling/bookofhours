@@ -5,10 +5,16 @@
   "group": "The Ground",
   "vocabulary": "weather",
   "records": [
+    "r-0174",
     "i-0160"
   ],
   "related": {
     "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0174/",
+        "id": "r-0174",
+        "name": "John Greenleaf Whittier, “Snow-Bound: A Winter Idyl”"
+      },
       {
         "@id": "https://earthlyhours.com/id/i-0160/",
         "id": "i-0160",

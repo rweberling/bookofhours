@@ -9,7 +9,9 @@
     "r-0163",
     "i-0127",
     "i-0157",
-    "i-0160"
+    "i-0160",
+    "i-0207",
+    "i-0208"
   ],
   "related": {
     "records": [
@@ -37,6 +39,16 @@
         "@id": "https://earthlyhours.com/id/i-0160/",
         "id": "i-0160",
         "name": "John Henry Twachtman, Icebound"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0207/",
+        "id": "i-0207",
+        "name": "Camille Pissarro, Hoarfrost, Peasant Girl Making a Fire"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0208/",
+        "id": "i-0208",
+        "name": "Fan Qi, Album of Miscellaneous Subjects, Leaf 10"
       }
     ]
   },

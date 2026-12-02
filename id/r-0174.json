@@ -1,0 +1,58 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0174/",
+  "id": "r-0174",
+  "shownIn": "weather",
+  "text": "And, when the second morning shone,<br>We looked upon a world unknown,<br>On nothing we could call our own.<br>Around the glistening wonder bent<br>The blue walls of the firmament,<br>No cloud above, no earth below,—<br>A universe of sky and snow!",
+  "citation": {
+    "display": "John Greenleaf Whittier, from <a href=\"https://archive.org/details/snowboundwinteri01whit/page/n23/mode/1up\" target=\"_blank\"><em>Snow-Bound: A Winter Idyl</em></a> (1866), p. 12",
+    "bibliography": "Whittier, John Greenleaf. <em>Snow-Bound: A Winter Idyl</em>. Ticknor and Fields, 1866, p. 12.",
+    "title": "Snow-Bound: A Winter Idyl",
+    "written": "1866",
+    "locator": {
+      "page": "12",
+      "url": "https://archive.org/details/snowboundwinteri01whit/page/n23/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0250",
+      "type": "book",
+      "title": "Snow-Bound: A Winter Idyl",
+      "contributors": [
+        {
+          "id": "a-john-greenleaf-whittier",
+          "name": "John Greenleaf Whittier",
+          "role": "author"
+        }
+      ],
+      "publisher": "Ticknor and Fields",
+      "issued": "1866",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "snowboundwinteri01whit"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "snowpack",
+      "snow",
+      "clear"
+    ],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0250/",
+      "id": "e-0250",
+      "name": "Snow-Bound: A Winter Idyl"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

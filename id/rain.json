@@ -6,8 +6,12 @@
   "vocabulary": "weather",
   "records": [
     "r-0118",
+    "r-0173",
+    "r-0176",
     "i-0151",
-    "i-0158"
+    "i-0158",
+    "i-0209",
+    "i-0211"
   ],
   "related": {
     "records": [
@@ -15,6 +19,16 @@
         "@id": "https://earthlyhours.com/id/r-0118/",
         "id": "r-0118",
         "name": "Li Shangyin, “A Note on a Rainy Night to a Friend in the North”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0173/",
+        "id": "r-0173",
+        "name": "Ernest Dowson, “After Paul Verlaine — I”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0176/",
+        "id": "r-0176",
+        "name": "Henry Walter Bates, “The Naturalist on the River Amazons”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0151/",
@@ -25,6 +39,16 @@
         "@id": "https://earthlyhours.com/id/i-0158/",
         "id": "i-0158",
         "name": "Alfred Stieglitz, A Wet Day on the Boulevard, Paris"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0209/",
+        "id": "i-0209",
+        "name": "Pierre Bonnard, Street at Evening in the Rain"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0211/",
+        "id": "i-0211",
+        "name": "Gustave Caillebotte, Paris Street; Rainy Day"
       }
     ]
   },

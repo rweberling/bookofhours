@@ -1,0 +1,55 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0172/",
+  "id": "r-0172",
+  "shownIn": "weather",
+  "text": "<p>Fog everywhere. Fog up the river, where it flows among green aits and meadows; fog down the river, where it rolls defiled among the tiers of shipping, and the waterside pollutions of a great (and dirty) city. Fog on the Essex marshes, fog on the Kentish heights. Fog creeping into the cabooses of collier-brigs; fog lying out on the yards, and hovering in the rigging of great ships; fog drooping on the gunwales of barges and small boats. Fog in the eyes and throats of ancient Greenwich pensioners, wheezing by the firesides of their wards; fog in the stem and bowl of the afternoon pipe of the wrathful skipper, down in his close cabin; fog cruelly pinching the toes and fingers of his shivering little ’prentice boy on deck. Chance people on the bridges peeping over the parapets into a nether sky of fog, with fog all round them, as if they were up in a balloon, and hanging in the misty clouds.</p>",
+  "citation": {
+    "display": "Charles Dickens, “In Chancery,” from <a href=\"https://archive.org/details/bleakhouse00dickrich/page/n30/mode/1up\" target=\"_blank\"><em>Bleak House</em></a> (1853), ch. I, p. 1",
+    "bibliography": "Dickens, Charles. \"In Chancery.\" <em>Bleak House</em>, Bradbury and Evans, 1853, ch. I, p. 1.",
+    "title": "In Chancery",
+    "written": "1852",
+    "locator": {
+      "page": "1",
+      "url": "https://archive.org/details/bleakhouse00dickrich/page/n30/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0251",
+      "type": "book",
+      "title": "Bleak House",
+      "contributors": [
+        {
+          "id": "a-charles-dickens",
+          "name": "Charles Dickens",
+          "role": "author"
+        }
+      ],
+      "publisher": "Bradbury and Evans",
+      "issued": "1853",
+      "original-date": "1852",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "bleakhouse00dickrich"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "fog",
+      "mist"
+    ],
+    "seasons": [
+      "autumn"
+    ]
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0251/",
+      "id": "e-0251",
+      "name": "Bleak House"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

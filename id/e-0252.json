@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0252/",
+  "id": "e-0252",
+  "type": "book",
+  "title": "Poems",
+  "contributors": [
+    {
+      "id": "a-ernest-dowson",
+      "name": "Ernest Dowson",
+      "role": "author"
+    }
+  ],
+  "publisher": "John Lane",
+  "issued": "1905",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "poemsdows00dowsuoft"
+  },
+  "citedBy": [
+    "r-0173"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0173/",
+        "id": "r-0173",
+        "name": "Ernest Dowson, “After Paul Verlaine — I”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

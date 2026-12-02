@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0209/",
+  "id": "i-0209",
+  "shownIn": "weather",
+  "file": "images/weather_bonnard_street_evening_rain.jpg",
+  "caption": "Pierre Bonnard, <a href=\"https://clevelandart.org/art/1948.156.11\" target=\"_blank\"><em>Street at Evening in the Rain</em></a>, from <em>Some Aspects of Parisian Life</em> (1899), colour lithograph",
+  "alt": "A colour lithograph of a Paris street at night in the rain: dark cabs and horses in front of lit shop windows, figures hurrying under umbrellas, and the yellow light of the windows running down the wet road in long reflections.",
+  "bibliography": "Bonnard, Pierre. <em>Street at Evening in the Rain</em>, from <em>Some Aspects of Parisian Life</em>. 1899, colour lithograph, Cleveland Museum of Art, 1948.156.11.",
+  "creator": {
+    "id": "a-pierre-bonnard",
+    "name": "Pierre Bonnard"
+  },
+  "title": "Street at Evening in the Rain",
+  "date": "1899",
+  "institution": "Cleveland Museum of Art",
+  "shelfmark": "1948.156.11",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1948.156.11"
+    }
+  ],
+  "source": {
+    "url": "https://openaccess-cdn.clevelandart.org/1948.156.11/1948.156.11_print.jpg",
+    "retrieved": "2026-12-02"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [
+      "puddles",
+      "rain"
+    ],
+    "seasons": []
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

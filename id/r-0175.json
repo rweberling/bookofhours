@@ -1,0 +1,69 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0175/",
+  "id": "r-0175",
+  "shownIn": "weather",
+  "text": "The wind begun to rock the grass<br>&nbsp;&nbsp;&nbsp;&nbsp;With threatening tunes and low,—<br>He flung a menace at the earth,<br>A menace at the sky.<br><br>The leaves unhooked themselves from trees<br>And started all abroad;<br>The dust did scoop itself like hands<br>And throw away the road.<br><br>The wagons quickened on the streets,<br>The thunder hurried slow;<br>The lightning showed a yellow beak,<br>And then a livid claw.",
+  "citation": {
+    "display": "Emily Dickinson, “A Thunder-Storm,” from <a href=\"https://archive.org/details/poemsbyemilyd00dickrich/page/n165/mode/1up\" target=\"_blank\"><em>Poems, Second Series</em></a> (1891), p. 158",
+    "bibliography": "Dickinson, Emily. \"A Thunder-Storm.\" <em>Poems by Emily Dickinson, Second Series</em>, edited by T. W. Higginson and Mabel Loomis Todd, Roberts Brothers, 1891, p. 158.",
+    "title": "A Thunder-Storm",
+    "written": "1891",
+    "locator": {
+      "page": "158",
+      "url": "https://archive.org/details/poemsbyemilyd00dickrich/page/n165/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0253",
+      "type": "book",
+      "title": "Poems by Emily Dickinson, Second Series",
+      "contributors": [
+        {
+          "id": "a-emily-dickinson",
+          "name": "Emily Dickinson",
+          "role": "author",
+          "wikidata": "Q4441"
+        },
+        {
+          "id": "a-t-w-higginson",
+          "name": "T. W. Higginson",
+          "role": "editor"
+        },
+        {
+          "id": "a-mabel-loomis-todd",
+          "name": "Mabel Loomis Todd",
+          "role": "editor",
+          "wikidata": "Q2103861"
+        }
+      ],
+      "publisher": "Roberts Brothers",
+      "issued": "1891",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "poemsbyemilyd00dickrich"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "thunder",
+      "wind"
+    ],
+    "seasons": [
+      "summer"
+    ]
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0253/",
+      "id": "e-0253",
+      "name": "Poems by Emily Dickinson, Second Series"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

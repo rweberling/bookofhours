@@ -20,13 +20,19 @@
     "wikidata": "Q7753268"
   },
   "citedBy": [
-    "r-0162"
+    "r-0162",
+    "r-0176"
   ],
   "related": {
     "citedBy": [
       {
         "@id": "https://earthlyhours.com/id/r-0162/",
         "id": "r-0162",
+        "name": "Henry Walter Bates, “The Naturalist on the River Amazons”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0176/",
+        "id": "r-0176",
         "name": "Henry Walter Bates, “The Naturalist on the River Amazons”"
       }
     ]

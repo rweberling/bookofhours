@@ -1,0 +1,55 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0173/",
+  "id": "r-0173",
+  "shownIn": "weather",
+  "text": "Tears fall within mine heart,<br>As rain upon the town:<br>Whence does this languor start,<br>Possessing all mine heart?<br><br>O sweet fall of the rain<br>Upon the earth and roofs!<br>Unto an heart in pain,<br>O music of the rain!<br><br>Tears that have no reason<br>Fall in my sorry heart:<br>What! there was no treason?<br>This grief hath no reason.<br><br>Nay! the more desolate,<br>Because, I know not why,<br>(Neither for love nor hate)<br>Mine heart is desolate.",
+  "citation": {
+    "display": "Paul Verlaine, translated by Ernest Dowson, “After Paul Verlaine — I” (“Il pleut doucement sur la ville”), from <a href=\"https://archive.org/details/poemsdows00dowsuoft/page/n183/mode/2up\" target=\"_blank\"><em>Poems</em></a> (1905), pp. 134–135",
+    "bibliography": "Dowson, Ernest. \"After Paul Verlaine — I.\" <em>Poems</em>, John Lane, 1905, pp. 134–135.",
+    "title": "After Paul Verlaine — I",
+    "written": "1899",
+    "locator": {
+      "page": "134–135",
+      "url": "https://archive.org/details/poemsdows00dowsuoft/page/n183/mode/2up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0252",
+      "type": "book",
+      "title": "Poems",
+      "contributors": [
+        {
+          "id": "a-ernest-dowson",
+          "name": "Ernest Dowson",
+          "role": "author"
+        }
+      ],
+      "publisher": "John Lane",
+      "issued": "1905",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "poemsdows00dowsuoft"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "drizzle",
+      "rain"
+    ],
+    "seasons": []
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0252/",
+      "id": "e-0252",
+      "name": "Poems"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

@@ -1,0 +1,42 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0210/",
+  "id": "i-0210",
+  "shownIn": "weather",
+  "file": "images/weather_stieglitz_grass_and_frost.jpg",
+  "caption": "Alfred Stieglitz, <a href=\"https://www.artic.edu/artworks/66512\" target=\"_blank\"><em>Grass and Frost</em></a> (1934), gelatin silver print",
+  "alt": "A black-and-white photograph of a meadow in low morning light, every tuft of grass whitened with hoarfrost; a band of shadow crosses the upper part, and a dark strip of path runs along the lower right.",
+  "bibliography": "Stieglitz, Alfred. <em>Grass and Frost</em>. 1934, gelatin silver print, Art Institute of Chicago, 1949.768.",
+  "creator": {
+    "id": "a-alfred-stieglitz",
+    "name": "Alfred Stieglitz",
+    "wikidata": "Q313055"
+  },
+  "title": "Grass and Frost",
+  "date": "1934",
+  "institution": "Art Institute of Chicago",
+  "shelfmark": "1949.768",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/66512"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/6b8a2a7e-0b30-6809-8045-d9b9e524a8c2/full/3000,/0/default.jpg",
+    "retrieved": "2026-12-02"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [
+      "frost",
+      "clear"
+    ],
+    "seasons": [
+      "autumn"
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

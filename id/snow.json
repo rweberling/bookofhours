@@ -7,9 +7,11 @@
   "records": [
     "r-0129",
     "r-0163",
+    "r-0174",
     "i-0127",
     "i-0128",
-    "i-0160"
+    "i-0160",
+    "i-0208"
   ],
   "related": {
     "records": [
@@ -22,6 +24,11 @@
         "@id": "https://earthlyhours.com/id/r-0163/",
         "id": "r-0163",
         "name": "John Tyndall, “The Forms of Water in Clouds and Rivers, Ice and Glaciers”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0174/",
+        "id": "r-0174",
+        "name": "John Greenleaf Whittier, “Snow-Bound: A Winter Idyl”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0127/",
@@ -37,6 +44,11 @@
         "@id": "https://earthlyhours.com/id/i-0160/",
         "id": "i-0160",
         "name": "John Henry Twachtman, Icebound"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0208/",
+        "id": "i-0208",
+        "name": "Fan Qi, Album of Miscellaneous Subjects, Leaf 10"
       }
     ]
   },

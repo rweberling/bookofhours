@@ -6,6 +6,7 @@
   "vocabulary": "weather",
   "records": [
     "r-0162",
+    "r-0176",
     "i-0195",
     "i-0196"
   ],
@@ -14,6 +15,11 @@
       {
         "@id": "https://earthlyhours.com/id/r-0162/",
         "id": "r-0162",
+        "name": "Henry Walter Bates, “The Naturalist on the River Amazons”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0176/",
+        "id": "r-0176",
         "name": "Henry Walter Bates, “The Naturalist on the River Amazons”"
       },
       {

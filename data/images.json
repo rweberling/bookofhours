@@ -7161,5 +7161,153 @@
       "seasons": ["winter"],
       "phenomena": ["ph-0018"]
     }
+  },
+  {
+    "id": "i-0207",
+    "shownIn": "weather",
+    "file": "images/weather_pissarro_hoarfrost.jpg",
+    "caption": "Camille Pissarro, <a href=\"https://commons.wikimedia.org/wiki/File:Hoarfrost,_Peasant_Girl_Making_a_Fire_by_Camille_Pissarro.jpg\" target=\"_blank\"><em>Hoarfrost, Peasant Girl Making a Fire</em></a> (<em>Gelée blanche, jeune paysanne faisant du feu</em>, 1888), private collection",
+    "alt": "A painting in small flecks of colour: a frosted meadow, pale green and white, running back to a line of bare poplars, with cows grazing in the distance. In front a peasant woman in a headscarf and blue apron pokes a long stick into a smoking bonfire of brush, and a boy in a cap stands warming his hands in the white smoke.",
+    "bibliography": "Pissarro, Camille. <em>Hoarfrost, Peasant Girl Making a Fire</em>. 1888, oil on canvas, private collection.",
+    "creator": { "id": "a-camille-pissarro", "name": "Camille Pissarro" },
+    "title": "Hoarfrost, Peasant Girl Making a Fire",
+    "date": "1888",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Hoarfrost,_Peasant_Girl_Making_a_Fire_by_Camille_Pissarro.jpg"
+      }
+    ],
+    "source": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoarfrost,_Peasant_Girl_Making_a_Fire_by_Camille_Pissarro.jpg",
+      "retrieved": "2026-12-02"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["frost", "cold"],
+      "seasons": ["winter"]
+    }
+  },
+  {
+    "id": "i-0208",
+    "shownIn": "weather",
+    "file": "images/weather_fan_qi_snow_bamboo_egrets.jpg",
+    "caption": "Fan Qi, <a href=\"https://clevelandart.org/art/1975.22.10\" target=\"_blank\"><em>Album of Miscellaneous Subjects</em>, leaf 10</a> (early 1650s): bamboo under snow, icicles and egrets by frozen water",
+    "alt": "A small painting on silk in muted browns, greens and white: bamboo stems bowed under snow, long pale icicles hanging from the leaves, and below, on a snowy bank, three white egrets hunched together beside a dark frozen pool. A short inscription and two red seals at the right.",
+    "bibliography": "Fan Qi. <em>Album of Miscellaneous Subjects</em>, leaf 10. Early 1650s, album leaf, ink and colour on silk, Cleveland Museum of Art, 1975.22.10.",
+    "creator": { "id": "a-fan-qi", "name": "Fan Qi" },
+    "title": "Album of Miscellaneous Subjects, Leaf 10",
+    "date": "1650~/1655~",
+    "institution": "Cleveland Museum of Art",
+    "shelfmark": "1975.22.10",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Cleveland Museum of Art",
+        "url": "https://clevelandart.org/art/1975.22.10"
+      }
+    ],
+    "source": {
+      "url": "https://openaccess-cdn.clevelandart.org/1975.22.10/1975.22.10_print.jpg",
+      "retrieved": "2026-12-02"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["ice", "snow", "cold"],
+      "seasons": ["winter"]
+    }
+  },
+  {
+    "id": "i-0209",
+    "shownIn": "weather",
+    "file": "images/weather_bonnard_street_evening_rain.jpg",
+    "caption": "Pierre Bonnard, <a href=\"https://clevelandart.org/art/1948.156.11\" target=\"_blank\"><em>Street at Evening in the Rain</em></a>, from <em>Some Aspects of Parisian Life</em> (1899), colour lithograph",
+    "alt": "A colour lithograph of a Paris street at night in the rain: dark cabs and horses in front of lit shop windows, figures hurrying under umbrellas, and the yellow light of the windows running down the wet road in long reflections.",
+    "bibliography": "Bonnard, Pierre. <em>Street at Evening in the Rain</em>, from <em>Some Aspects of Parisian Life</em>. 1899, colour lithograph, Cleveland Museum of Art, 1948.156.11.",
+    "creator": { "id": "a-pierre-bonnard", "name": "Pierre Bonnard" },
+    "title": "Street at Evening in the Rain",
+    "date": "1899",
+    "institution": "Cleveland Museum of Art",
+    "shelfmark": "1948.156.11",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Cleveland Museum of Art",
+        "url": "https://clevelandart.org/art/1948.156.11"
+      }
+    ],
+    "source": {
+      "url": "https://openaccess-cdn.clevelandart.org/1948.156.11/1948.156.11_print.jpg",
+      "retrieved": "2026-12-02"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["puddles", "rain"],
+      "seasons": []
+    }
+  },
+  {
+    "id": "i-0210",
+    "shownIn": "weather",
+    "file": "images/weather_stieglitz_grass_and_frost.jpg",
+    "caption": "Alfred Stieglitz, <a href=\"https://www.artic.edu/artworks/66512\" target=\"_blank\"><em>Grass and Frost</em></a> (1934), gelatin silver print",
+    "alt": "A black-and-white photograph of a meadow in low morning light, every tuft of grass whitened with hoarfrost; a band of shadow crosses the upper part, and a dark strip of path runs along the lower right.",
+    "bibliography": "Stieglitz, Alfred. <em>Grass and Frost</em>. 1934, gelatin silver print, Art Institute of Chicago, 1949.768.",
+    "creator": { "id": "a-alfred-stieglitz", "name": "Alfred Stieglitz", "wikidata": "Q313055" },
+    "title": "Grass and Frost",
+    "date": "1934",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "1949.768",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/66512"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/6b8a2a7e-0b30-6809-8045-d9b9e524a8c2/full/3000,/0/default.jpg",
+      "retrieved": "2026-12-02"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["frost", "clear"],
+      "seasons": ["autumn"]
+    }
+  },
+  {
+    "id": "i-0211",
+    "shownIn": "weather",
+    "file": "images/weather_caillebotte_paris_street_rainy_day.jpg",
+    "caption": "Gustave Caillebotte, <a href=\"https://www.artic.edu/artworks/20684\" target=\"_blank\"><em>Paris Street; Rainy Day</em></a> (1877)",
+    "alt": "A large painting of a wide Paris crossing in light rain: pale stone buildings, a green lamppost, and people under dark umbrellas; a well-dressed couple walks toward us at the right, and the paving stones in front shine wet.",
+    "bibliography": "Caillebotte, Gustave. <em>Paris Street; Rainy Day</em>. 1877, oil on canvas, Art Institute of Chicago, 1964.336.",
+    "creator": { "id": "a-gustave-caillebotte", "name": "Gustave Caillebotte", "wikidata": "Q295144" },
+    "title": "Paris Street; Rainy Day",
+    "date": "1877",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "1964.336",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/20684"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/f8fd76e9-c396-5678-36ed-6a348c904d27/full/3000,/0/default.jpg",
+      "retrieved": "2026-12-02"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["puddles", "rain", "overcast"],
+      "seasons": []
+    }
   }
 ]

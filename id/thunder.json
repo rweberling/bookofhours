@@ -6,6 +6,8 @@
   "vocabulary": "weather",
   "records": [
     "r-0119",
+    "r-0175",
+    "r-0176",
     "i-0152"
   ],
   "related": {
@@ -14,6 +16,16 @@
         "@id": "https://earthlyhours.com/id/r-0119/",
         "id": "r-0119",
         "name": "“Bṛhadāraṇyaka Upaniṣad”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0175/",
+        "id": "r-0175",
+        "name": "Emily Dickinson, “A Thunder-Storm”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0176/",
+        "id": "r-0176",
+        "name": "Henry Walter Bates, “The Naturalist on the River Amazons”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0152/",

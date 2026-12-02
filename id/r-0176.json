@@ -1,0 +1,57 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0176/",
+  "id": "r-0176",
+  "shownIn": "weather",
+  "text": "<p>White clouds would appear in the east and gather into cumuli, with an increasing blackness along their lower portions. The whole eastern horizon would become almost suddenly black, and this would spread upwards, the sun at length becoming obscured. Then the rush of a mighty wind is heard through the forest, swaying the tree-tops; a vivid flash of lightning bursts forth, then a crash of thunder, and down streams the deluging rain.</p>",
+  "citation": {
+    "display": "Henry Walter Bates, from <a href=\"https://archive.org/details/naturalistonrive01bate/page/n80/mode/1up\" target=\"_blank\"><em>The Naturalist on the River Amazons</em></a> (1863), vol. 1, p. 63",
+    "bibliography": "Bates, Henry Walter. <em>The Naturalist on the River Amazons</em>. Vol. 1, John Murray, 1863, p. 63.",
+    "title": "The Naturalist on the River Amazons",
+    "written": "1863",
+    "locator": {
+      "page": "63",
+      "url": "https://archive.org/details/naturalistonrive01bate/page/n80/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0242",
+      "type": "book",
+      "title": "The Naturalist on the River Amazons, vol. 1",
+      "contributors": [
+        {
+          "id": "a-henry-walter-bates",
+          "name": "Henry Walter Bates",
+          "role": "author",
+          "wikidata": "Q370308"
+        }
+      ],
+      "publisher": "John Murray",
+      "issued": "1863",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "naturalistonrive01bate",
+        "lccn": "49032931",
+        "wikidata": "Q7753268"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "thunder",
+      "heat",
+      "humid",
+      "rain"
+    ],
+    "seasons": []
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0242/",
+      "id": "e-0242",
+      "name": "The Naturalist on the River Amazons, vol. 1"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

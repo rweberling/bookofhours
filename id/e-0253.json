@@ -1,0 +1,45 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0253/",
+  "id": "e-0253",
+  "type": "book",
+  "title": "Poems by Emily Dickinson, Second Series",
+  "contributors": [
+    {
+      "id": "a-emily-dickinson",
+      "name": "Emily Dickinson",
+      "role": "author",
+      "wikidata": "Q4441"
+    },
+    {
+      "id": "a-t-w-higginson",
+      "name": "T. W. Higginson",
+      "role": "editor"
+    },
+    {
+      "id": "a-mabel-loomis-todd",
+      "name": "Mabel Loomis Todd",
+      "role": "editor",
+      "wikidata": "Q2103861"
+    }
+  ],
+  "publisher": "Roberts Brothers",
+  "issued": "1891",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "poemsbyemilyd00dickrich"
+  },
+  "citedBy": [
+    "r-0175"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0175/",
+        "id": "r-0175",
+        "name": "Emily Dickinson, “A Thunder-Storm”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

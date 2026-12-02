@@ -17,13 +17,19 @@
     "internetArchive": "snowboundwinteri01whit"
   },
   "citedBy": [
-    "r-0170"
+    "r-0170",
+    "r-0174"
   ],
   "related": {
     "citedBy": [
       {
         "@id": "https://earthlyhours.com/id/r-0170/",
         "id": "r-0170",
+        "name": "John Greenleaf Whittier, “Snow-Bound: A Winter Idyl”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0174/",
+        "id": "r-0174",
         "name": "John Greenleaf Whittier, “Snow-Bound: A Winter Idyl”"
       }
     ]

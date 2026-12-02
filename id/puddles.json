@@ -5,7 +5,10 @@
   "group": "The Ground",
   "vocabulary": "weather",
   "records": [
-    "r-0127"
+    "r-0127",
+    "r-0171",
+    "i-0209",
+    "i-0211"
   ],
   "related": {
     "records": [
@@ -13,6 +16,21 @@
         "@id": "https://earthlyhours.com/id/r-0127/",
         "id": "r-0127",
         "name": "Thomas Traherne, “Shadows in the Water”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0171/",
+        "id": "r-0171",
+        "name": "Charles Dickens, “In Chancery”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0209/",
+        "id": "i-0209",
+        "name": "Pierre Bonnard, Street at Evening in the Rain"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0211/",
+        "id": "i-0211",
+        "name": "Gustave Caillebotte, Paris Street; Rainy Day"
       }
     ]
   },

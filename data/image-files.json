@@ -5092,6 +5092,34 @@
         }
       ]
     },
+    "images/weather_bonnard_street_evening_rain.jpg": {
+      "bytes": 2572977,
+      "width": 2905,
+      "height": 2109,
+      "sha256": "6deeaab861a791848b61b4eca28b40e2545370a986027d6bdb05b22216c090e8",
+      "settings": "89e48fac760f",
+      "credit": "6a7981177845",
+      "copies": [
+        {
+          "file": "images/web/weather_bonnard_street_evening_rain-800.webp",
+          "width": 800,
+          "height": 581,
+          "bytes": 107460
+        },
+        {
+          "file": "images/web/weather_bonnard_street_evening_rain-1600.webp",
+          "width": 1600,
+          "height": 1162,
+          "bytes": 421292
+        },
+        {
+          "file": "images/web/weather_bonnard_street_evening_rain-2400.webp",
+          "width": 2400,
+          "height": 1742,
+          "bytes": 927372
+        }
+      ]
+    },
     "images/weather_bradford_arctic_summer.jpg": {
       "bytes": 1526220,
       "width": 3811,
@@ -5117,6 +5145,34 @@
           "width": 2400,
           "height": 1598,
           "bytes": 148222
+        }
+      ]
+    },
+    "images/weather_caillebotte_paris_street_rainy_day.jpg": {
+      "bytes": 1863365,
+      "width": 3000,
+      "height": 2329,
+      "sha256": "8b3742b4138a0ef10191fe4fbb5453bccf2d019a1972eafc7dba078958395196",
+      "settings": "89e48fac760f",
+      "credit": "fac7a0e11ec5",
+      "copies": [
+        {
+          "file": "images/web/weather_caillebotte_paris_street_rainy_day-800.webp",
+          "width": 800,
+          "height": 621,
+          "bytes": 49138
+        },
+        {
+          "file": "images/web/weather_caillebotte_paris_street_rainy_day-1600.webp",
+          "width": 1600,
+          "height": 1242,
+          "bytes": 145994
+        },
+        {
+          "file": "images/web/weather_caillebotte_paris_street_rainy_day-2400.webp",
+          "width": 2400,
+          "height": 1863,
+          "bytes": 318500
         }
       ]
     },
@@ -5173,6 +5229,34 @@
           "width": 1280,
           "height": 1010,
           "bytes": 164954
+        }
+      ]
+    },
+    "images/weather_fan_qi_snow_bamboo_egrets.jpg": {
+      "bytes": 1865052,
+      "width": 2732,
+      "height": 2001,
+      "sha256": "ea03b1cb28763e92f14c38a873abcf3aed28debc35ab1c624f467c3149acd0f4",
+      "settings": "89e48fac760f",
+      "credit": "0cc3fa7472a9",
+      "copies": [
+        {
+          "file": "images/web/weather_fan_qi_snow_bamboo_egrets-800.webp",
+          "width": 800,
+          "height": 586,
+          "bytes": 92630
+        },
+        {
+          "file": "images/web/weather_fan_qi_snow_bamboo_egrets-1600.webp",
+          "width": 1600,
+          "height": 1172,
+          "bytes": 399754
+        },
+        {
+          "file": "images/web/weather_fan_qi_snow_bamboo_egrets-2400.webp",
+          "width": 2400,
+          "height": 1758,
+          "bytes": 735862
         }
       ]
     },
@@ -5484,6 +5568,34 @@
         }
       ]
     },
+    "images/weather_pissarro_hoarfrost.jpg": {
+      "bytes": 11533634,
+      "width": 3840,
+      "height": 3863,
+      "sha256": "55de11eafcc4184af9aa675e7cb91db25ad287b01ff188643d7f3cf436c5d2da",
+      "settings": "89e48fac760f",
+      "credit": "389917785780",
+      "copies": [
+        {
+          "file": "images/web/weather_pissarro_hoarfrost-800.webp",
+          "width": 800,
+          "height": 805,
+          "bytes": 238998
+        },
+        {
+          "file": "images/web/weather_pissarro_hoarfrost-1600.webp",
+          "width": 1600,
+          "height": 1610,
+          "bytes": 1064244
+        },
+        {
+          "file": "images/web/weather_pissarro_hoarfrost-2400.webp",
+          "width": 2400,
+          "height": 2414,
+          "bytes": 2728084
+        }
+      ]
+    },
     "images/weather_saussure_cyanometer.jpg": {
       "bytes": 456282,
       "width": 1280,
@@ -5509,6 +5621,34 @@
           "width": 1280,
           "height": 1137,
           "bytes": 54440
+        }
+      ]
+    },
+    "images/weather_stieglitz_grass_and_frost.jpg": {
+      "bytes": 2218823,
+      "width": 2972,
+      "height": 2340,
+      "sha256": "bcdaa30fdade3aef3e5356feefebbbcef3514120a43f394cffea69a4690e56ef",
+      "settings": "89e48fac760f",
+      "credit": "cd3fce558a29",
+      "copies": [
+        {
+          "file": "images/web/weather_stieglitz_grass_and_frost-800.webp",
+          "width": 800,
+          "height": 630,
+          "bytes": 124842
+        },
+        {
+          "file": "images/web/weather_stieglitz_grass_and_frost-1600.webp",
+          "width": 1600,
+          "height": 1260,
+          "bytes": 447326
+        },
+        {
+          "file": "images/web/weather_stieglitz_grass_and_frost-2400.webp",
+          "width": 2400,
+          "height": 1890,
+          "bytes": 785118
         }
       ]
     },

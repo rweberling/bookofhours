@@ -7,13 +7,15 @@
   "records": [
     "r-0105",
     "r-0122",
+    "r-0174",
     "i-0129",
     "i-0130",
     "i-0131",
     "i-0132",
     "i-0133",
     "i-0159",
-    "i-0197"
+    "i-0197",
+    "i-0210"
   ],
   "related": {
     "records": [
@@ -26,6 +28,11 @@
         "@id": "https://earthlyhours.com/id/r-0122/",
         "id": "r-0122",
         "name": "William Charles Wells, “An Essay on Dew”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0174/",
+        "id": "r-0174",
+        "name": "John Greenleaf Whittier, “Snow-Bound: A Winter Idyl”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0129/",
@@ -61,6 +68,11 @@
         "@id": "https://earthlyhours.com/id/i-0197/",
         "id": "i-0197",
         "name": "William Birch, Sun Reflecting on the Dew, A Garden Scene"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0210/",
+        "id": "i-0210",
+        "name": "Alfred Stieglitz, Grass and Frost"
       }
     ]
   },

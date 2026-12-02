@@ -7,7 +7,8 @@
   "records": [
     "r-0036",
     "i-0007",
-    "i-0198"
+    "i-0198",
+    "i-0211"
   ],
   "related": {
     "records": [
@@ -25,6 +26,11 @@
         "@id": "https://earthlyhours.com/id/i-0198/",
         "id": "i-0198",
         "name": "Gustave Le Gray, Brig on the Water"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0211/",
+        "id": "i-0211",
+        "name": "Gustave Caillebotte, Paris Street; Rainy Day"
       }
     ]
   },

@@ -1,0 +1,40 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0251/",
+  "id": "e-0251",
+  "type": "book",
+  "title": "Bleak House",
+  "contributors": [
+    {
+      "id": "a-charles-dickens",
+      "name": "Charles Dickens",
+      "role": "author"
+    }
+  ],
+  "publisher": "Bradbury and Evans",
+  "issued": "1853",
+  "original-date": "1852",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "bleakhouse00dickrich"
+  },
+  "citedBy": [
+    "r-0171",
+    "r-0172"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0171/",
+        "id": "r-0171",
+        "name": "Charles Dickens, “In Chancery”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0172/",
+        "id": "r-0172",
+        "name": "Charles Dickens, “In Chancery”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}
