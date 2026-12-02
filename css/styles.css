@@ -2613,6 +2613,7 @@ a.page-action { text-decoration: none; }
 @media print { .season-week { display: none; } }
 
 #season-reading-body .day-figure { margin-top: 0; }
+#season-reading-body .post-rule.day-rule { margin: 28px auto 30px; }
 /* The day's reading is set as an essay's passages are: the same small
    inset that marks them as quoted words, and whole paragraphs. The
    #day-quote id outranks the numbered-list rule above (ol:not(.reading

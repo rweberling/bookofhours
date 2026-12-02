@@ -307,7 +307,19 @@ async function showDay(day, days) {
     wireFigures(body);
   }
   ruleReadings(body);
+  ruleDay(body);
   updateRunningHead();
+}
+
+// Between a day's image and its reading, the short drawn rule a post sets
+// between its readings (Ryan, 2 December 2026: the two ran together).
+function ruleDay(body) {
+  const figure = body.querySelector(':scope > figure.day-figure');
+  const next = figure && figure.nextElementSibling;
+  if (!next || !next.matches('ol.day-reading')) return;
+  const rule = postRule(1201);
+  rule.classList.add('day-rule');
+  figure.after(rule);
 }
 
 // A day's own page: the lightbox at once, the rest once the days are in.
