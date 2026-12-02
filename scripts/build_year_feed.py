@@ -12,7 +12,7 @@ What a day holds, as the Seasons page shows it:
 
   a card     a daily card (data/days.json) on its date: the subject, its
              image and caption, the reading, and a link to
-             seasons.html?day=MM-DD. The image, and the reading's text, go
+             its page, days/MM-DD/. The image, and the reading's text, go
              in only when their rights are open (NoC-US or a public-domain
              mark, as on Bluesky); otherwise the reading's citation alone.
   an essay   a Lectio Terra essay on its own day (the day the Seasons
@@ -68,7 +68,7 @@ def web_copy(image, files):
 def card_item(card, day, readings, images, names, files):
     reading = readings.get(card['reading']) or {}
     image = images.get(card['image']) or {}
-    url = f'{SITE}/seasons.html?day={card["date"]}'
+    url = f'{SITE}/days/{card["date"]}/'
     body = ''
     copy = web_copy(image, files)
     if (image.get('rights') or '').startswith(OPEN_RIGHTS) and copy:
@@ -83,7 +83,9 @@ def card_item(card, day, readings, images, names, files):
         body += f'<p><em>{escape(cite)}</em></p>'
     body += f'<p><a href="{url}">The day in The Earthly Book of Hours</a></p>'
     name = names.get(card['subject']) or card['subject']
-    return f'{day.day} {day:%B}: {name}', url, body
+    # Known as at first (seasons.html?day=), so moving the link to the day's
+    # page doesn't send the items already out as new ones.
+    return f'{day.day} {day:%B}: {name}', url, body, f'{SITE}/seasons.html?day={card["date"]}'
 
 
 def same_day(day, mmdd):
@@ -114,16 +116,16 @@ def build(as_of):
         for e in essays:
             if same_day(day, essay_day(e)) and day >= date.fromisoformat(e['published']):
                 title, body = essay_item(e, by_subject, alts)
-                found.append((title, f'{SITE}/{e["page"]}', body))
+                found.append((title, f'{SITE}/{e["page"]}', body, f'{SITE}/{e["page"]}'))
         for card in days:
             if same_day(day, card['date']):
                 found.append(card_item(card, day, readings, images, names, files))
-        for title, url, body in found:
+        for title, url, body, known in found:
             items.append(
                 '  <item>\n'
                 f'    <title>{escape(title)}</title>\n'
                 f'    <link>{url}</link>\n'
-                f'    <guid isPermaLink="false">{url}#{day.year}</guid>\n'
+                f'    <guid isPermaLink="false">{known}#{day.year}</guid>\n'
                 f'    <pubDate>{when}</pubDate>\n'
                 f'    <description>{escape(body)}</description>\n'
                 '  </item>\n')

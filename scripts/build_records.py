@@ -32,7 +32,9 @@ The pages are open to search engines and listed in the sitemap (since 16
 November 2026; INDEXED = False puts them all back to noindex). A day's
 reading and image stay noindex until the day is released (a draft day,
 or one not yet built), so a card isn't found before Ryan has passed it;
-the day's own page (id/dy-0001/) is written only once it is released.
+the day's record page (id/dy-0001/) is written only once it is released,
+and names the day's own page (days/MM-DD/, scripts/build_days.py) as its
+canonical address, the page readers see.
 Writing (w-) and the posts (lt-, which have
 their own pages under lectio-terra/) have no record pages; people have
 no IDs of their own here and are linked to Wikidata.
@@ -102,7 +104,7 @@ PAGE = '''<!DOCTYPE html>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="The Earthly Book of Hours">
   <meta property="og:url" content="{url}">
-{og_image}{robots}  <link rel="canonical" href="{url}">
+{og_image}{robots}  <link rel="canonical" href="{canonical}">
   <link rel="alternate" type="application/json" href="{json_url}">
   <link rel="stylesheet" href="/css/styles.css">
 {json_ld}</head>
@@ -456,7 +458,7 @@ def appears(col, r, kind):
     elif shown == 'days' and r['id'] in col.day_of:
         day = col.day_of[r['id']]
         month, d = (int(x) for x in day['date'].split('-'))
-        out.append(f'<a href="/seasons.html?day={day["date"]}">The Seasons, {MONTHS[month - 1]} {d}</a>'
+        out.append(f'<a href="/days/{day["date"]}/">The Seasons, {MONTHS[month - 1]} {d}</a>'
                    f' ({link(day["id"], "the day’s record")})')
     post = col.posts.get((r.get('lectio') or {}).get('post'))
     if post:
@@ -500,7 +502,7 @@ def way_in(col, r, kind):
         month, d = (int(x) for x in day['date'].split('-'))
         date = f'{MONTHS[month - 1]} {d}'
         subject = col.subjects.get(day.get('subject'))
-        return (f'/seasons.html?day={day["date"]}', f'{verb} it on its day, {date}',
+        return (f'/days/{day["date"]}/', f'{verb} it on its day, {date}',
                 f'the {noun} for {date}' + (f', {subject["name"]},' if subject else '') + f' in the Seasons of {BOOK}')
     post = col.posts.get((r.get('lectio') or {}).get('post'))
     if post and post.get('page'):
@@ -519,7 +521,7 @@ def day_links(col, sid):
     for d in col.days:
         if d.get('subject') == sid:
             month, day = (int(x) for x in d['date'].split('-'))
-            out.append(f'<a href="/seasons.html?day={d["date"]}">The Seasons, {MONTHS[month - 1]} {day}</a>'
+            out.append(f'<a href="/days/{d["date"]}/">The Seasons, {MONTHS[month - 1]} {day}</a>'
                        f' ({link(d["id"], "the day’s record")})')
     return '<br>'.join(out)
 
@@ -740,7 +742,7 @@ def subject_page(col, sid):
         way = (f'/{essay["page"]}', f'Read the essay: {s["name"]}')
     elif day:
         month, dd = (int(x) for x in day['date'].split('-'))
-        way = (f'/seasons.html?day={day["date"]}', f'See its day, {MONTHS[month - 1]} {dd}')
+        way = (f'/days/{day["date"]}/', f'See its day, {MONTHS[month - 1]} {dd}')
     has = words_list(x for x in ('its Lectio Terra essay' if essay else '', 'its day in the year' if day else '',
                                  'the readings and images about it') if x)
     about = (f'{s["name"]}' + (f' ({latin})' if latin else '') + f' in {BOOK}, a daily primer of art, '
@@ -828,11 +830,13 @@ def day_page(col, did):
                      'sameAs': f'https://www.wikidata.org/wiki/{s["wikidata"]}' if s.get('wikidata') else None} if s else None),
           'hasPart': [{'@id': f'{SITE}/id/{x["id"]}/', 'name': plain(col.name(x['id']))} for x in (r, i) if x],
           'image': open_picture,
-          'subjectOf': {'@type': 'WebPage', 'url': f'{SITE}/seasons.html?day={day["date"]}'},
+          'subjectOf': {'@type': 'WebPage', 'url': f'{SITE}/days/{day["date"]}/'},
           'isPartOf': {'@type': 'Collection', 'name': 'The Earthly Book of Hours', 'url': f'{SITE}/id/'}}
     title = col.name(did)
     return title, plain(title), '\n\n'.join(b for b in body if b), ld, {
-        'description': about, 'way': (f'/seasons.html?day={day["date"]}', f'See the day, {date}'), 'image': open_picture}
+        'description': about, 'way': (f'/days/{day["date"]}/', f'See the day, {date}'), 'image': open_picture,
+        # The day's own page is the one readers see: search engines are sent there.
+        'canonical': f'{SITE}/days/{day["date"]}/'}
 
 
 VOCABULARY = {'hours': 'The Hours', 'weather': 'The Weather', 'seasons': 'The Seasons'}
@@ -933,7 +937,8 @@ def page(rid, kind, title, title_text, body, ld, extra=None, hidden=False):
         way=way_line(way[0], way[1]) + '\n' if way else '',
         og_image=f'  <meta property="og:image" content="{escape(extra["image"])}">\n' if extra.get('image') else '',
         robots='' if INDEXED and not hidden else '  <meta name="robots" content="noindex">\n',
-        url=url, json_url=f'{SITE}/id/{rid}.json', json_ld=block, kind=KIND[kind], rid=rid, body=body)
+        url=url, canonical=extra.get('canonical') or url,
+        json_url=f'{SITE}/id/{rid}.json', json_ld=block, kind=KIND[kind], rid=rid, body=body)
 
 
 def public_note(holder):
@@ -972,7 +977,7 @@ def post_json(post):
 
 def day_json(day):
     return {'@id': f'{SITE}/id/{day["id"]}/', 'id': day['id'], 'date': day['date'],
-            'url': f'{SITE}/seasons.html?day={day["date"]}'}
+            'url': f'{SITE}/days/{day["date"]}/'}
 
 
 def related_json(col, rid):
@@ -998,7 +1003,7 @@ def related_json(col, rid):
     if rid in col.day_by_id:
         day = col.day_by_id[rid]
         week, season, number = week_words(day['date'])
-        return {'url': f'{SITE}/seasons.html?day={day["date"]}', 'week': number, 'season': season,
+        return {'url': f'{SITE}/days/{day["date"]}/', 'week': number, 'season': season,
                 'subject': ref_json(col, day['subject']) if day.get('subject') in col.subjects else None,
                 'reading': ref_json(col, day['reading']) if day.get('reading') in col.by_id else None,
                 'image': ref_json(col, day['image']) if day.get('image') in col.by_id else None}
@@ -1068,7 +1073,7 @@ def index_page(col, groups):
                      'every reading, image, edition, species and phenomenon, each with its citation, source and rights.'),
         way='', og_image='',
         robots='' if INDEXED else '  <meta name="robots" content="noindex">\n',
-        url=f'{SITE}/id/', json_url=f'{SITE}/id/index.json', json_ld='', kind='The collection',
+        url=f'{SITE}/id/', canonical=f'{SITE}/id/', json_url=f'{SITE}/id/index.json', json_ld='', kind='The collection',
         rid=f'{sum(len(i) for _, i in groups)} records',
         body=intro + '\n\n' + '\n\n'.join(parts)).replace('<p class="publication-name"><a href="/id/">The Earthly Book of Hours · Records</a></p>',
                                                        '<p class="publication-name">The Earthly Book of Hours</p>')
