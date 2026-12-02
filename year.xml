@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-01 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-02 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -7,7 +7,14 @@
   <atom:link href="https://earthlyhours.com/year.xml" rel="self" type="application/rss+xml"/>
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>2 December: Fall Cankerworm</title>
+    <link>https://earthlyhours.com/seasons.html?day=12-02</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-02#2026</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_usda_fall_cankerworm-1600.webp&quot; alt=&quot;A plate of seven photographs in a grid: a looping green caterpillar on a twig, a neat mass of eggs on bark, pupae, a grey male moth with wings spread, a wingless female laying eggs on a branch, pupae in cocoons, and wingless females; captioned “Fall Cankerworm.”&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;B. A. Porter and C. H. Alden, Fall Cankerworm, plate II of The Cankerworms (U.S. Department of Agriculture, 1924)&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;It was formerly supposed that the canker-worm moths came out of the ground only in the spring. It is now known that many of them rise in the autumn and in the early part of the winter. In mild and open winters I have seen them in every month from October to March. They begin to make their appearance after the first hard frosts in the autumn, usually towards the end of October, and they continue to come forth, in greater or smaller numbers, according to the mildness or severity of the weather after the frosts have begun.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Thaddeus William Harris, from A Treatise on Some of the Insects Injurious to Vegetation (1862), p. 462&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/seasons.html?day=12-02&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>1 December: Skim Ice</title>
     <link>https://earthlyhours.com/seasons.html?day=12-01</link>
