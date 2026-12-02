@@ -18,6 +18,7 @@
        on every post, within a few pixels
      - the same words on the Seasons page, which fetches the post from
        this page, with its footnotes linking within the page
+   each day page (days/MM-DD/) against seasons.js (its card and week),
    and the Hours, Weather and Seasons pages for script errors and for the
    "turn the page | keep this page" divider sitting evenly between its words.
    Exits 1 if anything fails, so a session can run it before pushing. */
@@ -170,9 +171,54 @@ const load = name => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${name}
     }
   }
 
+  // The day pages (days/MM-DD/, scripts/build_days.py): no script errors;
+  // the card as built is the card dayCardHTML() in seasons.js draws (the
+  // one markup for a day, also used for drafts with ?preview); the week as
+  // built is the week renderWeek() redraws; the canonical, link-preview
+  // card and keep link are the page's own; and seasons.html?day= goes on
+  // to the page.
+  const days = wanted.length ? [] : load('days').filter(d => !d.draft);
+  for (const day of days) {
+    const where = `days/${day.date}`;
+    const {page, errors} = await open(`/days/${day.date}/`);
+    await page.waitForFunction(k => typeof currentDay !== 'undefined' && currentDay && currentDay.date === k,
+      day.date, {timeout: 15000}).catch(() => fail(where, 'the page never made the day ready'));
+    errors.forEach(e => fail(where, `script error: ${e}`));
+    const r = await page.evaluate(async d => {
+      const built = new DOMParser().parseFromString(await (await fetch(location.pathname)).text(), 'text/html');
+      const col = await loadCollection();
+      const drawn = document.createElement('div');
+      drawn.innerHTML = dayCardHTML(col.readings.find(x => x.id === d.reading), col.images.find(x => x.id === d.image));
+      const asBuilt = document.createElement('div');
+      asBuilt.innerHTML = built.getElementById('season-reading-body').innerHTML;
+      const og = (document.querySelector('meta[property="og:image"]') || {}).content || '';
+      return {
+        card: drawn.innerHTML === asBuilt.innerHTML,
+        week: built.getElementById('season-week').innerHTML === document.getElementById('season-week').innerHTML,
+        canonical: (document.querySelector('link[rel="canonical"]') || {}).href,
+        keep: keepPageData().path,
+        quote: !!document.getElementById('day-quote'),
+        og: og.replace(/^https:\/\/earthlyhours\.com/, '').split('?')[0],
+      };
+    }, day);
+    if (!r.card) fail(where, 'the built card differs from dayCardHTML() in seasons.js');
+    if (!r.week) fail(where, 'the built week differs from renderWeek() in seasons.js');
+    if (r.canonical !== `https://earthlyhours.com/days/${day.date}/`) fail(where, `canonical is ${r.canonical}`);
+    if (r.keep !== `/days/${day.date}/`) fail(where, `keep this page links ${r.keep}`);
+    if (!r.quote) fail(where, 'no reading on the card');
+    if (!r.og || !fs.existsSync(path.join(ROOT, r.og))) fail(where, `no share card at ${r.og}`);
+    await page.close();
+  }
+  if (days.length) {
+    const {page} = await open(`/seasons.html?day=${days[0].date}`);
+    const landed = new URL(page.url()).pathname;
+    if (landed !== `/days/${days[0].date}/`) fail(`seasons.html?day=${days[0].date}`, `went to ${landed}, not its day's page`);
+    await page.close();
+  }
+
   await browser.close();
   server.close();
-  console.log(`${chosen.length} post page(s)${wanted.length ? '' : ' and the Hours, Weather and Seasons pages'} checked.`);
+  console.log(`${chosen.length} post page(s)${wanted.length ? '' : `, ${days.length} day page(s) and the Hours, Weather and Seasons pages`} checked.`);
   if (failures.length) {
     console.log(`\n${failures.length} problem(s):`);
     failures.forEach(f => console.log(`  ${f}`));

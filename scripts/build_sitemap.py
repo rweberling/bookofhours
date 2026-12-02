@@ -7,7 +7,8 @@ Usage:
 Lists each page at its canonical address (its rel="canonical" link, or
 its path on earthlyhours.com if it has none), skipping any page marked
 noindex: the 404 page, colophon.html (which only forwards), and postcard
-pages still in draft. Then each Seasons reading at its own address,
+pages still in draft. A page whose canonical address is another's (a day's
+record page, which names the day's own page) is listed once. Then each Seasons reading at its own address,
 its own page (lectio-terra/<name>/, from build_lectio_pages.py) if it has
 one, else seasons.html?season=…&entry=…: the address seasons.js gives it
 as canonical. Each page's lastmod is the date of its last commit.
@@ -88,7 +89,14 @@ def addresses():
         for entry in items:
             if not entry.get('page'):   # a post page is listed with the pages above
                 entries.append((post_address(season, entry), None))
-    return entries
+    # One entry an address: a day's record page (id/dy-NNNN/) names its
+    # day's page (days/MM-DD/) as canonical, so the two are listed once,
+    # with the later date.
+    by_address = {}
+    for loc, lastmod in entries:
+        if loc not in by_address or (lastmod or '') > (by_address[loc] or ''):
+            by_address[loc] = lastmod
+    return list(by_address.items())
 
 
 def stale_addresses():

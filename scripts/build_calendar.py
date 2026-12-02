@@ -13,7 +13,7 @@ Every day of the book's year is an all-day event that repeats each year:
              second name (scientific or Latin), the reading's opening
              (open rights only, about 200 characters), who and when for
              the words and the image, and the day's page,
-             seasons.html?day=MM-DD (Ryan, 28 November 2026: a pointer to
+             days/MM-DD/ (Ryan, 28 November 2026: a pointer to
              the page, not the whole card).
   an essay   a Lectio Terra post on the day it was first published, then
              every year from the next on its fixed day, the same day
@@ -147,7 +147,7 @@ def card_notes(card, reading, image, subject):
     credits = ' · '.join(x for x in (f'Words: {words}' if words else '', f'Image: {maker}' if maker else '') if x)
     if credits:
         parts.append(credits)
-    parts.append(f'Read the day: {SITE}/seasons.html?day={card["date"]}')
+    parts.append(f'Read the day: {SITE}/days/{card["date"]}/')
     return '\n\n'.join(parts)
 
 
@@ -180,7 +180,7 @@ def events(config):
             card['id'], first_on_or_after(card['date'], start),
             subject.get('name') or card['subject'],
             card_notes(card, readings.get(card['reading']) or {}, images.get(card['image']) or {}, subject),
-            f'{SITE}/seasons.html?day={card["date"]}')))
+            f'{SITE}/days/{card["date"]}/')))
     for _, entry in posts(load('lectio-data')):
         if not (entry.get('page') and entry.get('published')):
             continue

@@ -13,12 +13,15 @@ from, in this order (later steps use earlier ones' output):
   3. postcard pages                  build_postcards.py  (data/postcards.csv or the template)
   4. post pages and the RSS feed     build_lectio_pages.py --all  (a post, its records,
                                                                     seasons.html or partials/)
-  5. the year's feed (year.xml)      build_year_feed.py  (a card or post, for the day it
+  5. day pages and their cards       build_days.py       (a released day, its records or
+                                                         week, seasons.html or partials/;
+                                                         a card needs Chrome to draw)
+  6. the year's feed (year.xml)      build_year_feed.py  (a card or post, for the day it
                                                          was built for; the Syndicate
                                                          workflow moves it on each day)
-  6. record pages (id/)              build_records.py    (any record, or partials/)
-  7. sitemap and llms.txt            build_sitemap.py    (a page or reading added or gone)
-  8. Sources page                    build_sources.py    (the data it lists; needs Chrome)
+  7. record pages (id/)              build_records.py    (any record, or partials/)
+  8. sitemap and llms.txt            build_sitemap.py    (a page or reading added or gone)
+  9. Sources page                    build_sources.py    (the data it lists; needs Chrome)
 
 It doesn't import from Substack (import_substack.py --fetch --write does
 that, and runs this too) or change any data. After it, run
@@ -54,6 +57,11 @@ def due_posts():
     return stale_pages()
 
 
+def due_days():
+    from build_days import stale_pages
+    return stale_pages()
+
+
 def due_year():
     from build_year_feed import stale
     return stale()
@@ -82,6 +90,7 @@ STEPS = [
     ('shared head, frame and menu', due_shared, ['build_shared.py']),
     ('postcard pages', due_postcards, ['build_postcards.py']),
     ('post pages and the RSS feed', due_posts, ['build_lectio_pages.py', '--all']),
+    ('day pages and their cards', due_days, ['build_days.py']),
     ("the year's feed", due_year, ['build_year_feed.py']),
     ('record pages', due_records, ['build_records.py']),
     ('sitemap and llms.txt', due_sitemap, ['build_sitemap.py']),

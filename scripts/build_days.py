@@ -1,0 +1,426 @@
+#!/usr/bin/env python3
+"""Write a page of its own for each released day: days/MM-DD/, with its
+share card, days/MM-DD/card.jpg.
+
+Usage:
+  python3 scripts/build_days.py            write the pages, and draw the cards that are due
+  python3 scripts/build_days.py --pages    the pages only (no browser needed)
+
+A day's page is the Seasons page (seasons.html, read fresh each time)
+with the day already written into it, as a post page is (build_lectio_
+pages.py): the card (its image and caption, its reading, citation and
+notes), the week around it (its number and dates, its essay, its seven
+days) and its own title, description, canonical address and link-preview
+tags ("November 26: Wild Turkey"). seasons.js then only enhances it: the
+lightbox, turning the page round the week, ?preview, Wander and keep this
+page. The address has no year: a card returns on its date every year.
+
+The card is the markup dayCardHTML() in seasons.js writes for a draft
+shown with ?preview; scripts/check_pages.js checks the two agree. The
+week strip is renderWeek()'s, which redraws it on the page.
+
+Drafts get no page: seasons.html?day=MM-DD&preview shows them, as before.
+seasons.html?day=MM-DD (and "Today", seasons.html) goes on to a day's
+page in the browser. An essay's own day (weeks.essay_day) has no day
+page: its essay's page (lectio-terra/<name>/) is that day's page, and
+shows the same week above it.
+
+The share card (og:image) is the day's keep card, wide (1200×630), drawn
+by keep.js from the built page (scripts/day_card.js, in Chromium, at noon
+Boston time on the day's own date, so its colours are that day's and the
+same at every build). Its address carries a digest of what it is drawn
+from (?v=…), so link previews fetch it afresh when it changes, and the
+build redraws only cards whose digest moved.
+
+scripts/build.py runs this; scripts/check_data.py and build.py --check
+say when a page no longer matches.
+"""
+
+import hashlib
+import json
+import re
+import subprocess
+import sys
+from datetime import date
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path.insert(0, str(HERE))
+from datafile import creator_names, load  # noqa: E402
+from build_lectio_pages import (latin_name, posts, replace_once, subject_name,  # noqa: E402
+                                web_version, WEB_WIDTHS)
+from weeks import essay_day, season_of_week, week_days, week_of  # noqa: E402
+
+SITE = 'https://earthlyhours.com'
+TEMPLATE = ROOT / 'seasons.html'
+OUT = ROOT / 'days'
+MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
+          'September', 'October', 'November', 'December']
+BOOK = 'The Earthly Book of Hours'
+SIZES = '(max-width: 680px) 92vw, 640px'
+# What the share card is drawn with, besides the day's own records.
+CARD_CODE = [ROOT / 'keep.js', ROOT / 'css' / 'styles.css', HERE / 'day_card.js']
+
+
+def esc(text):
+    """As escapeHTML() in shared.js, so the page and the script agree."""
+    return (str(text or '').replace('&', '&amp;').replace('<', '&lt;')
+            .replace('>', '&gt;').replace('"', '&quot;'))
+
+
+def date_words(key):
+    m, d = (int(x) for x in key.split('-'))
+    return f'{MONTHS[m - 1]} {d}'
+
+
+# ── The card, as dayCardHTML() in seasons.js writes it ──────────────────
+
+def record_mark(rid):
+    return (f'<a class="record-mark" href="/id/{esc(rid)}/" title="The record: {esc(rid)}" '
+            f'aria-label="The record, {esc(rid)}">¶</a>') if rid else ''
+
+
+def web_image_attrs(src):
+    """setWebImage() in shared.js, as attributes."""
+    if not src.startswith('images/'):
+        return f' data-master="{esc(src)}" src="{esc(src)}"'
+    srcset = ', '.join(f'{web_version(src, w)} {w}w' for w in WEB_WIDTHS)
+    return f' data-master="{esc(src)}" sizes="{SIZES}" srcset="{srcset}" src="{web_version(src, 1600)}"'
+
+
+def reading_html(reading):
+    """readingHTML() in shared.js: verse a block to a line."""
+    if not (reading.get('display') or {}).get('verse'):
+        return reading.get('text') or ''
+    out = []
+    for line in re.split(r'<br\s*/?>', reading['text'], flags=re.I):
+        lead = re.match(r'^(?:&nbsp;)*', line).group(0)
+        if not line[len(lead):].strip():
+            out.append('<span class="verse-gap"></span>')
+            continue
+        indent = len(lead) / 6
+        indent = int(indent) if indent == int(indent) else indent
+        out.append(f'<span class="verse-line" style="--indent: {indent}">{line[len(lead):]}</span>')
+    return ''.join(out)
+
+
+def note_refs(html):
+    return re.sub(r'<a href="#footnote-(\d+)"[^>]*>\1</a>',
+                  lambda m: (f'<a class="footnote-ref" id="footnote-anchor-{m.group(1)}" '
+                             f'href="#footnote-{m.group(1)}" aria-label="Note {m.group(1)}">{m.group(1)}</a>'), html)
+
+
+def notes(footnotes):
+    if not footnotes:
+        return ''
+    out = []
+    for note in footnotes:
+        n = note['marker']
+        number = (f'<a class="footnote-number" href="#footnote-anchor-{n}" '
+                  f'aria-label="Back to the text, note {n}">{n}</a>')
+        html = note['text'] if re.match(r'^\s*<p>', note['text']) else f'<p>{note["text"]}</p>'
+        out.append(re.sub(r'^\s*<p>', lambda _: f'<p class="footnote" id="footnote-{n}">{number}', html, count=1))
+    return '<aside class="footnotes" aria-label="Notes">' + ''.join(out) + '</aside>'
+
+
+def card_html(reading, image):
+    html = ''
+    if image:
+        html += (f'<figure class="day-figure"><a target="_blank" href="{esc(image["file"])}">'
+                 f'<img alt="{esc(image.get("alt"))}"{web_image_attrs(image["file"])}></a>'
+                 f'<figcaption id="day-caption">{image.get("caption") or ""}{record_mark(image["id"])}</figcaption></figure>')
+    if reading:
+        verse = ' class="reading-verse"' if (reading.get('display') or {}).get('verse') else ''
+        citation = (reading.get('citation') or {}).get('display') or ''
+        html += f'<ol class="day-reading"><li{verse} id="day-quote">{note_refs(reading_html(reading))}</li></ol>'
+        if citation:
+            html += f'<div class="reading-citation" id="day-attr">{citation}{record_mark(reading["id"])}</div>'
+        html += notes(reading.get('footnotes'))
+    return html
+
+
+# ── The week, as renderWeek() in seasons.js writes it ───────────────────
+
+def week_keys(key):
+    """The week's days ("MM-DD"), its number (None on 20 December) and season."""
+    m, d = (int(x) for x in key.split('-'))
+    number = week_of(m, d)
+    if number is None:
+        return [key], None, 'winter'
+    return [f'{mm:02d}-{dd:02d}' for mm, dd in week_days(number)], number, season_of_week(number)
+
+
+def range_words(keys):
+    """weekRangeWords(): "November 29 – December 5", "February 22–28"."""
+    (m1, d1), (m2, d2) = [(int(x) for x in k.split('-')) for k in (keys[0], keys[-1])]
+    return (f'{MONTHS[m1 - 1]} {d1}–{d2}' if m1 == m2
+            else f'{MONTHS[m1 - 1]} {d1} – {MONTHS[m2 - 1]} {d2}')
+
+
+def essay_of_week(keys, essays):
+    """essayOfWeek(): the post published within the week (the latest)."""
+    found = [e for e in essays if essay_day(e) in keys]
+    return max(found, key=lambda e: e['published']) if found else None
+
+
+def post_address(season, entry):
+    return f'/{entry["page"]}' if entry.get('page') else f'seasons.html?season={season}&entry={entry["id"]}'
+
+
+def week_html(key, by_date, essays, names, by_subject):
+    keys, number, _ = week_keys(key)
+    essay = essay_of_week(keys, essays) if number else None
+    essay_key = essay_day(essay) if essay else None
+    essay_name = subject_name(essay, by_subject.get(essay.get('subject'))) if essay else ''
+    essay_line = (f'<p class="season-week-essay">This week’s study: '
+                  f'<a href="{esc(post_address(essay["season"], essay))}">{esc(essay_name)}</a></p>') if essay else ''
+    items = []
+    for k in keys:
+        card = by_date.get(k)
+        name = names.get(card['subject'], '') if card else essay_name if k == essay_key else ''
+        day = int(k.split('-')[1])
+        label = f'<span class="season-week-date">{day}</span>' + (
+            f' <span class="season-week-subject">{esc(name)}</span>' if name else '')
+        if k == key:
+            items.append(f'<li aria-current="date">{label}</li>')
+        elif card:
+            items.append(f'<li><a href="/days/{k}/">{label}</a></li>')
+        elif k == essay_key:
+            items.append(f'<li><a href="{esc(post_address(essay["season"], essay))}">{label}</a></li>')
+        else:
+            items.append(f'<li class="season-week-empty">{label}</li>')
+    head = 'The year’s eve' if number is None else f'Week {number} · {range_words(keys)}'
+    pages = sum(1 for k in keys if k in by_date or k == essay_key)
+    return (f'<p class="season-week-head">{head}</p>{essay_line}'
+            f'<ol class="season-week-days">{"".join(items)}</ol>'), pages
+
+
+# ── The page ────────────────────────────────────────────────────────────
+
+def words_list(names):
+    names = [n for n in names if n]
+    return ', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else ''.join(names)
+
+
+def reading_author(reading):
+    edition = (reading.get('citation') or {}).get('edition') or {}
+    return ' and '.join(c['name'] for c in edition.get('contributors', []) if c.get('role') == 'author')
+
+
+def describe(day, subject, reading, image):
+    """As the day's record page says it (build_records.day_page)."""
+    name = subject.get('name') or ''
+    latin = latin_name(subject)
+    writer = reading_author(reading or {})
+    maker = creator_names(image) if image else ''
+    credits = words_list([f'words by {writer}' if writer else '', f'an image by {maker}' if maker else ''])
+    return (f'{date_words(day["date"])} in {BOOK}, a day-by-day year of art, literature and ecology: {name}'
+            + (f' ({latin})' if latin else '') + ', in season in New England'
+            + (f', with {credits}.' if credits else '.'))
+
+
+def card_digest(day, subject, reading, image):
+    """What the share card is drawn from."""
+    digest = hashlib.sha256()
+    digest.update(json.dumps([day, subject, reading, image], sort_keys=True, ensure_ascii=False).encode())
+    for path in CARD_CODE:
+        digest.update(path.read_bytes())
+    master = ROOT / web_version(image['file'], 1600) if image and image.get('file', '').startswith('images/') else None
+    if master and master.exists():
+        digest.update(master.read_bytes())
+    return digest.hexdigest()[:10]
+
+
+def json_ld(day, subject, url, card, title, description):
+    name = subject.get('name') or ''
+    page = {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        'name': title,
+        'description': description,
+        'url': url,
+        'image': card,
+        'mainEntity': {'@id': f'{SITE}/id/{day["id"]}/'},
+        'isPartOf': {'@type': 'WebSite', 'name': BOOK, 'url': f'{SITE}/'},
+    }
+    if subject:
+        about = {'@type': 'Thing', '@id': f'{SITE}/id/{subject["id"]}/', 'name': name}
+        if latin_name(subject):
+            about['alternateName'] = latin_name(subject)
+        if subject.get('wikidata'):
+            about['sameAs'] = f'https://www.wikidata.org/wiki/{subject["wikidata"]}'
+        page['about'] = about
+    trail = {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+            {'@type': 'ListItem', 'position': n, 'name': label, 'item': link}
+            for n, (label, link) in enumerate([
+                (BOOK, f'{SITE}/'), ('The Seasons', f'{SITE}/seasons.html'), (title, url)], start=1)
+        ],
+    }
+    return ''.join('<script type="application/ld+json">\n'
+                   + json.dumps(block, ensure_ascii=False, indent=2).replace('</', '<\\/')
+                   + '\n</script>\n' for block in (page, trail))
+
+
+def render(template, day, ctx):
+    subject = ctx['subjects'].get(day['subject']) or {}
+    reading = ctx['readings'].get(day['reading'])
+    image = ctx['images'].get(day['image'])
+    key = day['date']
+    url = f'{SITE}/days/{key}/'
+    name = subject.get('name') or ''
+    when = date_words(key)
+    title = f'{when}: {name}' if name else when
+    description = describe(day, subject, reading, image)
+    card = f'{url}card.jpg?v={card_digest(day, subject, reading, image)}'
+    card_alt = f'{title}, the day’s card' + (f'. {image["alt"]}' if image and image.get('alt') else '')
+    week, pages = week_html(key, ctx['by_date'], ctx['essays'], ctx['names'], ctx['subjects'])
+    _, _, season = week_keys(key)
+    turnable = pages > 1 or len(ctx['lectio']['seasons'].get(season) or []) > 1
+
+    t = template
+    t = replace_once(t, r'<head>\n', '<head>\n<!-- Built by scripts/build_days.py from data/days.json and seasons.html; edit those, not this. -->\n<base href="/">\n')
+    t = replace_once(t, r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(description)}">')
+    t = replace_once(t, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{esc(title)}">')
+    t = replace_once(t, r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{esc(description)}">')
+    t = replace_once(t, r'<meta property="og:type" content="[^"]*">', '<meta property="og:type" content="article">')
+    t = replace_once(t, r'<meta property="og:image" content="[^"]*">\n(<meta property="og:image:[^\n]*\n)*',
+                     f'<meta property="og:image" content="{esc(card)}">\n'
+                     '<meta property="og:image:width" content="1200">\n'
+                     '<meta property="og:image:height" content="630">\n'
+                     f'<meta property="og:image:alt" content="{esc(card_alt)}">\n')
+    t = replace_once(t, r'<meta name="twitter:card" content="[^"]*">',
+                     '<meta name="twitter:card" content="summary_large_image">\n'
+                     f'<meta name="twitter:title" content="{esc(title)}">\n'
+                     f'<meta name="twitter:description" content="{esc(description)}">\n'
+                     f'<meta name="twitter:image" content="{esc(card)}">\n'
+                     f'<meta name="twitter:image:alt" content="{esc(card_alt)}">')
+    t = replace_once(t, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">')
+    t = replace_once(t, r'<!-- No fixed canonical link here:[^\n]*\n', f'<link rel="canonical" href="{url}">\n')
+    t = replace_once(t, r'<title>[^<]*</title>', f'<title>{esc(title)} — {BOOK}</title>')
+    t = replace_once(t, r'</head>', json_ld(day, subject, url, card, title, description) + '</head>')
+
+    t = replace_once(t, r'<body class="season-reading-page">', f'<body class="season-reading-page" data-day="{key}">')
+    t = replace_once(t, r'\s*<!-- For readers and crawlers without JavaScript[^\n]*\n\s*<noscript>.*?</noscript>', '', re.S)
+    t = replace_once(t, r'(?<=aria-describedby="season-reading-subtitle-hint">)(?=</button>)',
+                     f'{season.capitalize()} ✦ {when}')
+    t = replace_once(t, r'(?<=<button class="pane-link" id="season-reading-title" type="button" aria-describedby="season-reading-subtitle-hint">)[^<]*', esc(name))
+    if latin_name(subject):
+        t = replace_once(t, r'(?<=<em id="season-reading-latin">)',
+                         f'<a class="latin-link" href="/id/{subject["id"]}/" title="{esc(gloss(subject))}">{esc(latin_name(subject))}</a>')
+    t = replace_once(t, r'<nav class="season-week" id="season-week" aria-label="This week" hidden></nav>',
+                     f'<nav class="season-week" id="season-week" aria-label="This week">{week}</nav>')
+    t = replace_once(t, r'<div id="season-reading-body"></div>',
+                     f'<div id="season-reading-body">{card_html(reading, image)}</div>')
+    if not turnable:
+        t = replace_once(t, r'<span class="season-turn-part" id="season-turn-part">', '<span class="season-turn-part" id="season-turn-part" hidden>')
+    return t
+
+
+def gloss(subject):
+    """setLatinLine()'s tooltip: the name's gloss, plain, else "About …"."""
+    text = re.sub(r'<[^>]+>', '', ((subject.get('gloss') or {}).get('text')) or '')
+    return text or f'About {subject.get("name") or "the name"}'
+
+
+def context():
+    lectio = load('lectio-data')
+    essays = []
+    for season, entry in posts(lectio):
+        if entry.get('published'):
+            essays.append({**entry, 'season': season})
+    subjects = {r['id']: r for r in load('species') + load('phenomena')}
+    days = sorted((d for d in load('days') if not d.get('draft')), key=lambda d: d['date'])
+    return {
+        'lectio': lectio, 'essays': essays, 'subjects': subjects,
+        'names': {k: v.get('name') or '' for k, v in subjects.items()},
+        'readings': {r['id']: r for r in load('readings') if not r.get('draft')},
+        'images': {i['id']: i for i in load('images') if not i.get('draft')},
+        'days': days, 'by_date': {d['date']: d for d in days},
+    }
+
+
+def pages():
+    """{path: html} for every released day."""
+    template = TEMPLATE.read_text(encoding='utf-8')
+    ctx = context()
+    return {OUT / d['date'] / 'index.html': render(template, d, ctx) for d in ctx['days']}
+
+
+CARD_MARK = re.compile(r'<meta property="og:image" content="[^"?]+\?v=([0-9a-f]+)">')
+
+
+CARDS = OUT / 'cards.json'   # each card's digest as last drawn: {"MM-DD": "…"}
+
+
+def drawn():
+    return json.loads(CARDS.read_text()) if CARDS.exists() else {}
+
+
+def card_due(path, html, done=None):
+    """A page whose share card is missing or drawn from other data."""
+    done = drawn() if done is None else done
+    want = CARD_MARK.search(html).group(1)
+    return not (path.parent / 'card.jpg').exists() or done.get(path.parent.name) != want
+
+
+def stale_pages():
+    """Day pages (or their cards) that no longer match the data, and pages
+    of days no longer released."""
+    built = pages()
+    done = drawn()
+    out = [p.relative_to(ROOT).as_posix() for p, html in built.items()
+           if not p.exists() or p.read_text(encoding='utf-8') != html or card_due(p, html, done)]
+    if OUT.exists():
+        out += [p.relative_to(ROOT).as_posix() for p in sorted(OUT.glob('*/index.html')) if p not in built]
+    return out
+
+
+def draw_cards(due):
+    """Draw the share cards for these days (MM-DD) in one browser."""
+    if not due:
+        return 0
+    result = subprocess.run(['node', str(HERE / 'day_card.js'), *due], cwd=ROOT, env={
+        **__import__('os').environ, 'LANG': 'C.UTF-8'})
+    return result.returncode
+
+
+def main(args):
+    built = pages()
+    for path, html in built.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        if not path.exists() or path.read_text(encoding='utf-8') != html:
+            path.write_text(html, encoding='utf-8')
+            print(f'wrote {path.relative_to(ROOT).as_posix()}')
+    # A day no longer released (set back to draft) loses its page.
+    if OUT.exists():
+        for path in sorted(OUT.glob('*/index.html')):
+            if path not in built:
+                for f in path.parent.iterdir():
+                    f.unlink()  # its page and its card
+                path.parent.rmdir()
+                print(f'removed {path.parent.relative_to(ROOT).as_posix()}/')
+    if '--pages' in args:
+        return 0
+    done = drawn()
+    due = [p.parent.name for p, html in built.items() if card_due(p, html, done)]
+    if due:
+        print(f'drawing {len(due)} share card(s): {", ".join(due)}')
+        if draw_cards(due):
+            print('day_card.js failed: the cards above are not drawn.', file=sys.stderr)
+            return 1
+    keys = {p.parent.name for p in built}
+    now = {p.parent.name: CARD_MARK.search(html).group(1) for p, html in built.items()}
+    record = {k: now[k] if k in due else v for k, v in done.items() if k in keys}
+    record.update({k: now[k] for k in due})
+    record = dict(sorted(record.items()))
+    if record != done or not CARDS.exists():
+        CARDS.write_text(json.dumps(record, indent=1) + '\n')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

@@ -23,6 +23,12 @@ const POST_PAGE = document.body.dataset.entry
   ? { key: document.body.dataset.season, entryId: document.body.dataset.entry }
   : null;
 
+// A day's own page (days/MM-DD/, built by scripts/build_days.py) is this
+// page with one day's card and week already written into it: its <body>
+// names the day. Only released days have one; a draft is shown here, on
+// seasons.html?day=MM-DD&preview.
+const DAY_PAGE = document.body.dataset.day || null;
+
 // Where a post is read: its own page if it has one, else here.
 function postAddress(key, entry) {
   return entry.page
@@ -208,16 +214,19 @@ async function showPostWeek(entry) {
    On a day with a card (data/days.json), the page opens on it: the
    day's subject, its image and its reading, with the week around it
    above: the week's Lectio Terra essay (the one published within the
-   week) and its seven days, each a link to its own card. ?day=MM-DD
-   opens a given day; a day without a card shows the season's essays as
-   before. The weeks are counted from the winter solstice (weekOf() in
-   shared.js).
+   week) and its seven days, each a link to its own card. Each released
+   day has its own page, days/MM-DD/ (scripts/build_days.py), and an
+   essay's day is its essay's page; seasons.html ("Today") and
+   seasons.html?day=MM-DD go on to them (dayToShow()), and draw only a
+   draft, with ?preview. A day without a card shows the season's essays
+   as before. The weeks are counted from the winter solstice (weekOf()
+   in shared.js).
 ────────────────────────────────────────────────────────────────── */
 let currentDay = null;
 // The week's pages while a day or an essay's day is showing: its days with
 // a card, and its essay's day, in date order. Turning the page goes round
 // them; null elsewhere.
-let weekPages = null, weekPageKey = null;
+let weekPages = null, weekPageKey = null, weekPageLinks = null;
 
 function dayWords(month, day) {
   return `${MONTH_NAMES[month - 1]} ${day}`;
@@ -233,6 +242,41 @@ function essayOfWeek(week) {
   return posts[0] || null;
 }
 
+// Where a day is read: its own page once released, else (a draft) here
+// with ?preview; an essay's day is its essay's page. ?preview is kept, so
+// the week's drafts stay in view.
+function dayHref(key, card, essay) {
+  const preview = PREVIEW_DRAFTS ? '?preview' : '';
+  if (card) return card.draft ? `/seasons.html?day=${key}&preview` : `/days/${key}/${preview}`;
+  const post = postAddress(essay.season || (season && season.key) || currentSeason(), essay);
+  return preview ? post + (post.includes('?') ? '&preview' : preview) : post;
+}
+
+// The card: the image, then the reading, set as a post sets them. The one
+// markup for a day's card: scripts/build_days.py writes the same into each
+// day's page (scripts/check_pages.js holds the two together).
+function dayCardHTML(reading, image) {
+  let html = '';
+  if (image) {
+    const src = image.file;
+    const web = /^images\//.test(src)
+      ? ` data-master="${escapeHTML(src)}" sizes="(max-width: 680px) 92vw, 640px" srcset="${WEB_WIDTHS.map(w => `${webVersion(src, w)} ${w}w`).join(', ')}" src="${webVersion(src, 1600)}"`
+      : ` data-master="${escapeHTML(src)}" src="${escapeHTML(src)}"`;
+    html += `<figure class="day-figure"><a target="_blank" href="${escapeHTML(src)}"><img alt="${escapeHTML(image.alt || '')}"${web}></a><figcaption id="day-caption">${image.caption || ''}${recordMark(image.id)}</figcaption></figure>`;
+  }
+  if (reading) {
+    const verse = reading.display && reading.display.verse ? ' class="reading-verse"' : '';
+    const citation = reading.citation ? reading.citation.display : '';
+    html += `<ol class="day-reading"><li${verse} id="day-quote">${dayNoteRefs(readingHTML(reading))}</li></ol>`
+      + (citation ? `<div class="reading-citation" id="day-attr">${citation}${recordMark(reading.id)}</div>` : '')
+      + dayNotes(reading.footnotes);
+  }
+  return html;
+}
+
+// A day: on its own page, already written (the card, title and week), it
+// is only made ready (the week redrawn, for ?preview's drafts, and the
+// turning of its pages); a draft, shown here with ?preview, is drawn whole.
 async function showDay(day, days) {
   const [collection, subjects] = await Promise.all([loadCollection(), loadSubjects()]);
   const reading = collection.readings.find(r => r.id === day.reading);
@@ -246,41 +290,33 @@ async function showDay(day, days) {
   });
   currentEntryId = null;
   setSeason(week.season);
-  const when = dayWords(month, dayOfMonth);
-  const name = subject.name || '';
-  document.title = `${name} — ${when} — The Earthly Book of Hours`;
-  setDayCanonical(day);
-  document.getElementById('season-reading-subtitle').textContent =
-    `${season.label} ✦ ${when}`;
-  document.getElementById('season-reading-title').textContent = name;
-  setLatinLine(subject, day.subject);
-  document.getElementById('season-reading-dek').textContent =
-    day.draft ? 'A draft for review: not yet released' : '';
-  document.getElementById('season-reading-observation').textContent = '';
-
   renderWeek(week, day.date, days, subjects);
-
-  // The card: the image, then the reading, set as a post sets them.
   const body = document.getElementById('season-reading-body');
-  body.innerHTML = '';
-  if (image) {
-    const figure = document.createElement('figure');
-    figure.className = 'day-figure';
-    figure.innerHTML = `<a target="_blank" href="${escapeHTML(image.file)}"><img alt="${escapeHTML(image.alt || '')}"></a><figcaption id="day-caption">${image.caption || ''}${recordMark(image.id)}</figcaption>`;
-    setWebImage(figure.querySelector('img'), image.file, '(max-width: 680px) 92vw, 640px');
-    body.appendChild(figure);
+  if (!DAY_PAGE) {
+    const when = dayWords(month, dayOfMonth);
+    const name = subject.name || '';
+    document.title = `${name ? `${when}: ${name}` : when} — The Earthly Book of Hours`;
+    document.getElementById('season-reading-subtitle').textContent =
+      `${season.label} ✦ ${when}`;
+    document.getElementById('season-reading-title').textContent = name;
+    setLatinLine(subject, day.subject);
+    document.getElementById('season-reading-dek').textContent =
+      day.draft ? 'A draft for review: not yet released' : '';
+    document.getElementById('season-reading-observation').textContent = '';
+    body.innerHTML = dayCardHTML(reading, image);
+    wireFigures(body);
   }
-  if (reading) {
-    const verse = reading.display && reading.display.verse ? ' class="reading-verse"' : '';
-    const citation = reading.citation ? reading.citation.display : '';
-    body.insertAdjacentHTML('beforeend',
-      `<ol class="day-reading"><li${verse} id="day-quote">${dayNoteRefs(readingHTML(reading))}</li></ol>`
-      + (citation ? `<div class="reading-citation" id="day-attr">${citation}${recordMark(reading.id)}</div>` : '')
-      + dayNotes(reading.footnotes));
-  }
-  wireFigures(body);
   ruleReadings(body);
   updateRunningHead();
+}
+
+// A day's own page: the lightbox at once, the rest once the days are in.
+async function showDayPage() {
+  wireFigures(document.getElementById('season-reading-body'));
+  const days = await loadDays();
+  await loadSeasons();
+  const day = days.find(d => d.date === DAY_PAGE);
+  if (day) await showDay(day, days);
 }
 
 // A card's footnotes, set as a post's are (footnotes_html() in
@@ -317,52 +353,32 @@ function renderWeek(week, currentKey, days, subjects) {
       : d.key === essayKey ? resolveSpeciesFields(essay).species : '';
     const label = `<span class="season-week-date">${d.day}</span>${name ? ` <span class="season-week-subject">${escapeHTML(name)}</span>` : ''}`;
     if (d.key === currentKey) return `<li aria-current="date">${label}</li>`;
-    const keep = PREVIEW_DRAFTS ? '&preview' : '';
-    if (card) return `<li><a href="seasons.html?day=${d.key}${keep}">${label}</a></li>`;
-    if (d.key === essayKey) return `<li><a href="seasons.html?day=${d.key}${keep}">${label}</a></li>`;
+    if (card || d.key === essayKey) return `<li><a href="${escapeHTML(dayHref(d.key, card, essay))}">${label}</a></li>`;
     return `<li class="season-week-empty">${label}</li>`;
   }).join('');
   weekPages = week.days.map(d => d.key).filter(k => byDate.has(k) || k === essayKey);
+  weekPageLinks = new Map(weekPages.map(k => [k, dayHref(k, byDate.get(k), essay)]));
   weekPageKey = currentKey;
   if (weekPages.length > 1) document.getElementById('season-turn-part').hidden = false;
   nav.innerHTML = `<p class="season-week-head">${week.threshold ? 'The year\u2019s eve' : `Week ${week.week} · ${weekRangeWords(week)}`}</p>${essayLine}<ol class="season-week-days">${items}</ol>`;
   nav.hidden = false;
 }
 
-// The essay's own day: the essay, with its week above it.
-async function showEssayDay(essay, key, days) {
-  const subjects = await loadSubjects();
-  const [month, dayOfMonth] = key.split('-').map(Number);
-  const week = weekOf(month, dayOfMonth, isLeapYear(new Date().getFullYear()));
-  const seasonKey = Object.keys(lectioSeasons).find(k => lectioSeasons[k].some(e => e.id === essay.id));
-  showSeasonEntry(seasonKey, essay.id);
-  document.getElementById('season-reading-subtitle').textContent = `${season.label} ✦ ${dayWords(month, dayOfMonth)}`;
-  renderWeek(week, key, days, subjects);
-}
-
-function setDayCanonical(day) {
-  const asked = new URLSearchParams(window.location.search).get('day');
-  let link = document.querySelector('link[rel="canonical"]');
-  if (!link) {
-    link = document.createElement('link');
-    link.rel = 'canonical';
-    document.head.appendChild(link);
-  }
-  link.href = asked === day.date
-    ? `https://earthlyhours.com/seasons.html?day=${day.date}`
-    : 'https://earthlyhours.com/seasons.html';
-}
-
 // Leaving the day for an essay (turn the page, a species card): the
 // week's header goes.
 function leaveDay() {
   currentDay = null;
-  weekPages = weekPageKey = null;
+  weekPages = weekPageKey = weekPageLinks = null;
   const nav = document.getElementById('season-week');
   if (nav) { nav.hidden = true; nav.innerHTML = ''; }
 }
 
-// The day the page should open on: ?day=MM-DD, or today, if it has a card.
+// The day the page should open on: ?day=MM-DD, or today. A released
+// day has its own page, and an essay's day its essay's, so the page goes
+// on there ({ go }: the address, ?preview and #wander kept), as the links
+// already out in the calendar, the year's feed and on Bluesky expect.
+// Only a draft, with ?preview, is shown here ({ day, days }); a day with
+// no card at all gives null, and the season's essays show as before.
 async function dayToShow() {
   const params = new URLSearchParams(window.location.search);
   if (params.get('season') || params.get('entry')) return null;
@@ -370,13 +386,14 @@ async function dayToShow() {
   const key = params.get('day') || monthDayKey(now.getMonth() + 1, now.getDate());
   const days = await loadDays();
   const day = days.find(d => d.date === key);
-  if (day) return { day, days };
+  const onward = href => ({ go: href + window.location.hash });
+  if (day) return day.draft ? { day, days } : onward(dayHref(key, day));
   // The essay's own day, once the days have begun: its week's essay.
-  if (days.length) {
+  if (days.length && /^\d\d-\d\d$/.test(key)) {
     const [month, dayOfMonth] = key.split('-').map(Number);
     const week = weekOf(month, dayOfMonth);
     const essay = !week.threshold && essayOfWeek(week);
-    if (essay && essayDayKey(essay) === key) return { essay, key, days };
+    if (essay && essayDayKey(essay) === key) return onward(dayHref(key, null, essay));
   }
   return null;
 }
@@ -650,7 +667,7 @@ async function turnSeasonPage() {
   // On a day, or an essay's day: the week's next page, round to its first.
   if (weekPages && weekPages.length > 1) {
     const next = weekPages[(weekPages.indexOf(weekPageKey) + 1) % weekPages.length];
-    window.location.href = `seasons.html?day=${next}${PREVIEW_DRAFTS ? '&preview' : ''}`;
+    window.location.href = weekPageLinks.get(next);
     return;
   }
   await loadSeasons();
@@ -1068,15 +1085,14 @@ async function buildPaneDays() {
   const byDate = new Map(days.map(d => [d.date, d]));
   const essay = week.threshold ? null : essayOfWeek(week);
   const essayKey = essay ? essayDayKey(essay) : null;
-  const keep = PREVIEW_DRAFTS ? '&preview' : '';
   const rows = week.days.map(d => {
     const card = byDate.get(d.key);
     const here = d.key === key;
     let what = '<span class="pane-day-none" aria-hidden="true">\u00b7</span>';
     if (card) {
-      what = `<a href="seasons.html?day=${d.key}${keep}">${escapeHTML((subjects.get(card.subject) || {}).name || '')}</a>`;
+      what = `<a href="${escapeHTML(dayHref(d.key, card))}">${escapeHTML((subjects.get(card.subject) || {}).name || '')}</a>`;
     } else if (d.key === essayKey) {
-      what = `<a href="seasons.html?day=${d.key}${keep}"><em>The week\u2019s essay:</em> ${escapeHTML(resolveSpeciesFields(essay).species)}</a>`;
+      what = `<a href="${escapeHTML(dayHref(d.key, null, essay))}"><em>The week\u2019s essay:</em> ${escapeHTML(resolveSpeciesFields(essay).species)}</a>`;
     }
     return `<li${here ? ' aria-current="date"' : ''}><span class="pane-day-date">${MONTH_NAMES[d.month - 1]} ${d.day}</span><span class="pane-day-what">${here ? '<span class="pane-day-here" aria-hidden="true">\u2726</span> ' : ''}${what}</span></li>`;
   }).join('');
@@ -1129,8 +1145,10 @@ async function initialiseSeason() {
   document.getElementById('season-turn-page').addEventListener('click', turnSeasonPage);
 
   // DOMContentLoaded (this runs from it, below), not script load: the
-  // DFOS gate needs dfos-siwd.js, a module, to have run first.
-  openWanderSeasonsIfHashed();
+  // DFOS gate needs dfos-siwd.js, a module, to have run first. On
+  // seasons.html, not until it's known the page stays (dayToShow()), so a
+  // #wander bound for a day's page goes there with it.
+  if (POST_PAGE || DAY_PAGE) openWanderSeasonsIfHashed();
   window.addEventListener('hashchange', openWanderSeasonsIfHashed);
   // On this page the menu's Wander item is a button (see nav.js).
   const wanderButton = document.getElementById('season-wander-open');
@@ -1146,14 +1164,20 @@ async function initialiseSeason() {
     showPostPage();
     return;
   }
+  if (DAY_PAGE) {
+    showDayPage().catch(error => console.error(error));
+    return;
+  }
 
   try {
     lectioSeasons = (await loadLectioData()).seasons;
     const today = await dayToShow();
+    if (today && today.go) {
+      window.location.replace(today.go);
+      return;
+    }
     if (today && today.day) {
       await showDay(today.day, today.days);
-    } else if (today && today.essay) {
-      await showEssayDay(today.essay, today.key, today.days);
     } else {
       const { key, entryId } = seasonFromURL();
       showSeasonEntry(key, entryId);
@@ -1163,6 +1187,7 @@ async function initialiseSeason() {
     console.error(error);
     return;
   }
+  openWanderSeasonsIfHashed();
 
   // Back/forward between readings opened from the species cards.
   // popstate also fires for the in-page #wander link, which carries no
@@ -1175,8 +1200,8 @@ async function initialiseSeason() {
     // Back to the page as first opened, on a day: the day again.
     if (!e.state) {
       dayToShow().then(today => {
+        if (today && today.go) { window.location.replace(today.go); return; }
         if (today && today.day) { showDay(today.day, today.days); return; }
-        if (today && today.essay) { showEssayDay(today.essay, today.key, today.days); return; }
         if (!currentDay && key === season.key && (!entryId || entryId === currentEntryId)) return;
         showSeasonEntry(key, entryId);
       });
@@ -1202,7 +1227,7 @@ function keepPageData() {
       kind: 'hours',
       title: document.getElementById('season-reading-title').textContent.trim(),
       names: currentDay.names,
-      path: `/seasons.html?day=${currentDay.date}`,
+      path: currentDay.draft ? `/seasons.html?day=${currentDay.date}` : `/days/${currentDay.date}/`,
       print: () => window.print(),
       printPdf: false,
       imageMaster: imageRec ? imageRec.dataset.master : null,

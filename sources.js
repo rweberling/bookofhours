@@ -229,7 +229,7 @@ function buildSources(collection, lectio, days = [], subjects = new Map()) {
     ? `<p class="category-label">The days</p>${list.map(day => {
         const [m, d] = day.date.split('-').map(Number);
         const pieces = [day.reading, day.image].map(id => pieceById.get(id)).filter(Boolean);
-        return `<p class="day-label">${d} ${MONTH_NAMES[m - 1]} · <a href="seasons.html?day=${day.date}">${escapeHTML(subjectName(day.subject))}</a></p>${pieces.map(r => entryHTML(r)).join('')}`;
+        return `<p class="day-label">${d} ${MONTH_NAMES[m - 1]} · <a href="days/${day.date}/">${escapeHTML(subjectName(day.subject))}</a></p>${pieces.map(r => entryHTML(r)).join('')}`;
       }).join('')}`
     : '';
   const daysLine = list => list.length
