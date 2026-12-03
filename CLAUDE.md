@@ -198,6 +198,30 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   weeks; 29 February joins Week 10; a week's season is its middle day's
   (13 weeks each). `scripts/weeks.py [MM-DD]` says which week a date is
   in; `weekOf()` in `shared.js` keeps the same rule.
+- Lectio Terra post titles ("Week NN:") carry the week the study was meant
+  for, matching the site's weeks, not the publish date (Ryan, 3 December
+  2026): a post out a day or two late, usually a late Sunday, keeps its
+  intended week. The first cycle began at Week 10 (Witch Hazel) and works
+  round the year, so every week eventually gets a study. A week with none
+  yet has a numbered placeholder in `unassigned` (`study-week-NN`, "Study
+  for Week NN, to be written"); fill it by importing the real post, then
+  drop the stub. Non-study posts (Works in Progress) stay unnumbered.
+  Titles are cosmetic: the week itself is always computed from the date.
+  Weeks held so far: 10 Witch Hazel · 11 American Robin · 12 Sugar Maple ·
+  13 Paper Birch · 14 Nimbostratus · 15 Dutch Crocus · 16 Ostrich Fern ·
+  17 Eastern Cottontail · 18 Great Mullein · 19 Sheet Moss · 20 Cambridge
+  Argillite · 21 Common Lilac · 22 Mycobacterium vaccae · 23 Common Reed ·
+  24 Wool Sower Wasp · 25 Pink Lady's Slipper · 26 Maculae Solares · 27
+  Serviceberry · 28 (placeholder) · 29 Redcurrants · 30 Corn · 31
+  Blueberries · 32 Butterfly Weed · 33 Dog Days · 34 Perseids · 35
+  Cucurbits · 36 Cucumis · 37 (placeholder) · 38 Watermelon · 39
+  (placeholder) · 40 Northern Red Oak · 41 Shagbark Hickory · 42 Common
+  Pawpaw · 43 Works in Progress (no study) · 44 Staghorn Sumac · 45 Ghost
+  Pipe · 46 First Frost · 47 Wintergreen · 48 Eastern Grey Squirrel · 49 Fen
+  and Wetland · 50 (placeholder; Turkey Tail planned). Red Oak sits on its
+  calendar week, 40; its phenology may suit 37 better. To check how the
+  weekly choices line up with iNaturalist, run `scripts/inat_week.py` per
+  study week.
 - `data/days.json` holds the daily cards (`dy-`): a date (`MM-DD`, no
   year), a subject (`sp-`/`ph-`), one reading and one image, ordinary
   records shown in `"days"` and tagged with the subject. No headnote for
