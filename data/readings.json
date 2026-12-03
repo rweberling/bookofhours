@@ -5134,7 +5134,7 @@
     },
     "tags": {
       "hours": [],
-      "weather": ["dew", "clear"],
+      "weather": ["dew"],
       "seasons": ["autumn"]
     }
   },
@@ -7275,7 +7275,7 @@
     },
     "tags": {
       "hours": [],
-      "weather": ["snowpack", "snow", "clear"],
+      "weather": ["snowpack", "snow"],
       "seasons": ["winter"]
     },
     "display": { "verse": true }

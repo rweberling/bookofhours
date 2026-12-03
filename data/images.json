@@ -5529,7 +5529,7 @@
     "display": { "cardPosition": "top-left" },
     "tags": {
       "hours": [],
-      "weather": ["parched", "clear"],
+      "weather": ["parched"],
       "seasons": []
     }
   },
@@ -6846,7 +6846,7 @@
     "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
     "tags": {
       "hours": [],
-      "weather": ["dew", "clear"],
+      "weather": ["dew"],
       "seasons": ["summer"]
     }
   },
@@ -7276,7 +7276,7 @@
     "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
     "tags": {
       "hours": [],
-      "weather": ["frost", "clear"],
+      "weather": ["frost"],
       "seasons": ["autumn"]
     }
   },
