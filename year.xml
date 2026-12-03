@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-02 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-03 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -7,7 +7,14 @@
   <atom:link href="https://earthlyhours.com/year.xml" rel="self" type="application/rss+xml"/>
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>3 December: Winter Moth</title>
+    <link>https://earthlyhours.com/days/12-03/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-03#2026</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_theobald_winter_moth-1600.webp&quot; alt=&quot;A photograph of four pinned moths on a pale ground: on the right, two males with broad, finely barred grey-brown wings spread wide; on the left, two much smaller females, dark and spidery, with only stubs where wings should be.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;F. Edenden, “Females and males of the winter moth,” fig. 37 from Fred. V. Theobald, The Insect and Other Allied Pests of Orchard, Bush and Hothouse Fruits (1909), p. 51, photograph&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;The female is greyish to greyish-brown in colour, and differs totally from the male, having the merest traces of wings, which are totally useless as organs of flight . . .&lt;/p&gt;&lt;p&gt;The males have been observed for many years to appear some days before the females. They may be seen at dusk, flying lazily along hedgerows and in the orchards and gardens. They are attracted by light. One often sees them collected on street lamps, and they occur outside windows.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Fred. V. Theobald, “The Winter Moth,” from The Insect and Other Allied Pests of Orchard, Bush and Hothouse Fruits (1909), pp. 51–52&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-03/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>2 December: Fall Cankerworm</title>
     <link>https://earthlyhours.com/days/12-02/</link>
