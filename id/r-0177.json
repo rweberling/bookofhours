@@ -1,0 +1,64 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0177/",
+  "id": "r-0177",
+  "shownIn": "days",
+  "text": "<p>After the Christmas tree has been used the holder is readily detached by pulling the nails out of the upper ends of the legs and from the center of the bottom of the trunk, so that the two sections can be placed side by side and tied up for repeated use at the following Christmas time.</p><p>My improved holder can also be used for supporting the center pillar of tables, hat-stands, or other articles of furniture, as shown in Fig. 2 […]</p>",
+  "citation": {
+    "display": "Fred H. Crum, of Tannersville, New York, from the specification of “Christmas-Tree Holder”, <a href=\"https://patentimages.storage.googleapis.com/a0/a6/bf/f6a5ec95a39ec6/US703554.pdf\" target=\"_blank\">U.S. Patent No. 703,554</a> (1 July 1902), p. 1",
+    "bibliography": "Crum, Fred H. “Christmas-Tree Holder.” U.S. Patent 703,554, filed 22 Oct. 1901, issued 1 July 1902.",
+    "title": "Christmas-Tree Holder",
+    "written": "1901-10-22",
+    "locator": {
+      "page": "1",
+      "url": "https://patentimages.storage.googleapis.com/a0/a6/bf/f6a5ec95a39ec6/US703554.pdf",
+      "label": "Google Patents"
+    },
+    "edition": {
+      "id": "e-0255",
+      "type": "patent",
+      "title": "Christmas-Tree Holder (U.S. Patent 703,554)",
+      "contributors": [
+        {
+          "id": "a-fred-h-crum",
+          "name": "Fred H. Crum",
+          "role": "author"
+        }
+      ],
+      "publisher": "United States Patent Office",
+      "issued": "1902-07-01",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0019",
+        "basis": "grounded",
+        "note": "A Catskills inventor's folding stand for the Christmas tree, made to be tied up and kept for the next year."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0019/",
+        "id": "ph-0019",
+        "name": "The Christmas Tree",
+        "scientific": "Tannenbaum",
+        "wikidata": "Q47128"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0255/",
+      "id": "e-0255",
+      "name": "Christmas-Tree Holder (U.S. Patent 703,554)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

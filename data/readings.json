@@ -7367,5 +7367,163 @@
       "weather": ["thunder", "heat", "humid", "rain"],
       "seasons": []
     }
+  },
+  {
+    "id": "r-0177",
+    "shownIn": "days",
+    "text": "<p>After the Christmas tree has been used the holder is readily detached by pulling the nails out of the upper ends of the legs and from the center of the bottom of the trunk, so that the two sections can be placed side by side and tied up for repeated use at the following Christmas time.</p><p>My improved holder can also be used for supporting the center pillar of tables, hat-stands, or other articles of furniture, as shown in Fig. 2 […]</p>",
+    "citation": {
+      "display": "Fred H. Crum, of Tannersville, New York, from the specification of “Christmas-Tree Holder”, <a href=\"https://patentimages.storage.googleapis.com/a0/a6/bf/f6a5ec95a39ec6/US703554.pdf\" target=\"_blank\">U.S. Patent No. 703,554</a> (1 July 1902), p. 1",
+      "bibliography": "Crum, Fred H. “Christmas-Tree Holder.” U.S. Patent 703,554, filed 22 Oct. 1901, issued 1 July 1902.",
+      "title": "Christmas-Tree Holder",
+      "written": "1901-10-22",
+      "locator": {
+        "page": "1",
+        "url": "https://patentimages.storage.googleapis.com/a0/a6/bf/f6a5ec95a39ec6/US703554.pdf",
+        "label": "Google Patents"
+      },
+      "edition": {
+        "id": "e-0255",
+        "type": "patent",
+        "title": "Christmas-Tree Holder (U.S. Patent 703,554)",
+        "contributors": [{ "id": "a-fred-h-crum", "name": "Fred H. Crum", "role": "author" }],
+        "publisher": "United States Patent Office",
+        "issued": "1902-07-01",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      }
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0019",
+          "basis": "grounded",
+          "note": "A Catskills inventor's folding stand for the Christmas tree, made to be tied up and kept for the next year."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0178",
+    "shownIn": "weather",
+    "text": "<p>Desert is a loose term to indicate land that supports no man; whether the land can be bitted and broken to that purpose is not proven. Void of life it never is, however dry the air and villainous the soil.</p>",
+    "citation": {
+      "display": "Mary Austin, from <a href=\"https://archive.org/details/cu31924030995108/page/n23/mode/1up\" target=\"_blank\"><em>The Land of Little Rain</em></a> (1903), p. 3",
+      "bibliography": "Austin, Mary. <em>The Land of Little Rain</em>. Houghton, Mifflin, 1903, p. 3.",
+      "title": "The Land of Little Rain",
+      "written": "1903",
+      "locator": {
+        "page": "3",
+        "url": "https://archive.org/details/cu31924030995108/page/n23/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": {
+        "id": "e-0254",
+        "type": "book",
+        "title": "The Land of Little Rain",
+        "contributors": [{ "id": "a-mary-austin", "name": "Mary Austin", "role": "author" }],
+        "publisher": "Houghton, Mifflin",
+        "issued": "1903",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "internetArchive": "cu31924030995108" }
+      }
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["parched"],
+      "seasons": []
+    }
+  },
+  {
+    "id": "r-0179",
+    "shownIn": "weather",
+    "text": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Often you must have seen them<br>Loaded with ice a sunny winter morning<br>After a rain. They click upon themselves<br>As the breeze rises, and turn many-colored<br>As the stir cracks and crazes their enamel.<br>Soon the sun’s warmth makes them shed crystal shells<br>Shattering and avalanching on the snow-crust —<br>Such heaps of broken glass to sweep away<br>You’d think the inner dome of heaven had fallen.",
+    "citation": {
+      "display": "Robert Frost, “Birches”, from <a href=\"https://archive.org/details/mountaininterval00frosrich/page/n32/mode/1up\" target=\"_blank\"><em>Mountain Interval</em></a> (1916), p. 29",
+      "bibliography": "Frost, Robert. \"Birches.\" <em>Mountain Interval</em>, Henry Holt, 1916, p. 29. First published in <em>The Atlantic Monthly</em>, Aug. 1915.",
+      "title": "Birches",
+      "written": "1915-08",
+      "locator": {
+        "page": "29",
+        "url": "https://archive.org/details/mountaininterval00frosrich/page/n32/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": {
+        "id": "e-0045",
+        "links": [
+          {
+            "role": "original",
+            "label": "The Atlantic",
+            "url": "https://www.theatlantic.com/magazine/archive/1915/08/birches/645301/"
+          }
+        ],
+        "contributors": [
+          {
+            "id": "a-robert-frost",
+            "name": "Robert Frost",
+            "role": "author",
+            "wikidata": "Q168728"
+          }
+        ],
+        "title": "Mountain Interval",
+        "publisher": "Henry Holt and Company",
+        "issued": "1916",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "wikidata": "Q6925009" }
+      }
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["ice", "cold", "clear"],
+      "seasons": ["winter"]
+    },
+    "display": { "verse": true }
+  },
+  {
+    "id": "r-0180",
+    "shownIn": "weather",
+    "text": "<p>Monday, 14th.—Very warm. Thermometer 83 in the shade. It is not often that this valley suffers so much from drought; the last month has been unusually dry. This morning a few light clouds were seen about sunrise, and they were anxiously watched, with the hope of a shower; but as the sun rose, they melted away. There is no walking out of the woods, and even in the shade of the trees it is close and sultry. Many of the forest trees are getting a parched look, and even the little wood-plants, screened from the direct influence of the sun, looked thirsty and feeble this afternoon.</p>",
+    "citation": {
+      "display": "Susan Fenimore Cooper, “Monday, 14th [August]”, from <a href=\"https://archive.org/details/ruralhours00coop/page/n254/mode/1up\" target=\"_blank\"><em>Rural Hours</em></a> (1850; 3rd ed. 1851), pp. 249–250",
+      "bibliography": "Cooper, Susan Fenimore. <em>Rural Hours</em>, 3rd ed., George P. Putnam, 1851, pp. 249–250. First published 1850, as by \"A Lady.\"",
+      "title": "Rural Hours",
+      "written": "1850",
+      "locator": {
+        "page": "249–250",
+        "url": "https://archive.org/details/ruralhours00coop/page/n254/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": {
+        "id": "e-0097",
+        "type": "book",
+        "title": "Rural Hours",
+        "identifiers": {
+          "internetArchive": "ruralhours00coop",
+          "oclc": "3339732",
+          "openlibrary": "OL6947305M",
+          "lccn": "04030235",
+          "wikidata": "Q42195223"
+        },
+        "contributors": [
+          {
+            "id": "a-susan-fenimore-cooper",
+            "name": "Susan Fenimore Cooper",
+            "role": "author",
+            "wikidata": "Q4865481"
+          }
+        ],
+        "publisher": "George P. Putnam",
+        "issued": "1851",
+        "original-date": "1850",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      }
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["parched", "heat"],
+      "seasons": ["summer"]
+    }
   }
 ]

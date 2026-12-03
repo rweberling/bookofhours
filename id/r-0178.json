@@ -1,0 +1,51 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0178/",
+  "id": "r-0178",
+  "shownIn": "weather",
+  "text": "<p>Desert is a loose term to indicate land that supports no man; whether the land can be bitted and broken to that purpose is not proven. Void of life it never is, however dry the air and villainous the soil.</p>",
+  "citation": {
+    "display": "Mary Austin, from <a href=\"https://archive.org/details/cu31924030995108/page/n23/mode/1up\" target=\"_blank\"><em>The Land of Little Rain</em></a> (1903), p. 3",
+    "bibliography": "Austin, Mary. <em>The Land of Little Rain</em>. Houghton, Mifflin, 1903, p. 3.",
+    "title": "The Land of Little Rain",
+    "written": "1903",
+    "locator": {
+      "page": "3",
+      "url": "https://archive.org/details/cu31924030995108/page/n23/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0254",
+      "type": "book",
+      "title": "The Land of Little Rain",
+      "contributors": [
+        {
+          "id": "a-mary-austin",
+          "name": "Mary Austin",
+          "role": "author"
+        }
+      ],
+      "publisher": "Houghton, Mifflin",
+      "issued": "1903",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "cu31924030995108"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "parched"
+    ],
+    "seasons": []
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0254/",
+      "id": "e-0254",
+      "name": "The Land of Little Rain"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

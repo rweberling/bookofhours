@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0254/",
+  "id": "e-0254",
+  "type": "book",
+  "title": "The Land of Little Rain",
+  "contributors": [
+    {
+      "id": "a-mary-austin",
+      "name": "Mary Austin",
+      "role": "author"
+    }
+  ],
+  "publisher": "Houghton, Mifflin",
+  "issued": "1903",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "cu31924030995108"
+  },
+  "citedBy": [
+    "r-0178"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0178/",
+        "id": "r-0178",
+        "name": "Mary Austin, “The Land of Little Rain”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

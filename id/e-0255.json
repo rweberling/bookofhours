@@ -1,0 +1,36 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0255/",
+  "id": "e-0255",
+  "type": "patent",
+  "title": "Christmas-Tree Holder (U.S. Patent 703,554)",
+  "contributors": [
+    {
+      "id": "a-fred-h-crum",
+      "name": "Fred H. Crum",
+      "role": "author"
+    }
+  ],
+  "publisher": "United States Patent Office",
+  "issued": "1902-07-01",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "citedBy": [
+    "r-0177",
+    "i-0212"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0177/",
+        "id": "r-0177",
+        "name": "Fred H. Crum, “Christmas-Tree Holder”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0212/",
+        "id": "i-0212",
+        "name": "Fred H. Crum, Christmas-Tree Holder"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

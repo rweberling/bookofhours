@@ -24,13 +24,19 @@
     "wikidata": "Q6925009"
   },
   "citedBy": [
-    "r-0045"
+    "r-0045",
+    "r-0179"
   ],
   "related": {
     "citedBy": [
       {
         "@id": "https://earthlyhours.com/id/r-0045/",
         "id": "r-0045",
+        "name": "Robert Frost, “Birches”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0179/",
+        "id": "r-0179",
         "name": "Robert Frost, “Birches”"
       }
     ]

@@ -482,6 +482,34 @@
         }
       ]
     },
+    "images/days_crum_christmas_tree_holder.jpg": {
+      "bytes": 610816,
+      "width": 2320,
+      "height": 3220,
+      "sha256": "915d673c46828d564ee19771a1531d55d23828bb241dc8ed3ef71188d0aa6436",
+      "settings": "89e48fac760f",
+      "credit": "7b6d458a0d97",
+      "copies": [
+        {
+          "file": "images/web/days_crum_christmas_tree_holder-800.webp",
+          "width": 800,
+          "height": 1110,
+          "bytes": 52468
+        },
+        {
+          "file": "images/web/days_crum_christmas_tree_holder-1600.webp",
+          "width": 1600,
+          "height": 2221,
+          "bytes": 143090
+        },
+        {
+          "file": "images/web/days_crum_christmas_tree_holder-2400.webp",
+          "width": 2320,
+          "height": 3220,
+          "bytes": 226182
+        }
+      ]
+    },
     "images/days_currier_ives_winter_morning.jpg": {
       "bytes": 4624856,
       "width": 3811,

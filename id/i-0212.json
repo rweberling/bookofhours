@@ -1,0 +1,69 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0212/",
+  "id": "i-0212",
+  "shownIn": "days",
+  "file": "images/days_crum_christmas_tree_holder.jpg",
+  "caption": "Fred H. Crum, <a href=\"https://patents.google.com/patent/US703554A/en\" target=\"_blank\"><em>Christmas-Tree Holder</em></a>, the drawing for U.S. Patent No. 703,554 (1902): the tree on its stand, the stand under a table, and its two notched halves, made to come apart and be put away until next Christmas",
+  "alt": "A patent drawing in black line: at top left a small fir tree standing on four curved legs, at top right a round table on the same legs; below, larger views of the stand, two arched wooden pieces notched to cross each other, lettered A, B, a, b, d, e, and a flat plan of it at the foot, with the witnesses’ and inventor’s signatures.",
+  "bibliography": "Crum, Fred H. “Christmas-Tree Holder.” Drawing, U.S. Patent 703,554, filed 22 Oct. 1901, issued 1 July 1902.",
+  "creator": {
+    "id": "a-fred-h-crum",
+    "name": "Fred H. Crum"
+  },
+  "title": "Christmas-Tree Holder",
+  "date": "1901",
+  "institution": "United States Patent and Trademark Office",
+  "source": {
+    "url": "https://patentimages.storage.googleapis.com/87/a2/5f/b229528d8f1299/US703554-drawings-page-1.png",
+    "retrieved": "2026-12-03"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rightsNote": "A United States patent: published in the US in 1902.",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0019"
+    ]
+  },
+  "edition": {
+    "id": "e-0255",
+    "type": "patent",
+    "title": "Christmas-Tree Holder (U.S. Patent 703,554)",
+    "contributors": [
+      {
+        "id": "a-fred-h-crum",
+        "name": "Fred H. Crum",
+        "role": "author"
+      }
+    ],
+    "publisher": "United States Patent Office",
+    "issued": "1902-07-01",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  "locator": {
+    "url": "https://patentimages.storage.googleapis.com/87/a2/5f/b229528d8f1299/US703554-drawings-page-1.png",
+    "label": "Google Patents"
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0019/",
+        "id": "ph-0019",
+        "name": "The Christmas Tree",
+        "scientific": "Tannenbaum",
+        "wikidata": "Q47128"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0255/",
+      "id": "e-0255",
+      "name": "Christmas-Tree Holder (U.S. Patent 703,554)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

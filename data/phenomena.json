@@ -203,5 +203,19 @@
         "url": "https://archive.org/details/snowboundwinteri01whit/page/n23/mode/1up"
       }
     }
+  },
+  {
+    "id": "ph-0019",
+    "name": "The Christmas Tree",
+    "latin": "Tannenbaum",
+    "wikidata": "Q47128",
+    "hashtags": ["christmastree", "christmas", "evergreens"],
+    "gloss": {
+      "text": "<em>Tannenbaum</em>, German for a fir tree (<em>Tanne</em>, fir; <em>Baum</em>, tree): the evergreen brought indoors at midwinter came to America with German households, and its old name with it, in the carol “O Tannenbaum”.",
+      "source": {
+        "label": "Wiktionary: <em>Tannenbaum</em>",
+        "url": "https://en.wiktionary.org/wiki/Tannenbaum"
+      }
+    }
   }
 ]

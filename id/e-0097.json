@@ -23,7 +23,8 @@
   "original-date": "1850",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "citedBy": [
-    "r-0098"
+    "r-0098",
+    "r-0180"
   ],
   "related": {
     "citedBy": [
@@ -31,6 +32,11 @@
         "@id": "https://earthlyhours.com/id/r-0098/",
         "id": "r-0098",
         "name": "Susan Fenimore Cooper, “Saturday, 28th [June]—Passed the afternoon in the woods.”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0180/",
+        "id": "r-0180",
+        "name": "Susan Fenimore Cooper, “Rural Hours”"
       }
     ]
   },

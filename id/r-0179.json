@@ -1,0 +1,65 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0179/",
+  "id": "r-0179",
+  "shownIn": "weather",
+  "text": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Often you must have seen them<br>Loaded with ice a sunny winter morning<br>After a rain. They click upon themselves<br>As the breeze rises, and turn many-colored<br>As the stir cracks and crazes their enamel.<br>Soon the sun’s warmth makes them shed crystal shells<br>Shattering and avalanching on the snow-crust —<br>Such heaps of broken glass to sweep away<br>You’d think the inner dome of heaven had fallen.",
+  "citation": {
+    "display": "Robert Frost, “Birches”, from <a href=\"https://archive.org/details/mountaininterval00frosrich/page/n32/mode/1up\" target=\"_blank\"><em>Mountain Interval</em></a> (1916), p. 29",
+    "bibliography": "Frost, Robert. \"Birches.\" <em>Mountain Interval</em>, Henry Holt, 1916, p. 29. First published in <em>The Atlantic Monthly</em>, Aug. 1915.",
+    "title": "Birches",
+    "written": "1915-08",
+    "locator": {
+      "page": "29",
+      "url": "https://archive.org/details/mountaininterval00frosrich/page/n32/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0045",
+      "links": [
+        {
+          "role": "original",
+          "label": "The Atlantic",
+          "url": "https://www.theatlantic.com/magazine/archive/1915/08/birches/645301/"
+        }
+      ],
+      "contributors": [
+        {
+          "id": "a-robert-frost",
+          "name": "Robert Frost",
+          "role": "author",
+          "wikidata": "Q168728"
+        }
+      ],
+      "title": "Mountain Interval",
+      "publisher": "Henry Holt and Company",
+      "issued": "1916",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "wikidata": "Q6925009"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "ice",
+      "cold",
+      "clear"
+    ],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0045/",
+      "id": "e-0045",
+      "name": "Mountain Interval"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

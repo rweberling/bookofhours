@@ -5,10 +5,22 @@
   "group": "The Ground",
   "vocabulary": "weather",
   "records": [
+    "r-0178",
+    "r-0180",
     "i-0159"
   ],
   "related": {
     "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0178/",
+        "id": "r-0178",
+        "name": "Mary Austin, “The Land of Little Rain”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0180/",
+        "id": "r-0180",
+        "name": "Susan Fenimore Cooper, “Rural Hours”"
+      },
       {
         "@id": "https://earthlyhours.com/id/i-0159/",
         "id": "i-0159",
