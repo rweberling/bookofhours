@@ -7476,7 +7476,7 @@
     },
     "tags": {
       "hours": [],
-      "weather": ["ice", "cold", "clear"],
+      "weather": ["ice", "cold"],
       "seasons": ["winter"]
     },
     "display": { "verse": true }
