@@ -28,10 +28,10 @@ BEGIN:VEVENT
 UID:essay-ahead-20270103@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270103
-SUMMARY:Lectio Terra: this week's essay
-DESCRIPTION:This week's Lectio Terra essay. It comes out on this day and ta
- kes this place in the calendar once it is published.\n\nThe week: https://
- earthlyhours.com/seasons.html?day=01-03
+SUMMARY:Lectio Terra: Perihelion
+DESCRIPTION:This week's Lectio Terra essay: Perihelion. It comes out on thi
+ s day and takes this place in the calendar once it is published.\n\nThe we
+ ek: https://earthlyhours.com/seasons.html?day=01-03
 URL:https://earthlyhours.com/seasons.html?day=01-03
 TRANSP:TRANSPARENT
 END:VEVENT
