@@ -312,7 +312,7 @@ body::before {
 }
 .hours-band svg { display: block; width: 100%; height: auto; overflow: visible; opacity: 0.9; transition: opacity 0.3s ease, filter 0.3s ease; }
 .hours-band:hover svg, .hours-band:focus-visible svg { opacity: 1; filter: drop-shadow(0 0 3px var(--rule)); }
-.hours-band:focus-visible { outline: 0.5px dotted var(--accent); outline-offset: 4px; }
+.hours-band:focus-visible { outline: 1.5px dotted var(--accent); outline-offset: 4px; }
 .band-ink  { fill: var(--ink-faint); opacity: 0.85; transition: fill 3s ease; }
 .band-watch, .band-noon { fill: var(--gold); transition: fill 3s ease; }
 .band-now  { fill: var(--accent); font-family: var(--font-text); font-size: 11px; transition: fill 3s ease; }
@@ -2986,3 +2986,26 @@ a.record-mark:focus-visible { color: var(--accent); }
   }
 }
 #season-subheading { text-align: center; text-wrap: balance; }
+
+/* ── Contrast and tap targets (the design review of 4 December 2026) ──
+   The faint controls and footers were drawn in --ink-faint at low
+   opacity, under 4.5:1 against the page in every theme. 0.9 passes in
+   all fourteen themes (the palest needs 0.88). The small links and
+   buttons get a larger hit area from an invisible ::after, at least
+   24 px each way (WCAG 2.2), so nothing moves on the page. */
+.turn-the-page.visible { opacity: 0.9; }
+.colophon { opacity: 0.9; }
+.site-nav a { opacity: 0.9; }
+.season-week-days a, .page-action, a.record-mark { position: relative; }
+.season-week-days a::after,
+.page-action::after,
+a.record-mark::after,
+.solstice-rubric .rubric-dismiss::after,
+.subscribe-dismiss::after {
+  content: ""; position: absolute;
+}
+.season-week-days a::after { inset: -8px -9px; }
+.page-action::after { inset: -6px -3px; }
+a.record-mark::after { inset: -6px -8px; }
+.solstice-rubric .rubric-dismiss::after,
+.subscribe-dismiss::after { inset: -6px -5px; }
