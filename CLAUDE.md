@@ -75,7 +75,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   from RSS, Ryan, 4 December 2026: each released day's image on its date,
   and the essays' figures one a day from `imagesFeed.since` in
   `data/syndication.json`, each linked to its page; moved on daily with
-  `year.xml`), `build_sitemap.py`,
+  `year.xml`; connected 4 December 2026 to Ryan's Pinterest business
+  account, which claims earthlyhours.com by a TXT record in Cloudflare
+  DNS, so never move or rename `images.xml`), `build_sitemap.py`,
   `build_sources.py` (needs Chrome; see below).
 - Species registry IDs: `python3 scripts/link_species.py [--write]`.
   Edition identifiers (DOI, HathiTrust, OCLC and the like, read off the
