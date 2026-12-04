@@ -90,8 +90,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   daily and after posts change): posts each new essay as earthlyhours.com
   and makes its standard.site record; each morning "the day", a link card
   to the day's page with its share card; and a second post that takes
-  turns day by day (Ryan, 4 December 2026), in the afternoon (3–6 pm
-  Boston; the three-hourly run at about 4:20), apart from the morning's
+  turns day by day (Ryan, 4 December 2026), in the afternoon (from 3 pm
+  Boston, until 9 pm, since GitHub drops most scheduled runs; the
+  three-hourly run at about 4:20 when it runs), apart from the morning's
   card: "the hour", one watch's keep card (the watch rotating day by
   day, whatever the time it goes out), and "the weather", the Weather
   page's card for the weather outside in Boston then (Open-Meteo, by the
