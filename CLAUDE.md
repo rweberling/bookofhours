@@ -83,10 +83,12 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   daily and after posts change): posts each new essay as earthlyhours.com
   and makes its standard.site record; each morning "the day", a link card
   to the day's page with its share card; and a second post that takes
-  turns day by day (Ryan, 4 December 2026): "the hour", one watch's keep
-  card, posted in that watch, and "the weather", the Weather page's card
-  for the weather outside in Boston at midday (Open-Meteo, by the Weather
-  page's own rules; `scripts/hour_card.js` draws both cards with keep.js;
+  turns day by day (Ryan, 4 December 2026), in the afternoon (3–6 pm
+  Boston; the three-hourly run at about 4:20), apart from the morning's
+  card: "the hour", one watch's keep card (the watch rotating day by
+  day, whatever the time it goes out), and "the weather", the Weather
+  page's card for the weather outside in Boston then (Open-Meteo, by the
+  Weather page's own rules; `scripts/hour_card.js` draws both cards with keep.js;
   the workflow also runs every three hours for the daily streams). "Back
   in season" (an earlier essay, Tuesdays and Saturdays) is off. At most
   two posts a day; `"dryRun": true` on a stream in `data/syndication.json` keeps it

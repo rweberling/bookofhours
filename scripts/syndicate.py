@@ -62,8 +62,10 @@ What it posts (the streams in data/syndication.json; the plan is in the
           "dryRun": true on the stream, a live run only writes what it
           would post, and the next few after it, to the run summary.
 
-  hour    The hour: one watch a day, the next of the eight each day (so
-          three hours later each day), posted during that watch. An
+  hour    The hour: one watch a day, the next of the eight each day,
+          posted between the stream's "hour" and "until" (the
+          afternoon, apart from the morning's card: Ryan, 4 December
+          2026; without them, during that watch itself). An
           image post of the watch's keep card (wide, 1200×630 at 2×),
           drawn by the site's own keep.js through scripts/hour_card.js
           (Node, Playwright and Chromium) from the Hours page at
@@ -752,7 +754,12 @@ def due_hour(c, moment, essays_due=0, only_hour=False):
     day = moment.date()
     if second_stream(c, day) != 'hour':
         return None
-    if watch_at(moment)['id'] != watch_of_day(day)['id']:
+    if 'hour' in stream:
+        # A set time of day (Ryan, 4 December 2026: the afternoon, apart
+        # from the morning's card), whatever the watch on the card.
+        if not stream['hour'] <= moment.hour < stream.get('until', 24):
+            return None
+    elif watch_at(moment)['id'] != watch_of_day(day)['id']:
         return None
     log = c.config.get('log') or []
     if any(e.get('stream') == 'hour' and e.get('date') == day.isoformat() for e in log):

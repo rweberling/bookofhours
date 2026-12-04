@@ -282,8 +282,9 @@ its head. The `streams` say what goes out and when: `essay` (`since`),
 `records`, `day` (the day's card each morning: `hour`, the hour of the
 day it goes out from), `season` (Back in season: `days`, `minWeeks`;
 off), `hour` (the hour's keep card: `readings`, `"open"` for open rights
-only or `"all"`, and `minDays`) and `weather` (the Weather page's card
-for Boston's weather that day: `hour`, `readings`, `minDays`); the hour
+only or `"all"`, `minDays`, and `hour` and `until`, the hours it goes
+out between; without them, during its watch) and `weather` (the Weather page's card
+for Boston's weather that day: `hour`, `until`, `readings`, `minDays`); the hour
 and the weather take turns, day by day; `dryRun` on a stream keeps its posts to the run
 summary. The `log` lists every post made (`date`, `stream`, `post`,
 `uri`; Back in season's also its `excerpt`, an index into the post's

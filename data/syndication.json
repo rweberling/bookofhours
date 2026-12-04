@@ -18,9 +18,9 @@
       "days": ["Tue", "Sat"],
       "minWeeks": 8
     },
-    "hour": { "on": true, "readings": "open", "minDays": 28 },
+    "hour": { "on": true, "readings": "open", "minDays": 28, "hour": 15, "until": 18 },
     "day": { "on": true, "hour": 7, "until": 21 },
-    "weather": { "on": true, "hour": 11, "readings": "open", "minDays": 28, "until": 18 }
+    "weather": { "on": true, "hour": 15, "readings": "open", "minDays": 28, "until": 18 }
   },
   "log": [
     {
