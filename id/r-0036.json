@@ -40,7 +40,8 @@
   "tags": {
     "hours": [],
     "weather": [
-      "fog"
+      "fog",
+      "mist"
     ],
     "seasons": []
   },
