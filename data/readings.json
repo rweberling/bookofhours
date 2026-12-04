@@ -1476,7 +1476,7 @@
     },
     "tags": {
       "hours": [],
-      "weather": ["fog", "overcast"],
+      "weather": ["fog"],
       "seasons": []
     },
     "display": { "verse": true }

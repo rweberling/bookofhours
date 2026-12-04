@@ -207,7 +207,7 @@
     "display": { "cardPosition": "top-right" },
     "tags": {
       "hours": ["hush"],
-      "weather": ["fog", "overcast"],
+      "weather": ["fog"],
       "seasons": []
     }
   },
@@ -7306,7 +7306,7 @@
     "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
     "tags": {
       "hours": [],
-      "weather": ["puddles", "rain", "overcast"],
+      "weather": ["puddles", "rain"],
       "seasons": []
     }
   },
