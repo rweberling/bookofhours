@@ -52,6 +52,14 @@
       "stream": "day",
       "post": "dy-0019",
       "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n3ttfmdzwe26"
+    },
+    {
+      "date": "2026-12-04",
+      "stream": "hour",
+      "watch": "chorus",
+      "reading": "r-0009",
+      "image": "i-0009",
+      "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n3uu5ifjkx2z"
     }
   ],
   "essays": {
