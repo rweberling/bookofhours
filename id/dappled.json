@@ -7,7 +7,8 @@
   "records": [
     "r-0128",
     "i-0135",
-    "i-0136"
+    "i-0136",
+    "i-0198"
   ],
   "related": {
     "records": [
@@ -25,6 +26,11 @@
         "@id": "https://earthlyhours.com/id/i-0136/",
         "id": "i-0136",
         "name": "Johann Jakob Frey, Dawn on the Pontine Shore"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0198/",
+        "id": "i-0198",
+        "name": "Gustave Le Gray, Brig on the Water"
       }
     ]
   },
