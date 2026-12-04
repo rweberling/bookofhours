@@ -30,7 +30,7 @@ What it posts (the streams in data/syndication.json; the plan is in the
           post to the run summary; it goes out once dryRun is removed.
 
   day     The day's card (data/days.json, released), each morning from
-          the stream's "hour" (7 am): a link card to its page,
+          the stream's "hour" (7 am) until its "until" (9 pm): a link card to its page,
           /days/MM-DD/, with its share card (days/MM-DD/card.jpg) as the
           picture when the image's rights are open. The text: the date
           and subject (its scientific or second name), the reading's
@@ -40,7 +40,7 @@ What it posts (the streams in data/syndication.json; the plan is in the
 
   weather The day's second post on alternate days, taking turns with the
           hour (an even day the hour, an odd day the weather), from the
-          stream's "hour" (11 am): the weather outside in the Boston
+          stream's "hour" (11 am) until its "until" (6 pm): the weather outside in the Boston
           Basin now (Open-Meteo, read by the Weather page's own rules,
           conditionsFromReading in weather.js: keep the two in step),
           and a reading and an image the Weather page shows for one of
@@ -779,6 +779,8 @@ def hour_ahead(c, start, first=None, count=7):
     out, day = [], start
     while len(out) < count:
         day += timedelta(days=1)
+        if second_stream(c, day) != 'hour':
+            continue
         choice = hour_choice(c, day, log)
         if choice:
             plan = compose_hour(c, day, *choice)
@@ -914,10 +916,11 @@ def compose_day(c, day, card):
 
 
 def due_day(c, moment):
-    """The day's post due now, or None: from the stream's hour (7 am,
-    Boston) on a date with a released card, once."""
+    """The day's post due now, or None: between the stream's hour (7 am,
+    Boston) and its "until" (9 pm: a card missed by then waits for next
+    year rather than going out late) on a date with a released card, once."""
     stream = c.config['streams'].get('day') or {}
-    if not stream.get('on') or moment.hour < stream.get('hour', 7):
+    if not stream.get('on') or not stream.get('hour', 7) <= moment.hour < stream.get('until', 21):
         return None
     day = moment.date()
     if any(e.get('stream') == 'day' and e.get('date') == day.isoformat() for e in c.config.get('log') or []):
@@ -1093,7 +1096,8 @@ def due_weather(c, moment, essays_due=0):
     the conditions outside in Boston now."""
     stream = c.config['streams'].get('weather') or {}
     day = moment.date()
-    if not stream.get('on') or second_stream(c, day) != 'weather' or moment.hour < stream.get('hour', 11):
+    if (not stream.get('on') or second_stream(c, day) != 'weather'
+            or not stream.get('hour', 11) <= moment.hour < stream.get('until', 18)):
         return None
     log = c.config.get('log') or []
     if any(e.get('stream') == 'weather' and e.get('date') == day.isoformat() for e in log):
