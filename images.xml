@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-03 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-04 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -7,7 +7,29 @@
   <atom:link href="https://earthlyhours.com/images.xml" rel="self" type="application/rss+xml"/>
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 03 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Web of Tetragnatha in tansy plants — J. H. Emerton</title>
+    <link>https://earthlyhours.com/days/12-04/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0184/#2026</guid>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 -0500</pubDate>
+    <description>J. H. Emerton, “Web of Tetragnatha in tansy plants, showing the spider in its usual position,” fig. 459 from The Common Spiders of the United States (1902), p. 201, photograph
+
+December 4 in The Earthly Book of Hours: Winter Spiders.</description>
+    <enclosure url="https://earthlyhours.com/images/days_emerton_tetragnatha_web.jpg" length="1196702" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_emerton_tetragnatha_web.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Autumn Flowers and Fruits — J. Francis Macbride</title>
+    <link>https://earthlyhours.com/lectio-terra/witch-hazel/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0035/#2026</guid>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 -0500</pubDate>
+    <description>From J. Francis Macbride, Autumn Flowers and Fruits (Chicago: Field Museum of Natural History, 1924), p. 103.
+
+From Lectio Terra, “Week 10: Witch Hazel, Friedrich Nietzsche, William Hamilton Gibson”, in The Earthly Book of Hours.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/189159604.week-10-witch-hazel-friedrich-nietzsche-1-c165fe52c430.jpeg" length="328556" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/189159604.week-10-witch-hazel-friedrich-nietzsche-1-c165fe52c430.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Females and males of the winter moth — F. Edenden</title>
     <link>https://earthlyhours.com/days/12-03/</link>

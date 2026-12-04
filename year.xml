@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-03 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-04 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -7,7 +7,14 @@
   <atom:link href="https://earthlyhours.com/year.xml" rel="self" type="application/rss+xml"/>
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 03 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>4 December: Winter Spiders</title>
+    <link>https://earthlyhours.com/days/12-04/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-04#2026</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_emerton_tetragnatha_web-1600.webp&quot; alt=&quot;A soft grey photograph of a round orb web strung among feathery tansy leaves, its spokes and spiral threads catching the light; a long, thin spider lies stretched along the threads at the hub, legs held straight out before and behind.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;J. H. Emerton, “Web of Tetragnatha in tansy plants, showing the spider in its usual position,” fig. 459 from The Common Spiders of the United States (1902), p. 201, photograph&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;Bushes may be swept in the same way, or may be shaken over an open umbrella, or a piece of cloth or paper. In winter, when spiders are torpid, great numbers can be found by sifting the dead leaves that have been lying for some years in the woods. A common coal sieve is fine enough to hold the leaves while the spiders and sticks and dirt pass through, and may be picked over on a cloth or carried home in a bag and examined in the house. The sifting should be repeated several times, as many of the spiders hold to threads among the leaves and become loosened only after much shaking.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;J. H. Emerton, from The Common Spiders of the United States (1902), p. xviii&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-04/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>3 December: Winter Moth</title>
     <link>https://earthlyhours.com/days/12-03/</link>
