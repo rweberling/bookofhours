@@ -603,7 +603,7 @@
       "i-0031": { "id": 52731052, "channel": "denouement", "digest": "c51fc22aee43aef8" },
       "i-0032": { "id": 52731053, "channel": "denouement", "digest": "da02451c1c028807" },
       "i-0033": { "id": 52731054, "channel": "denouement", "digest": "65a21b34defe39f1" },
-      "i-0007": { "id": 52731056, "channel": "weather", "digest": "9ae8bdc88e5c92f3" },
+      "i-0007": { "id": 52731056, "channel": "weather", "digest": "a0c97178e26c9690" },
       "i-0015": { "id": 52731057, "channel": "weather", "digest": "9473fb9cf84ce5ce" },
       "i-0034": { "id": 52731071, "channel": "weather", "digest": "e842e13f21733dee" },
       "i-0127": { "id": 52731073, "channel": "weather", "digest": "c9490903f9d55623" },
@@ -630,12 +630,12 @@
       "i-0195": { "id": 53296579, "channel": "weather", "digest": "8d652566d08bb8a7" },
       "i-0196": { "id": 53296580, "channel": "weather", "digest": "e18fbf91b83dfa9d" },
       "i-0197": { "id": 53296581, "channel": "weather", "digest": "6307fc2644b6aed3" },
-      "i-0198": { "id": 53296583, "channel": "weather", "digest": "741defd054fe56af" },
+      "i-0198": { "id": 53296583, "channel": "weather", "digest": "9af3513408a3b835" },
       "i-0207": { "id": 53762510, "channel": "weather", "digest": "94c50eb4b64a33bc" },
       "i-0208": { "id": 53762512, "channel": "weather", "digest": "d29ac5a072841574" },
       "i-0209": { "id": 53762516, "channel": "weather", "digest": "30c1c32e42d8ba5f" },
       "i-0210": { "id": 53762519, "channel": "weather", "digest": "b0c4934f13b7a53e" },
-      "i-0211": { "id": 53762521, "channel": "weather", "digest": "70152656c2552e58" }
+      "i-0211": { "id": 53762521, "channel": "weather", "digest": "0ee50a2f1cfc7ad4" }
     }
   },
   "calendar": {
