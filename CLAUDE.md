@@ -81,12 +81,15 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   request a minute): `python3 scripts/link_people.py [--write]`.
 - Bluesky (`scripts/syndicate.py`, run by `.github/workflows/syndicate.yml`
   daily and after posts change): posts each new essay as earthlyhours.com
-  and makes its standard.site record, and on Tuesdays and Saturdays
-  "Back in season", an earlier essay of the current season with its next
-  excerpt and figure, and "the hour", one watch's keep card a day,
-  posted in that watch (`scripts/hour_card.js` draws it with keep.js;
-  the workflow also runs every three hours for it). At most two posts a
-  day; `"dryRun": true` on a stream in `data/syndication.json` keeps it
+  and makes its standard.site record; each morning "the day", a link card
+  to the day's page with its share card; and a second post that takes
+  turns day by day (Ryan, 4 December 2026): "the hour", one watch's keep
+  card, posted in that watch, and "the weather", the Weather page's card
+  for the weather outside in Boston at midday (Open-Meteo, by the Weather
+  page's own rules; `scripts/hour_card.js` draws both cards with keep.js;
+  the workflow also runs every three hours for the daily streams). "Back
+  in season" (an earlier essay, Tuesdays and Saturdays) is off. At most
+  two posts a day; `"dryRun": true` on a stream in `data/syndication.json` keeps it
   to the run summary.
   `--dry-run` says what it would post; `--preview lt-NNNN` shows any
   essay's post. The plan is the

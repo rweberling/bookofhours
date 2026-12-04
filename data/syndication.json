@@ -13,12 +13,14 @@
     "essay": { "on": true, "since": "2026-11-09" },
     "records": { "on": true },
     "season": {
-      "on": true,
+      "on": false,
       "dryRun": true,
       "days": ["Tue", "Sat"],
       "minWeeks": 8
     },
-    "hour": { "on": true, "dryRun": true, "readings": "open", "minDays": 28 }
+    "hour": { "on": true, "dryRun": true, "readings": "open", "minDays": 28 },
+    "day": { "on": true, "dryRun": true, "hour": 7 },
+    "weather": { "on": true, "dryRun": true, "hour": 11, "readings": "open", "minDays": 28 }
   },
   "log": [
     {

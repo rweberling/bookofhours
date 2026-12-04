@@ -1,7 +1,17 @@
 #!/usr/bin/env node
-/* The keep card for an hour, drawn by the site's own keep.js, as a PNG.
+/* The keep card for an hour, or for the weather, drawn by the site's own
+   keep.js, as a PNG.
 
    Usage: node scripts/hour_card.js <reading id> <image id> <watch> <out.png>
+          node scripts/hour_card.js <reading id> <image id> weather <out.png> [conditions] [°F]
+
+   With "weather" in place of a watch it opens the Weather page at
+   weather.html?r=<reading>&i=<image> and draws its wide card instead
+   (the picture filling the card, the reading on its card): the
+   "weather" stream of scripts/syndicate.py. The conditions (comma-
+   separated, data/vocab.json's terms) and the temperature, if given, are
+   set as a reader setting the weather would set them, so the card's line
+   names them ("Winter ✦ overcast · cold · 38°").
 
    Opens the Hours page (served from this checkout) at
    /?block=<watch>&r=<reading>&i=<image>, waits for that reading and
@@ -40,7 +50,7 @@ function browserPath() {
 }
 
 (async () => {
-  const [reading, image, watch, out] = process.argv.slice(2);
+  const [reading, image, watch, out, conditions, degrees] = process.argv.slice(2);
   if (!out) { console.error('Usage: node scripts/hour_card.js <reading> <image> <watch> <out.png>'); process.exit(2); }
   const server = await serve();
   const browser = await chromium.launch({executablePath: browserPath()});
@@ -57,12 +67,28 @@ function browserPath() {
       document.head.appendChild(style);
     }));
     const base = `http://127.0.0.1:${server.address().port}`;
-    await page.goto(`${base}/?block=${watch}&r=${reading}&i=${image}`, {waitUntil: 'load'});
-    await page.waitForFunction(([r, i]) =>
-      typeof currentQuote !== 'undefined' && currentQuote && currentQuote.id === r &&
-      currentImage && currentImage.id === i, [reading, image], {timeout: 30000});
-    await page.waitForFunction(watch => document.body.className.includes(`block-${watch}`), watch, {timeout: 10000})
-      .catch(() => {});
+    if (watch === 'weather') {
+      if (conditions) {
+        await page.addInitScript(([values, temp]) => {
+          const setAt = Date.now();
+          localStorage.setItem('earthly-hours-weather',
+            JSON.stringify({entries: values.split(',').map(value => ({value, setAt}))}));
+          if (temp !== '') localStorage.setItem('earthly-hours-weather-reading',
+            JSON.stringify({temperature: Number(temp), setAt}));
+        }, [conditions, degrees || '']);
+      }
+      await page.goto(`${base}/weather.html?r=${reading}&i=${image}`, {waitUntil: 'load'});
+      await page.waitForFunction(([r, i]) =>
+        typeof currentWeatherImage !== 'undefined' && currentWeatherImage && currentWeatherImage.id === i &&
+        currentWeatherReading && currentWeatherReading.id === r, [reading, image], {timeout: 30000});
+    } else {
+      await page.goto(`${base}/?block=${watch}&r=${reading}&i=${image}`, {waitUntil: 'load'});
+      await page.waitForFunction(([r, i]) =>
+        typeof currentQuote !== 'undefined' && currentQuote && currentQuote.id === r &&
+        currentImage && currentImage.id === i, [reading, image], {timeout: 30000});
+      await page.waitForFunction(watch => document.body.className.includes(`block-${watch}`), watch, {timeout: 10000})
+        .catch(() => {});
+    }
     await page.waitForTimeout(500);
     const png = await page.evaluate(async () => {
       const data = await keepCardData();

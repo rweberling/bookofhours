@@ -24,7 +24,7 @@ name: Syndicate
 on:
   schedule:
     - cron: '7 17 * * *'          # about noon Eastern: every stream
-    - cron: '23 */3 * * *'        # once in each watch, Boston time: the hour only
+    - cron: '23 */3 * * *'        # once in each watch, Boston time: the day, the hour, the weather
   push:
     branches: [main]
     paths: ['data/lectio-data.json']
@@ -60,7 +60,7 @@ jobs:
         id: plan
         run: |
           args=''
-          [ "${{ github.event.schedule }}" = '23 */3 * * *' ] && args='--only hour'
+          [ "${{ github.event.schedule }}" = '23 */3 * * *' ] && args='--only daily'
           [ "${{ inputs.dry_run }}" = "true" ] && args="$args --dry-run"
           echo "args=$args" >> "$GITHUB_OUTPUT"
           echo "hour=$(python3 scripts/syndicate.py $args --hour-due)" >> "$GITHUB_OUTPUT"

@@ -7,11 +7,14 @@ Usage:
   python3 scripts/syndicate.py --dry-run        say what would be posted; send nothing
   python3 scripts/syndicate.py --preview lt-0033
                                                 show the essay post for any post; send nothing
-  python3 scripts/syndicate.py --only hour      only the hour (the three-hourly runs)
-  python3 scripts/syndicate.py --hour-due       print yes or no: is the hour's card due now
+  python3 scripts/syndicate.py --only daily     only the daily streams: the day, the hour
+                                                and the weather (the three-hourly runs;
+                                                --only hour is the same)
+  python3 scripts/syndicate.py --hour-due       print yes or no: is a card (the hour's or
+                                                the weather's) to be drawn now
 
 Run by .github/workflows/syndicate.yml at noon Eastern (every stream),
-every three hours (the hour only), and after each push that changes
+every three hours (the daily streams), and after each push that changes
 data/lectio-data.json. Without the password it does a dry run. Times
 and days are Boston's.
 
@@ -26,7 +29,28 @@ What it posts (the streams in data/syndication.json; the plan is in the
           With "dryRun": true on the stream, a live run only writes the
           post to the run summary; it goes out once dryRun is removed.
 
-  season  Back in season: on the stream's "days" (Tuesday and Saturday),
+  day     The day's card (data/days.json, released), each morning from
+          the stream's "hour" (7 am): a link card to its page,
+          /days/MM-DD/, with its share card (days/MM-DD/card.jpg) as the
+          picture when the image's rights are open. The text: the date
+          and subject (its scientific or second name), the reading's
+          opening, signed (open rights only; otherwise "With words by"),
+          and the subject's hashtags. Logged with the card's ID. The
+          first of the day's two posts (Ryan, 4 December 2026).
+
+  weather The day's second post on alternate days, taking turns with the
+          hour (an even day the hour, an odd day the weather), from the
+          stream's "hour" (11 am): the weather outside in the Boston
+          Basin now (Open-Meteo, read by the Weather page's own rules,
+          conditionsFromReading in weather.js: keep the two in step),
+          and a reading and an image the Weather page shows for one of
+          its conditions (open rights only; the first condition with
+          both; not out within "minDays" where it can be helped), as an
+          image post of the Weather page's keep card with that weather
+          set, drawn by scripts/hour_card.js. Logged with the
+          conditions, reading and image.
+
+  season  Back in season (off since 4 December 2026): on the stream's "days" (Tuesday and Saturday),
           one earlier essay whose season is the current one (data/
           vocab.json's months, Boston's date), not out in any stream
           within "minWeeks" (8), the one away longest first: a link
@@ -64,7 +88,9 @@ What it posts (the streams in data/syndication.json; the plan is in the
           that linked to the essay (on Substack or the site), if any.
 
 At most two posts a day across the streams (a card and its reply count
-as one): the essay stream first, then Back in season, then the hour.
+as one): the essay stream first, then the day, then Back in season, then
+the hour or the weather, which wait while the day's card is still to go
+out.
 
 What the text is made of, all from the records:
 
@@ -105,6 +131,7 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -723,12 +750,14 @@ def due_hour(c, moment, essays_due=0, only_hour=False):
     if not stream.get('on'):
         return None
     day = moment.date()
+    if second_stream(c, day) != 'hour':
+        return None
     if watch_at(moment)['id'] != watch_of_day(day)['id']:
         return None
     log = c.config.get('log') or []
     if any(e.get('stream') == 'hour' and e.get('date') == day.isoformat() for e in log):
         return None
-    taken = posted_on(c, day) + essays_due
+    taken = posted_on(c, day) + essays_due + day_waiting(c, day)
     season = c.config['streams'].get('season') or {}
     if (season.get('on') and DAYS[day.weekday()] in [d[:3].lower() for d in season.get('days', [])]
             and not any(e.get('stream') == 'season' and e.get('date') == day.isoformat() for e in log)
@@ -767,8 +796,12 @@ def draw_hour_card(plan, out_dir):
     node = shutil.which('node')
     if not node:
         raise RuntimeError('node is not installed')
+    extra = []
+    if plan['watch'] == 'weather':
+        extra = [','.join(plan['conditions']),
+                 '' if plan.get('temperature') is None else str(plan['temperature'])]
     r = subprocess.run([node, str(ROOT / 'scripts' / 'hour_card.js'), plan['reading'],
-                        plan['image'], plan['watch'], str(out)], capture_output=True, text=True,
+                        plan['image'], plan['watch'], str(out), *extra], capture_output=True, text=True,
                        timeout=180)
     if r.returncode:
         raise RuntimeError((r.stderr or r.stdout).strip() or 'hour_card.js failed')
@@ -818,6 +851,295 @@ def describe_hour(c, moment, plan, out, sent=False, card=None):
                 out.write(f'- {date.fromisoformat(p["day"]):%a %-d %b}: {p["label"]}, '
                           f'{p["reading"]} with {p["image"]}\n')
             out.write('\n')
+
+
+# ---------- the day, and the weather ----------
+
+def second_stream(c, day):
+    """Which of the hour and the weather has the day's second post: they
+    take turns, day by day (the hour every day if the weather is off)."""
+    weather = c.config['streams'].get('weather') or {}
+    if not weather.get('on'):
+        return 'hour'
+    return 'hour' if day.toordinal() % 2 == 0 else 'weather'
+
+
+def card_of_day(c, day):
+    """The released card for a date, with its page built, or None."""
+    key = day.strftime('%m-%d')
+    for card in load('days'):
+        if card.get('date') == key and not card.get('draft') \
+                and (ROOT / 'days' / key / 'index.html').exists():
+            return card
+    return None
+
+
+def opening_line(text, limit=180):
+    """A reading's first sentence (or line), at most limit characters."""
+    text = plain(text).replace('\n\n', ' / ').replace('\n', ' / ')
+    m = re.match(r'(.+?[.!?;:])(\s|$)', text)
+    first = m.group(1) if m else text
+    if len(first) > limit:
+        first = first[:limit].rsplit(' ', 1)[0].rstrip(',;:—/ ') + '…'
+    return first
+
+
+def compose_day(c, day, card):
+    """The day's post: a link card to its page, /days/MM-DD/, with its
+    share card as the picture (when the image's rights are open). The
+    text: the date and subject, then the reading's opening, signed (open
+    rights only; otherwise who wrote it), and the subject's hashtags."""
+    key = card['date']
+    subject = c.subjects.get(card['subject']) or {}
+    name = subject.get('name') or card['subject']
+    second = subject.get('scientific') or subject.get('latin') or ''
+    reading = c.readings.get(card['reading']) or {}
+    image = next((i for i in c.images if i['id'] == card['image']), {})
+    author = c.author(card['reading']) or plain((reading.get('citation') or {}).get('display', '')).split(',')[0]
+    head = f'{day:%B} {day.day} · {name}' + (f' ({second})' if second else '')
+    if reading_rights(reading).startswith(OPEN_RIGHTS) and reading.get('text'):
+        words = f'“{opening_line(reading["text"])}” — {author}'
+    else:
+        words = f'With words by {author}'
+    text, facets, hidden = with_tags(head + '\n\n' + words,
+                                     (subject.get('hashtags') or []) + (c.config.get('standingTags') or []))
+    page = (ROOT / 'days' / key / 'index.html').read_text(encoding='utf-8')
+    m = re.search(r'<meta name="description" content="([^"]*)"', page)
+    shot = ROOT / 'days' / key / 'card.jpg'
+    thumb = ({'id': image['id'], 'file': f'days/{key}/card.jpg'}
+             if (image.get('rights') or '').startswith(OPEN_RIGHTS) and shot.exists() else None)
+    return {'post': card['id'], 'day': day.isoformat(), 'url': f'{SITE}/days/{key}/',
+            'title': f'{day:%B} {day.day}: {name}', 'description': html.unescape(m.group(1)) if m else '',
+            'text': text, 'facets': facets, 'tags': hidden, 'thumb': thumb, 'more': []}
+
+
+def due_day(c, moment):
+    """The day's post due now, or None: from the stream's hour (7 am,
+    Boston) on a date with a released card, once."""
+    stream = c.config['streams'].get('day') or {}
+    if not stream.get('on') or moment.hour < stream.get('hour', 7):
+        return None
+    day = moment.date()
+    if any(e.get('stream') == 'day' and e.get('date') == day.isoformat() for e in c.config.get('log') or []):
+        return None
+    card = card_of_day(c, day)
+    return compose_day(c, day, card) if card else None
+
+
+def day_waiting(c, day):
+    """1 if the day's card has yet to go out today (so the second post
+    leaves it room), else 0."""
+    stream = c.config['streams'].get('day') or {}
+    if not stream.get('on') or not card_of_day(c, day):
+        return 0
+    log = c.config.get('log') or []
+    return 0 if any(e.get('stream') == 'day' and e.get('date') == day.isoformat() for e in log) else 1
+
+
+def send_day(bs, c, plan):
+    card, _ = send_card(bs, plan)
+    c.config.setdefault('log', []).append({'date': plan['day'], 'stream': 'day',
+                                           'post': plan['post'], 'uri': card['uri']})
+    save_all(c)
+    print(f'The day ({plan["title"]}): posted {card["uri"]}')
+
+
+# Open-Meteo, as the Weather page's "look outside" asks it (weather.js,
+# openMeteoURL and conditionsFromReading: keep the two in step).
+WEATHER_URL = 'https://api.open-meteo.com/v1/forecast'
+
+
+def boston_weather():
+    """The conditions outside in the Boston Basin now (data/site.json's
+    place), by the Weather page's own rules, and the temperature (°F);
+    (None, None) if Open-Meteo doesn't answer."""
+    geo = load('site')['place']['geo']
+    query = urllib.parse.urlencode({
+        'latitude': geo['latitude'], 'longitude': geo['longitude'],
+        'current': 'temperature_2m,dew_point_2m,weather_code,cloud_cover,visibility,pressure_msl,'
+                   'wind_speed_10m,wind_direction_10m,snow_depth',
+        'hourly': 'pressure_msl,precipitation', 'past_hours': 24, 'forecast_hours': 1,
+        'daily': 'precipitation_sum', 'past_days': 14, 'forecast_days': 1,
+        'temperature_unit': 'fahrenheit', 'wind_speed_unit': 'mph', 'precipitation_unit': 'inch',
+        'timezone': 'auto'})
+    try:
+        req = urllib.request.Request(f'{WEATHER_URL}?{query}', headers={'User-Agent': 'EarthlyHours/1.0 (+https://earthlyhours.com)'})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = json.load(r)
+    except (urllib.error.URLError, TimeoutError, ValueError):
+        return None, None
+    cur = data['current']
+    pressures = (data.get('hourly') or {}).get('pressure_msl') or []
+    hourly_rain = (data.get('hourly') or {}).get('precipitation') or []
+    daily_rain = (data.get('daily') or {}).get('precipitation_sum') or []
+    earlier = pressures[-4] if len(pressures) >= 4 else None
+    r = {'code': cur['weather_code'], 't': cur['temperature_2m'], 'dew': cur['dew_point_2m'],
+         'vis': cur.get('visibility'), 'wind': cur['wind_speed_10m'], 'snow': cur.get('snow_depth') or 0,
+         'dp': (cur['pressure_msl'] - earlier) if isinstance(earlier, (int, float)) else None,
+         'rain_day': sum(x or 0 for x in hourly_rain), 'rain_fortnight': sum(x or 0 for x in daily_rain)}
+    code, out = r['code'], []
+    falling = code in (51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 71, 73, 75, 77, 80, 81, 82, 85, 86, 95, 96, 99)
+    if code in (71, 73, 75, 77, 85, 86):
+        out.append('snow')
+    elif code in (45, 48):
+        out.append('fog')
+    elif code in (56, 57, 66, 67):
+        out.append('ice')
+    elif code in (95, 96, 99):
+        out.append('thunder')
+    elif code in (61, 63, 65, 80, 81, 82):
+        out.append('rain')
+    elif code in (51, 53, 55):
+        out.append('drizzle')
+    elif code == 3:
+        out.append('overcast')
+    elif code in (1, 2):
+        out.append('dappled')
+    else:
+        out.append('clear')
+    feet_per_km = 3281
+    if 'fog' not in out and isinstance(r['vis'], (int, float)) and feet_per_km <= r['vis'] < 5 * feet_per_km:
+        out.append('mist')
+    if r['wind'] >= 20:
+        out.append('wind')
+    if r['t'] >= 90:
+        out.append('heat')
+    elif r['t'] <= 32:
+        out.append('cold')
+    if r['dew'] >= 65:
+        out.append('humid')
+    if r['dp'] is not None and abs(r['dp']) >= 3:
+        out.append('changing')
+    spread = r['t'] - r['dew']
+    if not falling and spread <= 4 and r['t'] <= 34:
+        out.append('frost')
+    elif not falling and spread <= 3:
+        out.append('dew')
+    if r['snow'] > 0:
+        out.append('snowpack')
+    elif r['rain_day'] >= 0.1:
+        out.append('puddles')
+    elif r['rain_fortnight'] < 0.25 and r['t'] > 40:
+        out.append('parched')
+    return out, round(r['t'])
+
+
+def weather_choice(c, day, conditions, log=None):
+    """A reading and an image the Weather page shows for one of today's
+    conditions, the first condition that has both (open rights only):
+    of each, one not out in the stream within minDays if there is one,
+    the one away longest, then one tagged for the season. (condition,
+    reading, image), or None."""
+    log = (c.config.get('log') or []) if log is None else log
+    gap = timedelta(days=(c.config['streams'].get('weather') or {}).get('minDays', 28))
+    season = season_of(day)
+
+    def shown(rec, cond):
+        return (rec.get('shownIn') == 'weather' and not rec.get('draft')
+                and cond in ((rec.get('tags') or {}).get('weather') or []))
+
+    def pick(items, key):
+        last = {}
+        for e in log:
+            if e.get('stream') == 'weather' and e.get(key):
+                last[e[key]] = max(last.get(e[key], ''), e['date'])
+        order = {it['id']: n for n, it in enumerate(items)}
+        return min(items, key=lambda it: (
+            it['id'] in last and date.fromisoformat(last[it['id']]) + gap > day,
+            last.get(it['id'], ''),
+            season not in ((it.get('tags') or {}).get('seasons') or []),
+            order[it['id']])) if items else None
+    for cond in conditions:
+        readings = [r for r in c.readings.values() if shown(r, cond) and reading_rights(r).startswith(OPEN_RIGHTS)]
+        images = [i for i in c.images if shown(i, cond)
+                  and (i.get('rights') or '').startswith(OPEN_RIGHTS) and (ROOT / i['file']).exists()]
+        reading, image = pick(readings, 'reading'), pick(images, 'image')
+        if reading and image:
+            return cond, reading, image
+    return None
+
+
+def compose_weather(c, day, conditions, temperature, cond, reading, image):
+    labels = {v['id']: v['label'] for v in load('vocab')['weather']}
+    path = f'/weather.html?r={reading["id"]}&i={image["id"]}'
+    shown_link = 'earthlyhours.com' + path
+    author = c.author(reading['id']) or plain(reading['citation'].get('display', '')).split(',')[0]
+    creator = creator_names(image)
+    said = ', '.join(labels.get(x, x).lower() for x in conditions)
+    head = (f'The weather in the Boston Basin: {said}'
+            + (f', {temperature}°F' if temperature is not None else '') + '.\n\n')
+    who = author + (f', with a picture by {creator}' if creator else '')
+    text = head + who + '\n' + shown_link
+    start = utf8_len(head + who + '\n')
+    link = {'index': {'byteStart': start, 'byteEnd': start + utf8_len(shown_link)},
+            'features': [{'$type': 'app.bsky.richtext.facet#link', 'uri': SITE + path}]}
+    text, facets, hidden = with_tags(text, ['weather'] + (c.config.get('standingTags') or []))
+    words = plain(reading['text']).replace('\n\n', ' / ').replace('\n', ' / ')
+    alt = (f'The weather card from The Earthly Book of Hours ({said}). The reading: '
+           f'“{words}” — {plain(reading["citation"].get("display", ""))}. The picture: '
+           f'{plain(image.get("alt") or "")} ({plain(image.get("caption") or "")})')
+    if len(alt) > 2000:
+        alt = alt[:1999].rsplit(' ', 1)[0] + '…'
+    return {'day': day.isoformat(), 'watch': 'weather', 'label': 'The Weather',
+            'conditions': conditions, 'condition': cond, 'temperature': temperature,
+            'reading': reading['id'], 'image': image['id'], 'url': SITE + path,
+            'text': text, 'facets': [link] + facets, 'tags': hidden, 'alt': alt}
+
+
+def due_weather(c, moment, essays_due=0):
+    """The weather's post due now, or None: on its days (taking turns
+    with the hour), from the stream's hour (11 am, Boston), once, with
+    room under PER_DAY after the essay and the day's card; for one of
+    the conditions outside in Boston now."""
+    stream = c.config['streams'].get('weather') or {}
+    day = moment.date()
+    if not stream.get('on') or second_stream(c, day) != 'weather' or moment.hour < stream.get('hour', 11):
+        return None
+    log = c.config.get('log') or []
+    if any(e.get('stream') == 'weather' and e.get('date') == day.isoformat() for e in log):
+        return None
+    if posted_on(c, day) + essays_due + day_waiting(c, day) >= PER_DAY:
+        return None
+    conditions, temperature = boston_weather()
+    if not conditions:
+        return None
+    choice = weather_choice(c, day, conditions)
+    return compose_weather(c, day, conditions, temperature, *choice) if choice else None
+
+
+def send_weather(bs, c, plan, card):
+    blob, (w, h) = bs.blob(card)
+    record = {'$type': 'app.bsky.feed.post', 'text': plan['text'], 'createdAt': now(),
+              'langs': ['en'], 'facets': plan['facets'],
+              'embed': {'$type': 'app.bsky.embed.images', 'images': [
+                  {'image': blob, 'alt': plan['alt'], 'aspectRatio': {'width': w, 'height': h}}]}}
+    if plan['tags']:
+        record['tags'] = plan['tags']
+    ref = bs.create('app.bsky.feed.post', record)
+    c.config.setdefault('log', []).append({
+        'date': plan['day'], 'stream': 'weather', 'conditions': plan['conditions'],
+        'reading': plan['reading'], 'image': plan['image'], 'uri': ref['uri']})
+    save_all(c)
+    print(f'The weather ({", ".join(plan["conditions"])}): posted {ref["uri"]}')
+
+
+def describe_day(plan, out, sent=False):
+    out.write(f'## The day{"" if sent else " (dry run, not sent)"}: {plan["title"]}\n\n')
+    out.write('Post text:\n\n```\n' + plan['text'] + '\n```\n\n')
+    out.write(f'- Link: {plan["url"]}\n')
+    out.write(f'- Card description: {plan["description"]}\n')
+    out.write(f'- Card picture: {plan["thumb"]["file"] if plan["thumb"] else "none (the image is not open rights)"}\n')
+    out.write(f'- Unseen tags: {" ".join(plan["tags"]) or "none"}\n\n')
+
+
+def describe_weather(plan, out, sent=False, card=None):
+    out.write(f'## The weather{"" if sent else " (dry run, not sent)"}: {", ".join(plan["conditions"])}\n\n')
+    out.write('Post text:\n\n```\n' + plan['text'] + '\n```\n\n')
+    out.write(f'- For "{plan["condition"]}": reading {plan["reading"]}, image {plan["image"]}\n')
+    out.write(f'- Link: {plan["url"]}\n')
+    out.write(f'- Card: {card.name if card else "not drawn"}'
+              + (' (in this run\'s artifacts)' if card and os.environ.get('GITHUB_ACTIONS') else '') + '\n')
+    out.write(f'- Alt text: {plan["alt"]}\n\n')
 
 
 def public(method, **query):
@@ -959,9 +1281,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--preview', metavar='POST')
-    ap.add_argument('--only', choices=['hour'], help='run only this stream (the three-hourly runs)')
+    ap.add_argument('--only', choices=['daily', 'hour'],
+                    help='run only the daily streams, the day, the hour and the weather (the three-hourly runs)')
     ap.add_argument('--hour-due', action='store_true',
-                    help='print yes or no: is the hour\'s card to be drawn on this run')
+                    help='print yes or no: is a card (the hour\'s or the weather\'s) to be drawn on this run')
     args = ap.parse_args()
     c = Collection()
     summary = os.environ.get('GITHUB_STEP_SUMMARY')
@@ -973,14 +1296,18 @@ def main():
 
     moment = now_home()
     day = moment.date()
-    only_hour = args.only == 'hour'
+    only_hour = args.only in ('daily', 'hour')
     due = [] if only_hour else due_essays(c)
     season = None if only_hour else due_season(c, day, len(due))
     season_stream = c.config['streams'].get('season') or {}
+    day_plan = due_day(c, moment)
+    day_stream = c.config['streams'].get('day') or {}
     hour = due_hour(c, moment, len(due))
     hour_stream = c.config['streams'].get('hour') or {}
+    weather = due_weather(c, moment, len(due))
+    weather_stream = c.config['streams'].get('weather') or {}
     if args.hour_due:
-        print('yes' if hour else 'no')
+        print('yes' if hour or weather else 'no')
         return
     records = [] if only_hour else due_records(c)
     found = announcements(c) if records else {}
@@ -992,18 +1319,23 @@ def main():
             out.write('(No BLUESKY_APP_PASSWORD secret yet.)\n\n')
         pub = f'at://{c.config.get("did", "…")}/site.standard.publication/{c.config["publication"]["rkey"]}'
         updates = [] if only_hour else due_updates(c, pub)
-        if not due and not records and not updates and not season and not hour:
+        if not due and not records and not updates and not season and not hour \
+                and not day_plan and not weather:
             out.write('Nothing due.\n\n')
         for p, _ in updates:
             out.write(f'- {p["id"]}: its document record would be updated to match its data\n')
         for p in due:
             describe(compose_essay(c, p), out)
+        if day_plan:
+            describe_day(day_plan, out)
         if season_stream.get('on') and not only_hour:
             describe_season(c, day, season, out)
         if hour:
             describe_hour(c, moment, hour, out, card=hour_card_or_note(hour, out))
-        elif hour_stream.get('on') and not only_hour:
+        elif hour_stream.get('on') and not only_hour and second_stream(c, day) == 'hour':
             describe_hour(c, moment, None, out)
+        if weather:
+            describe_weather(weather, out, card=hour_card_or_note(weather, out))
         if records:
             out.write(f'## {len(records)} standard.site records for earlier essays (no posts)\n\n')
         for p in records:
@@ -1015,7 +1347,8 @@ def main():
     bs = Bluesky(c.config['account'], password)
     publication = ensure_publication(bs, c)
     updates = [] if only_hour else due_updates(c, publication)
-    if not due and not records and not updates and not season and not hour:
+    if not due and not records and not updates and not season and not hour \
+            and not day_plan and not weather:
         out.write('Signed in; the publication record is there. Nothing due.\n\n')
         if not only_hour:
             if season_stream.get('on') and season_stream.get('dryRun'):
@@ -1036,6 +1369,11 @@ def main():
             out.write(f'(The essay stream is on dry run: {p["id"]} was not posted.)\n\n')
             continue
         send_essay(bs, c, p, plan, publication)
+    if day_plan and day_stream.get('dryRun'):
+        describe_day(day_plan, out)
+    elif day_plan:
+        describe_day(day_plan, out, sent=True)
+        send_day(bs, c, day_plan)
     if season and season_stream.get('dryRun'):
         describe_season(c, day, season, out)
     elif season:
@@ -1047,6 +1385,12 @@ def main():
         card = draw_hour_card(hour, card_dir())
         describe_hour(c, moment, hour, out, sent=True, card=card)
         send_hour(bs, c, hour, card)
+    if weather and weather_stream.get('dryRun'):
+        describe_weather(weather, out, card=hour_card_or_note(weather, out, must=True))
+    elif weather:
+        card = draw_hour_card(weather, card_dir())
+        describe_weather(weather, out, sent=True, card=card)
+        send_weather(bs, c, weather, card)
     for p in records:
         describe_record(c, p, found.get(p['id']), out)
         send_record(bs, c, p, found.get(p['id']), publication)
