@@ -408,3 +408,8 @@ another was pinned, the same every year (`essay_day()` in
 `scripts/weeks.py`; the Seasons page and the calendar keep the same
 rule): the book's year is fixed by date, though the weekday under it
 drifts a day a year.
+
+The images feed, `images.xml` (`scripts/build_images_feed.py`), carries
+the open-rights pictures for Pinterest: each released day's image on its
+date, and the essays' figures one a day from `imagesFeed.since` in
+`syndication.json`, each linked to its page.

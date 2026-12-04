@@ -62,6 +62,11 @@ def due_days():
     return stale_pages()
 
 
+def due_images_feed():
+    from build_images_feed import stale
+    return stale()
+
+
 def due_year():
     from build_year_feed import stale
     return stale()
@@ -92,6 +97,7 @@ STEPS = [
     ('post pages and the RSS feed', due_posts, ['build_lectio_pages.py', '--all']),
     ('day pages and their cards', due_days, ['build_days.py']),
     ("the year's feed", due_year, ['build_year_feed.py']),
+    ('the images feed', due_images_feed, ['build_images_feed.py']),
     ('record pages', due_records, ['build_records.py']),
     ('sitemap and llms.txt', due_sitemap, ['build_sitemap.py']),
     ('Sources page', due_sources, ['build_sources.py']),

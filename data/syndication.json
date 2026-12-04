@@ -635,5 +635,6 @@
       { "date": "2027-01-03", "subject": "Perihelion" },
       { "date": "2027-01-10", "subject": "" }
     ]
-  }
+  },
+  "imagesFeed": { "since": "2026-12-04" }
 }

@@ -70,7 +70,12 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   (`year.xml`, "The Year": the last 14 days, each day's card and each
   essay on its own day, returning every year as a new item; open-rights
   images and reading texts only, otherwise the citation; the Syndicate
-  workflow moves it on to each new day), `build_sitemap.py`,
+  workflow moves it on to each new day), `build_images_feed.py`
+  (`images.xml`, the open-rights pictures for Pinterest's auto-publish
+  from RSS, Ryan, 4 December 2026: each released day's image on its date,
+  and the essays' figures one a day from `imagesFeed.since` in
+  `data/syndication.json`, each linked to its page; moved on daily with
+  `year.xml`), `build_sitemap.py`,
   `build_sources.py` (needs Chrome; see below).
 - Species registry IDs: `python3 scripts/link_species.py [--write]`.
   Edition identifiers (DOI, HathiTrust, OCLC and the like, read off the
