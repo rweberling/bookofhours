@@ -363,7 +363,10 @@ clasp.innerHTML = '<svg viewBox="0 0 12 20" aria-hidden="true">'
   + '<path d="M1.5 12.5 Q5 14.5 6 19 Q7 14.5 10.5 12.5" stroke="currentColor" stroke-width="1" fill="none"/>'
   + '</svg>';
 clasp.title = 'To the foot of the page';
-clasp.setAttribute('aria-label', 'To the foot of the page');
+// A pointer's shortcut only: keyboards and screen readers have their own
+// way to the foot (End, landmarks), so it stays out of their way.
+clasp.setAttribute('aria-hidden', 'true');
+clasp.tabIndex = -1;
 clasp.addEventListener('click', event => {
   event.preventDefault();
   foot().scrollIntoView({ behavior: 'smooth', block: 'center' });

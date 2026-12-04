@@ -491,7 +491,9 @@ function markParts(body) {
       part.appendChild(node);
       node = next;
     }
-    const margin = document.createElement('aside');
+    // A plain block, not an <aside>: it holds only the part's heading,
+    // and a sidebar landmark inside the main text confuses screen readers.
+    const margin = document.createElement('div');
     margin.className = 'part-margin';
     const label = document.createElement('div');
     label.className = 'part-margin-label';
@@ -580,7 +582,9 @@ function markReadings(body, labels) {
       node = next;
     }
     const label = labels[i] || {};
-    const margin = document.createElement('aside');
+    // A plain block, not an <aside>: it holds only the part's heading,
+    // and a sidebar landmark inside the main text confuses screen readers.
+    const margin = document.createElement('div');
     margin.className = 'reading-margin';
     margin.innerHTML = `<div class="reading-margin-label">
       <span class="reading-numeral">${ROMAN[i] || i + 1}</span>

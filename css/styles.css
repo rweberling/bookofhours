@@ -891,6 +891,7 @@ body main.hours-page .versicle {
 }
 #season-reading-body h2 { font-size: 22px; }
 #season-reading-body h3 { font-size: 20px; }
+#season-reading-body h2.part-h3 { font-size: 20px; }
 #season-reading-body h4 { font-size: 18px; }
 #season-reading-body hr {
   border: none; border-top: 0.5px solid var(--rule);

@@ -106,8 +106,12 @@ def render_post_body(post, by_id):
     parts = []
     for item in post.get('body') or []:
         if item.get('heading'):
+            # A part's heading is the second level under the post's title,
+            # whatever the Substack original used; one written there as h3
+            # keeps its smaller size (the design review of 4 December 2026).
             tag = item.get('tag') or 'h3'
-            parts.append(f'<{tag}>{escape(item["heading"])}</{tag}>')
+            size = ' class="part-h3"' if tag == 'h3' else ''
+            parts.append(f'<h2{size}>{escape(item["heading"])}</h2>')
         elif item.get('hr'):
             parts.append('<hr>')
         elif item.get('image'):
