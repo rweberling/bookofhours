@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-04 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-05 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -7,7 +7,14 @@
   <atom:link href="https://earthlyhours.com/year.xml" rel="self" type="application/rss+xml"/>
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>5 December: Princess Pine</title>
+    <link>https://earthlyhours.com/days/12-05/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-05#2026</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_weir_christmas_greens-1600.webp&quot; alt=&quot;An etching of a woman seated by a window, working evergreen garlands in her lap, while a small girl in a white dress stands beside her holding a sprig; a wreath hangs in the window above them.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Julian Alden Weir, Christmas Greens (1889), etching&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;The Fern allies have also played their appointed part in the domestic and decorative economy of this and other generations. The scouring-rushes served our ancestors for keeping white their floors and wooden-ware in the days when carpets were a luxury. The trailing stems of various species of &lt;em&gt;Lycopodium&lt;/em&gt; have long been valued for holiday decorations; while their burning spores have flashed in triumphal processions, and have added their glow to the fervor of political campaigns.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Lucien Marcus Underwood, from Our Native Ferns and Their Allies (1881; 4th ed. 1893), p. ix&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-05/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>4 December: Winter Spiders</title>
     <link>https://earthlyhours.com/days/12-04/</link>

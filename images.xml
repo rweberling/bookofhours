@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-04 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-05 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -7,7 +7,29 @@
   <atom:link href="https://earthlyhours.com/images.xml" rel="self" type="application/rss+xml"/>
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Christmas Greens — Julian Alden Weir</title>
+    <link>https://earthlyhours.com/days/12-05/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0173/#2026</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Julian Alden Weir, Christmas Greens (1889), etching
+
+December 5 in The Earthly Book of Hours: Princess Pine.</description>
+    <enclosure url="https://earthlyhours.com/images/days_weir_christmas_greens.jpg" length="855188" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_weir_christmas_greens.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>The Robin is the One — Emily Dickinson</title>
+    <link>https://earthlyhours.com/lectio-terra/american-robin/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0038/#2026</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 -0500</pubDate>
+    <description>1863 manuscript of “The Robin is the One,” Amherst College, collected in Emily Dickinson Archive.
+
+From Lectio Terra, “Week 11: American Robin, Emily Dickinson, Robert Ridgway”, in The Earthly Book of Hours.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/189887776.week-11-american-robin-emily-dickinson-2-3dbe507824f0.jpeg" length="137774" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/189887776.week-11-american-robin-emily-dickinson-2-3dbe507824f0.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Web of Tetragnatha in tansy plants — J. H. Emerton</title>
     <link>https://earthlyhours.com/days/12-04/</link>
