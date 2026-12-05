@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0215/",
+  "id": "i-0215",
+  "shownIn": "weather",
+  "file": "images/weather_ranger_gray_day_fishers_island.jpg",
+  "caption": "Henry Ward Ranger, <a href=\"https://dia.org/collection/gray-day-fishers-island-sound/57987\" target=\"_blank\"><em>Gray Day, Fishers Island Sound</em></a> (ca. 1905), oil on canvas",
+  "alt": "A painting of a wide sky of heaped gray and white cloud over choppy blue-gray water. A low, dark shoreline runs across the horizon, and a few small sailboats ride at anchor, their bare masts thin and pale against the clouds.",
+  "display": {
+    "cardPosition": "top-left"
+  },
+  "bibliography": "Ranger, Henry Ward. <em>Gray Day, Fishers Island Sound</em>. ca. 1905, oil on canvas, Detroit Institute of Arts, F71.46.",
+  "creator": {
+    "id": "a-henry-ward-ranger",
+    "name": "Henry Ward Ranger"
+  },
+  "title": "Gray Day, Fishers Island Sound",
+  "date": "1905~",
+  "institution": "Detroit Institute of Arts",
+  "shelfmark": "F71.46",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Detroit Institute of Arts",
+      "url": "https://dia.org/collection/gray-day-fishers-island-sound/57987"
+    }
+  ],
+  "source": {
+    "url": "https://dia.org/collection/gray-day-fishers-island-sound/57987",
+    "retrieved": "2026-12-05"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [
+      "overcast"
+    ],
+    "seasons": []
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

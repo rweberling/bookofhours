@@ -7374,5 +7374,63 @@
       "weather": ["overcast"],
       "seasons": []
     }
+  },
+  {
+    "id": "i-0214",
+    "shownIn": "weather",
+    "file": "images/weather_tryon_november.jpg",
+    "caption": "Dwight William Tryon, <a href=\"https://emuseum.vassar.edu/objects/3570/november\" target=\"_blank\"><em>November</em></a> (n.d.), oil on board",
+    "alt": "A painting of a brown late-autumn meadow with gray boulders, red-brown scrub and a small pool of blue water. A tall, thin tree stands at left before a bare grove half lost in haze. The sky is a mass of soft gray and cream cloud, with a small patch of blue-green above the center and a band of yellow light breaking along the far horizon.",
+    "display": { "cardPosition": "bottom-left" },
+    "bibliography": "Tryon, Dwight William. <em>November</em>. n.d., oil on board, Frances Lehman Loeb Art Center, Vassar College, 1979.1.3.",
+    "creator": { "id": "a-dwight-william-tryon", "name": "Dwight William Tryon", "wikidata": "Q1268511" },
+    "title": "November",
+    "institution": "Frances Lehman Loeb Art Center, Vassar College",
+    "shelfmark": "1979.1.3",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Frances Lehman Loeb Art Center",
+        "url": "https://emuseum.vassar.edu/objects/3570/november"
+      }
+    ],
+    "source": { "url": "https://emuseum.vassar.edu/objects/3570/november", "retrieved": "2026-12-05" },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["changing"],
+      "seasons": []
+    }
+  },
+  {
+    "id": "i-0215",
+    "shownIn": "weather",
+    "file": "images/weather_ranger_gray_day_fishers_island.jpg",
+    "caption": "Henry Ward Ranger, <a href=\"https://dia.org/collection/gray-day-fishers-island-sound/57987\" target=\"_blank\"><em>Gray Day, Fishers Island Sound</em></a> (ca. 1905), oil on canvas",
+    "alt": "A painting of a wide sky of heaped gray and white cloud over choppy blue-gray water. A low, dark shoreline runs across the horizon, and a few small sailboats ride at anchor, their bare masts thin and pale against the clouds.",
+    "display": { "cardPosition": "top-left" },
+    "bibliography": "Ranger, Henry Ward. <em>Gray Day, Fishers Island Sound</em>. ca. 1905, oil on canvas, Detroit Institute of Arts, F71.46.",
+    "creator": { "id": "a-henry-ward-ranger", "name": "Henry Ward Ranger" },
+    "title": "Gray Day, Fishers Island Sound",
+    "date": "1905~",
+    "institution": "Detroit Institute of Arts",
+    "shelfmark": "F71.46",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Detroit Institute of Arts",
+        "url": "https://dia.org/collection/gray-day-fishers-island-sound/57987"
+      }
+    ],
+    "source": {
+      "url": "https://dia.org/collection/gray-day-fishers-island-sound/57987",
+      "retrieved": "2026-12-05"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["overcast"],
+      "seasons": []
+    }
   }
 ]

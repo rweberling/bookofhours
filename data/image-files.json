@@ -5652,6 +5652,34 @@
         }
       ]
     },
+    "images/weather_ranger_gray_day_fishers_island.jpg": {
+      "bytes": 575230,
+      "width": 2000,
+      "height": 1427,
+      "sha256": "f9cb8f08ce708397b051c3e323a663b4dc4065bb3f70a7783c265ba3f10cf6e3",
+      "settings": "89e48fac760f",
+      "credit": "094e5bff446f",
+      "copies": [
+        {
+          "file": "images/web/weather_ranger_gray_day_fishers_island-800.webp",
+          "width": 800,
+          "height": 571,
+          "bytes": 65846
+        },
+        {
+          "file": "images/web/weather_ranger_gray_day_fishers_island-1600.webp",
+          "width": 1600,
+          "height": 1142,
+          "bytes": 271098
+        },
+        {
+          "file": "images/web/weather_ranger_gray_day_fishers_island-2400.webp",
+          "width": 2000,
+          "height": 1427,
+          "bytes": 408572
+        }
+      ]
+    },
     "images/weather_saussure_cyanometer.jpg": {
       "bytes": 456282,
       "width": 1280,
@@ -5761,6 +5789,34 @@
           "width": 2400,
           "height": 1123,
           "bytes": 186516
+        }
+      ]
+    },
+    "images/weather_tryon_november.jpg": {
+      "bytes": 496384,
+      "width": 2000,
+      "height": 1265,
+      "sha256": "f99c1dcd43560edb0adcd6ea593a8c70da9961540b3abf45ebd129dca114f837",
+      "settings": "89e48fac760f",
+      "credit": "6fa7b5c29cb4",
+      "copies": [
+        {
+          "file": "images/web/weather_tryon_november-800.webp",
+          "width": 800,
+          "height": 506,
+          "bytes": 39836
+        },
+        {
+          "file": "images/web/weather_tryon_november-1600.webp",
+          "width": 1600,
+          "height": 1012,
+          "bytes": 185922
+        },
+        {
+          "file": "images/web/weather_tryon_november-2400.webp",
+          "width": 2000,
+          "height": 1265,
+          "bytes": 294466
         }
       ]
     },

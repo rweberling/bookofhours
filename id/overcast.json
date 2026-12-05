@@ -7,7 +7,8 @@
   "records": [
     "r-0181",
     "r-0182",
-    "i-0213"
+    "i-0213",
+    "i-0215"
   ],
   "related": {
     "records": [
@@ -25,6 +26,11 @@
         "@id": "https://earthlyhours.com/id/i-0213/",
         "id": "i-0213",
         "name": "George Inness, A Gray, Lowery Day"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0215/",
+        "id": "i-0215",
+        "name": "Henry Ward Ranger, Gray Day, Fishers Island Sound"
       }
     ]
   },
