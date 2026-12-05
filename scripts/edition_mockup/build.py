@@ -57,15 +57,12 @@ def hour(h):
 
 def hour_html(H, epub=False):
     o=[]
-    sep='<span class="sep">✦</span>'
-    o.append(f'''<section class="phen-page" epub:type="epigraph">
-<p class="label">In this hour</p>
-<p class="phen">{sep.join(H["phen"])}</p></section>''')
     o.append(f'''<section class="opener" id="{H["id"]}">
 <p class="label">The Hours</p>
 <h1>{H["label"]}</h1>
-<p class="sub">{H["sub"]} <span class="dot">·</span> {H["clock"]}</p>
-<p class="asterism">✦<br/>✦ ✦</p></section>''')
+<p class="sub">{H["sub"]}, {H["clock"]}</p>
+<hr/>
+<ul class="phen">{"".join(f"<li>{p}</li>" for p in H["phen"])}</ul></section>''')
     last=len(H['pairs'])
     for n,(i,r) in enumerate(H['pairs'],1):
         verse=bool(r.get('display',{}).get('verse'))
@@ -76,7 +73,7 @@ def hour_html(H, epub=False):
 <figcaption>{unlink(i["caption"])}</figcaption></figure>''')
         tail=''
         if n==last:
-            tail=f'''<p class="asterism">✦<br/>✦ ✦</p><p class="versicle"><span class="v">℣</span>{H["versicle"]}</p>'''
+            tail=f'''<p class="star">✦</p><p class="versicle">{H["versicle"]}</p>'''
         o.append(f'''<section class="{cls}"><div class="inner">{'<p class="label">The close of the hour</p>' if n==last else ''}<div class="text">{para(r["text"],verse)}</div>
 <p class="cite">{unlink(r["citation"]["display"])}</p>{tail}</div></section>''')
     return '\n'.join(o)
@@ -89,38 +86,34 @@ def fonts(prefix):
 @font-face{{font-family:"Fell";src:url("{prefix}IMFellEnglish-Roman.woff2")}}
 @font-face{{font-family:"Fell";font-style:italic;src:url("{prefix}IMFellEnglish-Italic.woff2")}}
 @font-face{{font-family:"FellSC";src:url("{prefix}IMFellEnglishSC.woff2")}}
-@font-face{{font-family:"Morris";src:url("{prefix}GL-Morris.otf")}}
 @font-face{{font-family:"Cormorant";font-weight:300 700;src:url("{prefix}CormorantGaramond-Variable.woff2")}}
 @font-face{{font-family:"Cormorant";font-style:italic;font-weight:300 700;src:url("{prefix}CormorantGaramond-Italic-Variable.woff2")}}
 @font-face{{font-family:"Fraunces";font-weight:300;font-style:italic;src:url("{prefix}Fraunces9pt-LightItalic.woff2")}}
 @font-face{{font-family:"Fraunces";font-weight:300;src:url("{prefix}Fraunces9pt-Light.woff2")}}
 @font-face{{font-family:"Star";unicode-range:U+2726;src:url("{prefix}EarthlyStar.woff2")}}
 '''
-FONTFILES=['im-fell/IMFellEnglish-Roman.woff2','im-fell/IMFellEnglish-Italic.woff2','im-fell/IMFellEnglishSC.woff2','gl-morris/GL-Morris.otf','cormorant-garamond/CormorantGaramond-Variable.woff2','cormorant-garamond/CormorantGaramond-Italic-Variable.woff2','fraunces/Fraunces9pt-LightItalic.woff2','fraunces/Fraunces9pt-Light.woff2','earthly-star/EarthlyStar.woff2']
+FONTFILES=['im-fell/IMFellEnglish-Roman.woff2','im-fell/IMFellEnglish-Italic.woff2','im-fell/IMFellEnglishSC.woff2','cormorant-garamond/CormorantGaramond-Variable.woff2','cormorant-garamond/CormorantGaramond-Italic-Variable.woff2','fraunces/Fraunces9pt-LightItalic.woff2','fraunces/Fraunces9pt-Light.woff2','earthly-star/EarthlyStar.woff2']
 os.makedirs(f'{OUT}/fonts',exist_ok=True)
 for f in FONTFILES: shutil.copy(f'{REPO}/fonts/{f}',f'{OUT}/fonts/')
 
 TYPE='''
-:root{--red:#8b2020;--gold:#8b6914;--ink:#1c1510;--faint:#6b5744}
+:root{--ink:#1c1510;--faint:#5e4f42}
 body{color:var(--ink);font-family:"Star","Fell",Georgia,serif}
-.label{font-family:"Star","FellSC",serif;letter-spacing:.14em;text-transform:lowercase;color:var(--faint);text-align:center;margin:0}
+.label{font-family:"Cormorant",serif;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);text-align:center;margin:0}
 .opener{text-align:center}
-.opener h1{font-family:"Star","Morris",serif;font-weight:normal;color:var(--red);margin:0;line-height:1}
-.opener .sub{font-family:"Cormorant",serif;font-style:italic;color:var(--faint);margin:.4em 0 0}
-.opener .dot{color:var(--gold)}
-.asterism{font-family:"Star",serif;color:var(--gold);line-height:1.05;text-align:center}
-.versicle{font-family:"Star","Fraunces",serif;font-weight:300;line-height:1.55;text-align:center}
-.versicle .v{font-family:"Fell",serif;color:var(--red);margin-right:.45em}
-.phen-page{text-align:center}
-.phen{font-family:"Star","Fraunces",serif;font-weight:300;font-style:italic;color:var(--faint);line-height:1.7;letter-spacing:.02em}
-.phen .sep{display:block;font-style:normal;color:var(--gold);font-size:.55em;margin:.35em 0}
+.opener h1{font-family:"Cormorant",serif;font-weight:400;margin:0;line-height:1;letter-spacing:.02em}
+.opener .sub{font-family:"Cormorant",serif;font-style:italic;font-weight:500;color:var(--faint);margin:.5em 0 0}
+.opener hr{border:0;border-top:.5pt solid var(--faint);width:.6in;margin:2.2em auto}
+.phen{list-style:none;margin:0;padding:0;font-family:"Fraunces",serif;font-weight:300;font-style:italic;color:var(--faint);line-height:1.5}
+.phen li{margin:0 0 .75em}
+.star{font-family:"Star",serif;color:var(--faint);text-align:center}
+.versicle{font-family:"Fraunces",serif;font-weight:300;font-style:italic;line-height:1.55;text-align:center}
 .plate{margin:0;text-align:center}
 .plate img{max-width:100%}
 .plate figcaption{font-family:"Cormorant",serif;font-weight:500;color:var(--faint);line-height:1.35;text-align:center}
 .reading .text p{margin:0;text-indent:1.3em;line-height:1.48;hyphens:auto}
 .reading .text p:first-child{text-indent:0}
-.reading .text p:first-child::first-letter{font-family:"Morris",serif;color:var(--red);float:left;font-size:3.3em;line-height:.82;margin:.06em .08em 0 0}
-.reading.verse .text p:first-child::first-letter,.reading.short .text p:first-child::first-letter{float:none;font-size:1.7em;line-height:0;margin:0 .03em 0 0}
+.reading .text p:first-child::first-line{font-family:"FellSC",serif;letter-spacing:.03em}
 .reading.verse .stanza{text-indent:0;margin:0 0 .9em}
 .reading.verse .line{display:block;padding-left:1.4em;text-indent:-1.4em}
 .cite{font-family:"Cormorant",serif;font-weight:500;color:var(--faint);text-align:right;margin-top:1.1em;line-height:1.35}
@@ -134,24 +127,22 @@ PRINT=fonts('fonts/')+TYPE+'''
 @page :right{margin-left:.85in;margin-right:.7in}
 @page bare{@bottom-center{content:none}}
 @page plate{}
-@page hush{@top-center{content:"Hush";font-family:"FellSC",serif;font-size:9pt;letter-spacing:.14em;color:#8b2020}}
-@page convivium{@top-center{content:"Convivium";font-family:"FellSC",serif;font-size:9pt;letter-spacing:.14em;color:#8b2020}}
+@page hush{@top-center{content:"Hush";font-family:"Cormorant",serif;font-style:italic;font-size:10pt;color:#5e4f42}}
+@page convivium{@top-center{content:"Convivium";font-family:"Cormorant",serif;font-style:italic;font-size:10pt;color:#5e4f42}}
 html{-webkit-print-color-adjust:exact}
 body{margin:0;font-size:11pt}
 .front{page:bare;break-after:page;height:7.1in;display:flex;flex-direction:column;justify-content:center;text-align:center}
-.front h1{font-family:"Morris",serif;font-weight:normal;color:#8b2020;font-size:30pt;line-height:1.15;margin:0}
-.front.half h1{font-size:18pt;color:#1c1510}
+.front h1{font-family:"Cormorant",serif;font-weight:400;font-size:34pt;line-height:1.15;margin:0;letter-spacing:.02em}
+.front.half h1{font-size:17pt;font-style:italic}
 .front .by{font-family:"Cormorant",serif;font-style:italic;font-size:13pt;color:#6b5744;margin-top:1.2em}
 .front{position:relative}.front .note{font-family:"Cormorant",serif;font-size:10pt;color:#6b5744;position:absolute;bottom:0;left:0;right:0}
 .blank{page:bare;break-after:page;height:1px}
-.phen-page{page:bare;break-before:left;height:7.1in;display:flex;flex-direction:column;justify-content:center}
-.phen-page .label{font-size:10pt;margin-bottom:1.4em}
-.phen{font-size:12.5pt;margin:0 .2in}
+.phen{font-size:11.5pt;margin:0 .3in}
 .opener{page:bare;break-before:right;height:7.1in;display:flex;flex-direction:column;justify-content:center}
-.opener .label{font-size:10pt;margin-bottom:.9em}
-.opener h1{font-size:46pt}
+.opener .label{font-size:8.5pt;margin-bottom:1.1em}
+.opener h1{font-size:44pt}
 .opener .sub{font-size:13pt}
-.asterism{font-size:8pt;margin:2.2em 0}
+.star{font-size:8pt;margin:2.2em 0 1.6em}
 .versicle{font-size:12.5pt;margin:0 .25in}
 .plate{break-before:left;height:7.1in;display:flex;flex-direction:column;justify-content:center;align-items:center}
 .plate img{max-height:5.9in;max-width:4.45in;object-fit:contain}
@@ -163,19 +154,19 @@ body{margin:0;font-size:11pt}
 .reading.mid .text{font-size:12.5pt}
 .reading.brief .text{font-size:14.5pt}
 .reading.brief.verse .inner{margin:0 .3in}
-.reading.close .label{font-size:9.5pt;margin-bottom:2.2em}
-.reading.close .asterism{margin:2.4em 0 1.8em}
-.reading.close .versicle{font-size:12.5pt}
+.reading.close .label{font-size:8pt;margin-bottom:2.4em}
+.reading.close .versicle{font-size:12pt}
 .cite{font-size:10pt}
 '''
-def page_wrap(H): return f'<div style="page:{H["id"]}">'+hour_html(H)+'</div>'
+# each hour opens on a recto: the hour before ends on one (its close), so a blank verso goes between
+def page_wrap(H): return '<div class="blank"></div>'+f'<div style="page:{H["id"]}">'+hour_html(H)+'</div>'
 printdoc=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>{PRINT}
 /* the per-hour pages get running heads, but openers / plates stay bare */
 .plate{{page:bare}}
 </style></head><body>
 <div class="front half"><h1>The Earthly Book of Hours</h1></div>
 <div class="blank"></div>
-<div class="front"><p class="label" style="font-size:11pt;margin-bottom:1em">The Earthly Book of Hours</p><h1>The Hours</h1>
+<div class="front"><p class="label" style="font-size:9pt;margin-bottom:1.4em">The Earthly Book of Hours</p><h1>The Hours</h1>
 <p class="by">Ryan Weberling</p><p class="note">Mockup · two watches, Hush and Convivium · not for distribution</p></div>
 {"".join(page_wrap(H) for H in HRS)}
 </body></html>'''
@@ -187,21 +178,18 @@ os.makedirs(f'{EP}/META-INF'); os.makedirs(f'{EP}/OEBPS/text'); os.makedirs(f'{E
 shutil.copytree(f'{OUT}/fonts',f'{EP}/OEBPS/fonts'); shutil.copytree(f'{OUT}/img',f'{EP}/OEBPS/img')
 ECSS=fonts('../fonts/')+TYPE+'''
 body{margin:0 4%;font-size:1em}
-.phen-page{margin:18% 0 0;page-break-after:always;break-after:page}
-.phen-page .label{margin-bottom:1.2em;font-size:.85em}
-.phen{font-size:1.05em}
+.phen{font-size:1em}
 .opener{margin:22% 0 0;page-break-after:always;break-after:page}
-.opener .label{font-size:.85em;margin-bottom:.6em}
+.opener .label{font-size:.7em;margin-bottom:.8em}
 .opener h1{font-size:3em}
-.asterism{font-size:.6em;margin:1.8em 0}
+.star{font-size:.6em;margin:1.8em 0 1.4em}
 .versicle{font-size:1.08em}
 .plate{page-break-before:always;break-before:page;page-break-inside:avoid;margin:1.5em 0 0}
 .plate img{max-height:80vh}
 .plate figcaption{font-size:.82em;margin-top:.7em}
 .reading{page-break-before:always;break-before:page;margin-top:2em}
 .reading.brief{margin-top:30%}.reading.brief .text{font-size:1.25em}
-.reading.close .label{font-size:.85em;margin-bottom:1.8em}
-.reading.close .asterism{margin:2em 0 1.5em}
+.reading.close .label{font-size:.7em;margin-bottom:1.8em}
 .cite{font-size:.9em}
 '''
 open(f'{EP}/OEBPS/css/book.css','w').write(ECSS)
@@ -210,7 +198,7 @@ def xhtml(title,body,cls=''):
 <!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en" xml:lang="en">
 <head><meta charset="utf-8"/><title>{title}</title><link rel="stylesheet" href="../css/book.css"/></head>
 <body{cls}>{body}</body></html>'''
-open(f'{EP}/OEBPS/text/title.xhtml','w').write(xhtml('The Hours','''<section class="opener" epub:type="titlepage"><p class="label">The Earthly Book of Hours</p><h1>The Hours</h1><p class="sub">Ryan Weberling</p><p class="asterism">✦<br/>✦ ✦</p><p class="sub" style="font-size:.85em">Mockup · two watches</p></section>'''))
+open(f'{EP}/OEBPS/text/title.xhtml','w').write(xhtml('The Hours','''<section class="opener" epub:type="titlepage"><p class="label">The Earthly Book of Hours</p><h1>The Hours</h1><p class="sub">Ryan Weberling</p><p class="star">✦</p><p class="sub" style="font-size:.85em">Mockup · two watches</p></section>'''))
 open(f'{EP}/OEBPS/text/cover.xhtml','w').write(xhtml('Cover','<div style="text-align:center;margin:0;padding:0"><img src="../img/cover.jpg" alt="The Earthly Book of Hours: The Hours" style="max-width:100%;max-height:100vh"/></div>',' style="margin:0"'))
 for H in HRS:
     def fix(s): return s.replace('<br>','<br/>')
