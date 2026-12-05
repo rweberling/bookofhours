@@ -73,9 +73,10 @@ def hour_html(H, epub=False):
 <figcaption>{unlink(i["caption"])}</figcaption></figure>''')
         tail=''
         if n==last:
-            tail=f'''<p class="star">✦</p><p class="versicle">{H["versicle"]}</p>'''
+            tail=''
         o.append(f'''<section class="{cls}"><div class="inner">{'<p class="label">The close of the hour</p>' if n==last else ''}<div class="text">{para(r["text"],verse)}</div>
 <p class="cite">{unlink(r["citation"]["display"])}</p>{tail}</div></section>''')
+    o.append(f'''<section class="vpage"><p class="star">✦</p><p class="versicle">{H["versicle"]}</p></section>''')
     return '\n'.join(o)
 HRS=[hour(h) for h in HOURS]
 json.dump([{**h,'pairs':[(i['id'],r['id']) for i,r in h['pairs']]} for h in HRS],open(f'{OUT}/plan.json','w'),indent=1,ensure_ascii=False)
@@ -83,6 +84,7 @@ json.dump([{**h,'pairs':[(i['id'],r['id']) for i,r in h['pairs']]} for h in HRS]
 # ---------- shared type CSS ----------
 def fonts(prefix):
     return f'''
+@font-face{{font-family:"Morris";src:url("{prefix}GL-Morris.otf")}}
 @font-face{{font-family:"Fell";src:url("{prefix}IMFellEnglish-Roman.woff2")}}
 @font-face{{font-family:"Fell";font-style:italic;src:url("{prefix}IMFellEnglish-Italic.woff2")}}
 @font-face{{font-family:"FellSC";src:url("{prefix}IMFellEnglishSC.woff2")}}
@@ -92,7 +94,7 @@ def fonts(prefix):
 @font-face{{font-family:"Fraunces";font-weight:300;src:url("{prefix}Fraunces9pt-Light.woff2")}}
 @font-face{{font-family:"Star";unicode-range:U+2726;src:url("{prefix}EarthlyStar.woff2")}}
 '''
-FONTFILES=['im-fell/IMFellEnglish-Roman.woff2','im-fell/IMFellEnglish-Italic.woff2','im-fell/IMFellEnglishSC.woff2','cormorant-garamond/CormorantGaramond-Variable.woff2','cormorant-garamond/CormorantGaramond-Italic-Variable.woff2','fraunces/Fraunces9pt-LightItalic.woff2','fraunces/Fraunces9pt-Light.woff2','earthly-star/EarthlyStar.woff2']
+FONTFILES=['gl-morris/GL-Morris.otf','im-fell/IMFellEnglish-Roman.woff2','im-fell/IMFellEnglish-Italic.woff2','im-fell/IMFellEnglishSC.woff2','cormorant-garamond/CormorantGaramond-Variable.woff2','cormorant-garamond/CormorantGaramond-Italic-Variable.woff2','fraunces/Fraunces9pt-LightItalic.woff2','fraunces/Fraunces9pt-Light.woff2','earthly-star/EarthlyStar.woff2']
 os.makedirs(f'{OUT}/fonts',exist_ok=True)
 for f in FONTFILES: shutil.copy(f'{REPO}/fonts/{f}',f'{OUT}/fonts/')
 
@@ -101,7 +103,7 @@ TYPE='''
 body{color:var(--ink);font-family:"Star","Fell",Georgia,serif}
 .label{font-family:"Cormorant",serif;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);text-align:center;margin:0}
 .opener{text-align:center}
-.opener h1{font-family:"Cormorant",serif;font-weight:400;margin:0;line-height:1;letter-spacing:.02em}
+.opener h1{font-family:"Morris",serif;font-weight:normal;margin:0;line-height:1}
 .opener .sub{font-family:"Cormorant",serif;font-style:italic;font-weight:500;color:var(--faint);margin:.5em 0 0}
 .opener hr{border:0;border-top:.5pt solid var(--faint);width:.6in;margin:2.2em auto}
 .phen{list-style:none;margin:0;padding:0;font-family:"Fraunces",serif;font-weight:300;font-style:italic;color:var(--faint);line-height:1.5}
@@ -132,22 +134,22 @@ PRINT=fonts('fonts/')+TYPE+'''
 html{-webkit-print-color-adjust:exact}
 body{margin:0;font-size:11pt}
 .front{page:bare;break-after:page;height:7.1in;display:flex;flex-direction:column;justify-content:center;text-align:center}
-.front h1{font-family:"Cormorant",serif;font-weight:400;font-size:34pt;line-height:1.15;margin:0;letter-spacing:.02em}
-.front.half h1{font-size:17pt;font-style:italic}
+.front h1{font-family:"Morris",serif;font-weight:normal;font-size:32pt;line-height:1.15;margin:0}
+.front.half h1{font-size:17pt}
 .front .by{font-family:"Cormorant",serif;font-style:italic;font-size:13pt;color:#6b5744;margin-top:1.2em}
 .front{position:relative}.front .note{font-family:"Cormorant",serif;font-size:10pt;color:#6b5744;position:absolute;bottom:0;left:0;right:0}
 .blank{page:bare;break-after:page;height:1px}
 .phen{font-size:11.5pt;margin:0 .3in}
-.opener{page:bare;break-before:right;height:7.1in;display:flex;flex-direction:column;justify-content:center}
+.opener{page:bare;break-before:page;height:7.1in;display:flex;flex-direction:column;justify-content:center}
 .opener .label{font-size:8.5pt;margin-bottom:1.1em}
 .opener h1{font-size:44pt}
 .opener .sub{font-size:13pt}
 .star{font-size:8pt;margin:2.2em 0 1.6em}
 .versicle{font-size:12.5pt;margin:0 .25in}
-.plate{break-before:left;height:7.1in;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.plate{break-before:page;height:7.1in;display:flex;flex-direction:column;justify-content:center;align-items:center}
 .plate img{max-height:5.9in;max-width:4.45in;object-fit:contain}
 .plate figcaption{font-size:9.5pt;margin-top:.9em;max-width:4in}
-.reading{break-before:right;height:7.1in;display:flex;flex-direction:column}
+.reading{break-before:page;height:7.1in;display:flex;flex-direction:column}
 .reading::before{content:"";flex:1}.reading::after{content:"";flex:1.6}
 .reading.long::before{flex:0 0 .3in}
 .reading .text{font-size:11.5pt}
@@ -155,11 +157,12 @@ body{margin:0;font-size:11pt}
 .reading.brief .text{font-size:14.5pt}
 .reading.brief.verse .inner{margin:0 .3in}
 .reading.close .label{font-size:8pt;margin-bottom:2.4em}
-.reading.close .versicle{font-size:12pt}
+.vpage{page:bare;break-before:page;height:6.6in;display:flex;flex-direction:column;justify-content:center}
+.vpage .versicle{font-size:14pt;margin:0 .35in}
 .cite{font-size:10pt}
 '''
-# each hour opens on a recto: the hour before ends on one (its close), so a blank verso goes between
-def page_wrap(H): return '<div class="blank"></div>'+f'<div style="page:{H["id"]}">'+hour_html(H)+'</div>'
+# each hour opens on a recto and ends on a verso, its versicle alone: the first needs a blank verso before it
+def page_wrap(H): return ('<div class="blank"></div>' if H is HRS[0] else '')+f'<div style="page:{H["id"]}">'+hour_html(H)+'</div>'
 printdoc=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>{PRINT}
 /* the per-hour pages get running heads, but openers / plates stay bare */
 .plate{{page:bare}}
@@ -188,6 +191,7 @@ body{margin:0 4%;font-size:1em}
 .plate img{max-height:80vh}
 .plate figcaption{font-size:.82em;margin-top:.7em}
 .reading{page-break-before:always;break-before:page;margin-top:2em}
+.vpage{page-break-before:always;break-before:page;margin-top:45%}.vpage .versicle{font-size:1.2em}
 .reading.brief{margin-top:30%}.reading.brief .text{font-size:1.25em}
 .reading.close .label{font-size:.7em;margin-bottom:1.8em}
 .cite{font-size:.9em}
