@@ -1,0 +1,42 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0256/",
+  "id": "e-0256",
+  "type": "book",
+  "title": "Poems by Emily Dickinson",
+  "contributors": [
+    {
+      "id": "a-emily-dickinson",
+      "name": "Emily Dickinson",
+      "role": "author",
+      "wikidata": "Q4441"
+    },
+    {
+      "id": "a-t-w-higginson",
+      "name": "T. W. Higginson",
+      "role": "editor"
+    },
+    {
+      "id": "a-mabel-loomis-todd",
+      "name": "Mabel Loomis Todd",
+      "role": "editor",
+      "wikidata": "Q2103861"
+    }
+  ],
+  "publisher": "Roberts Brothers",
+  "issued": "1890",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "citedBy": [
+    "r-0181"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0181/",
+        "id": "r-0181",
+        "name": "Emily Dickinson, “Beclouded”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

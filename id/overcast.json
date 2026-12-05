@@ -4,7 +4,24 @@
   "label": "Overcast",
   "group": "The Sky",
   "vocabulary": "weather",
-  "records": [],
+  "records": [
+    "r-0181",
+    "r-0182"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0181/",
+        "id": "r-0181",
+        "name": "Emily Dickinson, “Beclouded”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0182/",
+        "id": "r-0182",
+        "name": "Henry David Thoreau, “Journal, April 15, 1855”"
+      }
+    ]
+  },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"
 }

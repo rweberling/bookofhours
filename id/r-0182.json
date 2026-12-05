@@ -1,0 +1,54 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0182/",
+  "id": "r-0182",
+  "shownIn": "weather",
+  "text": "No sun till setting. Another still, moist, overcast day, without sun, but all day a crescent of light, as if breaking away in the north. The waters smooth and full of reflections. A still cloudy day like this is perhaps the best to be on the water.",
+  "citation": {
+    "display": "Henry David Thoreau, <em>Journal</em>, April 15, 1855, in <a href=\"https://walden.org/log-entry/15-april-1855-concord-mass\" target=\"_blank\">the Thoreau Log</a> (<em>Journal</em>, vol. 7, ed. Bradford Torrey, Houghton Mifflin, 1906, pp. 307–311)",
+    "title": "Journal, April 15, 1855",
+    "written": "1855-04-15",
+    "locator": {
+      "page": "307-311",
+      "url": "https://walden.org/log-entry/15-april-1855-concord-mass",
+      "label": "Thoreau Log"
+    },
+    "edition": {
+      "id": "e-0257",
+      "type": "book",
+      "title": "Journal, vol. 7",
+      "contributors": [
+        {
+          "id": "a-henry-david-thoreau",
+          "name": "Henry David Thoreau",
+          "role": "author",
+          "wikidata": "Q131149"
+        },
+        {
+          "id": "a-bradford-torrey",
+          "name": "Bradford Torrey",
+          "role": "editor",
+          "wikidata": "Q2923472"
+        }
+      ],
+      "publisher": "Houghton Mifflin",
+      "issued": "1906",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "overcast"
+    ],
+    "seasons": []
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0257/",
+      "id": "e-0257",
+      "name": "Journal, vol. 7"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

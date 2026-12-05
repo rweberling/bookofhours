@@ -1,0 +1,56 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0181/",
+  "id": "r-0181",
+  "shownIn": "weather",
+  "text": "The sky is low, the clouds are mean,<br>A travelling flake of snow<br>Across a barn or through a rut<br>Debates if it will go.<br><br>A narrow wind complains all day<br>How some one treated him;<br>Nature, like us, is sometimes caught<br>Without her diadem.",
+  "citation": {
+    "display": "Emily Dickinson, “Beclouded,” <em>Poems by Emily Dickinson</em>, ed. Mabel Loomis Todd and T. W. Higginson (Boston: Roberts Brothers, 1890)",
+    "title": "Beclouded",
+    "edition": {
+      "id": "e-0256",
+      "type": "book",
+      "title": "Poems by Emily Dickinson",
+      "contributors": [
+        {
+          "id": "a-emily-dickinson",
+          "name": "Emily Dickinson",
+          "role": "author",
+          "wikidata": "Q4441"
+        },
+        {
+          "id": "a-t-w-higginson",
+          "name": "T. W. Higginson",
+          "role": "editor"
+        },
+        {
+          "id": "a-mabel-loomis-todd",
+          "name": "Mabel Loomis Todd",
+          "role": "editor",
+          "wikidata": "Q2103861"
+        }
+      ],
+      "publisher": "Roberts Brothers",
+      "issued": "1890",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "overcast"
+    ],
+    "seasons": []
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0256/",
+      "id": "e-0256",
+      "name": "Poems by Emily Dickinson"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}
