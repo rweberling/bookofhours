@@ -33,6 +33,16 @@
       "url": "https://www.metmuseum.org/art/collection/search/11053"
     }
   ],
+  "bibliography": "Heade, Martin Johnson. <em>Newburyport Meadows</em>. c. 1876–1881, oil on canvas, The Metropolitan Museum of Art, 1985.117.",
+  "title": "Newburyport Meadows",
+  "date": "1876~/1881~",
+  "creator": {
+    "id": "a-martin-johnson-heade",
+    "name": "Martin Johnson Heade",
+    "wikidata": "Q3123472"
+  },
+  "institution": "The Metropolitan Museum of Art",
+  "shelfmark": "1985.117",
   "related": {
     "about": [
       {
@@ -53,12 +63,12 @@
       {
         "@id": "https://earthlyhours.com/id/i-0188/",
         "id": "i-0188",
-        "name": "Untitled photograph. From P.H. Emerson and T.F. Goodall. Life and Landscape on the …"
+        "name": "Peter Henry Emerson and T. F. Goodall, Untitled photograph. From P.H. Emerson and T.F. Goodall. Life and Landscape on the …"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0189/",
         "id": "i-0189",
-        "name": "Amy Kaczur. Messages from the Marsh, Part 5, video still 10 (2026). From Messages from …"
+        "name": "Amy Kaczur, Messages from the Marsh, Part 5, video still 10"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0156/",

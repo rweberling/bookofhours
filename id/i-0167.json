@@ -33,6 +33,11 @@
       "url": "https://diglib.hab.de/wdb.php?dir=mss/74-1-aug-2f&distype=thumbs"
     }
   ],
+  "bibliography": "<em>Sammlung geometrischer und perspectivischer, in Farben ausgeführter Zeichnungen</em> [Collection of geometric and perspective drawings executed in colors]. 16th century, manuscript, Herzog August Bibliothek, Wolfenbüttel, Cod. Guelf. 74.1 Aug. 2°, p. 3.",
+  "title": "Sammlung geometrischer und perspectivischer, in Farben ausgeführter Zeichnungen",
+  "date": "1500/1599",
+  "institution": "Herzog August Bibliothek",
+  "shelfmark": "Cod. Guelf. 74.1 Aug. 2°",
   "related": {
     "about": [
       {
@@ -53,12 +58,12 @@
       {
         "@id": "https://earthlyhours.com/id/i-0165/",
         "id": "i-0165",
-        "name": "“ Of the Squirrel. ” From Edward Topsell. The History of Four-Footed Beasts and Serpents …"
+        "name": "Edward Topsell, Of the Squirrel"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0166/",
         "id": "i-0166",
-        "name": "“ Hi, Mister! Scramble a Nut? ” Laurence Freeman Peck. Harvard Lampoon 46.6 (December 17 …"
+        "name": "Laurence Freeman Peck, Hi, Mister! Scramble a Nut?"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0134/",

@@ -12,7 +12,13 @@
         "internetArchive": "selectedpoemsofj0000clar",
         "openlibrary": "OL45641835M"
       }
-    }
+    },
+    "locator": {
+      "page": "87–88",
+      "url": "https://archive.org/details/selectedpoemsofj0000clar/page/86/mode/2up?q=winter",
+      "label": "Internet Archive"
+    },
+    "bibliography": "Clare, John. \"[Winter in the Fens].\" <em>Selected Poems of John Clare</em>, edited by James Reeves, Heinemann, 1964, pp. 87–88."
   },
   "lectio": {
     "post": "lt-0036",
@@ -56,12 +62,12 @@
       {
         "@id": "https://earthlyhours.com/id/i-0188/",
         "id": "i-0188",
-        "name": "Untitled photograph. From P.H. Emerson and T.F. Goodall. Life and Landscape on the …"
+        "name": "Peter Henry Emerson and T. F. Goodall, Untitled photograph. From P.H. Emerson and T.F. Goodall. Life and Landscape on the …"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0189/",
         "id": "i-0189",
-        "name": "Amy Kaczur. Messages from the Marsh, Part 5, video still 10 (2026). From Messages from …"
+        "name": "Amy Kaczur, Messages from the Marsh, Part 5, video still 10"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0156/",
@@ -81,7 +87,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0190/",
         "id": "i-0190",
-        "name": "Martin Johnson Heade. Newburyport Meadows (c. 1876-1881)"
+        "name": "Martin Johnson Heade, Newburyport Meadows"
       }
     ]
   },

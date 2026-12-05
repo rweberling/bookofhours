@@ -33,6 +33,20 @@
       "url": "https://www.metmuseum.org/art/collection/search/290484"
     }
   ],
+  "bibliography": "Emerson, P. H., and T. F. Goodall. Untitled photograph. <em>Life and Landscape on the Norfolk Broads</em>, Sampson Low, Marston, Searle, and Rivington, 1885–1886. Platinum print, The Metropolitan Museum of Art, 2008.669 (1–40).",
+  "date": "1885/1886",
+  "creator": [
+    {
+      "id": "a-peter-henry-emerson",
+      "name": "Peter Henry Emerson"
+    },
+    {
+      "id": "a-t-f-goodall",
+      "name": "T. F. Goodall"
+    }
+  ],
+  "institution": "The Metropolitan Museum of Art",
+  "shelfmark": "2008.669 (1–40)",
   "related": {
     "about": [
       {
@@ -53,7 +67,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0189/",
         "id": "i-0189",
-        "name": "Amy Kaczur. Messages from the Marsh, Part 5, video still 10 (2026). From Messages from …"
+        "name": "Amy Kaczur, Messages from the Marsh, Part 5, video still 10"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0156/",
@@ -78,7 +92,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0190/",
         "id": "i-0190",
-        "name": "Martin Johnson Heade. Newburyport Meadows (c. 1876-1881)"
+        "name": "Martin Johnson Heade, Newburyport Meadows"
       }
     ]
   },

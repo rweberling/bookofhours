@@ -26,6 +26,20 @@
   },
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "alt": "A pen-and-ink cartoon of a crowd of squirrels in a park mobbing a man of whom only his trouser legs and buttoned shoes show: they climb his legs, stand begging, perch on his boots and leap at him, under the caption \"Hi, Mister! Scramble a Nut?\"",
+  "bibliography": "Peck, Laurence Freeman. \"Hi, Mister! Scramble a Nut?\" <em>Harvard Lampoon</em>, vol. 46, no. 6, 17 Dec. 1903, p. 121.",
+  "title": "Hi, Mister! Scramble a Nut?",
+  "date": "1903-12-17",
+  "creator": {
+    "id": "a-laurence-freeman-peck",
+    "name": "Laurence Freeman Peck"
+  },
+  "links": [
+    {
+      "role": "cited",
+      "label": "Organization of American Historians",
+      "url": "https://www.oah.org/publications/jah/teaching-the-jah/the-urbanization-of-the-eastern-gray-squirrel-in-the-united-states/exercise-5-scramble-a-nut/"
+    }
+  ],
   "related": {
     "about": [
       {
@@ -46,7 +60,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0165/",
         "id": "i-0165",
-        "name": "“ Of the Squirrel. ” From Edward Topsell. The History of Four-Footed Beasts and Serpents …"
+        "name": "Edward Topsell, Of the Squirrel"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0134/",
@@ -66,7 +80,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0167/",
         "id": "i-0167",
-        "name": "Anonymous. Collection of geometric and perspective drawings executed in colors [ Sammlung …"
+        "name": "Sammlung geometrischer und perspectivischer, in Farben ausgeführter Zeichnungen"
       }
     ]
   },

@@ -4,7 +4,7 @@
   "shownIn": "weather",
   "text": "The sky is low, the clouds are mean,<br>A travelling flake of snow<br>Across a barn or through a rut<br>Debates if it will go.<br><br>A narrow wind complains all day<br>How some one treated him;<br>Nature, like us, is sometimes caught<br>Without her diadem.",
   "citation": {
-    "display": "Emily Dickinson, “Beclouded,” <em>Poems by Emily Dickinson</em>, ed. Mabel Loomis Todd and T. W. Higginson (Boston: Roberts Brothers, 1890)",
+    "display": "Emily Dickinson, “Beclouded,” <a href=\"https://archive.org/details/poemssucc00dickrich/page/103/mode/1up\" target=\"_blank\"><em>Poems by Emily Dickinson</em></a>, ed. Mabel Loomis Todd and T. W. Higginson (Boston: Roberts Brothers, 1890), p. 103",
     "title": "Beclouded",
     "edition": {
       "id": "e-0256",
@@ -31,7 +31,18 @@
       ],
       "publisher": "Roberts Brothers",
       "issued": "1890",
-      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "poemssucc00dickrich",
+        "oclc": "2572531",
+        "openlibrary": "OL7195116M"
+      }
+    },
+    "bibliography": "Dickinson, Emily. \"Beclouded.\" <em>Poems by Emily Dickinson</em>, edited by Mabel Loomis Todd and T. W. Higginson, Roberts Brothers, 1890, p. 103.",
+    "locator": {
+      "page": "103",
+      "url": "https://archive.org/details/poemssucc00dickrich/page/103/mode/1up",
+      "label": "Internet Archive"
     }
   },
   "tags": {

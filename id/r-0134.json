@@ -14,7 +14,13 @@
         "lccn": "16019656"
       },
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
-    }
+    },
+    "locator": {
+      "page": "42",
+      "url": "https://archive.org/details/journalsofcaptai00lewirich/page/42/mode/2up?q=11th+September",
+      "label": "Internet Archive"
+    },
+    "bibliography": "Lewis, Meriwether. \"September 11, 1803.\" <em>The Journals of Captain Meriwether Lewis and Sergeant John Ordway</em>, edited by Milo M. Quaife, State Historical Society of Wisconsin, 1916, p. 42."
   },
   "lectio": {
     "post": "lt-0035",
@@ -55,12 +61,12 @@
       {
         "@id": "https://earthlyhours.com/id/i-0165/",
         "id": "i-0165",
-        "name": "“ Of the Squirrel. ” From Edward Topsell. The History of Four-Footed Beasts and Serpents …"
+        "name": "Edward Topsell, Of the Squirrel"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0166/",
         "id": "i-0166",
-        "name": "“ Hi, Mister! Scramble a Nut? ” Laurence Freeman Peck. Harvard Lampoon 46.6 (December 17 …"
+        "name": "Laurence Freeman Peck, Hi, Mister! Scramble a Nut?"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0135/",
@@ -75,7 +81,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0167/",
         "id": "i-0167",
-        "name": "Anonymous. Collection of geometric and perspective drawings executed in colors [ Sammlung …"
+        "name": "Sammlung geometrischer und perspectivischer, in Farben ausgeführter Zeichnungen"
       }
     ]
   },

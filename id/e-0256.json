@@ -25,6 +25,11 @@
   "publisher": "Roberts Brothers",
   "issued": "1890",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "poemssucc00dickrich",
+    "oclc": "2572531",
+    "openlibrary": "OL7195116M"
+  },
   "citedBy": [
     "r-0181"
   ],

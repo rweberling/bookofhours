@@ -12,7 +12,13 @@
         "internetArchive": "bub_gb_K5cCAAAAYAAJ",
         "oclc": "215059169"
       }
-    }
+    },
+    "locator": {
+      "page": "104",
+      "url": "https://archive.org/details/bub_gb_K5cCAAAAYAAJ/page/n119/mode/2up?q=fens",
+      "label": "Internet Archive"
+    },
+    "bibliography": "Lowell, Amy. \"The Back Bay Fens (Study in Orange and Silver).\" <em>Pictures of the Floating World</em>, Macmillan, 1919, p. 104."
   },
   "lectio": {
     "post": "lt-0036",
@@ -56,12 +62,12 @@
       {
         "@id": "https://earthlyhours.com/id/i-0188/",
         "id": "i-0188",
-        "name": "Untitled photograph. From P.H. Emerson and T.F. Goodall. Life and Landscape on the …"
+        "name": "Peter Henry Emerson and T. F. Goodall, Untitled photograph. From P.H. Emerson and T.F. Goodall. Life and Landscape on the …"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0189/",
         "id": "i-0189",
-        "name": "Amy Kaczur. Messages from the Marsh, Part 5, video still 10 (2026). From Messages from …"
+        "name": "Amy Kaczur, Messages from the Marsh, Part 5, video still 10"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0156/",
@@ -81,7 +87,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0190/",
         "id": "i-0190",
-        "name": "Martin Johnson Heade. Newburyport Meadows (c. 1876-1881)"
+        "name": "Martin Johnson Heade, Newburyport Meadows"
       }
     ]
   },

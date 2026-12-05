@@ -45,6 +45,11 @@
     "weather": [],
     "seasons": []
   },
+  "locator": {
+    "page": "17",
+    "url": "https://archive.org/details/AlbumPrimoAvrilesqueAlphonseAllaisAllaisAlphonseBtv1b86263801/page/n22/mode/1up",
+    "label": "Internet Archive"
+  },
   "related": {
     "edition": {
       "@id": "https://earthlyhours.com/id/e-0161/",

@@ -4968,20 +4968,20 @@
       "height": 980,
       "sha256": "5fd3ae60646b1b0f66805eb72e975740e60803c6d7343532c02cebac07120382",
       "settings": "89e48fac760f",
-      "credit": "b103355562f7",
+      "credit": "bdfd07ba05d2",
       "copies": [
-        { "file": "images/web/void_allais-800.webp", "width": 800, "height": 560, "bytes": 80542 },
+        { "file": "images/web/void_allais-800.webp", "width": 800, "height": 560, "bytes": 80574 },
         {
           "file": "images/web/void_allais-1600.webp",
           "width": 1400,
           "height": 980,
-          "bytes": 250082
+          "bytes": 250114
         },
         {
           "file": "images/web/void_allais-2400.webp",
           "width": 1400,
           "height": 980,
-          "bytes": 250082
+          "bytes": 250114
         }
       ]
     },

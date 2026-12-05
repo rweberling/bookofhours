@@ -20,6 +20,11 @@
   "publisher": "Houghton Mifflin",
   "issued": "1906",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "writingsofhenryd13thorrich",
+    "oclc": "507346",
+    "lccn": "06004618"
+  },
   "citedBy": [
     "r-0182"
   ],

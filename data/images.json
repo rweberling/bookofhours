@@ -66,6 +66,11 @@
       "hours": ["void"],
       "weather": [],
       "seasons": []
+    },
+    "locator": {
+      "page": "17",
+      "url": "https://archive.org/details/AlbumPrimoAvrilesqueAlphonseAllaisAllaisAlphonseBtv1b86263801/page/n22/mode/1up",
+      "label": "Internet Archive"
     }
   },
   {
@@ -3281,6 +3286,11 @@
       "issued": "1925",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": { "doi": "10.5962/bhl.title.134115" }
+    },
+    "locator": {
+      "page": "Cover",
+      "url": "https://archive.org/details/CAT31317944/page/n2/mode/1up",
+      "label": "Internet Archive"
     }
   },
   {
@@ -5719,7 +5729,12 @@
         "label": "University of Houston Libraries",
         "url": "https://digitalcollections.lib.uh.edu/concern/images/pc289j955?locale=en#?c=0&m=0&s=0&cv=0&xywh=-39%2C-1%2C2293%2C1195"
       }
-    ]
+    ],
+    "bibliography": "Topsell, Edward. \"Of the Squirrel.\" <em>The History of Four-Footed Beasts and Serpents</em>, G. Sawbridge, T. Williams and T. Johnson, 1658, p. 508. University of Houston Digital Collections.",
+    "title": "Of the Squirrel",
+    "date": "1658",
+    "creator": { "id": "a-edward-topsell", "name": "Edward Topsell" },
+    "institution": "University of Houston Libraries"
   },
   {
     "id": "i-0166",
@@ -5737,7 +5752,18 @@
       "size": [1456, 1066]
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "alt": "A pen-and-ink cartoon of a crowd of squirrels in a park mobbing a man of whom only his trouser legs and buttoned shoes show: they climb his legs, stand begging, perch on his boots and leap at him, under the caption \"Hi, Mister! Scramble a Nut?\""
+    "alt": "A pen-and-ink cartoon of a crowd of squirrels in a park mobbing a man of whom only his trouser legs and buttoned shoes show: they climb his legs, stand begging, perch on his boots and leap at him, under the caption \"Hi, Mister! Scramble a Nut?\"",
+    "bibliography": "Peck, Laurence Freeman. \"Hi, Mister! Scramble a Nut?\" <em>Harvard Lampoon</em>, vol. 46, no. 6, 17 Dec. 1903, p. 121.",
+    "title": "Hi, Mister! Scramble a Nut?",
+    "date": "1903-12-17",
+    "creator": { "id": "a-laurence-freeman-peck", "name": "Laurence Freeman Peck" },
+    "links": [
+      {
+        "role": "cited",
+        "label": "Organization of American Historians",
+        "url": "https://www.oah.org/publications/jah/teaching-the-jah/the-urbanization-of-the-eastern-gray-squirrel-in-the-united-states/exercise-5-scramble-a-nut/"
+      }
+    ]
   },
   {
     "id": "i-0167",
@@ -5762,7 +5788,12 @@
         "label": "Herzog August Bibliothek",
         "url": "https://diglib.hab.de/wdb.php?dir=mss/74-1-aug-2f&distype=thumbs"
       }
-    ]
+    ],
+    "bibliography": "<em>Sammlung geometrischer und perspectivischer, in Farben ausgeführter Zeichnungen</em> [Collection of geometric and perspective drawings executed in colors]. 16th century, manuscript, Herzog August Bibliothek, Wolfenbüttel, Cod. Guelf. 74.1 Aug. 2°, p. 3.",
+    "title": "Sammlung geometrischer und perspectivischer, in Farben ausgeführter Zeichnungen",
+    "date": "1500/1599",
+    "institution": "Herzog August Bibliothek",
+    "shelfmark": "Cod. Guelf. 74.1 Aug. 2°"
   },
   {
     "id": "i-0168",
@@ -6592,7 +6623,15 @@
         "label": "The Met",
         "url": "https://www.metmuseum.org/art/collection/search/290484"
       }
-    ]
+    ],
+    "bibliography": "Emerson, P. H., and T. F. Goodall. Untitled photograph. <em>Life and Landscape on the Norfolk Broads</em>, Sampson Low, Marston, Searle, and Rivington, 1885–1886. Platinum print, The Metropolitan Museum of Art, 2008.669 (1–40).",
+    "date": "1885/1886",
+    "creator": [
+      { "id": "a-peter-henry-emerson", "name": "Peter Henry Emerson" },
+      { "id": "a-t-f-goodall", "name": "T. F. Goodall" }
+    ],
+    "institution": "The Metropolitan Museum of Art",
+    "shelfmark": "2008.669 (1–40)"
   },
   {
     "id": "i-0189",
@@ -6612,7 +6651,17 @@
     "alt": "A video still of reeds and sky reflected in rippling water, the green stems bending into wavy lines across blue sky and drifting cloud.",
     "rights": "http://rightsstatements.org/vocab/InC/1.0/",
     "rightsNote": "living artist — shown as fair use (Ryan, 23 November 2026); to be removed if the artist asks",
-    "rightsNotePrivate": true
+    "rightsNotePrivate": true,
+    "bibliography": "Kaczur, Amy. <em>Messages from the Marsh, Part 5, video still 10</em>. 2026. From <em>Messages from the Marsh, Part 4–6</em>, 2024.",
+    "title": "Messages from the Marsh, Part 5, video still 10",
+    "creator": { "id": "a-amy-kaczur", "name": "Amy Kaczur" },
+    "links": [
+      {
+        "role": "cited",
+        "label": "Amy Kaczur",
+        "url": "http://www.amykaczur.com/2d/messages-from-the-marsh-part-5-video-still-10"
+      }
+    ]
   },
   {
     "id": "i-0190",
@@ -6637,7 +6686,13 @@
         "label": "The Met",
         "url": "https://www.metmuseum.org/art/collection/search/11053"
       }
-    ]
+    ],
+    "bibliography": "Heade, Martin Johnson. <em>Newburyport Meadows</em>. c. 1876–1881, oil on canvas, The Metropolitan Museum of Art, 1985.117.",
+    "title": "Newburyport Meadows",
+    "date": "1876~/1881~",
+    "creator": { "id": "a-martin-johnson-heade", "name": "Martin Johnson Heade", "wikidata": "Q3123472" },
+    "institution": "The Metropolitan Museum of Art",
+    "shelfmark": "1985.117"
   },
   {
     "id": "i-0191",
