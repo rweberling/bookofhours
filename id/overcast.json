@@ -6,7 +6,8 @@
   "vocabulary": "weather",
   "records": [
     "r-0181",
-    "r-0182"
+    "r-0182",
+    "i-0213"
   ],
   "related": {
     "records": [
@@ -19,6 +20,11 @@
         "@id": "https://earthlyhours.com/id/r-0182/",
         "id": "r-0182",
         "name": "Henry David Thoreau, “Journal, April 15, 1855”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0213/",
+        "id": "i-0213",
+        "name": "George Inness, A Gray, Lowery Day"
       }
     ]
   },

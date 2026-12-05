@@ -5456,6 +5456,34 @@
         }
       ]
     },
+    "images/weather_inness_gray_lowery_day.jpg": {
+      "bytes": 584517,
+      "width": 1600,
+      "height": 1106,
+      "sha256": "2c71cebc03451e974582d5e06da55797790bda877a660ad98cd3d72b4e5195f5",
+      "settings": "89e48fac760f",
+      "credit": "4f57b109baa5",
+      "copies": [
+        {
+          "file": "images/web/weather_inness_gray_lowery_day-800.webp",
+          "width": 800,
+          "height": 553,
+          "bytes": 72426
+        },
+        {
+          "file": "images/web/weather_inness_gray_lowery_day-1600.webp",
+          "width": 1600,
+          "height": 1106,
+          "bytes": 530920
+        },
+        {
+          "file": "images/web/weather_inness_gray_lowery_day-2400.webp",
+          "width": 1600,
+          "height": 1106,
+          "bytes": 530920
+        }
+      ]
+    },
     "images/weather_kandinsky_sky_blue.jpg": {
       "bytes": 17365385,
       "width": 6548,

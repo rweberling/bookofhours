@@ -7346,5 +7346,33 @@
       "url": "https://patentimages.storage.googleapis.com/87/a2/5f/b229528d8f1299/US703554-drawings-page-1.png",
       "label": "Google Patents"
     }
+  },
+  {
+    "id": "i-0213",
+    "shownIn": "weather",
+    "file": "images/weather_inness_gray_lowery_day.jpg",
+    "caption": "George Inness, <a href=\"https://davis.emuseum.com/objects/1788/\" target=\"_blank\"><em>A Gray, Lowery Day</em></a> (1877), oil on canvas",
+    "alt": "A painting of a still green stream winding through thick summer growth under a low, heavy gray sky. Willows and tall trees crowd the banks, a dark wooded ridge rises behind, and a few white ducks and one dark duck float on the water.",
+    "display": { "cardPosition": "bottom-left" },
+    "bibliography": "Inness, George. <em>A Gray, Lowery Day</em>. 1877, oil on canvas, Davis Museum at Wellesley College, 1977.35.",
+    "creator": { "id": "a-george-inness", "name": "George Inness", "wikidata": "Q704868" },
+    "title": "A Gray, Lowery Day",
+    "date": "1877",
+    "institution": "Davis Museum at Wellesley College",
+    "shelfmark": "1977.35",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Davis Museum at Wellesley College",
+        "url": "https://davis.emuseum.com/objects/1788/"
+      }
+    ],
+    "source": { "url": "https://www.ebay.com/itm/960164669136", "retrieved": "2026-12-05" },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["overcast"],
+      "seasons": []
+    }
   }
 ]
