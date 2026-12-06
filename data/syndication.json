@@ -74,6 +74,14 @@
       "reading": "r-0105",
       "image": "i-0129",
       "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n3xk63bafl2a"
+    },
+    {
+      "date": "2026-12-06",
+      "stream": "hour",
+      "watch": "fulcrum",
+      "reading": "r-0018",
+      "image": "i-0018",
+      "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n3zxdd3w6o2i"
     }
   ],
   "essays": {
