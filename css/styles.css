@@ -2161,6 +2161,21 @@ button.wander-btn:hover { opacity: 1; color: var(--accent); }
    visitor signs in (syncWanderLock in nav.js); the dial above it
    stays open to everyone. */
 .wander-pane .wander-lock { font-style: italic; margin: 0 0 8px; }
+/* The sign-in button stands out as a button (Ryan, 6 December 2026): a
+   ruled box in the accent colour, at full strength, rather than a faint
+   label. */
+.wander-pane button.wander-lock {
+  display: block; width: fit-content; margin: 4px auto 12px;
+  padding: 9px 20px;
+  font-size: 12px; font-style: normal; letter-spacing: 0.22em;
+  color: var(--accent); opacity: 1;
+  border: 1px solid currentColor; border-radius: 2px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.wander-pane button.wander-lock:hover,
+.wander-pane button.wander-lock:focus-visible {
+  background: var(--accent); color: var(--bg);
+}
 /* Under the lock, in parentheses: what a key is for (and, once signed
    in, thanks). Quieter than the button. */
 .wander-pane .wander-lock-note {
