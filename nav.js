@@ -152,16 +152,17 @@ lock.wanderNote.hidden = open;
 lock.textContent = signedIn ? 'Hold a key to wander' : 'Sign in to wander';
 const choosing = `Choosing ${WANDER_CHOICE[intent] || 'another hour'} is for Wanderers, who keep this book going; the present is open to all.`;
 lock.wanderNote.textContent = signedIn ? `(Thank you for signing in. ${choosing})` : `(${choosing})`;
-// A second way in, for a visitor with no key yet (Ryan, 6 December 2026):
-// the support page, where a Wanderer's key comes with support. Signed in
-// without a key, the button itself goes there.
+// A second way to support the book, for a visitor with no key yet (Ryan,
+// 6 December 2026): the calendar, straight to its DFOS page for purchase
+// (as wherever the calendar is offered). It doesn't bring a key; signed in
+// without one, the button itself goes to the support page.
 if (!signedIn) {
 const support = document.createElement('a');
 support.className = 'wander-lock-support';
-support.href = KEY_HOLDER_URL;
+support.href = 'https://otherwise.dfos.com/p/daily-calendar-feed';
 support.target = '_blank';
 support.rel = 'noopener';
-support.textContent = 'No key yet? Support the project to become a Wanderer \u2192';
+support.textContent = 'No key yet? Support the project: subscribe to the calendar \u2192';
 lock.wanderNote.append(document.createElement('br'), support);
 }
 // Signed in without a key: ask again (dfos-siwd.js keeps this to once a
