@@ -48,7 +48,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 from datafile import creator_names, load  # noqa: E402
-from build_lectio_pages import (latin_name, posts, replace_once, subject_name,  # noqa: E402
+from build_lectio_pages import (latin_name, posts, replace_once, rootify, subject_name,  # noqa: E402
                                 web_version, WEB_WIDTHS)
 from weeks import essay_day, season_of_week, week_days, week_of  # noqa: E402
 
@@ -317,7 +317,7 @@ def render(template, day, ctx):
                      f'<div id="season-reading-body">{card_html(reading, image)}</div>')
     if not turnable:
         t = replace_once(t, r'<span class="season-turn-part" id="season-turn-part">', '<span class="season-turn-part" id="season-turn-part" hidden>')
-    return t
+    return rootify(t)
 
 
 def gloss(subject):

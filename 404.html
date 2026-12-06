@@ -75,6 +75,18 @@
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
+<script>
+  // A doubled folder (/lectio-terra/lectio-terra/sheet-moss, from a crawler
+  // or proxy that ignored a page's <base>): go on to the page it meant.
+  (function () {
+    var p = location.pathname;
+    var fixed = p.replace(/^\/(lectio-terra|days|id)\/(?:\1\/)+/, '/$1/');
+    if (fixed !== p) {
+      if (!/\/$/.test(fixed) && !/\.[a-z0-9]+$/i.test(fixed)) fixed += '/';
+      location.replace(fixed + location.search + location.hash);
+    }
+  })();
+</script>
 
 <!-- shared:frame, from partials/frame.html (run scripts/build_shared.py); edit it there -->
 <div class="outer-frame"></div>

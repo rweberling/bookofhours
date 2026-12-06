@@ -158,7 +158,10 @@ function postBody(entry) {
         const page = new DOMParser().parseFromString(text, 'text/html');
         const post = page.getElementById('season-reading-body');
         if (!post) throw new Error(`${entry.page} has no post in it.`);
-        return post.innerHTML.split(`href="${entry.page}#`).join('href="#');
+        // Written either way: relative, or root-absolute (rootify() in
+        // build_lectio_pages.py).
+        return post.innerHTML.split(`href="/${entry.page}#`).join('href="#')
+          .split(`href="${entry.page}#`).join('href="#');
       })
       .catch(error => { postBodies.delete(entry.page); throw error; }));
   }

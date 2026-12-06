@@ -283,6 +283,31 @@ def post_entry(entry):
     return f'<script type="application/json" id="post-entry">{text}</script>\n'
 
 
+
+# Links written root-absolute (Ryan, 6 December 2026): the pages carry
+# <base href="/">, which browsers honour, but some crawlers, translation
+# proxies and preview fetchers ignore it and stack a relative link onto
+# the folder (/lectio-terra/lectio-terra/sheet-moss). So every relative
+# href, src, poster and srcset outside <script> becomes /…; the base stays
+# for the pages' own scripts. build_days.py uses the same.
+_SKIP = re.compile(r'^(?:[a-z][a-z0-9+.-]*:|/|#|\?|$)', re.I)
+_ATTR = re.compile(r'(\s(?:href|src|poster)=")([^"]*)(")')
+_SRCSET = re.compile(r'(\ssrcset=")([^"]*)(")')
+
+
+def _root(url):
+    return url if _SKIP.match(url) else '/' + url
+
+
+def rootify(html):
+    parts = re.split(r'(<script\b.*?</script>)', html, flags=re.S | re.I)
+    for n in range(0, len(parts), 2):
+        part = _ATTR.sub(lambda m: m.group(1) + _root(m.group(2)) + m.group(3), parts[n])
+        parts[n] = _SRCSET.sub(lambda m: m.group(1) + ', '.join(
+            ' '.join([_root(bit.split()[0])] + bit.split()[1:]) for bit in m.group(2).split(',') if bit.strip())
+            + m.group(3), part)
+    return ''.join(parts)
+
 def render(template, season, entry, subject, alone, post_pages, alts):
     page = entry['page']
     url = f'{SITE}/{page}'
@@ -324,7 +349,7 @@ def render(template, season, entry, subject, alone, post_pages, alts):
     if entry.get('published'):
         t = replace_once(t, r'(?<=<p class="phenomena-list" id="season-reading-observation">)',
                          f'Published {long_date(entry["published"])}')
-    return t
+    return rootify(t)
 
 
 def posts(data):
@@ -394,7 +419,7 @@ def contents(data, by_subject):
                      '<span class="ttp-bracket">]</span></div>', re.S)
     # The menu's Incipit item is the Incipit's own; nothing in it is this page.
     t = replace_once(t, r'<a class="active" href="seasons-incipit.html">', '<a href="seasons-incipit.html">')
-    return t
+    return rootify(t)
 
 
 def rfc822(iso):

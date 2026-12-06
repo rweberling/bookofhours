@@ -192,9 +192,14 @@ const load = name => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${name}
       const asBuilt = document.createElement('div');
       asBuilt.innerHTML = built.getElementById('season-reading-body').innerHTML;
       const og = (document.querySelector('meta[property="og:image"]') || {}).content || '';
+      // The built pages write their links root-absolute (rootify() in
+      // build_lectio_pages.py); the browser's own may be relative.
+      const norm = html => html
+        .replace(/(\s(?:href|src|poster)=")\/(?!\/)/g, '$1')
+        .replace(/(\ssrcset="[^"]*)/g, m => m.replace(/(^|, )(\s*srcset=")?\/(?!\/)/g, '$1$2'));
       return {
-        card: drawn.innerHTML === asBuilt.innerHTML,
-        week: built.getElementById('season-week').innerHTML === document.getElementById('season-week').innerHTML,
+        card: norm(drawn.innerHTML) === norm(asBuilt.innerHTML),
+        week: norm(built.getElementById('season-week').innerHTML) === norm(document.getElementById('season-week').innerHTML),
         canonical: (document.querySelector('link[rel="canonical"]') || {}).href,
         keep: keepPageData().path,
         quote: !!document.getElementById('day-quote'),

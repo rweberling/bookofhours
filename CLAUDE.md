@@ -576,6 +576,13 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   holds the data collection's map, ID rule and open items; a bibliography
   review doc tracks citation questions. Record decisions and open items
   there, not on side branches or in a session's local files.
+- The pages in folders (the essays, `lectio-terra/`, and the days,
+  `days/`) carry `<base href="/">` and also write every link and image
+  root-absolute (`rootify()` in `build_lectio_pages.py`, used by
+  `build_days.py` too; Ryan, 6 December 2026): some crawlers and proxies
+  ignore the base and stacked relative links onto the folder
+  (`/lectio-terra/lectio-terra/sheet-moss`). `404.html` sends any such
+  doubled address on to the page it meant.
 - Rebuilt posts (since 3 November 2026, after the October trial): each
   post in `lectio-data.json` has a `body` listing its pieces
   (`scripts/build_post_manifests.py` makes the lists). Its page is built
