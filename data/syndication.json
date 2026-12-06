@@ -66,6 +66,14 @@
       "stream": "day",
       "post": "dy-0009",
       "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n3wvqu2sbv2z"
+    },
+    {
+      "date": "2026-12-05",
+      "stream": "weather",
+      "conditions": ["clear", "changing", "puddles"],
+      "reading": "r-0105",
+      "image": "i-0129",
+      "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n3xk63bafl2a"
     }
   ],
   "essays": {
