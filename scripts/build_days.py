@@ -445,6 +445,16 @@ def other_pages():
         key = essay_day(essay)
         if essay.get('page') and key not in ctx['by_date'] and key not in ctx['ahead']:
             out[OUT / key / 'index.html'] = render_onward(key, essay)
+    # A coming essay that came out on another day of its week (a day
+    # late): the day it was expected on goes on to it too, so a link to
+    # its placeholder still leads somewhere.
+    for ahead in (load('syndication').get('calendar') or {}).get('essaysAhead', []):
+        key = ahead['date'][5:]
+        keys, number, _ = week_keys(key)
+        essay = essay_of_week(keys, ctx['essays']) if number else None
+        page = OUT / key / 'index.html'
+        if essay and essay.get('page') and key not in ctx['by_date'] and page not in out:
+            out[page] = render_onward(key, essay)
     out[OUT / 'ahead.json'] = json.dumps(
         [{'date': k, 'subject': v} for k, v in ctx['ahead'].items()], ensure_ascii=False) + '\n'
     return out
