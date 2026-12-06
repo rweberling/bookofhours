@@ -205,9 +205,9 @@ def events(config):
         title = f'Lectio Terra: {name}' if name else "Lectio Terra: this week's essay"
         notes = (f"This week's Lectio Terra essay{': ' + name if name else ''}. It comes out on this day "
                  'and takes this place in the calendar once it is published.\n\n'
-                 f'The week: {SITE}/seasons.html?day={day:%m-%d}')
+                 f'Its day: {SITE}/days/{day:%m-%d}/')
         out.append((f'{day:%m-%d}', event(f'essay-ahead-{day:%Y%m%d}', day, title, notes,
-                                          f'{SITE}/seasons.html?day={day:%m-%d}', repeat=False)))
+                                          f'{SITE}/days/{day:%m-%d}/', repeat=False)))
     if not any(d == '12-20' for d, _ in out):  # a card on the eve stands in for it
         out.append(('12-20', event('years-eve', first_on_or_after('12-20', start),
                                    "The Year's Eve", YEARS_EVE, f'{SITE}/seasons.html?day=12-20')))

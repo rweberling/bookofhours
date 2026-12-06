@@ -247,8 +247,16 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   with no card shows the season's essays; a draft is shown only on
   `seasons.html?day=MM-DD&preview`, drawn by `seasons.js` with the same
   markup (`dayCardHTML()`; `check_pages.js` holds the two together). An
-  essay's day (`essayDayKey()`) has no day page: it goes to the essay's
-  own page, which shows the same week. Each day page shows the card with
+  essay's day (`essayDayKey()`) is the essay's own page, which shows the
+  same week; its `days/MM-DD/` only forwards there. Before the essay is
+  published (Ryan, 6 December 2026: essays are often ready only part way
+  through their day), each coming essay in `calendar.essaysAhead` has a
+  placeholder at `days/MM-DD/` (noindex): the week above, "this week's
+  essay, on Orion, comes out on December 6, and will be here once it is
+  published", the subject's gloss where it has a record, and the letters.
+  "Today", the week strips and the calendar's placeholder events all lead
+  there; once the essay is imported the page forwards to it. `days/ahead.json`
+  (built) carries the coming essays to `seasons.js`. Each day page shows the card with
   the week above: its number and dates, its essay
   (the post published within the week) and its seven days. On the
   essay's own day it opens the essay with the same header. With no card

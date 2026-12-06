@@ -328,7 +328,7 @@ function ruleDay(body) {
 // A day's own page: the lightbox at once, the rest once the days are in.
 async function showDayPage() {
   wireFigures(document.getElementById('season-reading-body'));
-  const days = await loadDays();
+  const [days] = await Promise.all([loadDays(), loadAhead()]);
   await loadSeasons();
   const day = days.find(d => d.date === DAY_PAGE);
   if (day) await showDay(day, days);
@@ -358,21 +358,34 @@ function renderWeek(week, currentKey, days, subjects) {
   const nav = document.getElementById('season-week');
   const byDate = new Map(days.map(d => [d.date, d]));
   const essay = week.threshold ? null : essayOfWeek(week);
-  const essayKey = essay ? essayDayKey(essay) : null;
-  const essayLine = essay
-    ? `<p class="season-week-essay">This week\u2019s study: <a href="${escapeHTML(postAddress(essay.season || season.key, essay))}">${escapeHTML(resolveSpeciesFields(essay).species)}</a></p>`
+  let essayKey = essay ? essayDayKey(essay) : null;
+  let essayName = essay ? resolveSpeciesFields(essay).species : '';
+  let essayHref = essay ? postAddress(essay.season || season.key, essay) : '';
+  // A coming essay, not yet published: its day's page is a placeholder
+  // (days/ahead.json, scripts/build_days.py's week_html() keeps the same).
+  if (!essay && !week.threshold) {
+    const coming = week.days.find(d => aheadDays.has(d.key));
+    if (coming) {
+      essayKey = coming.key;
+      essayName = aheadDays.get(coming.key) || 'This week\u2019s essay';
+      essayHref = `/days/${coming.key}/`;
+    }
+  }
+  const essayLine = essayKey
+    ? `<p class="season-week-essay">This week\u2019s study: <a href="${escapeHTML(essayHref)}">${escapeHTML(essayName)}</a></p>`
     : '';
   const items = week.days.map(d => {
     const card = byDate.get(d.key);
     const name = card ? (subjects.get(card.subject) || {}).name || ''
-      : d.key === essayKey ? resolveSpeciesFields(essay).species : '';
+      : d.key === essayKey ? essayName : '';
     const label = `<span class="season-week-date">${d.day}</span>${name ? ` <span class="season-week-subject">${escapeHTML(name)}</span>` : ''}`;
     if (d.key === currentKey) return `<li aria-current="date">${label}</li>`;
-    if (card || d.key === essayKey) return `<li><a href="${escapeHTML(dayHref(d.key, card, essay))}">${label}</a></li>`;
+    if (card) return `<li><a href="${escapeHTML(dayHref(d.key, card, essay))}">${label}</a></li>`;
+    if (d.key === essayKey) return `<li><a href="${escapeHTML(essayHref)}">${label}</a></li>`;
     return `<li class="season-week-empty">${label}</li>`;
   }).join('');
   weekPages = week.days.map(d => d.key).filter(k => byDate.has(k) || k === essayKey);
-  weekPageLinks = new Map(weekPages.map(k => [k, dayHref(k, byDate.get(k), essay)]));
+  weekPageLinks = new Map(weekPages.map(k => [k, byDate.has(k) ? dayHref(k, byDate.get(k), essay) : essayHref]));
   weekPageKey = currentKey;
   if (weekPages.length > 1) document.getElementById('season-turn-part').hidden = false;
   nav.innerHTML = `<p class="season-week-head">${week.threshold ? 'The year\u2019s eve' : `Week ${week.week} · ${weekRangeWords(week)}`}</p>${essayLine}<ol class="season-week-days">${items}</ol>`;
@@ -394,12 +407,27 @@ function leaveDay() {
 // already out in the calendar, the year's feed and on Bluesky expect.
 // Only a draft, with ?preview, is shown here ({ day, days }); a day with
 // no card at all gives null, and the season's essays show as before.
+// The coming essays (days/ahead.json, built by scripts/build_days.py from
+// calendar.essaysAhead): each one's day has a placeholder page until the
+// essay is published. Loaded with the days.
+let aheadDays = new Map();
+let aheadPromise = null;
+function loadAhead() {
+  if (!aheadPromise) {
+    aheadPromise = fetch('/days/ahead.json')
+      .then(response => (response.ok ? response.json() : []))
+      .then(list => { aheadDays = new Map((Array.isArray(list) ? list : []).map(a => [a.date, a.subject || ''])); return aheadDays; })
+      .catch(() => aheadDays);
+  }
+  return aheadPromise;
+}
+
 async function dayToShow() {
   const params = new URLSearchParams(window.location.search);
   if (params.get('season') || params.get('entry')) return null;
   const now = new Date();
   const key = params.get('day') || monthDayKey(now.getMonth() + 1, now.getDate());
-  const days = await loadDays();
+  const [days] = await Promise.all([loadDays(), loadAhead()]);
   const day = days.find(d => d.date === key);
   const onward = href => ({ go: href + window.location.hash });
   if (day) return day.draft ? { day, days } : onward(dayHref(key, day));
@@ -410,6 +438,8 @@ async function dayToShow() {
     const essay = !week.threshold && essayOfWeek(week);
     if (essay && essayDayKey(essay) === key) return onward(dayHref(key, null, essay));
   }
+  // A coming essay's day: its placeholder page.
+  if (aheadDays.has(key)) return onward(`/days/${key}/`);
   return null;
 }
 

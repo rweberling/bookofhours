@@ -168,13 +168,20 @@ def post_address(season, entry):
     return f'/{entry["page"]}' if entry.get('page') else f'seasons.html?season={season}&entry={entry["id"]}'
 
 
-def week_html(key, by_date, essays, names, by_subject):
+def week_html(key, by_date, essays, names, by_subject, ahead=None):
     keys, number, _ = week_keys(key)
     essay = essay_of_week(keys, essays) if number else None
     essay_key = essay_day(essay) if essay else None
     essay_name = subject_name(essay, by_subject.get(essay.get('subject'))) if essay else ''
+    essay_href = post_address(essay['season'], essay) if essay else ''
+    # A coming essay (an essay ahead, not yet published): its day's page
+    # is a placeholder, days/MM-DD/, until the essay is in.
+    if not essay and number:
+        coming = next((k for k in keys if k in (ahead or {})), None)
+        if coming:
+            essay_key, essay_name, essay_href = coming, ahead[coming] or 'This week’s essay', f'/days/{coming}/'
     essay_line = (f'<p class="season-week-essay">This week’s study: '
-                  f'<a href="{esc(post_address(essay["season"], essay))}">{esc(essay_name)}</a></p>') if essay else ''
+                  f'<a href="{esc(essay_href)}">{esc(essay_name)}</a></p>') if essay_key else ''
     items = []
     for k in keys:
         card = by_date.get(k)
@@ -187,7 +194,7 @@ def week_html(key, by_date, essays, names, by_subject):
         elif card:
             items.append(f'<li><a href="/days/{k}/">{label}</a></li>')
         elif k == essay_key:
-            items.append(f'<li><a href="{esc(post_address(essay["season"], essay))}">{label}</a></li>')
+            items.append(f'<li><a href="{esc(essay_href)}">{label}</a></li>')
         else:
             items.append(f'<li class="season-week-empty">{label}</li>')
     head = 'The year’s eve' if number is None else f'Week {number} · {range_words(keys)}'
@@ -277,7 +284,7 @@ def render(template, day, ctx):
     description = describe(day, subject, reading, image)
     card = f'{url}card.jpg?v={card_digest(day, subject, reading, image)}'
     card_alt = f'{title}, the day’s card' + (f'. {image["alt"]}' if image and image.get('alt') else '')
-    week, pages = week_html(key, ctx['by_date'], ctx['essays'], ctx['names'], ctx['subjects'])
+    week, pages = week_html(key, ctx['by_date'], ctx['essays'], ctx['names'], ctx['subjects'], ctx['ahead'])
     _, _, season = week_keys(key)
     turnable = pages > 1 or len(ctx['lectio']['seasons'].get(season) or []) > 1
 
@@ -320,6 +327,65 @@ def render(template, day, ctx):
     return rootify(t)
 
 
+def render_ahead(template, key, name, ctx):
+    """A coming essay's day, until the essay is in (Ryan, 6 December
+    2026: the essays are often ready only part way through their day):
+    the week above, and a note that the essay comes out on this day and
+    will be here, with the letters. Kept out of search (noindex)."""
+    url = f'{SITE}/days/{key}/'
+    when = date_words(key)
+    named = name or 'This week’s essay'
+    title = f'{when}: Lectio Terra, {name}' if name else f'{when}: this week’s essay'
+    subject = next((s for s in ctx['subjects'].values() if name and s.get('name') == name), {})
+    description = (f'{when} in The Earthly Book of Hours: this week’s Lectio Terra essay'
+                   + (f', on {name},' if name else '') + ' comes out today and will be here once it is published.')
+    week, _ = week_html(key, ctx['by_date'], ctx['essays'], ctx['names'], ctx['subjects'], ctx['ahead'])
+    _, _, season = week_keys(key)
+    note = re.sub(r'<(?!/?(em|i)\b)[^>]+>', '', ((subject.get('gloss') or {}).get('text')) or '')
+    body = (f'<p>This week’s <em>Lectio Terra</em> essay{", on " + esc(name) + "," if name else ""} '
+            f'comes out on {when}, and will be here once it is published.</p>'
+            + (f'<p>{note}</p>' if note else '')
+            + '<p>To have it by email, subscribe to <a href="#letters">the letters</a>. '
+              'The week’s other days are above.</p>')
+    t = template
+    t = replace_once(t, r'<head>\n', '<head>\n<!-- Built by scripts/build_days.py from data/syndication.json (calendar.essaysAhead) and seasons.html; edit those, not this. -->\n<base href="/">\n<meta name="robots" content="noindex">\n')
+    t = replace_once(t, r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(description)}">')
+    t = replace_once(t, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{esc(title)}">')
+    t = replace_once(t, r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{esc(description)}">')
+    t = replace_once(t, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">')
+    t = replace_once(t, r'<!-- No fixed canonical link here:[^\n]*\n', f'<link rel="canonical" href="{url}">\n')
+    t = replace_once(t, r'<title>[^<]*</title>', f'<title>{esc(title)} — {BOOK}</title>')
+    t = replace_once(t, r'<body class="season-reading-page">', f'<body class="season-reading-page" data-day="{key}">')
+    t = replace_once(t, r'\s*<!-- For readers and crawlers without JavaScript[^\n]*\n\s*<noscript>.*?</noscript>', '', re.S)
+    t = replace_once(t, r'(?<=aria-describedby="season-reading-subtitle-hint">)(?=</button>)',
+                     f'{season.capitalize()} ✦ {when}')
+    t = replace_once(t, r'(?<=<button class="pane-link" id="season-reading-title" type="button" aria-describedby="season-reading-subtitle-hint">)[^<]*', esc(named))
+    if latin_name(subject):
+        t = replace_once(t, r'(?<=<em id="season-reading-latin">)',
+                         f'<a class="latin-link" href="/id/{subject["id"]}/" title="{esc(gloss(subject))}">{esc(latin_name(subject))}</a>')
+    t = replace_once(t, r'<nav class="season-week" id="season-week" aria-label="This week" hidden></nav>',
+                     f'<nav class="season-week" id="season-week" aria-label="This week">{week}</nav>')
+    t = replace_once(t, r'<div id="season-reading-body"></div>', f'<div id="season-reading-body">{body}</div>')
+    # Nothing to keep or turn to yet: no "turn the page | keep this page".
+    # (hidden, not removed: seasons.js wires the buttons as the page opens).
+    t = replace_once(t, r'<div class="turn-the-page visible season-turn">', '<div class="turn-the-page visible season-turn" style="display: none">')
+    return rootify(t)
+
+
+def render_onward(key, essay):
+    """A published essay's day: a page that goes on to the essay, so a
+    link to its day (shared while the essay was still to come) still
+    leads to it."""
+    to = '/' + essay['page']
+    name = esc(essay.get('title') or 'the essay')
+    return ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+            '<!-- Built by scripts/build_days.py: this day is its essay\'s, which has a page of its own. -->\n'
+            f'<title>{name} — {BOOK}</title>\n<meta name="robots" content="noindex">\n'
+            f'<link rel="canonical" href="{SITE}{to}">\n<meta http-equiv="refresh" content="0; url={to}">\n'
+            f'<script>location.replace({json.dumps(to)} + location.hash);</script>\n</head>\n<body>\n'
+            f'<p><a href="{to}">{name}</a></p>\n</body>\n</html>\n')
+
+
 def gloss(subject):
     """setLatinLine()'s tooltip: the name's gloss, plain, else "About …"."""
     text = re.sub(r'<[^>]+>', '', ((subject.get('gloss') or {}).get('text')) or '')
@@ -334,13 +400,30 @@ def context():
             essays.append({**entry, 'season': season})
     subjects = {r['id']: r for r in load('species') + load('phenomena')}
     days = sorted((d for d in load('days') if not d.get('draft')), key=lambda d: d['date'])
+    by_date = {d['date']: d for d in days}
     return {
+        'ahead': essays_ahead(essays, by_date),
         'lectio': lectio, 'essays': essays, 'subjects': subjects,
         'names': {k: v.get('name') or '' for k, v in subjects.items()},
         'readings': {r['id']: r for r in load('readings') if not r.get('draft')},
         'images': {i['id']: i for i in load('images') if not i.get('draft')},
-        'days': days, 'by_date': {d['date']: d for d in days},
+        'days': days, 'by_date': by_date,
     }
+
+
+def essays_ahead(essays, by_date):
+    """{MM-DD: subject} for each coming essay (data/syndication.json,
+    calendar.essaysAhead, kept by the weekly run from the desk) whose week
+    has no published essay yet and whose day has no card."""
+    out = {}
+    for ahead in (load('syndication').get('calendar') or {}).get('essaysAhead', []):
+        day = date.fromisoformat(ahead['date'])
+        key = f'{day:%m-%d}'
+        keys, number, _ = week_keys(key)
+        if not number or key in by_date or essay_of_week(keys, essays):
+            continue
+        out[key] = ahead.get('subject') or ''
+    return out
 
 
 def pages():
@@ -348,6 +431,23 @@ def pages():
     template = TEMPLATE.read_text(encoding='utf-8')
     ctx = context()
     return {OUT / d['date'] / 'index.html': render(template, d, ctx) for d in ctx['days']}
+
+
+def other_pages():
+    """{path: text} for the days that aren't cards: each coming essay's
+    placeholder, each published essay's forwarding page, and
+    days/ahead.json, the coming essays for seasons.js (its week strip and
+    "Today")."""
+    template = TEMPLATE.read_text(encoding='utf-8')
+    ctx = context()
+    out = {OUT / k / 'index.html': render_ahead(template, k, name, ctx) for k, name in ctx['ahead'].items()}
+    for essay in ctx['essays']:
+        key = essay_day(essay)
+        if essay.get('page') and key not in ctx['by_date'] and key not in ctx['ahead']:
+            out[OUT / key / 'index.html'] = render_onward(key, essay)
+    out[OUT / 'ahead.json'] = json.dumps(
+        [{'date': k, 'subject': v} for k, v in ctx['ahead'].items()], ensure_ascii=False) + '\n'
+    return out
 
 
 CARD_MARK = re.compile(r'<meta property="og:image" content="[^"?]+\?v=([0-9a-f]+)">')
@@ -371,11 +471,15 @@ def stale_pages():
     """Day pages (or their cards) that no longer match the data, and pages
     of days no longer released."""
     built = pages()
+    other = other_pages()
     done = drawn()
     out = [p.relative_to(ROOT).as_posix() for p, html in built.items()
            if not p.exists() or p.read_text(encoding='utf-8') != html or card_due(p, html, done)]
+    out += [p.relative_to(ROOT).as_posix() for p, text in other.items()
+            if not p.exists() or p.read_text(encoding='utf-8') != text]
     if OUT.exists():
-        out += [p.relative_to(ROOT).as_posix() for p in sorted(OUT.glob('*/index.html')) if p not in built]
+        out += [p.relative_to(ROOT).as_posix() for p in sorted(OUT.glob('*/index.html'))
+                if p not in built and p not in other]
     return out
 
 
@@ -390,15 +494,17 @@ def draw_cards(due):
 
 def main(args):
     built = pages()
-    for path, html in built.items():
+    other = other_pages()
+    for path, html in {**built, **other}.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         if not path.exists() or path.read_text(encoding='utf-8') != html:
             path.write_text(html, encoding='utf-8')
             print(f'wrote {path.relative_to(ROOT).as_posix()}')
-    # A day no longer released (set back to draft) loses its page.
+    # A day no longer released (set back to draft), or a placeholder
+    # whose essay has gone, loses its page.
     if OUT.exists():
         for path in sorted(OUT.glob('*/index.html')):
-            if path not in built:
+            if path not in built and path not in other:
                 for f in path.parent.iterdir():
                     f.unlink()  # its page and its card
                 path.parent.rmdir()
