@@ -2171,6 +2171,11 @@ button.wander-btn:hover { opacity: 1; color: var(--accent); }
   line-height: 1.6; text-align: center;
   color: var(--ink-faint);
 }
+/* The second way in, under the note: the support page. */
+.wander-pane .wander-lock-support {
+  display: inline-block; margin-top: 6px;
+  color: var(--accent, inherit); font-style: normal;
+}
 .wander-pane [hidden] { display: none !important; }
 
 /* ── The Weather page (weather.html) ─────────────────────────────

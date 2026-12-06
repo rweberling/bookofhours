@@ -152,6 +152,18 @@ lock.wanderNote.hidden = open;
 lock.textContent = signedIn ? 'Hold a key to wander' : 'Sign in to wander';
 const choosing = `Choosing ${WANDER_CHOICE[intent] || 'another hour'} is for Wanderers, who keep this book going; the present is open to all.`;
 lock.wanderNote.textContent = signedIn ? `(Thank you for signing in. ${choosing})` : `(${choosing})`;
+// A second way in, for a visitor with no key yet (Ryan, 6 December 2026):
+// the support page, where a Wanderer's key comes with support. Signed in
+// without a key, the button itself goes there.
+if (!signedIn) {
+const support = document.createElement('a');
+support.className = 'wander-lock-support';
+support.href = KEY_HOLDER_URL;
+support.target = '_blank';
+support.rel = 'noopener';
+support.textContent = 'No key yet? Support the project to become a Wanderer \u2192';
+lock.wanderNote.append(document.createElement('br'), support);
+}
 // Signed in without a key: ask again (dfos-siwd.js keeps this to once a
 // minute); a key found since unlocks the pane through 'dfossignin'.
 if (!open && dfosSignedIn() && typeof window.dfosRefreshSession === 'function') window.dfosRefreshSession();
