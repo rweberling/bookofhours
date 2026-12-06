@@ -1123,17 +1123,21 @@ let paneDaysBuilt = false;
 async function buildPaneDays() {
   if (paneDaysBuilt) return;
   paneDaysBuilt = true;
-  const [days, subjects] = await Promise.all([loadDays(), loadSubjects()]);
+  const [days, subjects] = await Promise.all([loadDays(), loadSubjects(), loadAhead()]);
   await loadSeasons();
   const now = new Date();
 
-  // This week: the week of the day showing, else today's.
-  const key = weekPageKey || monthDayKey(now.getMonth() + 1, now.getDate());
+  // This week: the week of the day showing (a coming essay's placeholder
+  // included), else today's.
+  const key = weekPageKey || DAY_PAGE || monthDayKey(now.getMonth() + 1, now.getDate());
   const [km, kd] = key.split('-').map(Number);
   const week = weekOf(km, kd, isLeapYear(now.getFullYear()));
   const byDate = new Map(days.map(d => [d.date, d]));
   const essay = week.threshold ? null : essayOfWeek(week);
   const essayKey = essay ? essayDayKey(essay) : null;
+  // A coming essay, not yet published: named, and linked to its day's
+  // placeholder page (days/ahead.json), as in the week strip.
+  const coming = !essay && !week.threshold ? week.days.find(d => aheadDays.has(d.key)) : null;
   const rows = week.days.map(d => {
     const card = byDate.get(d.key);
     const here = d.key === key;
@@ -1142,6 +1146,9 @@ async function buildPaneDays() {
       what = `<a href="${escapeHTML(dayHref(d.key, card))}">${escapeHTML((subjects.get(card.subject) || {}).name || '')}</a>`;
     } else if (d.key === essayKey) {
       what = `<a href="${escapeHTML(dayHref(d.key, null, essay))}"><em>The week\u2019s essay:</em> ${escapeHTML(resolveSpeciesFields(essay).species)}</a>`;
+    } else if (coming && d.key === coming.key) {
+      const name = aheadDays.get(d.key);
+      what = `<a href="/days/${d.key}/"><em>The week\u2019s essay${name ? ':' : ', to come'}</em>${name ? ` ${escapeHTML(name)}` : ''}</a>`;
     }
     return `<li${here ? ' aria-current="date"' : ''}><span class="pane-day-date">${MONTH_NAMES[d.month - 1]} ${d.day}</span><span class="pane-day-what">${here ? '<span class="pane-day-here" aria-hidden="true">\u2726</span> ' : ''}${what}</span></li>`;
   }).join('');
