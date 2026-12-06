@@ -30,9 +30,9 @@ DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270103
 SUMMARY:Lectio Terra: Perihelion
 DESCRIPTION:This week's Lectio Terra essay: Perihelion. It comes out on thi
- s day and takes this place in the calendar once it is published.\n\nThe we
- ek: https://earthlyhours.com/seasons.html?day=01-03
-URL:https://earthlyhours.com/seasons.html?day=01-03
+ s day and takes this place in the calendar once it is published.\n\nIts da
+ y: https://earthlyhours.com/days/01-03/
+URL:https://earthlyhours.com/days/01-03/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -41,9 +41,9 @@ DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:Lectio Terra: this week's essay
 DESCRIPTION:This week's Lectio Terra essay. It comes out on this day and ta
- kes this place in the calendar once it is published.\n\nThe week: https://
- earthlyhours.com/seasons.html?day=01-10
-URL:https://earthlyhours.com/seasons.html?day=01-10
+ kes this place in the calendar once it is published.\n\nIts day: https://e
+ arthlyhours.com/days/01-10/
+URL:https://earthlyhours.com/days/01-10/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1190,9 +1190,9 @@ DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261206
 SUMMARY:Lectio Terra: Orion
 DESCRIPTION:This week's Lectio Terra essay: Orion. It comes out on this day
-  and takes this place in the calendar once it is published.\n\nThe week: h
- ttps://earthlyhours.com/seasons.html?day=12-06
-URL:https://earthlyhours.com/seasons.html?day=12-06
+  and takes this place in the calendar once it is published.\n\nIts day: ht
+ tps://earthlyhours.com/days/12-06/
+URL:https://earthlyhours.com/days/12-06/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1287,9 +1287,9 @@ DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:Lectio Terra: Bay Scallop
 DESCRIPTION:This week's Lectio Terra essay: Bay Scallop. It comes out on th
- is day and takes this place in the calendar once it is published.\n\nThe w
- eek: https://earthlyhours.com/seasons.html?day=12-13
-URL:https://earthlyhours.com/seasons.html?day=12-13
+ is day and takes this place in the calendar once it is published.\n\nIts d
+ ay: https://earthlyhours.com/days/12-13/
+URL:https://earthlyhours.com/days/12-13/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1396,9 +1396,9 @@ DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261221
 SUMMARY:Lectio Terra: Snowy Owl
 DESCRIPTION:This week's Lectio Terra essay: Snowy Owl. It comes out on this
-  day and takes this place in the calendar once it is published.\n\nThe wee
- k: https://earthlyhours.com/seasons.html?day=12-21
-URL:https://earthlyhours.com/seasons.html?day=12-21
+  day and takes this place in the calendar once it is published.\n\nIts day
+ : https://earthlyhours.com/days/12-21/
+URL:https://earthlyhours.com/days/12-21/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
