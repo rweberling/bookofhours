@@ -1185,14 +1185,30 @@ URL:https://earthlyhours.com/days/12-05/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:essay-ahead-20261206@earthlyhours.com
+UID:lt-0037-first@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261206
 SUMMARY:Lectio Terra: Orion
-DESCRIPTION:This week's Lectio Terra essay: Orion. It comes out on this day
-  and takes this place in the calendar once it is published.\n\nIts day: ht
- tps://earthlyhours.com/days/12-06/
-URL:https://earthlyhours.com/days/12-06/
+DESCRIPTION:al-Jabbār\n\nI’ve never really been able to identify constel
+ lations. Even the easy ones—yes\, even the Big Dipper\, which\, it turns
+  out\, isn't technically a constellation at all but an asterism tucked ins
+ ide the…\n\nWith William Hazlitt\, Walter de la Mare\, Adrienne Rich.\n\
+ nRead the essay: https://earthlyhours.com/lectio-terra/orion/
+URL:https://earthlyhours.com/lectio-terra/orion/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lt-0037@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20271206
+RRULE:FREQ=YEARLY
+SUMMARY:Lectio Terra: Orion
+DESCRIPTION:al-Jabbār\n\nI’ve never really been able to identify constel
+ lations. Even the easy ones—yes\, even the Big Dipper\, which\, it turns
+  out\, isn't technically a constellation at all but an asterism tucked ins
+ ide the…\n\nWith William Hazlitt\, Walter de la Mare\, Adrienne Rich.\n\
+ nRead the essay: https://earthlyhours.com/lectio-terra/orion/
+URL:https://earthlyhours.com/lectio-terra/orion/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
