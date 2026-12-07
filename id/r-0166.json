@@ -21,14 +21,17 @@
         {
           "id": "a-thomas-browne",
           "name": "Thomas Browne",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q313925"
         }
       ],
       "publisher": "Hen. Brome",
       "issued": "1658",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "hydriotaphiaurne00browuoft"
+        "internetArchive": "hydriotaphiaurne00browuoft",
+        "openlibrary": "OL7126728M",
+        "doi": "10.5962/bhl.title.19239"
       }
     }
   },

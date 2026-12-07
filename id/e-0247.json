@@ -7,14 +7,17 @@
     {
       "id": "a-daniel-cady-eaton",
       "name": "Daniel Cady Eaton",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q5216728"
     }
   ],
   "publisher": "S. E. Cassino",
   "issued": "1879",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
-    "internetArchive": "fernsofnorthamer01eato"
+    "internetArchive": "fernsofnorthamer01eato",
+    "openlibrary": "OL14105214M",
+    "lccn": "05024143"
   },
   "citedBy": [
     "i-0203"

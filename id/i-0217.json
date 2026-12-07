@@ -26,6 +26,14 @@
   },
   "alt": "A brown-toned photograph mounted on card: the Orion Nebula, a bright, ragged cloud of glowing gas with a smaller wisp below it, against a dark field of stars, over a printed label.",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co486047/photograph-of-the-great-nebula-in-orion-1883"
+    }
+  ],
+  "institution": "Science Museum Group",
   "related": {
     "about": [
       {

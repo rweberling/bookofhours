@@ -1851,7 +1851,7 @@
         "publisher": "Henry Holt and Company",
         "issued": "1916",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "wikidata": "Q6925009" }
+        "identifiers": { "wikidata": "Q6925009", "lccn": "16023235" }
       }
     },
     "lectio": { "post": "lt-0004", "place": 2 },
@@ -3465,7 +3465,11 @@
         "publisher": "Joseph J. White, Inc.",
         "issued": "1925",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "doi": "10.5962/bhl.title.134115" }
+        "identifiers": {
+          "doi": "10.5962/bhl.title.134115",
+          "internetArchive": "CAT31317944",
+          "oclc": "910167882"
+        }
       }
     },
     "lectio": { "post": "lt-0021", "place": 1 },
@@ -6992,11 +6996,22 @@
         "id": "e-0244",
         "type": "book",
         "title": "Hydriotaphia, Urne-Buriall, or, A Discourse of the Sepulchrall Urnes Lately Found in Norfolk. Together with The Garden of Cyrus",
-        "contributors": [{ "id": "a-thomas-browne", "name": "Thomas Browne", "role": "author" }],
+        "contributors": [
+          {
+            "id": "a-thomas-browne",
+            "name": "Thomas Browne",
+            "role": "author",
+            "wikidata": "Q313925"
+          }
+        ],
         "publisher": "Hen. Brome",
         "issued": "1658",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "internetArchive": "hydriotaphiaurne00browuoft" }
+        "identifiers": {
+          "internetArchive": "hydriotaphiaurne00browuoft",
+          "openlibrary": "OL7126728M",
+          "doi": "10.5962/bhl.title.19239"
+        }
       }
     },
     "tags": {
@@ -7031,17 +7046,22 @@
         "type": "book",
         "title": "Of the Nature of Things: A Metrical Translation",
         "contributors": [
-          { "id": "a-lucretius", "name": "Lucretius", "role": "author" },
+          { "id": "a-lucretius", "name": "Lucretius", "role": "author", "wikidata": "Q47154" },
           {
             "id": "a-william-ellery-leonard",
             "name": "William Ellery Leonard",
-            "role": "translator"
+            "role": "translator",
+            "wikidata": "Q1485047"
           }
         ],
         "publisher": "J. M. Dent; E. P. Dutton",
         "issued": "1916",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "internetArchive": "ofnatureofthings00lucrrich" }
+        "identifiers": {
+          "internetArchive": "ofnatureofthings00lucrrich",
+          "openlibrary": "OL7027758M",
+          "lccn": "17018731"
+        }
       }
     },
     "tags": {
@@ -7080,7 +7100,8 @@
           {
             "id": "a-frances-theodora-parsons",
             "name": "Frances Theodora Parsons",
-            "role": "author"
+            "role": "author",
+            "wikidata": "Q4815074"
           }
         ],
         "publisher": "Charles Scribner’s Sons",
@@ -7121,11 +7142,12 @@
         "type": "book",
         "title": "Travels into North America, vol. 1",
         "contributors": [
-          { "id": "a-pehr-kalm", "name": "Pehr Kalm", "role": "author" },
+          { "id": "a-pehr-kalm", "name": "Pehr Kalm", "role": "author", "wikidata": "Q719204" },
           {
             "id": "a-johann-reinhold-forster",
             "name": "John Reinhold Forster",
-            "role": "translator"
+            "role": "translator",
+            "wikidata": "Q213570"
           }
         ],
         "publisher": "William Eyres",
@@ -7166,12 +7188,21 @@
         "type": "book",
         "title": "Snow-Bound: A Winter Idyl",
         "contributors": [
-          { "id": "a-john-greenleaf-whittier", "name": "John Greenleaf Whittier", "role": "author" }
+          {
+            "id": "a-john-greenleaf-whittier",
+            "name": "John Greenleaf Whittier",
+            "role": "author",
+            "wikidata": "Q458372"
+          }
         ],
         "publisher": "Ticknor and Fields",
         "issued": "1866",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "internetArchive": "snowboundwinteri01whit" }
+        "identifiers": {
+          "internetArchive": "snowboundwinteri01whit",
+          "openlibrary": "OL14487378M",
+          "lccn": "07021855"
+        }
       }
     },
     "tags": {
@@ -7206,12 +7237,23 @@
         "id": "e-0251",
         "type": "book",
         "title": "Bleak House",
-        "contributors": [{ "id": "a-charles-dickens", "name": "Charles Dickens", "role": "author" }],
+        "contributors": [
+          {
+            "id": "a-charles-dickens",
+            "name": "Charles Dickens",
+            "role": "author",
+            "wikidata": "Q5686"
+          }
+        ],
         "publisher": "Bradbury and Evans",
         "issued": "1853",
         "original-date": "1852",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "internetArchive": "bleakhouse00dickrich" }
+        "identifiers": {
+          "internetArchive": "bleakhouse00dickrich",
+          "openlibrary": "OL23281904M",
+          "lccn": "06036371"
+        }
       }
     },
     "tags": {
@@ -7238,12 +7280,23 @@
         "id": "e-0251",
         "type": "book",
         "title": "Bleak House",
-        "contributors": [{ "id": "a-charles-dickens", "name": "Charles Dickens", "role": "author" }],
+        "contributors": [
+          {
+            "id": "a-charles-dickens",
+            "name": "Charles Dickens",
+            "role": "author",
+            "wikidata": "Q5686"
+          }
+        ],
         "publisher": "Bradbury and Evans",
         "issued": "1853",
         "original-date": "1852",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "internetArchive": "bleakhouse00dickrich" }
+        "identifiers": {
+          "internetArchive": "bleakhouse00dickrich",
+          "openlibrary": "OL23281904M",
+          "lccn": "06036371"
+        }
       }
     },
     "tags": {
@@ -7270,11 +7323,18 @@
         "id": "e-0252",
         "type": "book",
         "title": "Poems",
-        "contributors": [{ "id": "a-ernest-dowson", "name": "Ernest Dowson", "role": "author" }],
+        "contributors": [
+          {
+            "id": "a-ernest-dowson",
+            "name": "Ernest Dowson",
+            "role": "author",
+            "wikidata": "Q1231493"
+          }
+        ],
         "publisher": "John Lane",
         "issued": "1905",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "internetArchive": "poemsdows00dowsuoft" }
+        "identifiers": { "internetArchive": "poemsdows00dowsuoft", "openlibrary": "OL7240318M" }
       }
     },
     "tags": {
@@ -7303,12 +7363,21 @@
         "type": "book",
         "title": "Snow-Bound: A Winter Idyl",
         "contributors": [
-          { "id": "a-john-greenleaf-whittier", "name": "John Greenleaf Whittier", "role": "author" }
+          {
+            "id": "a-john-greenleaf-whittier",
+            "name": "John Greenleaf Whittier",
+            "role": "author",
+            "wikidata": "Q458372"
+          }
         ],
         "publisher": "Ticknor and Fields",
         "issued": "1866",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "internetArchive": "snowboundwinteri01whit" }
+        "identifiers": {
+          "internetArchive": "snowboundwinteri01whit",
+          "openlibrary": "OL14487378M",
+          "lccn": "07021855"
+        }
       }
     },
     "tags": {
@@ -7343,7 +7412,12 @@
             "role": "author",
             "wikidata": "Q4441"
           },
-          { "id": "a-t-w-higginson", "name": "T. W. Higginson", "role": "editor" },
+          {
+            "id": "a-t-w-higginson",
+            "name": "T. W. Higginson",
+            "role": "editor",
+            "wikidata": "Q707838"
+          },
           {
             "id": "a-mabel-loomis-todd",
             "name": "Mabel Loomis Todd",
@@ -7354,7 +7428,11 @@
         "publisher": "Roberts Brothers",
         "issued": "1891",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "internetArchive": "poemsbyemilyd00dickrich" }
+        "identifiers": {
+          "internetArchive": "poemsbyemilyd00dickrich",
+          "oclc": "1107336",
+          "openlibrary": "OL7245839M"
+        }
       }
     },
     "tags": {
@@ -7461,11 +7539,13 @@
         "id": "e-0254",
         "type": "book",
         "title": "The Land of Little Rain",
-        "contributors": [{ "id": "a-mary-austin", "name": "Mary Austin", "role": "author" }],
+        "contributors": [
+          { "id": "a-mary-austin", "name": "Mary Austin", "role": "author", "wikidata": "Q477999" }
+        ],
         "publisher": "Houghton, Mifflin",
         "issued": "1903",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "internetArchive": "cu31924030995108" }
+        "identifiers": { "internetArchive": "cu31924030995108", "lccn": "03026358" }
       }
     },
     "tags": {
@@ -7509,7 +7589,7 @@
         "publisher": "Henry Holt and Company",
         "issued": "1916",
         "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-        "identifiers": { "wikidata": "Q6925009" }
+        "identifiers": { "wikidata": "Q6925009", "lccn": "16023235" }
       }
     },
     "tags": {
@@ -7582,7 +7662,12 @@
             "role": "author",
             "wikidata": "Q4441"
           },
-          { "id": "a-t-w-higginson", "name": "T. W. Higginson", "role": "editor" },
+          {
+            "id": "a-t-w-higginson",
+            "name": "T. W. Higginson",
+            "role": "editor",
+            "wikidata": "Q707838"
+          },
           {
             "id": "a-mabel-loomis-todd",
             "name": "Mabel Loomis Todd",
@@ -7663,7 +7748,11 @@
     "text": "<p>Orion, the subject of this landscape, was the classical Nimrod; and is called by Homer, “a hunter of shadows, himself a shade.” He was the son of Neptune; and having lost an eye in some affray between the Gods and men, was told that if he would go to meet the rising sun he would recover his sight. He is represented setting out on his journey, with men on his shoulders to guide him, a bow in his hand, and Diana in the clouds greeting him. He stalks along, a giant upon earth, and reels and falters in his gait, as if just awakened out of sleep, or uncertain of his way;⁠—you see his blindness, though his back is turned. Mists rise around him, and veil the sides of the green forests; earth is dank and fresh with dews, the “gray dawn and the Pleiades before him dance,” and in the distance are seen the blue hills and sullen ocean. Nothing was ever more finely conceived or done. It breathes the spirit of the morning; its moisture, its repose, its obscurity, waiting the miracle of light to kindle it into smiles; the whole is, like the principal figure in it, “a forerunner of the dawn.” The same atmosphere tinges and imbues every object, the same dull light “shadowy sets off” the face of nature: one feeling of vastness, of strangeness, and of primeval forms pervades the painter’s canvas, and we are thrown back upon the first integrity of things.</p>",
     "citation": {
       "display": "William Hazlitt. “<a href=\"https://hdl.handle.net/2027/uc2.ark:/13960/t43r0x52s?urlappend=%3Bseq=244\" rel=\"noopener\" target=\"_blank\">On a Landscape of Nicolas Poussin</a>.” <em>London Magazine</em> (August 1821): 176-179. Rpt. <em>Table-Talk: Essays on Men and Manners</em>. Ed. William Carew Hazlitt. London: George Bell, 1878: 232-240. 232.",
-      "edition": { "id": "e-0258", "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/" }
+      "edition": {
+        "id": "e-0258",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "hathitrust": "007320510", "oclc": "28387688" }
+      }
     },
     "lectio": { "post": "lt-0037", "place": 1 },
     "tags": {
@@ -7679,7 +7768,11 @@
     "text": "The abode of the nightingale is bare,<br>Flowered frost congeals in the gelid air,<br>The fox howls from his frozen lair:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alas, my loved one is gone,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I am alone;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is winter.<br><br>Once the pink cast a winy smell,<br>The wild bee hung in the hyacinth bell,<br>Light in effulgence of beauty fell:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alas, my loved one is gone,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I am alone;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is winter.<br><br>My candle a silent fire doth shed,<br>Starry Orion hunts o’erhead;<br>Come moth, come shadow, the world is dead:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alas, my loved one is gone,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I am alone;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is winter.",
     "citation": {
       "display": "Walter de la Mare. “<a href=\"https://hdl.handle.net/2027/uc1.$b163266?urlappend=%3Bseq=26%3Bownerid=9007199258821966-30\" rel=\"noopener\" target=\"_blank\">Alone</a>.” <em>Motley and Other Poems</em>. New York: Henry Holt and Company, 1918. 14.",
-      "edition": { "id": "e-0259", "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/" }
+      "edition": {
+        "id": "e-0259",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "hathitrust": "006639643", "oclc": "1725996", "lccn": "18012940" }
+      }
     },
     "lectio": { "post": "lt-0037", "place": 2 },
     "tags": {
@@ -7696,7 +7789,15 @@
     "text": "Pity is not your forte.<br>Calmly you ache up there<br>pinned aloft in your crow’s nest,<br>my speechless pirate!<br>You take it all for granted<br>and when I look you back<br><br>it’s with a starlike eye<br>shooting its cold and egotistical spear<br>where it can do least damage.<br>Breathe deep! No hurt, no pardon<br>out here in the cold with you<br>you with your back to the wall.",
     "citation": {
       "display": "Adrienne Rich. “Orion.” 1965. <em>Leaflets: Poems, 1965-1968</em>. 1969. Rpt. <em>Collected Poems: 1950-2012</em>. New York: Norton, 2016. 232.",
-      "edition": { "id": "e-0260" }
+      "edition": {
+        "id": "e-0260",
+        "identifiers": {
+          "isbn": "9780393285116",
+          "oclc": "945884981",
+          "lccn": "2016009163",
+          "openlibrary": "OL27202324M"
+        }
+      }
     },
     "lectio": { "post": "lt-0037", "place": 3 },
     "tags": {

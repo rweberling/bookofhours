@@ -15,7 +15,9 @@
   "issued": "1820",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
-    "internetArchive": "2543055RX3.nlm.nih.gov"
+    "internetArchive": "2543055RX3.nlm.nih.gov",
+    "oclc": "14845314",
+    "lccn": "34032301"
   },
   "citedBy": [
     "i-0204"

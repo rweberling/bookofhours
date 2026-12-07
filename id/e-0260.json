@@ -1,6 +1,12 @@
 {
   "@id": "https://earthlyhours.com/id/e-0260/",
   "id": "e-0260",
+  "identifiers": {
+    "isbn": "9780393285116",
+    "oclc": "945884981",
+    "lccn": "2016009163",
+    "openlibrary": "OL27202324M"
+  },
   "citedBy": [
     "r-0185"
   ],

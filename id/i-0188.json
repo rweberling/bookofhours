@@ -38,11 +38,13 @@
   "creator": [
     {
       "id": "a-peter-henry-emerson",
-      "name": "Peter Henry Emerson"
+      "name": "Peter Henry Emerson",
+      "wikidata": "Q515839"
     },
     {
       "id": "a-t-f-goodall",
-      "name": "T. F. Goodall"
+      "name": "T. F. Goodall",
+      "wikidata": "Q21460246"
     }
   ],
   "institution": "The Metropolitan Museum of Art",

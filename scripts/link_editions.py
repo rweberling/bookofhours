@@ -233,7 +233,6 @@ def main(args):
         if 'hathitrust' in have:
             by_record[have['hathitrust']].append(f'{img["id"]} {edition["id"]}')
 
-    # BHL DOIs, once per edition, on every copy that shares its e- ID.
     copies = defaultdict(list)
     for r in readings:
         if not r.get('draft') and (r.get('citation') or {}).get('edition'):
@@ -241,6 +240,21 @@ def main(args):
     for img in images:
         if not img.get('draft') and img.get('edition'):
             copies[img['edition']['id']].append((img['id'], img['edition']))
+
+    # The scans above are read one record at a time, so what one copy's
+    # scan gave goes onto every copy that shares its e- ID (check_data.py
+    # holds them alike).
+    for eid, held in copies.items():
+        merged = {}
+        for _, copy in held:
+            for k, v in (copy.get('identifiers') or {}).items():
+                merged.setdefault(k, v)
+        for _, copy in held:
+            have = copy.setdefault('identifiers', {})
+            for k, v in merged.items():
+                have.setdefault(k, v)
+
+    # BHL DOIs, once per edition, on every copy that shares its e- ID.
     for eid, held in sorted(copies.items()):
         edition = held[0][1]
         if (edition.get('identifiers') or {}).get('doi'):

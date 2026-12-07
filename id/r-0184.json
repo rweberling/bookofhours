@@ -7,7 +7,12 @@
     "display": "Walter de la Mare. “<a href=\"https://hdl.handle.net/2027/uc1.$b163266?urlappend=%3Bseq=26%3Bownerid=9007199258821966-30\" rel=\"noopener\" target=\"_blank\">Alone</a>.” <em>Motley and Other Poems</em>. New York: Henry Holt and Company, 1918. 14.",
     "edition": {
       "id": "e-0259",
-      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "hathitrust": "006639643",
+        "oclc": "1725996",
+        "lccn": "18012940"
+      }
     }
   },
   "lectio": {

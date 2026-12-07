@@ -21,12 +21,14 @@
         {
           "id": "a-pehr-kalm",
           "name": "Pehr Kalm",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q719204"
         },
         {
           "id": "a-johann-reinhold-forster",
           "name": "John Reinhold Forster",
-          "role": "translator"
+          "role": "translator",
+          "wikidata": "Q213570"
         }
       ],
       "publisher": "William Eyres",

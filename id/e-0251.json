@@ -7,7 +7,8 @@
     {
       "id": "a-charles-dickens",
       "name": "Charles Dickens",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q5686"
     }
   ],
   "publisher": "Bradbury and Evans",
@@ -15,7 +16,9 @@
   "original-date": "1852",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
-    "internetArchive": "bleakhouse00dickrich"
+    "internetArchive": "bleakhouse00dickrich",
+    "openlibrary": "OL23281904M",
+    "lccn": "06036371"
   },
   "citedBy": [
     "r-0171",

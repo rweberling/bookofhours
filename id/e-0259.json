@@ -2,6 +2,11 @@
   "@id": "https://earthlyhours.com/id/e-0259/",
   "id": "e-0259",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "hathitrust": "006639643",
+    "oclc": "1725996",
+    "lccn": "18012940"
+  },
   "citedBy": [
     "r-0184"
   ],

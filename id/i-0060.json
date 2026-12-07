@@ -44,7 +44,11 @@
       }
     ],
     "publisher": "Saalfield Publishing",
-    "issued": "1916"
+    "issued": "1916",
+    "identifiers": {
+      "hathitrust": "005062892",
+      "oclc": "3695931"
+    }
   },
   "creator": {
     "id": "a-virginia-albert",

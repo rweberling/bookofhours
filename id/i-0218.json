@@ -26,6 +26,14 @@
   },
   "alt": "A painting of a wooded landscape under a cloudy sky: the giant Orion strides to the right with a bow and quiver, a small man standing on his shoulders to guide him, while a goddess watches from a cloud above and two figures look on from the hollow below.",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "links": [
+    {
+      "role": "cited",
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/437326"
+    }
+  ],
+  "institution": "The Metropolitan Museum of Art",
   "related": {
     "about": [
       {

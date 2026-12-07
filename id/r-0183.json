@@ -7,7 +7,11 @@
     "display": "William Hazlitt. “<a href=\"https://hdl.handle.net/2027/uc2.ark:/13960/t43r0x52s?urlappend=%3Bseq=244\" rel=\"noopener\" target=\"_blank\">On a Landscape of Nicolas Poussin</a>.” <em>London Magazine</em> (August 1821): 176-179. Rpt. <em>Table-Talk: Essays on Men and Manners</em>. Ed. William Carew Hazlitt. London: George Bell, 1878: 232-240. 232.",
     "edition": {
       "id": "e-0258",
-      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "hathitrust": "007320510",
+        "oclc": "28387688"
+      }
     }
   },
   "lectio": {

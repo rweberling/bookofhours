@@ -21,14 +21,16 @@
         {
           "id": "a-mary-austin",
           "name": "Mary Austin",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q477999"
         }
       ],
       "publisher": "Houghton, Mifflin",
       "issued": "1903",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "cu31924030995108"
+        "internetArchive": "cu31924030995108",
+        "lccn": "03026358"
       }
     }
   },

@@ -18,7 +18,10 @@
   "edition": {
     "id": "e-0161",
     "title": "Album primo-avrilesque",
-    "issued": "1897"
+    "issued": "1897",
+    "identifiers": {
+      "internetArchive": "AlbumPrimoAvrilesqueAlphonseAllaisAllaisAlphonseBtv1b86263801"
+    }
   },
   "date": "1897",
   "institution": null,

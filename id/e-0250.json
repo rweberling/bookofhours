@@ -7,14 +7,17 @@
     {
       "id": "a-john-greenleaf-whittier",
       "name": "John Greenleaf Whittier",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q458372"
     }
   ],
   "publisher": "Ticknor and Fields",
   "issued": "1866",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
-    "internetArchive": "snowboundwinteri01whit"
+    "internetArchive": "snowboundwinteri01whit",
+    "openlibrary": "OL14487378M",
+    "lccn": "07021855"
   },
   "citedBy": [
     "r-0170",

@@ -21,14 +21,16 @@
         {
           "id": "a-ernest-dowson",
           "name": "Ernest Dowson",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q1231493"
         }
       ],
       "publisher": "John Lane",
       "issued": "1905",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "poemsdows00dowsuoft"
+        "internetArchive": "poemsdows00dowsuoft",
+        "openlibrary": "OL7240318M"
       }
     }
   },

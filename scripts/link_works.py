@@ -20,7 +20,8 @@ A match is written only when it is confident:
     translation, Q3331189, as the Biodiversity Heritage Library's imported
     records are) are left out: the link is to the work. So are single
     poems (Q5185279), since an edition is a book and its work the book,
-    and single copies of a book (Q53731850).
+    nor any item Wikidata describes as a "poem" (some are classed only as
+    literary works), and single copies of a book (Q53731850).
   - an article with a DOI: the Wikidata item carrying that DOI (P356).
 
 Everything else is listed with its candidates for a person to choose, and
@@ -44,10 +45,11 @@ AGENT = 'EarthlyHours/1.0 (https://earthlyhours.com; linking works to Wikidata)'
 BATCH = 25          # authors (or DOIs) per query
 PAUSE = 65          # seconds between queries
 
-WORKS = '''SELECT ?author ?work ?label WHERE {
+WORKS = '''SELECT ?author ?work ?label ?desc WHERE {
   VALUES ?author { %s }
   ?work wdt:P50 ?author ; rdfs:label ?label .
   FILTER(LANG(?label) = "en")
+  OPTIONAL { ?work schema:description ?desc . FILTER(LANG(?desc) = "en") }
   FILTER NOT EXISTS { ?work wdt:P629 ?of }
   FILTER NOT EXISTS { ?work wdt:P31 wd:Q3331189 }
   FILTER NOT EXISTS { ?work wdt:P31 wd:Q5185279 }
@@ -143,6 +145,11 @@ def main(args):
         rows = query(WORKS % ' '.join(f'wd:{a}' for a in batch))
         for row in rows:
             author = row['author']['value'].rsplit('/', 1)[-1]
+            # A single poem classed only as a literary work (Auden's "The
+            # Shield of Achilles", Q7763808, 7 December 2026): its
+            # description gives it away. "poems" (a collection) still counts.
+            if re.search(r'\bpoem\b', row.get('desc', {}).get('value', ''), re.I):
+                continue
             works[(author, words(row['label']['value']))].add(row['work']['value'].rsplit('/', 1)[-1])
     for eid, alist in books.items():
         title = words(todo[eid][0][1].get('title'))

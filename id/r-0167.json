@@ -21,19 +21,23 @@
         {
           "id": "a-lucretius",
           "name": "Lucretius",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q47154"
         },
         {
           "id": "a-william-ellery-leonard",
           "name": "William Ellery Leonard",
-          "role": "translator"
+          "role": "translator",
+          "wikidata": "Q1485047"
         }
       ],
       "publisher": "J. M. Dent; E. P. Dutton",
       "issued": "1916",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "ofnatureofthings00lucrrich"
+        "internetArchive": "ofnatureofthings00lucrrich",
+        "openlibrary": "OL7027758M",
+        "lccn": "17018731"
       }
     }
   },

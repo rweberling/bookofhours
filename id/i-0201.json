@@ -8,7 +8,8 @@
   "bibliography": "Browne, Thomas. Frontispiece to <em>The Garden of Cyrus</em>. In <em>Hydriotaphia, Urne-Buriall … Together with The Garden of Cyrus</em>, Hen. Brome, 1658.",
   "creator": {
     "id": "a-thomas-browne",
-    "name": "Thomas Browne"
+    "name": "Thomas Browne",
+    "wikidata": "Q313925"
   },
   "title": "The quincunx (Quid Quincunce speciosius)",
   "date": "1658",
@@ -26,14 +27,17 @@
       {
         "id": "a-thomas-browne",
         "name": "Thomas Browne",
-        "role": "author"
+        "role": "author",
+        "wikidata": "Q313925"
       }
     ],
     "publisher": "Hen. Brome",
     "issued": "1658",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": {
-      "internetArchive": "hydriotaphiaurne00browuoft"
+      "internetArchive": "hydriotaphiaurne00browuoft",
+      "openlibrary": "OL7126728M",
+      "doi": "10.5962/bhl.title.19239"
     }
   },
   "locator": {

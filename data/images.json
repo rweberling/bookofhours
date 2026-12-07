@@ -43,7 +43,12 @@
     "bibliography": "Allais, Alphonse. \"Ronde de pochards dans le brouillard.\" <em>Album primo-avrilesque</em>, 1897.",
     "creator": { "id": "a-alphonse-allais", "name": "Alphonse Allais", "wikidata": "Q371905" },
     "title": "Ronde de pochards dans le brouillard [Dance of drunks in the fog]",
-    "edition": { "id": "e-0161", "title": "Album primo-avrilesque", "issued": "1897" },
+    "edition": {
+      "id": "e-0161",
+      "title": "Album primo-avrilesque",
+      "issued": "1897",
+      "identifiers": { "internetArchive": "AlbumPrimoAvrilesqueAlphonseAllaisAllaisAlphonseBtv1b86263801" }
+    },
     "date": "1897",
     "institution": null,
     "links": [
@@ -1910,7 +1915,8 @@
         { "id": "a-virginia-albert", "name": "Virginia Albert", "role": "illustrator" }
       ],
       "publisher": "Saalfield Publishing",
-      "issued": "1916"
+      "issued": "1916",
+      "identifiers": { "hathitrust": "005062892", "oclc": "3695931" }
     },
     "creator": { "id": "a-virginia-albert", "name": "Virginia Albert" },
     "locator": {
@@ -3291,7 +3297,11 @@
       "publisher": "Joseph J. White, Inc.",
       "issued": "1925",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-      "identifiers": { "doi": "10.5962/bhl.title.134115" }
+      "identifiers": {
+        "doi": "10.5962/bhl.title.134115",
+        "internetArchive": "CAT31317944",
+        "oclc": "910167882"
+      }
     },
     "locator": {
       "page": "Cover",
@@ -5739,7 +5749,7 @@
     "bibliography": "Topsell, Edward. \"Of the Squirrel.\" <em>The History of Four-Footed Beasts and Serpents</em>, G. Sawbridge, T. Williams and T. Johnson, 1658, p. 508. University of Houston Digital Collections.",
     "title": "Of the Squirrel",
     "date": "1658",
-    "creator": { "id": "a-edward-topsell", "name": "Edward Topsell" },
+    "creator": { "id": "a-edward-topsell", "name": "Edward Topsell", "wikidata": "Q3048705" },
     "institution": "University of Houston Libraries"
   },
   {
@@ -6633,8 +6643,8 @@
     "bibliography": "Emerson, P. H., and T. F. Goodall. Untitled photograph. <em>Life and Landscape on the Norfolk Broads</em>, Sampson Low, Marston, Searle, and Rivington, 1885–1886. Platinum print, The Metropolitan Museum of Art, 2008.669 (1–40).",
     "date": "1885/1886",
     "creator": [
-      { "id": "a-peter-henry-emerson", "name": "Peter Henry Emerson" },
-      { "id": "a-t-f-goodall", "name": "T. F. Goodall" }
+      { "id": "a-peter-henry-emerson", "name": "Peter Henry Emerson", "wikidata": "Q515839" },
+      { "id": "a-t-f-goodall", "name": "T. F. Goodall", "wikidata": "Q21460246" }
     ],
     "institution": "The Metropolitan Museum of Art",
     "shelfmark": "2008.669 (1–40)"
@@ -7026,7 +7036,7 @@
     "caption": "The quincunx, facing the title page of Thomas Browne’s <a href=\"https://archive.org/details/hydriotaphiaurne00browuoft/page/n115/mode/1up\" target=\"_blank\"><em>The Garden of Cyrus</em></a> (1658), with its motto from Quintilian: “What is more beautiful than the quincunx, which, from whatever side you look at it, is straight?”",
     "alt": "A printed diagram: five rows of small open circles joined by straight lines into a lattice of diamonds, each circle at a crossing. Below, in italic script: Quid Quincunce speciosius, qui, in quam cunq; partem spectaueris, rectus est: Quintilian.",
     "bibliography": "Browne, Thomas. Frontispiece to <em>The Garden of Cyrus</em>. In <em>Hydriotaphia, Urne-Buriall … Together with The Garden of Cyrus</em>, Hen. Brome, 1658.",
-    "creator": { "id": "a-thomas-browne", "name": "Thomas Browne" },
+    "creator": { "id": "a-thomas-browne", "name": "Thomas Browne", "wikidata": "Q313925" },
     "title": "The quincunx (Quid Quincunce speciosius)",
     "date": "1658",
     "institution": "University of Toronto, Robarts Library",
@@ -7039,11 +7049,22 @@
       "id": "e-0244",
       "type": "book",
       "title": "Hydriotaphia, Urne-Buriall, or, A Discourse of the Sepulchrall Urnes Lately Found in Norfolk. Together with The Garden of Cyrus",
-      "contributors": [{ "id": "a-thomas-browne", "name": "Thomas Browne", "role": "author" }],
+      "contributors": [
+        {
+          "id": "a-thomas-browne",
+          "name": "Thomas Browne",
+          "role": "author",
+          "wikidata": "Q313925"
+        }
+      ],
       "publisher": "Hen. Brome",
       "issued": "1658",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-      "identifiers": { "internetArchive": "hydriotaphiaurne00browuoft" }
+      "identifiers": {
+        "internetArchive": "hydriotaphiaurne00browuoft",
+        "openlibrary": "OL7126728M",
+        "doi": "10.5962/bhl.title.19239"
+      }
     },
     "locator": {
       "url": "https://archive.org/details/hydriotaphiaurne00browuoft/page/n115/mode/1up",
@@ -7087,7 +7108,7 @@
     "caption": "<em>Aspidium acrostichoides</em> (Christmas-fern), plate XXXIV from Daniel Cady Eaton, <a href=\"https://archive.org/details/fernsofnorthamer01eato/page/n337/mode/1up\" target=\"_blank\"><em>The Ferns of North America</em></a> (1879), vol. 1, chromolithograph",
     "alt": "A colour plate of a whole Christmas fern: a crown of long, ladder-like green fronds rising from a scaly brown rootstock with wiry roots, the upper parts of some fronds narrowed and rusty brown with spores. Faint outline sketches of fronds at the left.",
     "bibliography": "Eaton, Daniel Cady. <em>Aspidium acrostichoides</em>. Plate XXXIV in <em>The Ferns of North America</em>, vol. 1, S. E. Cassino, 1879.",
-    "creator": { "id": "a-daniel-cady-eaton", "name": "Daniel Cady Eaton" },
+    "creator": { "id": "a-daniel-cady-eaton", "name": "Daniel Cady Eaton", "wikidata": "Q5216728" },
     "title": "Aspidium acrostichoides (Christmas-fern)",
     "date": "1879",
     "source": {
@@ -7099,11 +7120,22 @@
       "id": "e-0247",
       "type": "book",
       "title": "The Ferns of North America, vol. 1",
-      "contributors": [{ "id": "a-daniel-cady-eaton", "name": "Daniel Cady Eaton", "role": "author" }],
+      "contributors": [
+        {
+          "id": "a-daniel-cady-eaton",
+          "name": "Daniel Cady Eaton",
+          "role": "author",
+          "wikidata": "Q5216728"
+        }
+      ],
       "publisher": "S. E. Cassino",
       "issued": "1879",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-      "identifiers": { "internetArchive": "fernsofnorthamer01eato" }
+      "identifiers": {
+        "internetArchive": "fernsofnorthamer01eato",
+        "openlibrary": "OL14105214M",
+        "lccn": "05024143"
+      }
     },
     "locator": {
       "url": "https://archive.org/details/fernsofnorthamer01eato/page/n337/mode/1up",
@@ -7147,7 +7179,7 @@
       "publisher": "Cummings and Hilliard",
       "issued": "1820",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-      "identifiers": { "internetArchive": "2543055RX3.nlm.nih.gov" }
+      "identifiers": { "internetArchive": "2543055RX3.nlm.nih.gov", "oclc": "14845314", "lccn": "34032301" }
     },
     "locator": {
       "url": "https://archive.org/details/2543055RX3.nlm.nih.gov/page/n40/mode/1up",
@@ -7230,7 +7262,7 @@
     "caption": "Camille Pissarro, <a href=\"https://commons.wikimedia.org/wiki/File:Hoarfrost,_Peasant_Girl_Making_a_Fire_by_Camille_Pissarro.jpg\" target=\"_blank\"><em>Hoarfrost, Peasant Girl Making a Fire</em></a> (<em>Gelée blanche, jeune paysanne faisant du feu</em>, 1888), private collection",
     "alt": "A painting in small flecks of colour: a frosted meadow, pale green and white, running back to a line of bare poplars, with cows grazing in the distance. In front a peasant woman in a headscarf and blue apron pokes a long stick into a smoking bonfire of brush, and a boy in a cap stands warming his hands in the white smoke.",
     "bibliography": "Pissarro, Camille. <em>Hoarfrost, Peasant Girl Making a Fire</em>. 1888, oil on canvas, private collection.",
-    "creator": { "id": "a-camille-pissarro", "name": "Camille Pissarro" },
+    "creator": { "id": "a-camille-pissarro", "name": "Camille Pissarro", "wikidata": "Q134741" },
     "title": "Hoarfrost, Peasant Girl Making a Fire",
     "date": "1888",
     "links": [
@@ -7258,7 +7290,7 @@
     "caption": "Fan Qi, <a href=\"https://clevelandart.org/art/1975.22.10\" target=\"_blank\"><em>Album of Miscellaneous Subjects</em>, leaf 10</a> (early 1650s): bamboo under snow, icicles and egrets by frozen water",
     "alt": "A small painting on silk in muted browns, greens and white: bamboo stems bowed under snow, long pale icicles hanging from the leaves, and below, on a snowy bank, three white egrets hunched together beside a dark frozen pool. A short inscription and two red seals at the right.",
     "bibliography": "Fan Qi. <em>Album of Miscellaneous Subjects</em>, leaf 10. Early 1650s, album leaf, ink and colour on silk, Cleveland Museum of Art, 1975.22.10.",
-    "creator": { "id": "a-fan-qi", "name": "Fan Qi" },
+    "creator": { "id": "a-fan-qi", "name": "Fan Qi", "wikidata": "Q944195" },
     "title": "Album of Miscellaneous Subjects, Leaf 10",
     "date": "1650~/1655~",
     "institution": "Cleveland Museum of Art",
@@ -7288,7 +7320,7 @@
     "caption": "Pierre Bonnard, <a href=\"https://clevelandart.org/art/1948.156.11\" target=\"_blank\"><em>Street at Evening in the Rain</em></a>, from <em>Some Aspects of Parisian Life</em> (1899), colour lithograph",
     "alt": "A colour lithograph of a Paris street at night in the rain: dark cabs and horses in front of lit shop windows, figures hurrying under umbrellas, and the yellow light of the windows running down the wet road in long reflections.",
     "bibliography": "Bonnard, Pierre. <em>Street at Evening in the Rain</em>, from <em>Some Aspects of Parisian Life</em>. 1899, colour lithograph, Cleveland Museum of Art, 1948.156.11.",
-    "creator": { "id": "a-pierre-bonnard", "name": "Pierre Bonnard" },
+    "creator": { "id": "a-pierre-bonnard", "name": "Pierre Bonnard", "wikidata": "Q26408" },
     "title": "Street at Evening in the Rain",
     "date": "1899",
     "institution": "Cleveland Museum of Art",
@@ -7471,7 +7503,7 @@
     "alt": "A painting of a wide sky of heaped gray and white cloud over choppy blue-gray water. A low, dark shoreline runs across the horizon, and a few small sailboats ride at anchor, their bare masts thin and pale against the clouds.",
     "display": { "cardPosition": "top-left" },
     "bibliography": "Ranger, Henry Ward. <em>Gray Day, Fishers Island Sound</em>. ca. 1905, oil on canvas, Detroit Institute of Arts, F71.46.",
-    "creator": { "id": "a-henry-ward-ranger", "name": "Henry Ward Ranger" },
+    "creator": { "id": "a-henry-ward-ranger", "name": "Henry Ward Ranger", "wikidata": "Q5729856" },
     "title": "Gray Day, Fishers Island Sound",
     "date": "1905~",
     "institution": "Detroit Institute of Arts",
@@ -7528,7 +7560,15 @@
       "size": [851, 846]
     },
     "alt": "A brown-toned photograph mounted on card: the Orion Nebula, a bright, ragged cloud of glowing gas with a smaller wisp below it, against a dark field of stars, over a printed label.",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co486047/photograph-of-the-great-nebula-in-orion-1883"
+      }
+    ],
+    "institution": "Science Museum Group"
   },
   {
     "id": "i-0218",
@@ -7546,6 +7586,14 @@
       "size": [1456, 951]
     },
     "alt": "A painting of a wooded landscape under a cloudy sky: the giant Orion strides to the right with a bow and quiver, a small man standing on his shoulders to guide him, while a goddess watches from a cloud above and two figures look on from the hollow below.",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "links": [
+      {
+        "role": "cited",
+        "label": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437326"
+      }
+    ],
+    "institution": "The Metropolitan Museum of Art"
   }
 ]
