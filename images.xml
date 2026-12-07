@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-06 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-07 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -7,7 +7,29 @@
   <atom:link href="https://earthlyhours.com/images.xml" rel="self" type="application/rss+xml"/>
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 06 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>A Winter Sky — George Inness</title>
+    <link>https://earthlyhours.com/days/12-07/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0174/#2026</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 -0500</pubDate>
+    <description>George Inness, A Winter Sky (1866)
+
+December 7 in The Earthly Book of Hours: Earliest Sunset.</description>
+    <enclosure url="https://earthlyhours.com/images/days_inness_winter_sky.jpg" length="1716837" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_inness_winter_sky.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>How Vermont Maple Sugar is Made — Walter H. Crockett</title>
+    <link>https://earthlyhours.com/lectio-terra/sugar-maple/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0040/#2026</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 -0500</pubDate>
+    <description>“Tapping the Grove, Boiling the Sap,” from Crockett, How Vermont Maple Sugar is Made, p. 6.
+
+From Lectio Terra, “Week 12: Sugar Maple, Annika Hansteen-Izora, Walter H. Crockett”, in The Earthly Book of Hours.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/188643843.week-12-sugar-maple-annika-hansteen-1-2363b3621c32.jpeg" length="1059195" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/188643843.week-12-sugar-maple-annika-hansteen-1-2363b3621c32.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>An Illustrated Manual of British Birds — Howard Saunders</title>
     <link>https://earthlyhours.com/lectio-terra/american-robin/</link>
