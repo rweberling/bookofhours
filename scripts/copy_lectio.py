@@ -124,9 +124,8 @@ def figures(post):
             img = re.match(r'(.*)', f'https://www.youtube.com/watch?v={youtube.group(1)}')
         caption = re.search(r'<figcaption\b[^>]*>(.*?)</figcaption>', m.group(0), re.S)
         caption = FIGURE_LABEL.sub(r'\1', caption.group(1).strip()) if caption else ''
-        if not caption:
-            # An image the post shows without a caption (one, in week 30).
-            caption = f'An image in the Lectio Terra post “{plain(post.get("title") or "")}”'
+        # An image the post shows without a caption (one, in the Blueberries
+        # post) has '' here: its record's caption is written by hand.
         out.append((n + 1, img.group(1) if img else '', caption))
     return out
 
@@ -315,7 +314,7 @@ def main():
             if record:
                 if record['file'] != file:
                     differ.append(f'{record["id"]} ({post["id"]}, figure {place}): the image file')
-                if not same(record['caption'], caption):
+                if caption and not same(record['caption'], caption):
                     differ.append(f'{record["id"]} ({post["id"]}, figure {place}): its caption')
                 continue
             record = {
@@ -323,7 +322,7 @@ def main():
                 'shownIn': 'seasons',
                 'file': file,
                 **({'media': 'video'} if file.endswith(('.mp4', '.webm')) or 'youtube.com/' in file else {}),
-                'caption': caption,
+                'caption': caption or f'An image in the Lectio Terra post “{plain(post.get("title") or "")}”',
                 'lectio': {'post': post['id'], 'place': place},
                 'tags': subject_tags(post, season)
             }

@@ -7796,7 +7796,10 @@
           "oclc": "945884981",
           "lccn": "2016009163",
           "openlibrary": "OL27202324M"
-        }
+        },
+        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "rightsNote": "in copyright — quoted as fair use (Ryan, 7 December 2026); to be removed if the rights holder asks",
+        "rightsNotePrivate": true
       }
     },
     "lectio": { "post": "lt-0037", "place": 3 },
