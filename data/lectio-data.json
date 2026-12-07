@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/import_substack.py",
-  "generatedAt": "2026-11-23T03:44:18+00:00",
+  "generatedAt": "2026-12-07T03:44:36+00:00",
   "seasons": {
     "spring": [
       {
@@ -3825,10 +3825,120 @@
             }
           ]
         }
+      },
+      {
+        "id": "lt-0037",
+        "aliases": [
+          "week-51-orion-william-hazlitt-walter"
+        ],
+        "postId": "222224700.week-51-orion-william-hazlitt-walter",
+        "season": "winter",
+        "title": "Week 51: Orion (William Hazlitt, Walter de la Mare, Adrienne Rich)",
+        "subtitle": "A tragic but fertile winter constellation in search of sun and vision",
+        "published": "2026-12-06",
+        "day": "12-06",
+        "canonicalUrl": "https://laurentia.substack.com/p/week-51-orion-william-hazlitt-walter",
+        "images": [
+          {
+            "src": "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98.jpeg",
+            "alt": "Week 51: Orion (William Hazlitt, Walter de la Mare, Adrienne Rich)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!-zA7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe01c6416-5ae7-43ed-a9d1-2c64bc419da3_1806x1480.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea.jpeg",
+            "alt": "Week 51: Orion (William Hazlitt, Walter de la Mare, Adrienne Rich)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!9KA3!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F947713ec-aaec-447c-bdd8-96aef7909091_851x846.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec.jpeg",
+            "alt": "Week 51: Orion (William Hazlitt, Walter de la Mare, Adrienne Rich)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!nWuo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46b1c50d-c62d-45fb-8f7e-9f9600eada81_3656x2389.jpeg"
+          }
+        ],
+        "body": [
+          {
+            "image": "i-0216"
+          },
+          {
+            "heading": "Headnote",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0111",
+            "blocks": [
+              0,
+              4
+            ]
+          },
+          {
+            "image": "i-0217"
+          },
+          {
+            "writing": "w-0111",
+            "blocks": [
+              4,
+              5
+            ]
+          },
+          {
+            "heading": "Readings",
+            "tag": "h2"
+          },
+          {
+            "reading": "r-0183"
+          },
+          {
+            "reading": "r-0184"
+          },
+          {
+            "reading": "r-0185"
+          },
+          {
+            "heading": "Supplementum",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0112",
+            "blocks": [
+              0,
+              1
+            ]
+          },
+          {
+            "image": "i-0218"
+          }
+        ],
+        "page": "lectio-terra/orion/",
+        "subject": "ph-0020",
+        "syndication": {
+          "hashtags": [
+            "poussin",
+            "pareidolia"
+          ],
+          "excerpts": [
+            {
+              "from": "w-0111",
+              "text": "Turns out the oldest person in the sky is a bit androgynous: a tragic wanderer and fighter, and an unbelievably fertile womb."
+            },
+            {
+              "from": "w-0111",
+              "text": "Look east around 8 or 9 o’clock to see our winter guardian and star-mother begin his overhead journey."
+            },
+            {
+              "from": "r-0183",
+              "text": "It breathes the spirit of the morning; its moisture, its repose, its obscurity, waiting the miracle of light to kindle it into smiles; the whole is, like the principal figure in it, “a forerunner of the dawn.”"
+            }
+          ]
+        }
       }
     ]
   },
   "unassigned": [
+    {
+      "id": "one-day-at-a-time",
+      "title": "One Day at a Time",
+      "published": "2026-11-29"
+    },
     {
       "id": "works-in-progress",
       "title": "Works in Progress",

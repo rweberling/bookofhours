@@ -1,0 +1,75 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0217/",
+  "id": "i-0217",
+  "shownIn": "seasons",
+  "file": "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea.jpeg",
+  "caption": "<em><a href=\"https://collection.sciencemuseumgroup.org.uk/objects/co486047/photograph-of-the-great-nebula-in-orion-1883\" rel=\"noopener\" target=\"_blank\">The Great Nebula in Orion</a></em> <em>(1883). </em>Andrew Ainslie Common. Photograph using a 36-inch reflecting telescope with a silver-on-glass mirror in the garden at his home in Ealing, London. Taken with an exposure of 60 minutes on February 26th 1883. Science Museum Group.",
+  "lectio": {
+    "post": "lt-0037",
+    "place": 2
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0020"
+    ]
+  },
+  "display": {
+    "size": [
+      851,
+      846
+    ]
+  },
+  "alt": "A brown-toned photograph mounted on card: the Orion Nebula, a bright, ragged cloud of glowing gas with a smaller wisp below it, against a dark field of stars, over a printed label.",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0020/",
+        "id": "ph-0020",
+        "name": "Orion",
+        "scientific": "al-Jabbār",
+        "wikidata": "Q8860"
+      }
+    ],
+    "post": {
+      "id": "lt-0037",
+      "title": "Week 51: Orion (William Hazlitt, Walter de la Mare, Adrienne Rich)",
+      "published": "2026-12-06",
+      "url": "https://earthlyhours.com/lectio-terra/orion/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0216/",
+        "id": "i-0216",
+        "name": "Johannes Hevelius. “Table QQ: Orion.” Prodromus Astronomiae . Vol. 3: Firmamentum …"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0183/",
+        "id": "r-0183",
+        "name": "“r-0183”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0184/",
+        "id": "r-0184",
+        "name": "“r-0184”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0185/",
+        "id": "r-0185",
+        "name": "“r-0185”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0218/",
+        "id": "i-0218",
+        "name": "Blind Orion Searching for the Rising Sun (1658). Nicolas Poussin. Oil on Canvas. The …"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

@@ -21,6 +21,7 @@
     "sp-0044",
     "sp-0043",
     "sp-0037",
+    "ph-0020",
     "ph-0008",
     "sp-0040",
     "sp-0047",
@@ -114,6 +115,13 @@
         "name": "Princess Pine",
         "scientific": "Dendrolycopodium obscurum",
         "wikidata": "Q15338742"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0020/",
+        "id": "ph-0020",
+        "name": "Orion",
+        "scientific": "al-Jabbār",
+        "wikidata": "Q8860"
       },
       {
         "@id": "https://earthlyhours.com/id/ph-0008/",

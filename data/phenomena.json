@@ -217,5 +217,19 @@
         "url": "https://en.wiktionary.org/wiki/Tannenbaum"
       }
     }
+  },
+  {
+    "id": "ph-0020",
+    "name": "Orion",
+    "latin": "al-Jabbār",
+    "wikidata": "Q8860",
+    "hashtags": ["orion", "constellations", "astronomy"],
+    "gloss": {
+      "text": "Arabic, “the Giant”: Orion as al-Ṣūfī names him in his <em>Book of the Images of the Fixed Stars</em> (c. 964), whose figure of the constellation is drawn in the copy now at the Met.",
+      "source": {
+        "label": "The Met, <em>Book of the Images of the Fixed Stars</em>",
+        "url": "https://www.metmuseum.org/art/collection/search/446297"
+      }
+    }
   }
 ]

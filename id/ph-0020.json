@@ -1,0 +1,78 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0020/",
+  "id": "ph-0020",
+  "name": "Orion",
+  "latin": "al-Jabbār",
+  "wikidata": "Q8860",
+  "hashtags": [
+    "orion",
+    "constellations",
+    "astronomy"
+  ],
+  "gloss": {
+    "text": "Arabic, “the Giant”: Orion as al-Ṣūfī names him in his <em>Book of the Images of the Fixed Stars</em> (c. 964), whose figure of the constellation is drawn in the copy now at the Met.",
+    "source": {
+      "label": "The Met, <em>Book of the Images of the Fixed Stars</em>",
+      "url": "https://www.metmuseum.org/art/collection/search/446297"
+    }
+  },
+  "records": [
+    "r-0183",
+    "r-0184",
+    "r-0185",
+    "i-0216",
+    "i-0217",
+    "i-0218"
+  ],
+  "related": {
+    "seasons": [
+      {
+        "@id": "https://earthlyhours.com/id/winter/",
+        "id": "winter",
+        "name": "Winter"
+      }
+    ],
+    "posts": [
+      {
+        "id": "lt-0037",
+        "title": "Week 51: Orion (William Hazlitt, Walter de la Mare, Adrienne Rich)",
+        "published": "2026-12-06",
+        "url": "https://earthlyhours.com/lectio-terra/orion/"
+      }
+    ],
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0183/",
+        "id": "r-0183",
+        "name": "“r-0183”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0184/",
+        "id": "r-0184",
+        "name": "“r-0184”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0185/",
+        "id": "r-0185",
+        "name": "“r-0185”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0216/",
+        "id": "i-0216",
+        "name": "Johannes Hevelius. “Table QQ: Orion.” Prodromus Astronomiae . Vol. 3: Firmamentum …"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0217/",
+        "id": "i-0217",
+        "name": "The Great Nebula in Orion (1883). Andrew Ainslie Common. Photograph using a 36-inch …"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0218/",
+        "id": "i-0218",
+        "name": "Blind Orion Searching for the Rising Sun (1658). Nicolas Poussin. Oil on Canvas. The …"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

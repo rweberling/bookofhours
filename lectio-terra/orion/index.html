@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Built by scripts/build_lectio_pages.py from data/lectio-data.json and seasons.html; edit those, not this. -->
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- shared:head, from partials/head.html (run scripts/build_shared.py); edit it there -->
+<link rel="icon" type="image/png" href="/images/emblemicon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/emblemicon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/emblemicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/emblemicon/favicon-16x16.png">
+<link rel="shortcut icon" href="/images/emblemicon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/emblemicon/apple-touch-icon.png">
+<link rel="manifest" href="/images/emblemicon/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Lectio Terra" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The Year" href="/year.xml">
+<meta name="apple-mobile-web-app-title" content="Earthly Hours">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<!-- Analytics, on earthlyhours.com only: a copy served anywhere else (a
+     local test server, say) counts nothing.
+     Cloudflare Web Analytics: cookieless page counts. Runs alongside the
+     Google tag for now, to compare the two. (If the site is ever proxied
+     through Cloudflare, turn off its automatic setup, or visits count twice.)
+     Google tag (gtag.js); display_mode tells home-screen visits from browser ones. -->
+<script>
+  if (/(^|\.)earthlyhours\.com$/.test(location.hostname)) {
+    [['https://static.cloudflareinsights.com/beacon.min.js', { cfBeacon: '{"token": "512cda5e961b4191b6f08cbcb80fc315"}' }],
+     ['https://www.googletagmanager.com/gtag/js?id=G-P4407N365M', {}]].forEach(function (item) {
+      var script = document.createElement('script');
+      script.async = true; script.src = item[0];
+      Object.keys(item[1]).forEach(function (key) { script.dataset[key] = item[1][key]; });
+      document.head.appendChild(script);
+    });
+  }
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  // The site maker's own visits: opening any page with ?me marks this
+  // browser (?notme unmarks it), and its visits go to Google Analytics as
+  // internal traffic, which the Internal traffic data filter leaves out.
+  // The mark is in localStorage, which Safari clears after about a week
+  // away, as it does the analytics cookie.
+  var gaSettings = {
+    display_mode: (window.matchMedia('(display-mode: standalone)').matches
+      || window.navigator.standalone === true) ? 'standalone' : 'browser'
+  };
+  try {
+    var query = new URLSearchParams(location.search);
+    if (query.has('me')) localStorage.setItem('earthlyhours-me', '1');
+    if (query.has('notme')) localStorage.removeItem('earthlyhours-me');
+    if (query.has('me') || query.has('notme')) {
+      query.delete('me'); query.delete('notme');
+      history.replaceState(history.state, '', location.pathname + (query.toString() ? '?' + query : '') + location.hash);
+    }
+    if (localStorage.getItem('earthlyhours-me') === '1') gaSettings.traffic_type = 'internal';
+  } catch (e) {}
+  gtag('config', 'G-P4407N365M', gaSettings);
+</script>
+<!-- /shared:head -->
+<meta name="description" content="A tragic but fertile winter constellation in search of sun and vision. Curated readings and images for Orion (al-Jabbār), in season in December in New England, with William Hazlitt, Walter de la Mare and Adrienne Rich.">
+<meta property="og:title" content="Lectio Terra: Orion">
+<meta property="og:description" content="A tragic but fertile winter constellation in search of sun and vision. Curated readings and images for Orion (al-Jabbār), in season in December in New England, with William Hazlitt, Walter de la Mare and Adrienne Rich.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Earthly Book of Hours">
+<meta property="og:image" content="https://earthlyhours.com/images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98-1600.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://earthlyhours.com/lectio-terra/orion/">
+<link rel="canonical" href="https://earthlyhours.com/lectio-terra/orion/">
+<meta name="application-name" content="The Earthly Book of Hours">
+<title>Lectio Terra: Orion — The Earthly Book of Hours</title>
+<link rel="stylesheet" href="/css/styles.css">
+<meta name="citation_title" content="Lectio Terra: Orion">
+<meta name="citation_author" content="Weberling, Ryan">
+<meta name="citation_publication_date" content="2026/12/06">
+<meta name="DC.type" content="blogPost">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Lectio Terra: Orion",
+  "name": "Week 51: Orion (William Hazlitt, Walter de la Mare, Adrienne Rich)",
+  "alternativeHeadline": "A tragic but fertile winter constellation in search of sun and vision",
+  "description": "A tragic but fertile winter constellation in search of sun and vision. Curated readings and images for Orion (al-Jabbār), in season in December in New England, with William Hazlitt, Walter de la Mare and Adrienne Rich.",
+  "url": "https://earthlyhours.com/lectio-terra/orion/",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan Weberling"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Lectio Terra",
+    "url": "https://earthlyhours.com/lectio-terra/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Earthly Book of Hours",
+    "url": "https://earthlyhours.com/"
+  },
+  "datePublished": "2026-12-06",
+  "image": "https://earthlyhours.com/images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98-1600.webp",
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Boston Basin",
+    "description": "Near the Charles River, between the northeastern woodlands and the Atlantic coast; Massachusetts, United States.",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 42.4,
+      "longitude": -71.1
+    }
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "Orion",
+    "@id": "https://earthlyhours.com/id/ph-0020/",
+    "url": "https://earthlyhours.com/id/ph-0020/",
+    "sameAs": "https://www.wikidata.org/wiki/Q8860"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "The Earthly Book of Hours",
+      "item": "https://earthlyhours.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Lectio Terra",
+      "item": "https://earthlyhours.com/lectio-terra/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Orion",
+      "item": "https://earthlyhours.com/lectio-terra/orion/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="season-reading-page" data-season="winter" data-entry="lt-0037">
+<!-- shared:frame, from partials/frame.html (run scripts/build_shared.py); edit it there -->
+<div class="outer-frame"></div>
+<div class="corner corner-tl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-tr">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-bl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-br">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<!-- /shared:frame -->
+<!-- The figures' lightbox (openLightbox() in shared.js) -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Expanded image view" aria-modal="true">
+  <img id="lightbox-img" src="" alt="">
+  <p class="lightbox-caption" id="lightbox-caption"></p>
+</div>
+
+<main class="page keepsake-frame season-reading">
+  <p class="publication-name">The Earthly Book of Hours</p>
+  <div class="rule-ornament" aria-hidden="true"><div class="line"></div><div class="lozenge">✦</div><div class="diamond"></div><div class="lozenge">✦</div><div class="line"></div></div>
+  <p class="block-subtitle"><button class="pane-link" id="season-reading-subtitle" type="button" aria-describedby="season-reading-subtitle-hint">Winter</button></p>
+  <span class="visually-hidden" id="season-reading-subtitle-hint">Open Wander the Seasons</span>
+  <h1 class="block-name"><button class="pane-link" id="season-reading-title" type="button" aria-describedby="season-reading-subtitle-hint">Orion</button></h1>
+  <div class="season-reading-meta"><em id="season-reading-latin">al-Jabbār</em></div>
+  <!-- The week around a day (seasons.js, showDay): filled and shown only on a day with a card. -->
+  <nav class="season-week" id="season-week" aria-label="This week" hidden></nav>
+  <article class="season-post" aria-live="polite">
+    <p class="season-post-dek" id="season-reading-dek">William Hazlitt, Walter de la Mare, Adrienne Rich</p>
+    <div id="season-reading-body">
+<figure><a target="_blank" href="/images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98.jpeg"><img loading="lazy" src="/images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98-1600.webp" srcset="/images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98-800.webp 800w, /images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98-1600.webp 1600w, /images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98-2400.webp 2400w" sizes="(max-width: 680px) 92vw, 640px" data-master="images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98.jpeg" width="1806" height="1480" alt="A hand-coloured star chart: Orion, seen from behind in a plumed helmet and red kilt, raises a club and a shield among gold-dotted stars, with the pale outlines of Taurus, Gemini, Monoceros, Canis Major, Lepus and the winding river Eridanus around him."></a><figcaption>Fig. 1. Johannes Hevelius. “Table QQ: Orion.” <em>Prodromus Astronomiae</em>. Vol. 3: <em>Firmamentum Sobiescianum, Sive Uranographia</em>. Ed. Elisabeth Hevelius. Danzig [Gdańsk, Poland]: Johannis Zachariae Stollii, 1690.<a class="record-mark" href="/id/i-0216/" title="The record: i-0216" aria-label="The record, i-0216">¶</a></figcaption></figure><h2>Headnote</h2><p>I’ve never really been able to identify constellations. Even the easy ones—yes, even the Big Dipper, which, it turns out, isn't technically a constellation at all but an asterism tucked inside the Great Bear, <a href="https://en.wikipedia.org/wiki/Ursa_Major" rel="noopener" target="_blank">Ursa Major</a>—always seemed a bit ambiguous to me, difficult to trace or to find a second time after someone painstakingly explains it all. Who decided which muddle of points was a bear, and which a rabbit? (There really is a hare, <a href="https://en.wikipedia.org/wiki/Lepus_(constellation)" rel="noopener" target="_blank">Lepus</a>, crouched at Orion's feet.) Maybe I just haven’t spent enough time stargazing.</p><p>Despite my own star-blindness, the night sky has accumulated a lot of human meaning through all its endless overhead spinnings. And although people have identified many patterns and conjured countless stories out of the stars, Orion is one of a few constellations to have prompted strikingly similar interpretations across cultures and eras. Perhaps due to <a href="https://journals.sagepub.com/doi/10.1177/09567976211044157" rel="noopener" target="_blank">perceptual grouping</a>—how the human brain typically processes and organizes sensory information—the star pattern that Europeans named for Orion was also recognized as a human figure by astronomers in ancient Egypt (Sah, linked with Osiris), Bengal (Kalpurush, roughly "the Time-Man"), Aboriginal Australia (the hunter Nyeeruna, forever pursuing the Pleiades sisters), and the Navajo Nation (Átsé Ets'ózí, the “First Slender One”). Indeed, what may be the <a href="http://news.bbc.co.uk/1/hi/sci/tech/2679675.stm" rel="noopener" target="_blank">oldest known representation of the stars</a>, carved into a small piece of ivory approximately 35,000 years ago, is a picture of Orion (the claim is <a href="https://www.astronomytrek.com/is-the-ach-valley-tusk-fragment-an-ancient-star-map/" rel="noopener" target="_blank">debatable</a>). These cultures largely agreed that this figure was moving: hunting, herding, marching, battling, leading, or marking out the passage of time (which, I guess, is what all movement does). And they also often turned these movements into stories either tragic or heroic: a tale of pride and corruption followed by divine punishment, or a reminder of the strong defenders and wise guides overseeing those who dwell below. </p><p>Such anthropomorphizing is an instance of <a href="https://www.psychologytoday.com/us/basics/pareidolia" rel="noopener" target="_blank">pareidolia</a> (pair-eye-DOH-lee-uh, a fun word for our tendency to see familiar objects and meanings in random or ambiguous phenomena). Seeing shapes in the clouds, the man on the moon, and all that. However, appearances can be deceiving. Despite his reputation as a warrior, hunter, and general dude, this constellation is also a sort of stellar nursery. Look for the blurry smudge in the center of Orion’s sword, and you will see the Orion Nebula, one of the few giant clouds of stardust-and-gases visible to the naked eye. At around 1,300 light-years away, this is the closest significant star-forming region to our planet, home to a couple thousand young stars and nearly 180 swirls of dust, or “<a href="https://en.wikipedia.org/wiki/Proplyd" rel="noopener" target="_blank">proplyds</a>,” which may eventually condense into new planetary systems. Turns out the oldest person in the sky is a bit androgynous: a tragic wanderer and fighter, and an unbelievably fertile womb. </p><p>But what’s inarguably clear, even to someone as astronomically occluded as me, is that Orion and his bright belt disappear from view for a few months each year, from mid-May through late July or early August (at Boston’s latitude).  Here in early December, he’s fully back. Look east around 8 or 9 o’clock to see our winter guardian and star-mother begin his overhead journey. Each night, he moves a little further across the sky, rising earlier and climbing higher by dark, until he slips into the western dusk just as next spring gives way to another summer.</p><figure><a target="_blank" href="/images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea.jpeg"><img loading="lazy" src="/images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea-1600.webp" srcset="/images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea-800.webp 800w, /images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea-1600.webp 1600w, /images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea-2400.webp 2400w" sizes="(max-width: 680px) 92vw, 640px" data-master="images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea.jpeg" width="851" height="846" alt="A brown-toned photograph mounted on card: the Orion Nebula, a bright, ragged cloud of glowing gas with a smaller wisp below it, against a dark field of stars, over a printed label."></a><figcaption>Fig. 2. <em><a href="https://collection.sciencemuseumgroup.org.uk/objects/co486047/photograph-of-the-great-nebula-in-orion-1883" rel="noopener" target="_blank">The Great Nebula in Orion</a></em> <em>(1883). </em>Andrew Ainslie Common. Photograph using a 36-inch reflecting telescope with a silver-on-glass mirror in the garden at his home in Ealing, London. Taken with an exposure of 60 minutes on February 26th 1883. Science Museum Group.<a class="record-mark" href="/id/i-0217/" title="The record: i-0217" aria-label="The record, i-0217">¶</a></figcaption></figure><hr><h2>Readings</h2><ol><li><p>Orion, the subject of this landscape, was the classical Nimrod; and is called by Homer, “a hunter of shadows, himself a shade.” He was the son of Neptune; and having lost an eye in some affray between the Gods and men, was told that if he would go to meet the rising sun he would recover his sight. He is represented setting out on his journey, with men on his shoulders to guide him, a bow in his hand, and Diana in the clouds greeting him. He stalks along, a giant upon earth, and reels and falters in his gait, as if just awakened out of sleep, or uncertain of his way;⁠—you see his blindness, though his back is turned. Mists rise around him, and veil the sides of the green forests; earth is dank and fresh with dews, the “gray dawn and the Pleiades before him dance,” and in the distance are seen the blue hills and sullen ocean. Nothing was ever more finely conceived or done. It breathes the spirit of the morning; its moisture, its repose, its obscurity, waiting the miracle of light to kindle it into smiles; the whole is, like the principal figure in it, “a forerunner of the dawn.” The same atmosphere tinges and imbues every object, the same dull light “shadowy sets off” the face of nature: one feeling of vastness, of strangeness, and of primeval forms pervades the painter’s canvas, and we are thrown back upon the first integrity of things.</p></li></ol><div class="reading-citation">William Hazlitt. “<a href="https://hdl.handle.net/2027/uc2.ark:/13960/t43r0x52s?urlappend=%3Bseq=244" rel="noopener" target="_blank">On a Landscape of Nicolas Poussin</a>.” <em>London Magazine</em> (August 1821): 176-179. Rpt. <em>Table-Talk: Essays on Men and Manners</em>. Ed. William Carew Hazlitt. London: George Bell, 1878: 232-240. 232.<a class="record-mark" href="/id/r-0183/" title="The record: r-0183" aria-label="The record, r-0183">¶</a></div><ol><li class="reading-verse"><span class="verse-line" style="--indent: 0">The abode of the nightingale is bare,</span><span class="verse-line" style="--indent: 0">Flowered frost congeals in the gelid air,</span><span class="verse-line" style="--indent: 0">The fox howls from his frozen lair:</span><span class="verse-line" style="--indent: 15">Alas, my loved one is gone,</span><span class="verse-line" style="--indent: 15">I am alone;</span><span class="verse-line" style="--indent: 15">It is winter.</span><span class="verse-gap"></span><span class="verse-line" style="--indent: 0">Once the pink cast a winy smell,</span><span class="verse-line" style="--indent: 0">The wild bee hung in the hyacinth bell,</span><span class="verse-line" style="--indent: 0">Light in effulgence of beauty fell:</span><span class="verse-line" style="--indent: 15">Alas, my loved one is gone,</span><span class="verse-line" style="--indent: 15">I am alone;</span><span class="verse-line" style="--indent: 15">It is winter.</span><span class="verse-gap"></span><span class="verse-line" style="--indent: 0">My candle a silent fire doth shed,</span><span class="verse-line" style="--indent: 0">Starry Orion hunts o’erhead;</span><span class="verse-line" style="--indent: 0">Come moth, come shadow, the world is dead:</span><span class="verse-line" style="--indent: 15">Alas, my loved one is gone,</span><span class="verse-line" style="--indent: 15">I am alone;</span><span class="verse-line" style="--indent: 15">It is winter.</span></li></ol><div class="reading-citation">Walter de la Mare. “<a href="https://hdl.handle.net/2027/uc1.$b163266?urlappend=%3Bseq=26%3Bownerid=9007199258821966-30" rel="noopener" target="_blank">Alone</a>.” <em>Motley and Other Poems</em>. New York: Henry Holt and Company, 1918. 14.<a class="record-mark" href="/id/r-0184/" title="The record: r-0184" aria-label="The record, r-0184">¶</a></div><ol><li class="reading-verse"><span class="verse-line" style="--indent: 0">Pity is not your forte.</span><span class="verse-line" style="--indent: 0">Calmly you ache up there</span><span class="verse-line" style="--indent: 0">pinned aloft in your crow’s nest,</span><span class="verse-line" style="--indent: 0">my speechless pirate!</span><span class="verse-line" style="--indent: 0">You take it all for granted</span><span class="verse-line" style="--indent: 0">and when I look you back</span><span class="verse-gap"></span><span class="verse-line" style="--indent: 0">it’s with a starlike eye</span><span class="verse-line" style="--indent: 0">shooting its cold and egotistical spear</span><span class="verse-line" style="--indent: 0">where it can do least damage.</span><span class="verse-line" style="--indent: 0">Breathe deep! No hurt, no pardon</span><span class="verse-line" style="--indent: 0">out here in the cold with you</span><span class="verse-line" style="--indent: 0">you with your back to the wall.</span></li></ol><div class="reading-citation">Adrienne Rich. “Orion.” 1965. <em>Leaflets: Poems, 1965-1968</em>. 1969. Rpt. <em>Collected Poems: 1950-2012</em>. New York: Norton, 2016. 232.<a class="record-mark" href="/id/r-0185/" title="The record: r-0185" aria-label="The record, r-0185">¶</a></div><h2>Supplementum</h2><ul><li><p>“<a href="https://www.mos.org/article/getting-know-orion-great-nebula" rel="noopener" target="_blank">Getting to Know Orion: The Great Nebula</a>.” <em>Museum of Science</em>. Museum of Science, Boston (January 17, 2026).</p></li><li><p>Richard Hinckley Allen. “<a href="https://archive.org/details/starnamesandthe00allegoog/page/302/mode/2up?q=orion%2C+the+giant" rel="noopener" target="_blank">Orion, the Giant, Hunter, and Warrior</a>.” <em>Star-Names and Their Meanings</em>. New York: G.E. Stechert, 1899. 303.</p></li><li><p>Abd al-Rahman al-Sufi. “<a href="https://images.metmuseum.org/CRDImages/is/original/DP232556.jpg" rel="noopener" target="_blank">Orion (</a><em><a href="https://images.metmuseum.org/CRDImages/is/original/DP232556.jpg" rel="noopener" target="_blank">al-Jabbar</a></em><a href="https://images.metmuseum.org/CRDImages/is/original/DP232556.jpg" rel="noopener" target="_blank">)</a>.” <em>Kitab suwar al-kawakib al-thabita </em>[<em><a href="https://www.metmuseum.org/art/collection/search/446297" rel="noopener" target="_blank">Book of the Images of the Fixed Stars</a></em>]. Iranian, late 15th century. Folio 249. New York: The Metropolitan Museum of Art, accession number 13.160.10.</p></li><li><p>David Whitehouse. "<a href="http://news.bbc.co.uk/1/hi/sci/tech/2679675.stm" rel="noopener" target="_blank">‘Oldest Star Chart’ Found</a>." <em>BBC News</em> (January 21, 2003).</p></li><li><p>Charles Kemp, et al. "<a href="https://journals.sagepub.com/doi/10.1177/09567976211044157" rel="noopener" target="_blank">Perceptual Grouping Explains Similarities in Constellations Across Cultures</a>." <em>Psychological Science</em> 33.3 (March 2022): 354–63.</p></li></ul><figure><a target="_blank" href="/images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec.jpeg"><img loading="lazy" src="/images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec-1600.webp" srcset="/images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec-800.webp 800w, /images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec-1600.webp 1600w, /images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec-2400.webp 2400w" sizes="(max-width: 680px) 92vw, 640px" data-master="images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec.jpeg" width="1456" height="951" alt="A painting of a wooded landscape under a cloudy sky: the giant Orion strides to the right with a bow and quiver, a small man standing on his shoulders to guide him, while a goddess watches from a cloud above and two figures look on from the hollow below."></a><figcaption>Fig. 3. <em><a href="https://www.metmuseum.org/art/collection/search/437326" rel="noopener" target="_blank">Blind Orion Searching for the Rising Sun</a></em> (1658). Nicolas Poussin. Oil on Canvas. The Metropolitan Museum of Art.<a class="record-mark" href="/id/i-0218/" title="The record: i-0218" aria-label="The record, i-0218">¶</a></figcaption></figure>
+</div>
+  </article>
+  <div class="phenomena season-post-observation"><p class="phenomena-list" id="season-reading-observation">Published December 6, 2026</p></div>
+  <div class="turn-the-page visible season-turn"><span class="ttp-bracket">[</span><span class="season-turn-part" id="season-turn-part"><button class="page-action" id="season-turn-page" aria-label="Load another species reading">turn the page</button><span class="ttp-sep" aria-hidden="true">|</span></span><button class="page-action" id="keep-page" type="button" aria-label="Keep this page: save it as an image or copy its link">keep this page</button><span class="ttp-bracket">]</span></div>
+  <footer class="page-footer" style="opacity:1;"><div class="rule-ornament" style="max-width:260px; margin-bottom:0;" aria-hidden="true"><div class="line"></div><div class="diamond"></div><div class="line"></div></div><p class="colophon"><span>A seasonal reading from <a href="/seasons-incipit.html">Lectio Terra</a></span></p><button class="pane-link season-emblem-link" id="season-emblem-open" type="button" aria-label="Wander the Seasons"><svg class="season-emblem" id="season-emblem" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg></button></footer>
+</main>
+<!-- shared:nav, from partials/nav.html (run scripts/build_shared.py); edit it there -->
+<nav class="site-nav" id="site-nav">
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-hours-trigger">The Hours</button>
+    <div class="nav-hours-menu" id="nav-hours-menu">
+      <a href="/hours-incipit.html">Incipit</a>
+      <a href="/index.html">The Current Hour</a>
+      <a href="/index.html#wander">Wander the Hours</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-seasons-trigger">The Seasons</button>
+    <div class="nav-hours-menu" id="nav-seasons-menu">
+      <a href="/seasons-incipit.html">Incipit</a>
+      <a class="active" href="/seasons.html">Today</a>
+      <button class="wander-btn" id="season-wander-open">Wander the Seasons</button>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-weather-trigger">The Weather</button>
+    <div class="nav-hours-menu" id="nav-weather-menu">
+      <a href="/weather-incipit.html">Incipit</a>
+      <a href="/weather.html">The Current Weather</a>
+      <a href="/weather.html#wander">Wander the Weather</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <a href="/about.html">About</a>
+  <span class="nav-divider">✦</span>
+  <a href="/sources.html">Sources</a>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-projects-trigger">The Scriptorium</button>
+    <div class="nav-hours-menu nav-end-menu" id="nav-projects-menu">
+      <a href="#letters">Letters from Otherwise</a>
+      <a href="/editions.html">Editions &amp; Subscriptions</a>
+      <a href="https://otherwise.dfos.com" target="_blank" rel="noopener">Otherwise on DFOS <span class="ext-arrow" aria-hidden="true">↗</span></a>
+      <button class="install-btn" id="install-btn" type="button">Add to Home Screen</button>
+      <p class="install-tip" id="install-tip"></p>
+    </div>
+  </div>
+</nav>
+<!-- /shared:nav -->
+<div class="wander-pane" id="season-pane" role="dialog" aria-label="The Seasons" aria-modal="true">
+  <button class="wander-close" id="season-close" aria-label="Close">✦ &nbsp;Close</button>
+  <p class="wander-heading">The Seasons</p>
+  <p class="wander-subheading" id="season-subheading">Species drawn from Lectio Terra, by season</p>
+  <div class="season-dial-wrap" aria-hidden="true"><svg id="season-dial" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg"></svg></div>
+  <p class="season-dial-caption" id="season-dial-caption"></p>
+  <p class="dial-legend" aria-hidden="true"><span class="dial-key"><span class="dial-key-star">✦</span>You are here</span><span class="dial-key"><span class="dial-key-quarter"></span>Solstice or equinox</span><span class="dial-key"><span class="dial-key-cross"></span>Cross-quarter day</span></p>
+  <div class="species-grid species-season-groups" id="species-grid"></div>
+</div>
+<script type="application/json" id="post-entry">{"id": "lt-0037", "readingLabels": []}</script>
+<script type="module" src="dfos-siwd.js"></script>
+<script src="shared.js"></script>
+<script src="atmosphere.js"></script>
+<script src="seasons.js"></script>
+<script src="keep.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

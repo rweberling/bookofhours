@@ -7493,5 +7493,59 @@
       "weather": ["overcast"],
       "seasons": []
     }
+  },
+  {
+    "id": "i-0216",
+    "shownIn": "seasons",
+    "file": "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98.jpeg",
+    "caption": "Johannes Hevelius. “Table QQ: Orion.” <em>Prodromus Astronomiae</em>. Vol. 3: <em>Firmamentum Sobiescianum, Sive Uranographia</em>. Ed. Elisabeth Hevelius. Danzig [Gdańsk, Poland]: Johannis Zachariae Stollii, 1690.",
+    "lectio": { "post": "lt-0037", "place": 1 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0020"]
+    },
+    "display": {
+      "size": [1806, 1480]
+    },
+    "alt": "A hand-coloured star chart: Orion, seen from behind in a plumed helmet and red kilt, raises a club and a shield among gold-dotted stars, with the pale outlines of Taurus, Gemini, Monoceros, Canis Major, Lepus and the winding river Eridanus around him.",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "i-0217",
+    "shownIn": "seasons",
+    "file": "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea.jpeg",
+    "caption": "<em><a href=\"https://collection.sciencemuseumgroup.org.uk/objects/co486047/photograph-of-the-great-nebula-in-orion-1883\" rel=\"noopener\" target=\"_blank\">The Great Nebula in Orion</a></em> <em>(1883). </em>Andrew Ainslie Common. Photograph using a 36-inch reflecting telescope with a silver-on-glass mirror in the garden at his home in Ealing, London. Taken with an exposure of 60 minutes on February 26th 1883. Science Museum Group.",
+    "lectio": { "post": "lt-0037", "place": 2 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0020"]
+    },
+    "display": {
+      "size": [851, 846]
+    },
+    "alt": "A brown-toned photograph mounted on card: the Orion Nebula, a bright, ragged cloud of glowing gas with a smaller wisp below it, against a dark field of stars, over a printed label.",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "i-0218",
+    "shownIn": "seasons",
+    "file": "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec.jpeg",
+    "caption": "<em><a href=\"https://www.metmuseum.org/art/collection/search/437326\" rel=\"noopener\" target=\"_blank\">Blind Orion Searching for the Rising Sun</a></em> (1658). Nicolas Poussin. Oil on Canvas. The Metropolitan Museum of Art.",
+    "lectio": { "post": "lt-0037", "place": 3 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0020"]
+    },
+    "display": {
+      "size": [1456, 951]
+    },
+    "alt": "A painting of a wooded landscape under a cloudy sky: the giant Orion strides to the right with a bow and quiver, a small man standing on his shoulders to guide him, while a goddess watches from a cloud above and two figures look on from the hollow below.",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
   }
 ]

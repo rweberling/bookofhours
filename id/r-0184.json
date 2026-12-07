@@ -1,0 +1,81 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0184/",
+  "id": "r-0184",
+  "shownIn": "seasons",
+  "text": "The abode of the nightingale is bare,<br>Flowered frost congeals in the gelid air,<br>The fox howls from his frozen lair:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alas, my loved one is gone,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I am alone;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is winter.<br><br>Once the pink cast a winy smell,<br>The wild bee hung in the hyacinth bell,<br>Light in effulgence of beauty fell:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alas, my loved one is gone,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I am alone;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is winter.<br><br>My candle a silent fire doth shed,<br>Starry Orion hunts o’erhead;<br>Come moth, come shadow, the world is dead:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alas, my loved one is gone,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I am alone;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is winter.",
+  "citation": {
+    "display": "Walter de la Mare. “<a href=\"https://hdl.handle.net/2027/uc1.$b163266?urlappend=%3Bseq=26%3Bownerid=9007199258821966-30\" rel=\"noopener\" target=\"_blank\">Alone</a>.” <em>Motley and Other Poems</em>. New York: Henry Holt and Company, 1918. 14.",
+    "edition": {
+      "id": "e-0259",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    }
+  },
+  "lectio": {
+    "post": "lt-0037",
+    "place": 2
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0020"
+    ]
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0020/",
+        "id": "ph-0020",
+        "name": "Orion",
+        "scientific": "al-Jabbār",
+        "wikidata": "Q8860"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0259/",
+      "id": "e-0259",
+      "name": "e-0259"
+    },
+    "post": {
+      "id": "lt-0037",
+      "title": "Week 51: Orion (William Hazlitt, Walter de la Mare, Adrienne Rich)",
+      "published": "2026-12-06",
+      "url": "https://earthlyhours.com/lectio-terra/orion/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0216/",
+        "id": "i-0216",
+        "name": "Johannes Hevelius. “Table QQ: Orion.” Prodromus Astronomiae . Vol. 3: Firmamentum …"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0217/",
+        "id": "i-0217",
+        "name": "The Great Nebula in Orion (1883). Andrew Ainslie Common. Photograph using a 36-inch …"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0183/",
+        "id": "r-0183",
+        "name": "“r-0183”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0185/",
+        "id": "r-0185",
+        "name": "“r-0185”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0218/",
+        "id": "i-0218",
+        "name": "Blind Orion Searching for the Rising Sun (1658). Nicolas Poussin. Oil on Canvas. The …"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

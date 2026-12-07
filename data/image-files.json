@@ -4570,6 +4570,90 @@
         }
       ]
     },
+    "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98.jpeg": {
+      "bytes": 382599,
+      "width": 1456,
+      "height": 1193,
+      "sha256": "a592e57c06164e63efede8f93bcbd108ef9946b206bacc000f63cd0336897a95",
+      "settings": "89e48fac760f",
+      "credit": "c4990b4ab7ed",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98-800.webp",
+          "width": 800,
+          "height": 655,
+          "bytes": 94150
+        },
+        {
+          "file": "images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98-1600.webp",
+          "width": 1456,
+          "height": 1193,
+          "bytes": 362954
+        },
+        {
+          "file": "images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98-2400.webp",
+          "width": 1456,
+          "height": 1193,
+          "bytes": 362954
+        }
+      ]
+    },
+    "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea.jpeg": {
+      "bytes": 48412,
+      "width": 851,
+      "height": 846,
+      "sha256": "2913c31ee69b8791d0d31b4f1a5e0a95adbb3a36af75f97b127e2804c59bb394",
+      "settings": "89e48fac760f",
+      "credit": "c4990b4ab7ed",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea-800.webp",
+          "width": 800,
+          "height": 795,
+          "bytes": 20846
+        },
+        {
+          "file": "images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea-1600.webp",
+          "width": 851,
+          "height": 846,
+          "bytes": 24972
+        },
+        {
+          "file": "images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-2-5b05c15e4bea-2400.webp",
+          "width": 851,
+          "height": 846,
+          "bytes": 24972
+        }
+      ]
+    },
+    "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec.jpeg": {
+      "bytes": 194670,
+      "width": 1456,
+      "height": 951,
+      "sha256": "227e376fb679d3038cadcbb2852ef77df681f88bcd4366d1b7a30ba729bc5ce0",
+      "settings": "89e48fac760f",
+      "credit": "c4990b4ab7ed",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec-800.webp",
+          "width": 800,
+          "height": 523,
+          "bytes": 46502
+        },
+        {
+          "file": "images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec-1600.webp",
+          "width": 1456,
+          "height": 951,
+          "bytes": 159084
+        },
+        {
+          "file": "images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec-2400.webp",
+          "width": 1456,
+          "height": 951,
+          "bytes": 159084
+        }
+      ]
+    },
     "images/lectio-terra/224012070.week-43-wintergreen-jacob-bigelow-1-8c05f16638f8.gif": {
       "bytes": 49981,
       "width": 500,

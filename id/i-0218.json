@@ -1,0 +1,75 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0218/",
+  "id": "i-0218",
+  "shownIn": "seasons",
+  "file": "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-3-f5bf6a9d35ec.jpeg",
+  "caption": "<em><a href=\"https://www.metmuseum.org/art/collection/search/437326\" rel=\"noopener\" target=\"_blank\">Blind Orion Searching for the Rising Sun</a></em> (1658). Nicolas Poussin. Oil on Canvas. The Metropolitan Museum of Art.",
+  "lectio": {
+    "post": "lt-0037",
+    "place": 3
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0020"
+    ]
+  },
+  "display": {
+    "size": [
+      1456,
+      951
+    ]
+  },
+  "alt": "A painting of a wooded landscape under a cloudy sky: the giant Orion strides to the right with a bow and quiver, a small man standing on his shoulders to guide him, while a goddess watches from a cloud above and two figures look on from the hollow below.",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0020/",
+        "id": "ph-0020",
+        "name": "Orion",
+        "scientific": "al-Jabbār",
+        "wikidata": "Q8860"
+      }
+    ],
+    "post": {
+      "id": "lt-0037",
+      "title": "Week 51: Orion (William Hazlitt, Walter de la Mare, Adrienne Rich)",
+      "published": "2026-12-06",
+      "url": "https://earthlyhours.com/lectio-terra/orion/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0216/",
+        "id": "i-0216",
+        "name": "Johannes Hevelius. “Table QQ: Orion.” Prodromus Astronomiae . Vol. 3: Firmamentum …"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0217/",
+        "id": "i-0217",
+        "name": "The Great Nebula in Orion (1883). Andrew Ainslie Common. Photograph using a 36-inch …"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0183/",
+        "id": "r-0183",
+        "name": "“r-0183”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0184/",
+        "id": "r-0184",
+        "name": "“r-0184”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0185/",
+        "id": "r-0185",
+        "name": "“r-0185”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}
