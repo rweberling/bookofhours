@@ -7,12 +7,32 @@
     "display": "Walter de la Mare. “<a href=\"https://hdl.handle.net/2027/uc1.$b163266?urlappend=%3Bseq=26%3Bownerid=9007199258821966-30\" rel=\"noopener\" target=\"_blank\">Alone</a>.” <em>Motley and Other Poems</em>. New York: Henry Holt and Company, 1918. 14.",
     "edition": {
       "id": "e-0259",
+      "type": "book",
+      "title": "Motley and Other Poems",
+      "contributors": [
+        {
+          "id": "a-walter-de-la-mare",
+          "name": "Walter de la Mare",
+          "role": "author",
+          "wikidata": "Q981086"
+        }
+      ],
+      "publisher": "Henry Holt and Company",
+      "issued": "1918",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
         "hathitrust": "006639643",
         "oclc": "1725996",
         "lccn": "18012940"
       }
+    },
+    "bibliography": "de la Mare, Walter. \"Alone.\" <em>Motley and Other Poems</em>, Henry Holt and Company, 1918, p. 14.",
+    "title": "Alone",
+    "written": "1918",
+    "locator": {
+      "page": "14",
+      "url": "https://hdl.handle.net/2027/uc1.$b163266?urlappend=%3Bseq=26%3Bownerid=9007199258821966-30",
+      "label": "HathiTrust"
     }
   },
   "lectio": {
@@ -45,7 +65,7 @@
     "edition": {
       "@id": "https://earthlyhours.com/id/e-0259/",
       "id": "e-0259",
-      "name": "e-0259"
+      "name": "Motley and Other Poems"
     },
     "post": {
       "id": "lt-0037",
@@ -62,22 +82,22 @@
       {
         "@id": "https://earthlyhours.com/id/i-0217/",
         "id": "i-0217",
-        "name": "The Great Nebula in Orion (1883). Andrew Ainslie Common. Photograph using a 36-inch …"
+        "name": "Andrew Ainslie Common, The Great Nebula in Orion"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0183/",
         "id": "r-0183",
-        "name": "“r-0183”"
+        "name": "William Hazlitt, “On a Landscape of Nicolas Poussin”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0185/",
         "id": "r-0185",
-        "name": "“r-0185”"
+        "name": "Adrienne Rich, “Orion”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0218/",
         "id": "i-0218",
-        "name": "Blind Orion Searching for the Rising Sun (1658). Nicolas Poussin. Oil on Canvas. The …"
+        "name": "Nicolas Poussin, Blind Orion Searching for the Rising Sun"
       }
     ]
   },

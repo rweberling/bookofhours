@@ -1,6 +1,22 @@
 {
   "@id": "https://earthlyhours.com/id/e-0258/",
   "id": "e-0258",
+  "type": "book",
+  "title": "Table-Talk: Essays on Men and Manners",
+  "contributors": [
+    {
+      "id": "a-william-hazlitt",
+      "name": "William Hazlitt",
+      "role": "author"
+    },
+    {
+      "id": "a-william-carew-hazlitt",
+      "name": "William Carew Hazlitt",
+      "role": "editor"
+    }
+  ],
+  "publisher": "George Bell",
+  "issued": "1878",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
     "hathitrust": "007320510",
@@ -14,7 +30,7 @@
       {
         "@id": "https://earthlyhours.com/id/r-0183/",
         "id": "r-0183",
-        "name": "“r-0183”"
+        "name": "William Hazlitt, “On a Landscape of Nicolas Poussin”"
       }
     ]
   },

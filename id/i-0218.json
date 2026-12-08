@@ -34,6 +34,13 @@
     }
   ],
   "institution": "The Metropolitan Museum of Art",
+  "creator": {
+    "id": "a-nicolas-poussin",
+    "name": "Nicolas Poussin"
+  },
+  "title": "Blind Orion Searching for the Rising Sun",
+  "date": "1658",
+  "bibliography": "Poussin, Nicolas. <em>Blind Orion Searching for the Rising Sun</em>. 1658, oil on canvas, The Metropolitan Museum of Art.",
   "related": {
     "about": [
       {
@@ -59,22 +66,22 @@
       {
         "@id": "https://earthlyhours.com/id/i-0217/",
         "id": "i-0217",
-        "name": "The Great Nebula in Orion (1883). Andrew Ainslie Common. Photograph using a 36-inch …"
+        "name": "Andrew Ainslie Common, The Great Nebula in Orion"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0183/",
         "id": "r-0183",
-        "name": "“r-0183”"
+        "name": "William Hazlitt, “On a Landscape of Nicolas Poussin”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0184/",
         "id": "r-0184",
-        "name": "“r-0184”"
+        "name": "Walter de la Mare, “Alone”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0185/",
         "id": "r-0185",
-        "name": "“r-0185”"
+        "name": "Adrienne Rich, “Orion”"
       }
     ]
   },

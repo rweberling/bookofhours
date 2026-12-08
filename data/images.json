@@ -7568,7 +7568,11 @@
         "url": "https://collection.sciencemuseumgroup.org.uk/objects/co486047/photograph-of-the-great-nebula-in-orion-1883"
       }
     ],
-    "institution": "Science Museum Group"
+    "institution": "Science Museum Group",
+    "creator": { "id": "a-andrew-ainslie-common", "name": "Andrew Ainslie Common" },
+    "title": "The Great Nebula in Orion",
+    "date": "1883",
+    "bibliography": "Common, Andrew Ainslie. <em>The Great Nebula in Orion</em>. 1883, photograph, Science Museum Group."
   },
   {
     "id": "i-0218",
@@ -7594,6 +7598,10 @@
         "url": "https://www.metmuseum.org/art/collection/search/437326"
       }
     ],
-    "institution": "The Metropolitan Museum of Art"
+    "institution": "The Metropolitan Museum of Art",
+    "creator": { "id": "a-nicolas-poussin", "name": "Nicolas Poussin" },
+    "title": "Blind Orion Searching for the Rising Sun",
+    "date": "1658",
+    "bibliography": "Poussin, Nicolas. <em>Blind Orion Searching for the Rising Sun</em>. 1658, oil on canvas, The Metropolitan Museum of Art."
   }
 ]

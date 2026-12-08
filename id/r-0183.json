@@ -7,11 +7,35 @@
     "display": "William Hazlitt. “<a href=\"https://hdl.handle.net/2027/uc2.ark:/13960/t43r0x52s?urlappend=%3Bseq=244\" rel=\"noopener\" target=\"_blank\">On a Landscape of Nicolas Poussin</a>.” <em>London Magazine</em> (August 1821): 176-179. Rpt. <em>Table-Talk: Essays on Men and Manners</em>. Ed. William Carew Hazlitt. London: George Bell, 1878: 232-240. 232.",
     "edition": {
       "id": "e-0258",
+      "type": "book",
+      "title": "Table-Talk: Essays on Men and Manners",
+      "contributors": [
+        {
+          "id": "a-william-hazlitt",
+          "name": "William Hazlitt",
+          "role": "author"
+        },
+        {
+          "id": "a-william-carew-hazlitt",
+          "name": "William Carew Hazlitt",
+          "role": "editor"
+        }
+      ],
+      "publisher": "George Bell",
+      "issued": "1878",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
         "hathitrust": "007320510",
         "oclc": "28387688"
       }
+    },
+    "bibliography": "Hazlitt, William. \"On a Landscape of Nicolas Poussin.\" <em>Table-Talk: Essays on Men and Manners</em>, edited by William Carew Hazlitt, George Bell, 1878, p. 232. First published in <em>The London Magazine</em>, Aug. 1821.",
+    "title": "On a Landscape of Nicolas Poussin",
+    "written": "1821-08",
+    "locator": {
+      "page": "232",
+      "url": "https://hdl.handle.net/2027/uc2.ark:/13960/t43r0x52s?urlappend=%3Bseq=244",
+      "label": "HathiTrust"
     }
   },
   "lectio": {
@@ -41,7 +65,7 @@
     "edition": {
       "@id": "https://earthlyhours.com/id/e-0258/",
       "id": "e-0258",
-      "name": "e-0258"
+      "name": "Table-Talk: Essays on Men and Manners"
     },
     "post": {
       "id": "lt-0037",
@@ -58,22 +82,22 @@
       {
         "@id": "https://earthlyhours.com/id/i-0217/",
         "id": "i-0217",
-        "name": "The Great Nebula in Orion (1883). Andrew Ainslie Common. Photograph using a 36-inch …"
+        "name": "Andrew Ainslie Common, The Great Nebula in Orion"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0184/",
         "id": "r-0184",
-        "name": "“r-0184”"
+        "name": "Walter de la Mare, “Alone”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0185/",
         "id": "r-0185",
-        "name": "“r-0185”"
+        "name": "Adrienne Rich, “Orion”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0218/",
         "id": "i-0218",
-        "name": "Blind Orion Searching for the Rising Sun (1658). Nicolas Poussin. Oil on Canvas. The …"
+        "name": "Nicolas Poussin, Blind Orion Searching for the Rising Sun"
       }
     ]
   },

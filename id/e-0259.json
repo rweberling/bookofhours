@@ -1,6 +1,18 @@
 {
   "@id": "https://earthlyhours.com/id/e-0259/",
   "id": "e-0259",
+  "type": "book",
+  "title": "Motley and Other Poems",
+  "contributors": [
+    {
+      "id": "a-walter-de-la-mare",
+      "name": "Walter de la Mare",
+      "role": "author",
+      "wikidata": "Q981086"
+    }
+  ],
+  "publisher": "Henry Holt and Company",
+  "issued": "1918",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
     "hathitrust": "006639643",
@@ -15,7 +27,7 @@
       {
         "@id": "https://earthlyhours.com/id/r-0184/",
         "id": "r-0184",
-        "name": "“r-0184”"
+        "name": "Walter de la Mare, “Alone”"
       }
     ]
   },

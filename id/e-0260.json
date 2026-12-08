@@ -1,13 +1,25 @@
 {
   "@id": "https://earthlyhours.com/id/e-0260/",
   "id": "e-0260",
+  "type": "book",
+  "title": "Collected Poems: 1950–2012",
+  "contributors": [
+    {
+      "id": "a-adrienne-rich",
+      "name": "Adrienne Rich",
+      "role": "author"
+    }
+  ],
+  "publisher": "W. W. Norton",
+  "issued": "2016",
+  "original-date": "1969",
+  "rights": "http://rightsstatements.org/vocab/InC/1.0/",
   "identifiers": {
     "isbn": "9780393285116",
     "oclc": "945884981",
     "lccn": "2016009163",
     "openlibrary": "OL27202324M"
   },
-  "rights": "http://rightsstatements.org/vocab/InC/1.0/",
   "citedBy": [
     "r-0185"
   ],
@@ -16,7 +28,7 @@
       {
         "@id": "https://earthlyhours.com/id/r-0185/",
         "id": "r-0185",
-        "name": "“r-0185”"
+        "name": "Adrienne Rich, “Orion”"
       }
     ]
   },
