@@ -3,7 +3,7 @@
   "id": "r-0185",
   "shownIn": "seasons",
   "citation": {
-    "display": "Adrienne Rich. “Orion.” 1965. <em>Leaflets: Poems, 1965-1968</em>. 1969. Rpt. <em>Collected Poems: 1950-2012</em>. New York: Norton, 2016. 232.",
+    "display": "Adrienne Rich. “Orion.” 1965. <em>Leaflets: Poems, 1965-1968</em>. 1969. Rpt. <em><a href=\"https://bookshop.org/a/86532/9780393285116\" rel=\"noopener\" target=\"_blank\">Collected Poems: 1950-2012</a></em>. New York: Norton, 2016. 232.",
     "edition": {
       "id": "e-0260",
       "type": "book",
@@ -49,6 +49,9 @@
   },
   "display": {
     "verse": true
+  },
+  "suggestedEdition": {
+    "isbn": "9780393285116"
   },
   "firstLine": "Pity is not your forte. …",
   "related": {

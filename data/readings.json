@@ -7824,7 +7824,7 @@
     "shownIn": "seasons",
     "text": "Pity is not your forte.<br>Calmly you ache up there<br>pinned aloft in your crow’s nest,<br>my speechless pirate!<br>You take it all for granted<br>and when I look you back<br><br>it’s with a starlike eye<br>shooting its cold and egotistical spear<br>where it can do least damage.<br>Breathe deep! No hurt, no pardon<br>out here in the cold with you<br>you with your back to the wall.",
     "citation": {
-      "display": "Adrienne Rich. “Orion.” 1965. <em>Leaflets: Poems, 1965-1968</em>. 1969. Rpt. <em>Collected Poems: 1950-2012</em>. New York: Norton, 2016. 232.",
+      "display": "Adrienne Rich. “Orion.” 1965. <em>Leaflets: Poems, 1965-1968</em>. 1969. Rpt. <em><a href=\"https://bookshop.org/a/86532/9780393285116\" rel=\"noopener\" target=\"_blank\">Collected Poems: 1950-2012</a></em>. New York: Norton, 2016. 232.",
       "edition": {
         "id": "e-0260",
         "type": "book",
@@ -7855,6 +7855,7 @@
       "seasons": ["winter"],
       "phenomena": ["ph-0020"]
     },
-    "display": { "verse": true }
+    "display": { "verse": true },
+    "suggestedEdition": { "isbn": "9780393285116" }
   }
 ]
