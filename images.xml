@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-07 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-08 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -7,7 +7,29 @@
   <atom:link href="https://earthlyhours.com/images.xml" rel="self" type="application/rss+xml"/>
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 07 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>White Oak, Quercus alba — P. J. Redouté</title>
+    <link>https://earthlyhours.com/days/12-08/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0179/#2026</guid>
+    <pubDate>Tue, 08 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Pierre-Joseph Redouté (drawing) and Bessin (engraving), White Oak, plate 1 from François André Michaux, The North American Sylva, vol. 1 (1819), colour-printed stipple engraving
+
+December 8 in The Earthly Book of Hours: White Oak.</description>
+    <enclosure url="https://earthlyhours.com/images/days_michaux_white_oak.jpg" length="1179007" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_michaux_white_oak.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Sugar Maple: An American Wood — United States Forest Service</title>
+    <link>https://earthlyhours.com/lectio-terra/sugar-maple/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0041/#2026</guid>
+    <pubDate>Tue, 08 Dec 2026 09:00:00 -0500</pubDate>
+    <description>“Natural range of sugar maple,” from Sugar Maple: An American Wood (Washington: Dept. of Agriculture, Forest Service, 1980), p. 2.
+
+From Lectio Terra, “Week 12: Sugar Maple, Annika Hansteen-Izora, Walter H. Crockett”, in The Earthly Book of Hours.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/188643843.week-12-sugar-maple-annika-hansteen-2-8c89efe60931.jpeg" length="361955" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/188643843.week-12-sugar-maple-annika-hansteen-2-8c89efe60931.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>A Winter Sky — George Inness</title>
     <link>https://earthlyhours.com/days/12-07/</link>
