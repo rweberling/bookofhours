@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-08 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-09 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -7,7 +7,29 @@
   <atom:link href="https://earthlyhours.com/images.xml" rel="self" type="application/rss+xml"/>
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Bear’s Oak, Quercus banisteri — P. J. Redouté</title>
+    <link>https://earthlyhours.com/days/12-09/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0200/#2026</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Pierre-Joseph Redouté, Bear’s Oak, Quercus banisteri, plate XXI from François André Michaux, The North American Sylva (1819), colour-printed engraving
+
+December 9 in The Earthly Book of Hours: Bear Oak.</description>
+    <enclosure url="https://earthlyhours.com/images/days_michaux_bear_oak.jpg" length="1060779" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_michaux_bear_oak.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>New England Birches — Ernest Lawson</title>
+    <link>https://earthlyhours.com/lectio-terra/paper-birch/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0042/#2026</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 -0500</pubDate>
+    <description>New England Birches (n.d.), Ernest Lawson (1873-1939). Oil on cradled plywood panel. Held in The Phillips Collection (Washington, D.C.).
+
+From Lectio Terra, “Week 13: Paper Birch, Robert Frost, Gifford Pinchot”, in The Earthly Book of Hours.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/190031542.week-13-paper-birch-robert-frost-1-9644353e30e2.jpeg" length="116520" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/190031542.week-13-paper-birch-robert-frost-1-9644353e30e2.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>White Oak, Quercus alba — P. J. Redouté</title>
     <link>https://earthlyhours.com/days/12-08/</link>
