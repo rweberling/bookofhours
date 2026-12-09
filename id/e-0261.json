@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0261/",
+  "id": "e-0261",
+  "type": "book",
+  "title": "The American Woods, Part II",
+  "contributors": [
+    {
+      "id": "a-romeyn-beck-hough",
+      "name": "Romeyn B. Hough",
+      "role": "author"
+    }
+  ],
+  "publisher": "the author",
+  "issued": "1888",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "americanwoodsexh02hougrich"
+  },
+  "citedBy": [
+    "r-0186",
+    "i-0219"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0186/",
+        "id": "r-0186",
+        "name": "Romeyn B. Hough, “The American Woods”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0219/",
+        "id": "i-0219",
+        "name": "Romeyn B. Hough, Ostrya virginica (specimen 41)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

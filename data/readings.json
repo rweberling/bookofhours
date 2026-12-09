@@ -7857,5 +7857,43 @@
     },
     "display": { "verse": true },
     "suggestedEdition": { "isbn": "9780393285116" }
+  },
+  {
+    "id": "r-0186",
+    "shownIn": "days",
+    "text": "<p>A rather small tree with fine spray, developing a full, round top when growing alone, and often with twisted trunks. Its hop-like fruit, which develops early and remains on until late, characterizes it during the summer, and at all seasons it may be recognized by its peculiar brownish-gray bark checked into long, narrow scales or strips loosely adhering to the trunk. […]</p><p>Physical Properties.—Wood heavy, hard, durable, very strong and tough (as its name implies), of a dull brownish color with whitish sapwood. <em>Specific Gravity,</em> 0.8284; <em>Percentage of Ash,</em> 0.50; <em>Relative Approximate Fuel Value,</em> 0.8243; <em>Coefficient of Elasticity,</em> 137276; <em>Modulus of Rupture,</em> 1134; <em>Resistance to Longitudinal Pressure,</em> 542; <em>Resistance to Indentation,</em> 231; <em>Weight of a Cubic Foot in Pounds,</em> 51.63.</p>",
+    "citation": {
+      "display": "Romeyn B. Hough, “Hop-Hornbeam,” from <a href=\"https://archive.org/details/americanwoodsexh02hougrich/page/n44/mode/2up\" target=\"_blank\"><em>The American Woods</em></a>, Part II (1888), pp. 31–32",
+      "bibliography": "Hough, Romeyn B. <em>The American Woods, Exhibited by Actual Specimens and with Copious Explanatory Text</em>. Part II, published by the author, Lowville, N.Y., 1888, pp. 31–32.",
+      "title": "The American Woods",
+      "written": "1888",
+      "locator": {
+        "page": "31–32",
+        "url": "https://archive.org/details/americanwoodsexh02hougrich/page/n44/mode/2up",
+        "label": "Internet Archive"
+      },
+      "edition": {
+        "id": "e-0261",
+        "type": "book",
+        "title": "The American Woods, Part II",
+        "contributors": [{ "id": "a-romeyn-beck-hough", "name": "Romeyn B. Hough", "role": "author" }],
+        "publisher": "the author",
+        "issued": "1888",
+        "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+        "identifiers": { "internetArchive": "americanwoodsexh02hougrich" }
+      }
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0050",
+          "basis": "grounded",
+          "note": "Hough's entry for the hop-hornbeam: its bark and lingering fruit, and its wood measured."
+        }
+      ]
+    }
   }
 ]

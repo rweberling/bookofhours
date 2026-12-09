@@ -12,6 +12,7 @@
     "ph-0017",
     "sp-0048",
     "sp-0049",
+    "ph-0019",
     "ph-0015",
     "sp-0001",
     "sp-0038",
@@ -55,6 +56,13 @@
         "id": "sp-0049",
         "name": "Bayberry",
         "scientific": "Morella pensylvanica"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0019/",
+        "id": "ph-0019",
+        "name": "The Christmas Tree",
+        "scientific": "Tannenbaum",
+        "wikidata": "Q47128"
       },
       {
         "@id": "https://earthlyhours.com/id/ph-0015/",

@@ -1,0 +1,32 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0033/",
+  "id": "dy-0033",
+  "date": "12-25",
+  "subject": "ph-0019",
+  "reading": "r-0177",
+  "image": "i-0212",
+  "related": {
+    "url": "https://earthlyhours.com/days/12-25/",
+    "week": 1,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0019/",
+      "id": "ph-0019",
+      "name": "The Christmas Tree",
+      "scientific": "Tannenbaum",
+      "wikidata": "Q47128"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0177/",
+      "id": "r-0177",
+      "name": "Fred H. Crum, “Christmas-Tree Holder”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0212/",
+      "id": "i-0212",
+      "name": "Fred H. Crum, Christmas-Tree Holder"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

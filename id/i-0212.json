@@ -62,7 +62,20 @@
       "@id": "https://earthlyhours.com/id/e-0255/",
       "id": "e-0255",
       "name": "Christmas-Tree Holder (U.S. Patent 703,554)"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0033/",
+      "id": "dy-0033",
+      "date": "12-25",
+      "url": "https://earthlyhours.com/days/12-25/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0177/",
+        "id": "r-0177",
+        "name": "Fred H. Crum, “Christmas-Tree Holder”"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"

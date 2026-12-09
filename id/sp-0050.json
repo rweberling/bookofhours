@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0050/",
+  "id": "sp-0050",
+  "name": "American Hop-hornbeam",
+  "scientific": "Ostrya virginiana",
+  "rank": "species",
+  "hashtags": [
+    "hophornbeam",
+    "ironwood",
+    "trees"
+  ],
+  "gloss": {
+    "text": "<em>Ostrya</em>, Hough notes, “is the ancient Greek name” for the hop-hornbeam; <em>virginiana</em>, “of Virginia”. Hough wrote <em>Ostrya virginica</em>, and gave its other names as Iron-wood and Lever-wood, for the levers and tool-handles its hard wood made.",
+    "source": {
+      "label": "Hough, <em>The American Woods</em>, Part II (1888), p. 31",
+      "url": "https://archive.org/details/americanwoodsexh02hougrich/page/n44/mode/1up"
+    }
+  },
+  "records": [
+    "r-0186",
+    "i-0219"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0186/",
+        "id": "r-0186",
+        "name": "Romeyn B. Hough, “The American Woods”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0219/",
+        "id": "i-0219",
+        "name": "Romeyn B. Hough, Ostrya virginica (specimen 41)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

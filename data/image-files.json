@@ -818,6 +818,34 @@
         }
       ]
     },
+    "images/days_hough_hop_hornbeam.jpg": {
+      "bytes": 839871,
+      "width": 2722,
+      "height": 4360,
+      "sha256": "51bf814474611f06d4584c0ebd97118d853db75d2d0a7495464134644618ba51",
+      "settings": "89e48fac760f",
+      "credit": "735eade67fa1",
+      "copies": [
+        {
+          "file": "images/web/days_hough_hop_hornbeam-800.webp",
+          "width": 800,
+          "height": 1281,
+          "bytes": 58328
+        },
+        {
+          "file": "images/web/days_hough_hop_hornbeam-1600.webp",
+          "width": 1600,
+          "height": 2563,
+          "bytes": 199800
+        },
+        {
+          "file": "images/web/days_hough_hop_hornbeam-2400.webp",
+          "width": 2400,
+          "height": 3844,
+          "bytes": 361068
+        }
+      ]
+    },
     "images/days_inness_winter_sky.jpg": {
       "bytes": 1716837,
       "width": 3400,

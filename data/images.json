@@ -7603,5 +7603,42 @@
     "title": "Blind Orion Searching for the Rising Sun",
     "date": "1658",
     "bibliography": "Poussin, Nicolas. <em>Blind Orion Searching for the Rising Sun</em>. 1658, oil on canvas, The Metropolitan Museum of Art."
+  },
+  {
+    "id": "i-0219",
+    "shownIn": "days",
+    "file": "images/days_hough_hop_hornbeam.jpg",
+    "caption": "Romeyn B. Hough, <em>Ostrya virginica</em>, specimen 41 from <a href=\"https://archive.org/details/americanwoodsexh02hougrich/page/n98/mode/1up\" target=\"_blank\"><em>The American Woods</em></a>, Part II (1888): three paper-thin slices of the wood itself, cut across, along the radius and along the tangent, mounted in the book’s card",
+    "alt": "A black card printed in gold: “41. Ostrya virginica, Willd. Hop-Hornbeam, Iron-wood, Lever-wood”. Three rectangular windows hold thin slices of real wood, labelled transverse, radial and tangential section: a warm brown with wavy growth rings, a pale silvery strip with fine lines, and a pinkish-tan slice with arching grain. German, French and Spanish names below.",
+    "bibliography": "Hough, Romeyn B. <em>Ostrya virginica</em>, specimen 41, wood sections. In <em>The American Woods</em>, Part II, published by the author, Lowville, N.Y., 1888.",
+    "creator": { "id": "a-romeyn-beck-hough", "name": "Romeyn B. Hough" },
+    "title": "Ostrya virginica (specimen 41)",
+    "date": "1888",
+    "institution": "University of California Libraries",
+    "source": {
+      "url": "https://archive.org/download/americanwoodsexh02hougrich/page/n98.jpg",
+      "retrieved": "2026-12-09"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": {
+      "id": "e-0261",
+      "type": "book",
+      "title": "The American Woods, Part II",
+      "contributors": [{ "id": "a-romeyn-beck-hough", "name": "Romeyn B. Hough", "role": "author" }],
+      "publisher": "the author",
+      "issued": "1888",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": { "internetArchive": "americanwoodsexh02hougrich" }
+    },
+    "locator": {
+      "url": "https://archive.org/details/americanwoodsexh02hougrich/page/n98/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0050"]
+    }
   }
 ]
