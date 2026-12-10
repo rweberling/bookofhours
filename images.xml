@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-09 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-10 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -7,7 +7,29 @@
   <atom:link href="https://earthlyhours.com/images.xml" rel="self" type="application/rss+xml"/>
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 09 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Agaricus (Pleurotus) serotinus, with A. (P.) petaloides — M. C. Cooke</title>
+    <link>https://earthlyhours.com/days/12-10/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0168/#2026</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 -0500</pubDate>
+    <description>M. C. Cooke, Agaricus (Pleurotus) serotinus, figure B of plate 258 of Illustrations of British Fungi (1881–1891), detail
+
+December 10 in The Earthly Book of Hours: Late Oyster.</description>
+    <enclosure url="https://earthlyhours.com/images/days_cooke_late_oyster.jpg" length="695897" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_cooke_late_oyster.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Birch — United States Forest Service</title>
+    <link>https://earthlyhours.com/lectio-terra/paper-birch/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0043/#2026</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 -0500</pubDate>
+    <description>“Paper Birch (Betula papyrifera) Botanical and Commercial Range,” from Birch, American Woods (Washington, D.C.: U.S. Dept. of Agriculture, Forest Service, 1940), p. 15.
+
+From Lectio Terra, “Week 13: Paper Birch, Robert Frost, Gifford Pinchot”, in The Earthly Book of Hours.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/190031542.week-13-paper-birch-robert-frost-2-635054073ded.jpg" length="368659" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/190031542.week-13-paper-birch-robert-frost-2-635054073ded.jpg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Bear’s Oak, Quercus banisteri — P. J. Redouté</title>
     <link>https://earthlyhours.com/days/12-09/</link>
