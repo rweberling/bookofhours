@@ -7,6 +7,23 @@
     "display": "John Clare. “<a href=\"https://archive.org/details/selectedpoemsofj0000clar/page/86/mode/2up?q=winter\" rel=\"noopener\" target=\"_blank\">[Winter in the Fens]</a>.” c. 1832-1837. <em>Selected Poems of John Clare</em>. Ed. James Reeves. 1954. London: Heinemann, 1964. 87-88.",
     "edition": {
       "id": "e-0239",
+      "type": "book",
+      "title": "Selected Poems of John Clare",
+      "contributors": [
+        {
+          "id": "a-john-clare",
+          "name": "John Clare",
+          "role": "author"
+        },
+        {
+          "id": "a-james-reeves",
+          "name": "James Reeves",
+          "role": "editor"
+        }
+      ],
+      "publisher": "Heinemann",
+      "issued": "1964",
+      "original-date": "1954",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
         "internetArchive": "selectedpoemsofj0000clar",
@@ -18,7 +35,9 @@
       "url": "https://archive.org/details/selectedpoemsofj0000clar/page/86/mode/2up?q=winter",
       "label": "Internet Archive"
     },
-    "bibliography": "Clare, John. \"[Winter in the Fens].\" <em>Selected Poems of John Clare</em>, edited by James Reeves, Heinemann, 1964, pp. 87–88."
+    "bibliography": "Clare, John. \"[Winter in the Fens].\" <em>Selected Poems of John Clare</em>, edited by James Reeves, Heinemann, 1964, pp. 87–88.",
+    "title": "[Winter in the Fens]",
+    "written": "1832/1837"
   },
   "lectio": {
     "post": "lt-0036",
@@ -50,7 +69,7 @@
     "edition": {
       "@id": "https://earthlyhours.com/id/e-0239/",
       "id": "e-0239",
-      "name": "e-0239"
+      "name": "Selected Poems of John Clare"
     },
     "post": {
       "id": "lt-0036",
@@ -72,17 +91,17 @@
       {
         "@id": "https://earthlyhours.com/id/r-0156/",
         "id": "r-0156",
-        "name": "“r-0156”"
+        "name": "Charles Kingsley, “The Fens”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0157/",
         "id": "r-0157",
-        "name": "“r-0157”"
+        "name": "Amy Lowell, “The Back Bay Fens (Study in Orange and Silver)”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0158/",
         "id": "r-0158",
-        "name": "“r-0158”"
+        "name": "Arielle Kaplan, “Dead Animals”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0190/",

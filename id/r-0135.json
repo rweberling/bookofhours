@@ -7,19 +7,33 @@
     "display": "John Burroughs. From “<a href=\"https://hdl.handle.net/2027/coo.31924024557864?urlappend=%3Bseq=23\" rel=\"noopener\" target=\"_blank\">Squirrels</a>.” <em>Squirrels and Other Fur-Bearers</em>. 1875. Boston and New York: Houghton, Mifflin and Company, 1900. 7-8.",
     "edition": {
       "id": "e-0208",
+      "type": "book",
+      "title": "Squirrels and Other Fur-Bearers",
+      "contributors": [
+        {
+          "id": "a-john-burroughs",
+          "name": "John Burroughs",
+          "role": "author",
+          "wikidata": "Q938841"
+        }
+      ],
+      "publisher": "Houghton, Mifflin and Company",
+      "issued": "1900",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
         "hathitrust": "001503354",
         "oclc": "610486",
         "lccn": "00005916"
-      },
-      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      }
     },
     "locator": {
       "page": "7–8",
       "url": "https://hdl.handle.net/2027/coo.31924024557864?urlappend=%3Bseq=23",
       "label": "HathiTrust"
     },
-    "bibliography": "Burroughs, John. \"Squirrels.\" <em>Squirrels and Other Fur-Bearers</em>, Houghton, Mifflin, 1900, pp. 7–8."
+    "bibliography": "Burroughs, John. \"Squirrels.\" <em>Squirrels and Other Fur-Bearers</em>, Houghton, Mifflin, 1900, pp. 7–8.",
+    "title": "Squirrels",
+    "written": "1875"
   },
   "lectio": {
     "post": "lt-0035",
@@ -48,7 +62,7 @@
     "edition": {
       "@id": "https://earthlyhours.com/id/e-0208/",
       "id": "e-0208",
-      "name": "e-0208"
+      "name": "Squirrels and Other Fur-Bearers"
     },
     "post": {
       "id": "lt-0035",
@@ -70,12 +84,12 @@
       {
         "@id": "https://earthlyhours.com/id/r-0134/",
         "id": "r-0134",
-        "name": "“r-0134”"
+        "name": "Meriwether Lewis, “September 11, 1803”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0136/",
         "id": "r-0136",
-        "name": "“r-0136”"
+        "name": "Ralph Waldo Emerson, “Fable”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0167/",

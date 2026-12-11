@@ -1,12 +1,24 @@
 {
   "@id": "https://earthlyhours.com/id/e-0209/",
   "id": "e-0209",
+  "type": "book",
+  "title": "Poems",
+  "contributors": [
+    {
+      "id": "a-ralph-waldo-emerson",
+      "name": "Ralph Waldo Emerson",
+      "role": "author",
+      "wikidata": "Q48226"
+    }
+  ],
+  "publisher": "James Munroe and Company",
+  "issued": "1847",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
     "hathitrust": "009596582",
     "oclc": "10318677",
     "lccn": "01000584"
   },
-  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "citedBy": [
     "r-0136"
   ],
@@ -15,7 +27,7 @@
       {
         "@id": "https://earthlyhours.com/id/r-0136/",
         "id": "r-0136",
-        "name": "“r-0136”"
+        "name": "Ralph Waldo Emerson, “Fable”"
       }
     ]
   },

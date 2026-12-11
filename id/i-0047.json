@@ -51,6 +51,7 @@
     "name": "World Meteorological Organization",
     "wikidata": "Q170424"
   },
+  "title": "Nimbostratus",
   "related": {
     "about": [
       {
@@ -76,12 +77,12 @@
       {
         "@id": "https://earthlyhours.com/id/i-0045/",
         "id": "i-0045",
-        "name": "“Alto-Stratus,” from Atlas International Des Nuages (Paris, France: Gauthier-Villars et …"
+        "name": "Alto-Stratus"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0046/",
         "id": "i-0046",
-        "name": "“Nimbostratus,” from International Atlas of Clouds and of States of the Sky (Paris …"
+        "name": "Nimbostratus"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0046/",

@@ -72,12 +72,12 @@
       {
         "@id": "https://earthlyhours.com/id/i-0045/",
         "id": "i-0045",
-        "name": "“Alto-Stratus,” from Atlas International Des Nuages (Paris, France: Gauthier-Villars et …"
+        "name": "Alto-Stratus"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0046/",
         "id": "i-0046",
-        "name": "“Nimbostratus,” from International Atlas of Clouds and of States of the Sky (Paris …"
+        "name": "Nimbostratus"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0046/",
@@ -87,7 +87,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0047/",
         "id": "i-0047",
-        "name": "World Meteorological Organization, “Nimbostratus,” from International Cloud Atlas, Volume II (Geneva, Switzerland: World …"
+        "name": "World Meteorological Organization, Nimbostratus"
       }
     ]
   },

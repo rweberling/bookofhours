@@ -505,7 +505,7 @@
   {
     "id": "e-0025",
     "type": "manuscript",
-    "title": null,
+    "title": "There’s a certain Slant of light",
     "contributors": [
       {
         "id": "a-emily-dickinson",
@@ -515,7 +515,7 @@
       }
     ],
     "archive": "Emily Dickinson Archive, Houghton Library, Harvard University",
-    "issued": null,
+    "issued": "1861~",
     "original-date": "1861~",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
   },
@@ -729,12 +729,13 @@
   {
     "id": "e-0036",
     "type": "book",
-    "title": null,
+    "title": "Poems and Essays",
     "contributors": [{ "id": "a-jones-very", "name": "Jones Very", "role": "author", "wikidata": "Q2797629" }],
-    "issued": null,
-    "original-date": "1883/1886",
+    "publisher": "Houghton, Mifflin and Company",
+    "issued": "1886",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "hathitrust": "006674010", "oclc": "2790063", "lccn": "14001079" }
+    "identifiers": { "hathitrust": "006674010", "oclc": "2790063", "lccn": "14001079" },
+    "original-date": "1883/1886"
   },
   {
     "id": "e-0037",
@@ -3451,23 +3452,55 @@
   },
   {
     "id": "e-0207",
+    "type": "book",
+    "title": "The Journals of Captain Meriwether Lewis and Sergeant John Ordway",
+    "contributors": [
+      { "id": "a-meriwether-lewis", "name": "Meriwether Lewis", "role": "author" },
+      { "id": "a-milo-m-quaife", "name": "Milo M. Quaife", "role": "editor" }
+    ],
+    "publisher": "State Historical Society of Wisconsin",
+    "issued": "1916",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": {
       "internetArchive": "journalsofcaptai00lewirich",
       "oclc": "56934244",
       "openlibrary": "OL6590313M",
       "lccn": "16019656"
-    },
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    }
   },
   {
     "id": "e-0208",
-    "identifiers": { "hathitrust": "001503354", "oclc": "610486", "lccn": "00005916" },
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "type": "book",
+    "title": "Squirrels and Other Fur-Bearers",
+    "contributors": [
+      {
+        "id": "a-john-burroughs",
+        "name": "John Burroughs",
+        "role": "author",
+        "wikidata": "Q938841"
+      }
+    ],
+    "publisher": "Houghton, Mifflin and Company",
+    "issued": "1900",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "001503354", "oclc": "610486", "lccn": "00005916" }
   },
   {
     "id": "e-0209",
-    "identifiers": { "hathitrust": "009596582", "oclc": "10318677", "lccn": "01000584" },
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "type": "book",
+    "title": "Poems",
+    "contributors": [
+      {
+        "id": "a-ralph-waldo-emerson",
+        "name": "Ralph Waldo Emerson",
+        "role": "author",
+        "wikidata": "Q48226"
+      }
+    ],
+    "publisher": "James Munroe and Company",
+    "issued": "1847",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "009596582", "oclc": "10318677", "lccn": "01000584" }
   },
   {
     "id": "e-0210",
@@ -3911,22 +3944,46 @@
   },
   {
     "id": "e-0236",
+    "type": "book",
+    "title": "Prose Idylls: New and Old",
+    "contributors": [{ "id": "a-charles-kingsley", "name": "Charles Kingsley", "role": "author" }],
+    "publisher": "Macmillan and Co.",
+    "issued": "1900",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": { "hathitrust": "009780269", "oclc": "20338489" }
   },
   {
     "id": "e-0237",
+    "type": "book",
+    "title": "Pictures of the Floating World",
+    "contributors": [{ "id": "a-amy-lowell", "name": "Amy Lowell", "role": "author", "wikidata": "Q265841" }],
+    "publisher": "The Macmillan Company",
+    "issued": "1919",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": { "internetArchive": "bub_gb_K5cCAAAAYAAJ", "oclc": "215059169" }
   },
   {
     "id": "e-0238",
+    "type": "article",
+    "title": "Dead Animals",
+    "container": "Pangyrus",
+    "contributors": [{ "id": "a-arielle-kaplan", "name": "Arielle Kaplan", "role": "author" }],
+    "issued": "2022-06-14",
     "rights": "http://rightsstatements.org/vocab/InC/1.0/",
     "rightsNote": "in copyright — quoted as fair use (Ryan, 23 November 2026); to be removed if the rights holder asks",
     "rightsNotePrivate": true
   },
   {
     "id": "e-0239",
+    "type": "book",
+    "title": "Selected Poems of John Clare",
+    "contributors": [
+      { "id": "a-john-clare", "name": "John Clare", "role": "author" },
+      { "id": "a-james-reeves", "name": "James Reeves", "role": "editor" }
+    ],
+    "publisher": "Heinemann",
+    "issued": "1964",
+    "original-date": "1954",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "the date of first publication is disputed; treated as public domain (Ryan, 23 November 2026)",
     "rightsNotePrivate": true,

@@ -1,12 +1,24 @@
 {
   "@id": "https://earthlyhours.com/id/e-0208/",
   "id": "e-0208",
+  "type": "book",
+  "title": "Squirrels and Other Fur-Bearers",
+  "contributors": [
+    {
+      "id": "a-john-burroughs",
+      "name": "John Burroughs",
+      "role": "author",
+      "wikidata": "Q938841"
+    }
+  ],
+  "publisher": "Houghton, Mifflin and Company",
+  "issued": "1900",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
     "hathitrust": "001503354",
     "oclc": "610486",
     "lccn": "00005916"
   },
-  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "citedBy": [
     "r-0135"
   ],
@@ -15,7 +27,7 @@
       {
         "@id": "https://earthlyhours.com/id/r-0135/",
         "id": "r-0135",
-        "name": "“r-0135”"
+        "name": "John Burroughs, “Squirrels”"
       }
     ]
   },

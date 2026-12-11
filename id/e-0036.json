@@ -2,7 +2,7 @@
   "@id": "https://earthlyhours.com/id/e-0036/",
   "id": "e-0036",
   "type": "book",
-  "title": null,
+  "title": "Poems and Essays",
   "contributors": [
     {
       "id": "a-jones-very",
@@ -11,14 +11,15 @@
       "wikidata": "Q2797629"
     }
   ],
-  "issued": null,
-  "original-date": "1883/1886",
+  "publisher": "Houghton, Mifflin and Company",
+  "issued": "1886",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
     "hathitrust": "006674010",
     "oclc": "2790063",
     "lccn": "14001079"
   },
+  "original-date": "1883/1886",
   "citedBy": [
     "r-0036"
   ],

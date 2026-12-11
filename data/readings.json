@@ -3149,7 +3149,9 @@
         "url": "https://archive.org/details/journalsofcaptai00lewirich/page/42/mode/2up?q=11th+September",
         "label": "Internet Archive"
       },
-      "bibliography": "Lewis, Meriwether. \"September 11, 1803.\" <em>The Journals of Captain Meriwether Lewis and Sergeant John Ordway</em>, edited by Milo M. Quaife, State Historical Society of Wisconsin, 1916, p. 42."
+      "bibliography": "Lewis, Meriwether. \"September 11, 1803.\" <em>The Journals of Captain Meriwether Lewis and Sergeant John Ordway</em>, edited by Milo M. Quaife, State Historical Society of Wisconsin, 1916, p. 42.",
+      "title": "September 11, 1803",
+      "written": "1803-09-11"
     },
     "lectio": { "post": "lt-0035", "place": 1 },
     "tags": {
@@ -3171,7 +3173,9 @@
         "url": "https://hdl.handle.net/2027/coo.31924024557864?urlappend=%3Bseq=23",
         "label": "HathiTrust"
       },
-      "bibliography": "Burroughs, John. \"Squirrels.\" <em>Squirrels and Other Fur-Bearers</em>, Houghton, Mifflin, 1900, pp. 7–8."
+      "bibliography": "Burroughs, John. \"Squirrels.\" <em>Squirrels and Other Fur-Bearers</em>, Houghton, Mifflin, 1900, pp. 7–8.",
+      "title": "Squirrels",
+      "written": "1875"
     },
     "lectio": { "post": "lt-0035", "place": 2 },
     "tags": {
@@ -3193,7 +3197,8 @@
         "url": "https://hdl.handle.net/2027/hvd.hn227q?urlappend=%3Bseq=123%3Bownerid=27021597765718572-129",
         "label": "HathiTrust"
       },
-      "bibliography": "Emerson, Ralph Waldo. \"Fable.\" <em>Poems</em>, James Munroe, 1847, p. 115."
+      "bibliography": "Emerson, Ralph Waldo. \"Fable.\" <em>Poems</em>, James Munroe, 1847, p. 115.",
+      "title": "Fable"
     },
     "lectio": { "post": "lt-0035", "place": 3 },
     "tags": {
@@ -3774,7 +3779,8 @@
         "url": "https://hdl.handle.net/2027/uva.x002313109?urlappend=%3Bseq=100%3Bownerid=27021597769935812-104",
         "label": "HathiTrust"
       },
-      "bibliography": "Kingsley, Charles. \"The Fens.\" <em>Prose Idylls, New and Old</em>, Macmillan, 1900, pp. 89–90."
+      "bibliography": "Kingsley, Charles. \"The Fens.\" <em>Prose Idylls, New and Old</em>, Macmillan, 1900, pp. 89–90.",
+      "title": "The Fens"
     },
     "lectio": { "post": "lt-0036", "place": 1 },
     "tags": {
@@ -3796,7 +3802,8 @@
         "url": "https://archive.org/details/bub_gb_K5cCAAAAYAAJ/page/n119/mode/2up?q=fens",
         "label": "Internet Archive"
       },
-      "bibliography": "Lowell, Amy. \"The Back Bay Fens (Study in Orange and Silver).\" <em>Pictures of the Floating World</em>, Macmillan, 1919, p. 104."
+      "bibliography": "Lowell, Amy. \"The Back Bay Fens (Study in Orange and Silver).\" <em>Pictures of the Floating World</em>, Macmillan, 1919, p. 104.",
+      "title": "The Back Bay Fens (Study in Orange and Silver)"
     },
     "lectio": { "post": "lt-0036", "place": 2 },
     "tags": {
@@ -3815,7 +3822,8 @@
       "display": "Arielle Kaplan. “<a href=\"https://www.pangyrus.com/poetry/dead-animals/\" rel=\"noopener\" target=\"_blank\">Dead Animals</a>.” <em>Pangyrus</em> (June 14, 2022).",
       "edition": "e-0238",
       "locator": { "url": "https://www.pangyrus.com/poetry/dead-animals/", "label": "Pangyrus" },
-      "bibliography": "Kaplan, Arielle. \"Dead Animals.\" <em>Pangyrus</em>, 14 June 2022."
+      "bibliography": "Kaplan, Arielle. \"Dead Animals.\" <em>Pangyrus</em>, 14 June 2022.",
+      "title": "Dead Animals"
     },
     "lectio": { "post": "lt-0036", "place": 3 },
     "tags": {
@@ -3838,7 +3846,9 @@
         "url": "https://archive.org/details/selectedpoemsofj0000clar/page/86/mode/2up?q=winter",
         "label": "Internet Archive"
       },
-      "bibliography": "Clare, John. \"[Winter in the Fens].\" <em>Selected Poems of John Clare</em>, edited by James Reeves, Heinemann, 1964, pp. 87–88."
+      "bibliography": "Clare, John. \"[Winter in the Fens].\" <em>Selected Poems of John Clare</em>, edited by James Reeves, Heinemann, 1964, pp. 87–88.",
+      "title": "[Winter in the Fens]",
+      "written": "1832/1837"
     },
     "lectio": { "post": "lt-0036", "place": 4 },
     "tags": {

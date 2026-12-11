@@ -54,6 +54,7 @@
     "id": "a-mary-v-thayer",
     "name": "Mary V. Thayer"
   },
+  "title": "Mosses",
   "related": {
     "about": [
       {
@@ -79,7 +80,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0061/",
         "id": "i-0061",
-        "name": "F. E. Tripp, “ Plate XXXIII. HYPNEAE (continued) ,” from F.E. Tripp, British Mosses: Their Homes …"
+        "name": "F. E. Tripp, Plate XXXIII. HYPNEAE (continued)"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0057/",

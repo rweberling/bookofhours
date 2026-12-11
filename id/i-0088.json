@@ -43,6 +43,7 @@
     "label": "HathiTrust"
   },
   "credit": "Fruit Culture",
+  "title": "Fay’s Prolific",
   "related": {
     "about": [
       {
@@ -68,7 +69,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0089/",
         "id": "i-0089",
-        "name": "“ Red Dutch. Raceme and detail of flower .” The Red and White Currants. Wooster, Ohio …"
+        "name": "Red Dutch. Raceme and detail of flower"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0079/",
@@ -83,7 +84,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0090/",
         "id": "i-0090",
-        "name": "“ A currant bush before pruning ,” Currants and Gooseberries: Their Culture and Relation …"
+        "name": "A currant bush before pruning"
       }
     ]
   },

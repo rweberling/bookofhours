@@ -7,6 +7,17 @@
     "display": "Charles Kingsley. “<a href=\"https://hdl.handle.net/2027/uva.x002313109?urlappend=%3Bseq=100%3Bownerid=27021597769935812-104\" rel=\"noopener\" target=\"_blank\">The Fens.</a>” <em>Prose Idylls: New and Old</em>. London Macmillan and Co., Limited, 1900. 89-90.",
     "edition": {
       "id": "e-0236",
+      "type": "book",
+      "title": "Prose Idylls: New and Old",
+      "contributors": [
+        {
+          "id": "a-charles-kingsley",
+          "name": "Charles Kingsley",
+          "role": "author"
+        }
+      ],
+      "publisher": "Macmillan and Co.",
+      "issued": "1900",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
         "hathitrust": "009780269",
@@ -18,7 +29,8 @@
       "url": "https://hdl.handle.net/2027/uva.x002313109?urlappend=%3Bseq=100%3Bownerid=27021597769935812-104",
       "label": "HathiTrust"
     },
-    "bibliography": "Kingsley, Charles. \"The Fens.\" <em>Prose Idylls, New and Old</em>, Macmillan, 1900, pp. 89–90."
+    "bibliography": "Kingsley, Charles. \"The Fens.\" <em>Prose Idylls, New and Old</em>, Macmillan, 1900, pp. 89–90.",
+    "title": "The Fens"
   },
   "lectio": {
     "post": "lt-0036",
@@ -47,7 +59,7 @@
     "edition": {
       "@id": "https://earthlyhours.com/id/e-0236/",
       "id": "e-0236",
-      "name": "e-0236"
+      "name": "Prose Idylls: New and Old"
     },
     "post": {
       "id": "lt-0036",
@@ -69,17 +81,17 @@
       {
         "@id": "https://earthlyhours.com/id/r-0157/",
         "id": "r-0157",
-        "name": "“r-0157”"
+        "name": "Amy Lowell, “The Back Bay Fens (Study in Orange and Silver)”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0158/",
         "id": "r-0158",
-        "name": "“r-0158”"
+        "name": "Arielle Kaplan, “Dead Animals”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0159/",
         "id": "r-0159",
-        "name": "“r-0159”"
+        "name": "John Clare, “[Winter in the Fens]”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0190/",

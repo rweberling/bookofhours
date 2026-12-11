@@ -7,6 +7,18 @@
     "display": "Amy Lowell. “<a href=\"https://archive.org/details/bub_gb_K5cCAAAAYAAJ/page/n119/mode/2up?q=fens\" rel=\"noopener\" target=\"_blank\">The Back Bay Fens (Study in Orange and Silver).</a>” <em>Pictures of the Floating World. </em>New York: The Macmillan Company, 1919. 104.",
     "edition": {
       "id": "e-0237",
+      "type": "book",
+      "title": "Pictures of the Floating World",
+      "contributors": [
+        {
+          "id": "a-amy-lowell",
+          "name": "Amy Lowell",
+          "role": "author",
+          "wikidata": "Q265841"
+        }
+      ],
+      "publisher": "The Macmillan Company",
+      "issued": "1919",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
         "internetArchive": "bub_gb_K5cCAAAAYAAJ",
@@ -18,7 +30,8 @@
       "url": "https://archive.org/details/bub_gb_K5cCAAAAYAAJ/page/n119/mode/2up?q=fens",
       "label": "Internet Archive"
     },
-    "bibliography": "Lowell, Amy. \"The Back Bay Fens (Study in Orange and Silver).\" <em>Pictures of the Floating World</em>, Macmillan, 1919, p. 104."
+    "bibliography": "Lowell, Amy. \"The Back Bay Fens (Study in Orange and Silver).\" <em>Pictures of the Floating World</em>, Macmillan, 1919, p. 104.",
+    "title": "The Back Bay Fens (Study in Orange and Silver)"
   },
   "lectio": {
     "post": "lt-0036",
@@ -50,7 +63,7 @@
     "edition": {
       "@id": "https://earthlyhours.com/id/e-0237/",
       "id": "e-0237",
-      "name": "e-0237"
+      "name": "Pictures of the Floating World"
     },
     "post": {
       "id": "lt-0036",
@@ -72,17 +85,17 @@
       {
         "@id": "https://earthlyhours.com/id/r-0156/",
         "id": "r-0156",
-        "name": "“r-0156”"
+        "name": "Charles Kingsley, “The Fens”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0158/",
         "id": "r-0158",
-        "name": "“r-0158”"
+        "name": "Arielle Kaplan, “Dead Animals”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0159/",
         "id": "r-0159",
-        "name": "“r-0159”"
+        "name": "John Clare, “[Winter in the Fens]”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0190/",

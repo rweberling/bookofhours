@@ -396,7 +396,8 @@
       "hours": ["transit"],
       "weather": ["wind"],
       "seasons": []
-    }
+    },
+    "credit": "Unknown"
   },
   {
     "id": "i-0016",
@@ -1054,7 +1055,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-howard-saunders", "name": "Howard Saunders", "wikidata": "Q506164" }
+    "creator": { "id": "a-howard-saunders", "name": "Howard Saunders", "wikidata": "Q506164" },
+    "title": "The Redbreast"
   },
   {
     "id": "i-0040",
@@ -1079,7 +1081,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-walter-h-crockett", "name": "Walter H. Crockett" }
+    "creator": { "id": "a-walter-h-crockett", "name": "Walter H. Crockett" },
+    "title": "Tapping the Grove, Boiling the Sap"
   },
   {
     "id": "i-0041",
@@ -1109,7 +1112,8 @@
       "id": "a-united-states-forest-service",
       "name": "United States Forest Service",
       "wikidata": "Q1891156"
-    }
+    },
+    "title": "Natural range of sugar maple"
   },
   {
     "id": "i-0042",
@@ -1169,7 +1173,8 @@
       "id": "a-united-states-forest-service",
       "name": "United States Forest Service",
       "wikidata": "Q1891156"
-    }
+    },
+    "title": "Paper Birch (Betula papyrifera) Botanical and Commercial Range"
   },
   {
     "id": "i-0044",
@@ -1227,7 +1232,8 @@
       "url": "https://storage.lib.uchicago.edu/pres/2023/pres2023-0432.pdf",
       "label": "University of Chicago Library"
     },
-    "credit": "Atlas international des nuages"
+    "credit": "Atlas international des nuages",
+    "title": "Alto-Stratus"
   },
   {
     "id": "i-0046",
@@ -1252,7 +1258,8 @@
       "url": "https://cloudatlas.wmo.int/docs/ICA1930-optimized-for-web.pdf",
       "label": "WMO Cloud Atlas"
     },
-    "credit": "International Atlas of Clouds"
+    "credit": "International Atlas of Clouds",
+    "title": "Nimbostratus"
   },
   {
     "id": "i-0047",
@@ -1278,7 +1285,8 @@
       "id": "a-world-meteorological-organization",
       "name": "World Meteorological Organization",
       "wikidata": "Q170424"
-    }
+    },
+    "title": "Nimbostratus"
   },
   {
     "id": "i-0048",
@@ -1332,7 +1340,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-e-a-bowles", "name": "E. A. Bowles", "wikidata": "Q4095221" }
+    "creator": { "id": "a-e-a-bowles", "name": "E. A. Bowles", "wikidata": "Q4095221" },
+    "title": "The Parts of Crocus and Colchicum Flowers"
   },
   {
     "id": "i-0050",
@@ -1357,7 +1366,8 @@
       "url": "https://www.biodiversitylibrary.org/page/15330235",
       "label": "Biodiversity Heritage Library"
     },
-    "creator": { "id": "a-george-maw", "name": "George Maw", "wikidata": "Q5877899" }
+    "creator": { "id": "a-george-maw", "name": "George Maw", "wikidata": "Q5877899" },
+    "title": "Geographical Distribution of the Genus Crocus"
   },
   {
     "id": "i-0051",
@@ -1382,7 +1392,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-adolph-baumbach", "name": "Adolph Baumbach", "wikidata": "Q21153774" }
+    "creator": { "id": "a-adolph-baumbach", "name": "Adolph Baumbach", "wikidata": "Q21153774" },
+    "title": "The Crocus"
   },
   {
     "id": "i-0052",
@@ -1437,7 +1448,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-george-henry-tilton", "name": "George Henry Tilton" }
+    "creator": { "id": "a-george-henry-tilton", "name": "George Henry Tilton" },
+    "title": "Ostrich Fern. Sterile Fronds (New Hampshire)"
   },
   {
     "id": "i-0054",
@@ -1466,7 +1478,8 @@
       "id": "a-douglas-houghton-campbell",
       "name": "Douglas Houghton Campbell",
       "wikidata": "Q4251095"
-    }
+    },
+    "title": "Development of the Ostrich Fern"
   },
   {
     "id": "i-0055",
@@ -1526,7 +1539,8 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
-    "creator": { "id": "a-e-w-nelson", "name": "E. W. Nelson", "wikidata": "Q536268" }
+    "creator": { "id": "a-e-w-nelson", "name": "E. W. Nelson", "wikidata": "Q536268" },
+    "title": "Distribution in North America of rabbits of the genus Sylvilagus"
   },
   {
     "id": "i-0057",
@@ -1552,7 +1566,8 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
-    "creator": { "id": "a-e-w-nelson", "name": "E. W. Nelson", "wikidata": "Q536268" }
+    "creator": { "id": "a-e-w-nelson", "name": "E. W. Nelson", "wikidata": "Q536268" },
+    "title": "Skulls of Sylvilagus"
   },
   {
     "id": "i-0058",
@@ -1612,7 +1627,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "credit": "National Geographic Society"
+    "credit": "National Geographic Society",
+    "title": "Common Mullein"
   },
   {
     "id": "i-0060",
@@ -1664,7 +1680,8 @@
       "label": "Internet Archive"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-f-e-tripp", "name": "F. E. Tripp", "wikidata": "Q36558217" }
+    "creator": { "id": "a-f-e-tripp", "name": "F. E. Tripp", "wikidata": "Q36558217" },
+    "title": "Plate XXXIII. HYPNEAE (continued)"
   },
   {
     "id": "i-0062",
@@ -1689,7 +1706,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-mary-v-thayer", "name": "Mary V. Thayer" }
+    "creator": { "id": "a-mary-v-thayer", "name": "Mary V. Thayer" },
+    "title": "Mosses"
   },
   {
     "id": "i-0063",
@@ -1715,7 +1733,8 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a report for the Urban Mass Transportation Administration, written by contractors",
-    "credit": "D. E. Thompson et al."
+    "credit": "D. E. Thompson et al.",
+    "title": "Structure discontinuities, Porter Square pilot tunnel"
   },
   {
     "id": "i-0064",
@@ -1740,7 +1759,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-alfred-wegener", "name": "Alfred Wegener", "wikidata": "Q76323" }
+    "creator": { "id": "a-alfred-wegener", "name": "Alfred Wegener", "wikidata": "Q76323" },
+    "title": "Reconstruction of the continental blocks for the Great Ice Age"
   },
   {
     "id": "i-0065",
@@ -1854,7 +1874,8 @@
         "name": "Société Française des Chrysanthémistes"
       },
       { "id": "a-rene-oberthur", "name": "René Oberthür", "wikidata": "Q3426696" }
-    ]
+    ],
+    "title": "Lilas"
   },
   {
     "id": "i-0069",
@@ -1975,7 +1996,8 @@
       { "id": "a-marco-antonio-sempere", "name": "Marco-Antonio Sempere" },
       { "id": "a-marina-luquin", "name": "Marina Luquin" },
       { "id": "a-esther-julian", "name": "Esther Julián" }
-    ]
+    ],
+    "title": "Scanning electron microscopy analysis of colony variants of M. vaccae. (A) smooth; (B) rough"
   },
   {
     "id": "i-0073",
@@ -2000,7 +2022,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-l-r-j-horn", "name": "L. R. J. Horn" }
+    "creator": { "id": "a-l-r-j-horn", "name": "L. R. J. Horn" },
+    "title": "Reed Swamp at the Margin of a Norfolk Broad"
   },
   {
     "id": "i-0074",
@@ -2086,7 +2109,8 @@
       "url": "https://www.biodiversitylibrary.org/page/33339968",
       "label": "Biodiversity Heritage Library"
     },
-    "creator": { "id": "a-millett-taylor-thompson", "name": "Millett Taylor Thompson" }
+    "creator": { "id": "a-millett-taylor-thompson", "name": "Millett Taylor Thompson" },
+    "title": "Oak Galls"
   },
   {
     "id": "i-0077",
@@ -2133,7 +2157,8 @@
       "url": "https://hdl.handle.net/2027/uiuo.ark:/13960/t6qz2685v?urlappend=%3Bseq=21",
       "label": "HathiTrust"
     },
-    "creator": { "id": "a-carl-f-gronemann", "name": "Carl F. Gronemann", "wikidata": "Q124060582" }
+    "creator": { "id": "a-carl-f-gronemann", "name": "Carl F. Gronemann", "wikidata": "Q124060582" },
+    "title": "Wool Sower Gall"
   },
   {
     "id": "i-0079",
@@ -2162,7 +2187,8 @@
       "id": "a-grace-greylock-niles",
       "name": "Grace Greylock Niles",
       "wikidata": "Q21393563"
-    }
+    },
+    "title": "The Pink Moccasin-Flower. (Cypripedium acaule.)"
   },
   {
     "id": "i-0080",
@@ -2187,7 +2213,8 @@
       "url": "https://hdl.handle.net/2027/uiuo.ark:/13960/t5fc19d9t?urlappend=%3Bseq=29",
       "label": "HathiTrust"
     },
-    "creator": { "id": "a-c-s-young", "name": "C. S. Young" }
+    "creator": { "id": "a-c-s-young", "name": "C. S. Young" },
+    "title": "Cypripedium acaule"
   },
   {
     "id": "i-0081",
@@ -2216,7 +2243,8 @@
       "id": "a-grace-greylock-niles",
       "name": "Grace Greylock Niles",
       "wikidata": "Q21393563"
-    }
+    },
+    "title": "The Pink Moccasin-Flower - The Stemless Lady’s Slipper"
   },
   {
     "id": "i-0082",
@@ -2312,7 +2340,8 @@
     "locator": {
       "url": "https://link.springer.com/article/10.1007/s41116-020-0023-y/figures/2",
       "label": "Springer"
-    }
+    },
+    "title": "Early sunspot drawings from naked-eye observations"
   },
   {
     "id": "i-0085",
@@ -2337,7 +2366,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-c-e-faxon", "name": "C. E. Faxon", "wikidata": "Q5077268" }
+    "creator": { "id": "a-c-e-faxon", "name": "C. E. Faxon", "wikidata": "Q5077268" },
+    "title": "Amelanchier Canadensis"
   },
   {
     "id": "i-0086",
@@ -2363,7 +2393,8 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
-    "creator": { "id": "a-elbert-l-little-jr", "name": "Elbert L. Little Jr.", "wikidata": "Q2917869" }
+    "creator": { "id": "a-elbert-l-little-jr", "name": "Elbert L. Little Jr.", "wikidata": "Q2917869" },
+    "title": "Amelanchier arborea (Michx. f.) Fern., downy serviceberry"
   },
   {
     "id": "i-0087",
@@ -2397,7 +2428,8 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "published 1957; copyright not renewed (HathiTrust's copyright review, pdus)",
     "rightsNotePrivate": true,
-    "creator": { "id": "a-e-s-harrar", "name": "E. S. Harrar", "wikidata": "Q133650274" }
+    "creator": { "id": "a-e-s-harrar", "name": "E. S. Harrar", "wikidata": "Q133650274" },
+    "title": "Saskatoon Serviceberry: Transverse Section, Radial Section, Tangential Section"
   },
   {
     "id": "i-0088",
@@ -2422,7 +2454,8 @@
       "url": "https://hdl.handle.net/2027/uma.ark:/13960/t1sf3hf96?urlappend=%3Bseq=499",
       "label": "HathiTrust"
     },
-    "credit": "Fruit Culture"
+    "credit": "Fruit Culture",
+    "title": "Fay’s Prolific"
   },
   {
     "id": "i-0089",
@@ -2447,7 +2480,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "credit": "Ohio Agricultural Experiment Station"
+    "credit": "Ohio Agricultural Experiment Station",
+    "title": "Red Dutch. Raceme and detail of flower"
   },
   {
     "id": "i-0090",
@@ -2473,7 +2507,8 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
-    "credit": "U.S. Department of Agriculture"
+    "credit": "U.S. Department of Agriculture",
+    "title": "A currant bush before pruning"
   },
   {
     "id": "i-0091",
@@ -2584,7 +2619,8 @@
       "url": "https://hdl.handle.net/2027/uiuo.ark:/13960/t9767nk52?urlappend=%3Bseq=215",
       "label": "HathiTrust"
     },
-    "creator": { "id": "a-george-ashley-crosthwait", "name": "George Ashley Crosthwait" }
+    "creator": { "id": "a-george-ashley-crosthwait", "name": "George Ashley Crosthwait" },
+    "title": "Plate XIV"
   },
   {
     "id": "i-0095",
@@ -2640,7 +2676,8 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
-    "creator": { "id": "a-frederick-v-coville", "name": "Frederick V. Coville", "wikidata": "Q535104" }
+    "creator": { "id": "a-frederick-v-coville", "name": "Frederick V. Coville", "wikidata": "Q535104" },
+    "title": "Plate XII. Blueberry Propagation Frames"
   },
   {
     "id": "i-0097",
@@ -2928,7 +2965,8 @@
       "url": "https://www.biodiversitylibrary.org/page/44254481",
       "label": "Biodiversity Heritage Library"
     },
-    "creator": { "id": "a-m-p-verneuil", "name": "M. P. Verneuil", "wikidata": "Q971442" }
+    "creator": { "id": "a-m-p-verneuil", "name": "M. P. Verneuil", "wikidata": "Q971442" },
+    "title": "Courd, Courge, Der Kürbiss"
   },
   {
     "id": "i-0107",
@@ -2983,7 +3021,8 @@
       "id": "a-antoine-nicolas-duchesne",
       "name": "Antoine Nicolas Duchesne",
       "wikidata": "Q586815"
-    }
+    },
+    "title": "67. 18 Juin 1771"
   },
   {
     "id": "i-0109",
@@ -3143,7 +3182,8 @@
     "locator": {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3747804/figure/MCT151F2/",
       "label": "PubMed Central"
-    }
+    },
+    "title": "Images of watermelon drawn from approx. 1385 to 1395"
   },
   {
     "id": "i-0115",
@@ -3232,7 +3272,8 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
-    "creator": { "id": "a-elbert-l-little-jr", "name": "Elbert L. Little Jr.", "wikidata": "Q2917869" }
+    "creator": { "id": "a-elbert-l-little-jr", "name": "Elbert L. Little Jr.", "wikidata": "Q2917869" },
+    "title": "Map 180-E. northern red oak, Quercus rubra L."
   },
   {
     "id": "i-0118",
@@ -3257,7 +3298,8 @@
       "label": "Internet Archive"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-mark-catesby", "name": "Mark Catesby", "wikidata": "Q334914" }
+    "creator": { "id": "a-mark-catesby", "name": "Mark Catesby", "wikidata": "Q334914" },
+    "title": "Red Oak and The Pigeon of Passage"
   },
   {
     "id": "i-0119",
@@ -3282,7 +3324,8 @@
       "label": "Internet Archive"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-p-j-redoute", "name": "P. J. Redouté", "wikidata": "Q551638" }
+    "creator": { "id": "a-p-j-redoute", "name": "P. J. Redouté", "wikidata": "Q551638" },
+    "title": "Red Oak. Quercus rubra"
   },
   {
     "id": "i-0120",
@@ -3367,7 +3410,8 @@
       "label": "HathiTrust"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-c-e-faxon", "name": "C. E. Faxon", "wikidata": "Q5077268" }
+    "creator": { "id": "a-c-e-faxon", "name": "C. E. Faxon", "wikidata": "Q5077268" },
+    "title": "Hicoria ovata"
   },
   {
     "id": "i-0123",
@@ -4800,7 +4844,8 @@
     "title": "Sammlung geometrischer und perspectivischer, in Farben ausgeführter Zeichnungen",
     "date": "1500/1599",
     "institution": "Herzog August Bibliothek",
-    "shelfmark": "Cod. Guelf. 74.1 Aug. 2°"
+    "shelfmark": "Cod. Guelf. 74.1 Aug. 2°",
+    "credit": "Anonymous"
   },
   {
     "id": "i-0168",
@@ -6226,7 +6271,10 @@
       "size": [1806, 1480]
     },
     "alt": "A hand-coloured star chart: Orion, seen from behind in a plumed helmet and red kilt, raises a club and a shield among gold-dotted stars, with the pale outlines of Taurus, Gemini, Monoceros, Canis Major, Lepus and the winding river Eridanus around him.",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "creator": { "id": "a-johannes-hevelius", "name": "Johannes Hevelius" },
+    "title": "Table QQ: Orion",
+    "date": "1690"
   },
   {
     "id": "i-0217",

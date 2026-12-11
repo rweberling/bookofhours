@@ -17,7 +17,7 @@
     "edition": {
       "id": "e-0025",
       "type": "manuscript",
-      "title": null,
+      "title": "There’s a certain Slant of light",
       "contributors": [
         {
           "id": "a-emily-dickinson",
@@ -27,7 +27,7 @@
         }
       ],
       "archive": "Emily Dickinson Archive, Houghton Library, Harvard University",
-      "issued": null,
+      "issued": "1861~",
       "original-date": "1861~",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
     }
@@ -48,7 +48,7 @@
     "edition": {
       "@id": "https://earthlyhours.com/id/e-0025/",
       "id": "e-0025",
-      "name": "e-0025"
+      "name": "There’s a certain Slant of light"
     }
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",

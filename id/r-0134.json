@@ -7,20 +7,38 @@
     "display": "Meriwether Lewis. From “<a href=\"https://archive.org/details/journalsofcaptai00lewirich/page/42/mode/2up?q=11th+September\" rel=\"noopener\" target=\"_blank\">September 11, 1803</a>.” <em>The Journals of Captain Meriwether Lewis and Sergeant John Ordway</em>. Ed. Milo M. Quaife. Madison: State Historical Society of Wisconsin, 1916. 42.",
     "edition": {
       "id": "e-0207",
+      "type": "book",
+      "title": "The Journals of Captain Meriwether Lewis and Sergeant John Ordway",
+      "contributors": [
+        {
+          "id": "a-meriwether-lewis",
+          "name": "Meriwether Lewis",
+          "role": "author"
+        },
+        {
+          "id": "a-milo-m-quaife",
+          "name": "Milo M. Quaife",
+          "role": "editor"
+        }
+      ],
+      "publisher": "State Historical Society of Wisconsin",
+      "issued": "1916",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
         "internetArchive": "journalsofcaptai00lewirich",
         "oclc": "56934244",
         "openlibrary": "OL6590313M",
         "lccn": "16019656"
-      },
-      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      }
     },
     "locator": {
       "page": "42",
       "url": "https://archive.org/details/journalsofcaptai00lewirich/page/42/mode/2up?q=11th+September",
       "label": "Internet Archive"
     },
-    "bibliography": "Lewis, Meriwether. \"September 11, 1803.\" <em>The Journals of Captain Meriwether Lewis and Sergeant John Ordway</em>, edited by Milo M. Quaife, State Historical Society of Wisconsin, 1916, p. 42."
+    "bibliography": "Lewis, Meriwether. \"September 11, 1803.\" <em>The Journals of Captain Meriwether Lewis and Sergeant John Ordway</em>, edited by Milo M. Quaife, State Historical Society of Wisconsin, 1916, p. 42.",
+    "title": "September 11, 1803",
+    "written": "1803-09-11"
   },
   "lectio": {
     "post": "lt-0035",
@@ -49,7 +67,7 @@
     "edition": {
       "@id": "https://earthlyhours.com/id/e-0207/",
       "id": "e-0207",
-      "name": "e-0207"
+      "name": "The Journals of Captain Meriwether Lewis and Sergeant John Ordway"
     },
     "post": {
       "id": "lt-0035",
@@ -71,12 +89,12 @@
       {
         "@id": "https://earthlyhours.com/id/r-0135/",
         "id": "r-0135",
-        "name": "“r-0135”"
+        "name": "John Burroughs, “Squirrels”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0136/",
         "id": "r-0136",
-        "name": "“r-0136”"
+        "name": "Ralph Waldo Emerson, “Fable”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0167/",

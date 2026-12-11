@@ -26,6 +26,12 @@
   },
   "alt": "A hand-coloured star chart: Orion, seen from behind in a plumed helmet and red kilt, raises a club and a shield among gold-dotted stars, with the pale outlines of Taurus, Gemini, Monoceros, Canis Major, Lepus and the winding river Eridanus around him.",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "creator": {
+    "id": "a-johannes-hevelius",
+    "name": "Johannes Hevelius"
+  },
+  "title": "Table QQ: Orion",
+  "date": "1690",
   "related": {
     "about": [
       {

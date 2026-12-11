@@ -1,6 +1,17 @@
 {
   "@id": "https://earthlyhours.com/id/e-0236/",
   "id": "e-0236",
+  "type": "book",
+  "title": "Prose Idylls: New and Old",
+  "contributors": [
+    {
+      "id": "a-charles-kingsley",
+      "name": "Charles Kingsley",
+      "role": "author"
+    }
+  ],
+  "publisher": "Macmillan and Co.",
+  "issued": "1900",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
     "hathitrust": "009780269",
@@ -14,7 +25,7 @@
       {
         "@id": "https://earthlyhours.com/id/r-0156/",
         "id": "r-0156",
-        "name": "“r-0156”"
+        "name": "Charles Kingsley, “The Fens”"
       }
     ]
   },

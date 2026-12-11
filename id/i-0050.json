@@ -58,6 +58,7 @@
     "name": "George Maw",
     "wikidata": "Q5877899"
   },
+  "title": "Geographical Distribution of the Genus Crocus",
   "related": {
     "about": [
       {
@@ -88,7 +89,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0049/",
         "id": "i-0049",
-        "name": "E. A. Bowles, “ The Parts of Crocus and Colchicum Flowers ,” from E. A. Bowles, A Handbook of Crocus …"
+        "name": "E. A. Bowles, The Parts of Crocus and Colchicum Flowers"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0048/",
@@ -103,7 +104,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0051/",
         "id": "i-0051",
-        "name": "Adolph Baumbach, “ The Crocus ,” from Adolph Baumbach, The Floral Cyclus: 12 Simple Instructive Melodies …"
+        "name": "Adolph Baumbach, The Crocus"
       }
     ]
   },

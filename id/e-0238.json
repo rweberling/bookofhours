@@ -1,6 +1,17 @@
 {
   "@id": "https://earthlyhours.com/id/e-0238/",
   "id": "e-0238",
+  "type": "article",
+  "title": "Dead Animals",
+  "container": "Pangyrus",
+  "contributors": [
+    {
+      "id": "a-arielle-kaplan",
+      "name": "Arielle Kaplan",
+      "role": "author"
+    }
+  ],
+  "issued": "2022-06-14",
   "rights": "http://rightsstatements.org/vocab/InC/1.0/",
   "citedBy": [
     "r-0158"
@@ -10,7 +21,7 @@
       {
         "@id": "https://earthlyhours.com/id/r-0158/",
         "id": "r-0158",
-        "name": "“r-0158”"
+        "name": "Arielle Kaplan, “Dead Animals”"
       }
     ]
   },

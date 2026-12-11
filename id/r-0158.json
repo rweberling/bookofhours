@@ -6,13 +6,25 @@
     "display": "Arielle Kaplan. “<a href=\"https://www.pangyrus.com/poetry/dead-animals/\" rel=\"noopener\" target=\"_blank\">Dead Animals</a>.” <em>Pangyrus</em> (June 14, 2022).",
     "edition": {
       "id": "e-0238",
+      "type": "article",
+      "title": "Dead Animals",
+      "container": "Pangyrus",
+      "contributors": [
+        {
+          "id": "a-arielle-kaplan",
+          "name": "Arielle Kaplan",
+          "role": "author"
+        }
+      ],
+      "issued": "2022-06-14",
       "rights": "http://rightsstatements.org/vocab/InC/1.0/"
     },
     "locator": {
       "url": "https://www.pangyrus.com/poetry/dead-animals/",
       "label": "Pangyrus"
     },
-    "bibliography": "Kaplan, Arielle. \"Dead Animals.\" <em>Pangyrus</em>, 14 June 2022."
+    "bibliography": "Kaplan, Arielle. \"Dead Animals.\" <em>Pangyrus</em>, 14 June 2022.",
+    "title": "Dead Animals"
   },
   "lectio": {
     "post": "lt-0036",
@@ -45,7 +57,7 @@
     "edition": {
       "@id": "https://earthlyhours.com/id/e-0238/",
       "id": "e-0238",
-      "name": "e-0238"
+      "name": "Dead Animals"
     },
     "post": {
       "id": "lt-0036",
@@ -67,17 +79,17 @@
       {
         "@id": "https://earthlyhours.com/id/r-0156/",
         "id": "r-0156",
-        "name": "“r-0156”"
+        "name": "Charles Kingsley, “The Fens”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0157/",
         "id": "r-0157",
-        "name": "“r-0157”"
+        "name": "Amy Lowell, “The Back Bay Fens (Study in Orange and Silver)”"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0159/",
         "id": "r-0159",
-        "name": "“r-0159”"
+        "name": "John Clare, “[Winter in the Fens]”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0190/",

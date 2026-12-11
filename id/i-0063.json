@@ -43,6 +43,7 @@
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "rightsNote": "a report for the Urban Mass Transportation Administration, written by contractors",
   "credit": "D. E. Thompson et al.",
+  "title": "Structure discontinuities, Porter Square pilot tunnel",
   "related": {
     "about": [
       {
@@ -67,7 +68,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0064/",
         "id": "i-0064",
-        "name": "Alfred Wegener, “ Reconstruction of the continental blocks for the Great Ice Age ,” from Alfred Wegener …"
+        "name": "Alfred Wegener, Reconstruction of the continental blocks for the Great Ice Age"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0060/",

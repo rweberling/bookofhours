@@ -42,6 +42,7 @@
   },
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "credit": "Ohio Agricultural Experiment Station",
+  "title": "Red Dutch. Raceme and detail of flower",
   "related": {
     "about": [
       {
@@ -67,7 +68,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0088/",
         "id": "i-0088",
-        "name": "“ Fay’s Prolific ,” from Fruit Culture, Volume 2 (Scranton, Pennsylvania: International …"
+        "name": "Fay’s Prolific"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0079/",
@@ -82,7 +83,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0090/",
         "id": "i-0090",
-        "name": "“ A currant bush before pruning ,” Currants and Gooseberries: Their Culture and Relation …"
+        "name": "A currant bush before pruning"
       }
     ]
   },

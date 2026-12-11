@@ -1,13 +1,29 @@
 {
   "@id": "https://earthlyhours.com/id/e-0207/",
   "id": "e-0207",
+  "type": "book",
+  "title": "The Journals of Captain Meriwether Lewis and Sergeant John Ordway",
+  "contributors": [
+    {
+      "id": "a-meriwether-lewis",
+      "name": "Meriwether Lewis",
+      "role": "author"
+    },
+    {
+      "id": "a-milo-m-quaife",
+      "name": "Milo M. Quaife",
+      "role": "editor"
+    }
+  ],
+  "publisher": "State Historical Society of Wisconsin",
+  "issued": "1916",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
     "internetArchive": "journalsofcaptai00lewirich",
     "oclc": "56934244",
     "openlibrary": "OL6590313M",
     "lccn": "16019656"
   },
-  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "citedBy": [
     "r-0134"
   ],
@@ -16,7 +32,7 @@
       {
         "@id": "https://earthlyhours.com/id/r-0134/",
         "id": "r-0134",
-        "name": "“r-0134”"
+        "name": "Meriwether Lewis, “September 11, 1803”"
       }
     ]
   },

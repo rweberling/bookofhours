@@ -1,6 +1,23 @@
 {
   "@id": "https://earthlyhours.com/id/e-0239/",
   "id": "e-0239",
+  "type": "book",
+  "title": "Selected Poems of John Clare",
+  "contributors": [
+    {
+      "id": "a-john-clare",
+      "name": "John Clare",
+      "role": "author"
+    },
+    {
+      "id": "a-james-reeves",
+      "name": "James Reeves",
+      "role": "editor"
+    }
+  ],
+  "publisher": "Heinemann",
+  "issued": "1964",
+  "original-date": "1954",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
     "internetArchive": "selectedpoemsofj0000clar",
@@ -14,7 +31,7 @@
       {
         "@id": "https://earthlyhours.com/id/r-0159/",
         "id": "r-0159",
-        "name": "“r-0159”"
+        "name": "John Clare, “[Winter in the Fens]”"
       }
     ]
   },

@@ -54,6 +54,7 @@
     "name": "Adolph Baumbach",
     "wikidata": "Q21153774"
   },
+  "title": "The Crocus",
   "related": {
     "about": [
       {
@@ -84,7 +85,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0049/",
         "id": "i-0049",
-        "name": "E. A. Bowles, “ The Parts of Crocus and Colchicum Flowers ,” from E. A. Bowles, A Handbook of Crocus …"
+        "name": "E. A. Bowles, The Parts of Crocus and Colchicum Flowers"
       },
       {
         "@id": "https://earthlyhours.com/id/r-0048/",
@@ -99,7 +100,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0050/",
         "id": "i-0050",
-        "name": "George Maw, “ Geographical Distribution of the Genus Crocus ,” from George Maw, A Monograph of the …"
+        "name": "George Maw, Geographical Distribution of the Genus Crocus"
       }
     ]
   },

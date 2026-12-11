@@ -54,6 +54,7 @@
     "name": "Mark Catesby",
     "wikidata": "Q334914"
   },
+  "title": "Red Oak and The Pigeon of Passage",
   "related": {
     "about": [
       {
@@ -84,7 +85,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0117/",
         "id": "i-0117",
-        "name": "Elbert L. Little Jr., “ Map 180-E. northern red oak, Quercus rubra L .” Elbert L. Little, Jr. Atlas of United …"
+        "name": "Elbert L. Little Jr., Map 180-E. northern red oak, Quercus rubra L."
       },
       {
         "@id": "https://earthlyhours.com/id/r-0098/",
@@ -104,7 +105,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0119/",
         "id": "i-0119",
-        "name": "P. J. Redouté, “ Red Oak. Quercus rubra . ” From François André Michaux. The North American sylva, or A …"
+        "name": "P. J. Redouté, Red Oak. Quercus rubra"
       }
     ]
   },
