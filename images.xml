@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-10 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-11 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -7,7 +7,29 @@
   <atom:link href="https://earthlyhours.com/images.xml" rel="self" type="application/rss+xml"/>
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Long-tailed Duck — Robert Havell and John James Audubon</title>
+    <link>https://earthlyhours.com/days/12-11/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0171/#2026</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Robert Havell after John James Audubon, Long-tailed Duck, from The Birds of America (1836)
+
+December 11 in The Earthly Book of Hours: Long-tailed Duck.</description>
+    <enclosure url="https://earthlyhours.com/images/days_havell_long_tailed_duck.jpg" length="2323462" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_havell_long_tailed_duck.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Atlas international des nuages</title>
+    <link>https://earthlyhours.com/lectio-terra/rain-clouds/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0045/#2026</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 -0500</pubDate>
+    <description>“Alto-Stratus,” from Atlas International Des Nuages (Paris, France: Gauthier-Villars et Fils, 1896).
+
+From Lectio Terra, “Week 14: Nimbostratus praecipitatio, Johann Wolfgang von Goethe, Jenny Odell”, in The Earthly Book of Hours.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/190719638.week-14-nimbostratus-praecipitatio-1-f9d418810b8b.jpeg" length="2343420" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/190719638.week-14-nimbostratus-praecipitatio-1-f9d418810b8b.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Agaricus (Pleurotus) serotinus, with A. (P.) petaloides — M. C. Cooke</title>
     <link>https://earthlyhours.com/days/12-10/</link>
