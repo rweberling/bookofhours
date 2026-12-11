@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0267/",
+  "id": "e-0267",
+  "type": "book",
+  "title": "The Poems of Andrew Marvell",
+  "contributors": [
+    {
+      "id": "a-andrew-marvell",
+      "name": "Andrew Marvell",
+      "role": "author"
+    },
+    {
+      "id": "a-george-a-aitken",
+      "name": "G. A. Aitken",
+      "role": "editor"
+    }
+  ],
+  "publisher": "Lawrence and Bullen; Charles Scribner's Sons",
+  "issued": "1898",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "poemsandrewmarv00marvgoog"
+  },
+  "original-date": "1681",
+  "citedBy": [
+    "r-0192"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0192/",
+        "id": "r-0192",
+        "name": "Andrew Marvell, “On a Drop of Dew”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

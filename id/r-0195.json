@@ -1,0 +1,68 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0195/",
+  "id": "r-0195",
+  "shownIn": "days",
+  "text": "<p>Gall. (Plate VII, Fig. 1, 2, 3; Plate IX, Fig. 12.) On the twigs of white oak (<em>Quercus alba</em>), chestnut oak (<em>Quercus prinus</em>), scrub chestnut oak (<em>Quercus prinoides</em>). Smooth, globular or the shape of a bullet, growing singly or in clusters of two, three or more. Yellow, sometimes tinged with red. Internally of a compact, rather hard, corky texture and containing a free, oval, yellowish brown larval cell, resembling an egg. Diameter 8 to 16 mm.</p>",
+  "citation": {
+    "display": "William Beutenmüller, “The Species of <em>Holcaspis</em> and Their Galls,” <a href=\"https://archive.org/details/bulletin-american-museum-natural-history-26-029-045/page/n1/mode/1up\" target=\"_blank\"><em>Bulletin of the American Museum of Natural History</em></a> 26 (1909), p. 30",
+    "bibliography": "Beutenmüller, William. \"The Species of <em>Holcaspis</em> and Their Galls.\" <em>Bulletin of the American Museum of Natural History</em>, vol. 26, 1909, pp. 29–45.",
+    "title": "The Species of Holcaspis and Their Galls",
+    "written": "1909",
+    "locator": {
+      "page": "30",
+      "url": "https://archive.org/details/bulletin-american-museum-natural-history-26-029-045/page/n1/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0274",
+      "type": "article",
+      "title": "The Species of Holcaspis and Their Galls",
+      "container": "Bulletin of the American Museum of Natural History",
+      "volume": "26",
+      "pages": "29–45",
+      "contributors": [
+        {
+          "id": "a-william-beutenmuller",
+          "name": "William Beutenmüller",
+          "role": "author"
+        }
+      ],
+      "issued": "1909",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "bulletin-american-museum-natural-history-26-029-045"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0051",
+        "basis": "grounded",
+        "note": "Beutenmüller's catalogue entry for the gall of Holcaspis globulus, on white-oak twigs."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0051/",
+        "id": "sp-0051",
+        "name": "Oak Bullet Gall",
+        "scientific": "Disholcaspis quercusglobulus"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0274/",
+      "id": "e-0274",
+      "name": "The Species of Holcaspis and Their Galls"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

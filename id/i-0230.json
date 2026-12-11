@@ -1,0 +1,50 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0230/",
+  "id": "i-0230",
+  "shownIn": "days",
+  "file": "images/days_daubigny_apple_trees_auvers.jpg",
+  "caption": "Charles François Daubigny, <a href=\"https://www.artic.edu/artworks/123608\" target=\"_blank\"><em>Apple Trees at Auvers</em></a> (1877), etching",
+  "alt": "An etching of an orchard on open ground: a row of old, low, spreading apple trees under a wide pale sky, a worn path winding through rough grass toward them.",
+  "bibliography": "Daubigny, Charles François. <em>Apple Trees at Auvers</em>. 1877, etching on chine collé, Art Institute of Chicago.",
+  "creator": {
+    "id": "a-charles-francois-daubigny",
+    "name": "Charles François Daubigny"
+  },
+  "title": "Apple Trees at Auvers",
+  "date": "1877",
+  "institution": "Art Institute of Chicago",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/123608"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/a686e74a-caf3-7b00-8c33-9aa1eaf26541/full/3000,/0/default.jpg",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0023"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0023/",
+        "id": "ph-0023",
+        "name": "Wassailing the Apple Trees",
+        "scientific": "Waes-hael"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

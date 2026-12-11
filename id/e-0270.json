@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0270/",
+  "id": "e-0270",
+  "type": "book",
+  "title": "The Book of Days, vol. 1",
+  "contributors": [
+    {
+      "id": "a-robert-chambers",
+      "name": "Robert Chambers",
+      "role": "editor"
+    }
+  ],
+  "publisher": "W. and R. Chambers",
+  "issued": "1863",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "bookofdaysmiscel01chamuoft"
+  },
+  "citedBy": [
+    "r-0201",
+    "i-0231"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0201/",
+        "id": "r-0201",
+        "name": "“The Book of Days”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0231/",
+        "id": "i-0231",
+        "name": "Procession of the Plough on Plough Monday"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

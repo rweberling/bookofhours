@@ -566,5 +566,61 @@
         "url": "https://archive.org/details/americanwoodsexh02hougrich/page/n44/mode/1up"
       }
     }
+  },
+  {
+    "id": "sp-0051",
+    "name": "Oak Bullet Gall",
+    "scientific": "Disholcaspis quercusglobulus",
+    "rank": "species",
+    "hashtags": ["bulletgall", "galls", "oaks"],
+    "gloss": {
+      "text": "The gall is a small wasp’s, which Beutenmüller called <em>Holcaspis globulus</em>, from <em>globulus</em>, “a little ball”, for the round, bullet-shaped galls it raises on white-oak twigs; it is now <em>Disholcaspis quercusglobulus</em>, “the little ball of the oak”.",
+      "source": {
+        "label": "Beutenmüller, “The Species of <em>Holcaspis</em> and Their Galls” (1909), p. 30",
+        "url": "https://archive.org/details/bulletin-american-museum-natural-history-26-029-045/page/n1/mode/1up"
+      }
+    }
+  },
+  {
+    "id": "sp-0052",
+    "name": "Reindeer Lichen",
+    "scientific": "Cladonia rangiferina",
+    "rank": "species",
+    "hashtags": ["reindeerlichen", "lichens", "reindeer"],
+    "gloss": {
+      "text": "<em>rangiferina</em>, “of the reindeer”, from <em>Rangifer</em>, the reindeer’s Latin name: Linnaeus’s <em>Lichen rangiferinus</em>, the reindeer’s winter food. Sowerby called it Rein-deer Lichen and Linnaeus’s translator Reindeer Moss, though it is no moss.",
+      "source": {
+        "label": "Sowerby and Smith, <em>English Botany</em>, vol. 3 (1794), plate 173",
+        "url": "https://archive.org/details/b28775557_0003/page/n123/mode/1up"
+      }
+    }
+  },
+  {
+    "id": "sp-0053",
+    "name": "Purple Sandpiper",
+    "scientific": "Calidris maritima",
+    "rank": "species",
+    "hashtags": ["purplesandpiper", "sandpipers", "shorebirds"],
+    "gloss": {
+      "text": "<em>maritima</em>, “of the sea”. Forbush called it <em>Arquatella maritima maritima</em> and gave its New England names: Winter Snipe, Rock-snipe, Rock-bird, Rock-plover.",
+      "source": {
+        "label": "Forbush, <em>A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts</em> (1912), p. 268",
+        "url": "https://archive.org/details/historyofgamebir1912forb/page/n303/mode/1up"
+      }
+    }
+  },
+  {
+    "id": "sp-0054",
+    "name": "Hemlock Woolly Adelgid",
+    "scientific": "Adelges tsugae",
+    "rank": "species",
+    "hashtags": ["hemlockwoollyadelgid", "invasivespecies", "hemlocks"],
+    "gloss": {
+      "text": "<em>tsugae</em>, “of <em>Tsuga</em>”, the hemlocks, which it feeds on. Its two generations a year on the eastern hemlock have Latin names of their own: <em>sistentes</em>, “those that halt”, and <em>progredientes</em>, “those that proceed”.",
+      "source": {
+        "label": "Havill, Vieira and Salom, <em>Biology and Control of Hemlock Woolly Adelgid</em> (USDA Forest Service, 2016), p. 6",
+        "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf"
+      }
+    }
   }
 ]

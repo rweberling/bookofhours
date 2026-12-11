@@ -1,0 +1,78 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0198/",
+  "id": "r-0198",
+  "shownIn": "days",
+  "text": "<p>42. It is no evil for things to undergo change, and no good for things to subsist in consequence of change.</p><p>43. Time is like a river made up of the events which happen, and a violent stream; for as soon as a thing has been seen, it is carried away, and another comes in its place, and this will be carried away too.</p>",
+  "citation": {
+    "display": "Marcus Aurelius, translated by George Long, book IV, 42–43, from <a href=\"https://archive.org/details/thoughtsofempero1893marc/page/n75/mode/2up\" target=\"_blank\"><em>The Thoughts of the Emperor Marcus Aurelius Antoninus</em></a> (1893), pp. 44–45",
+    "bibliography": "Marcus Aurelius. <em>The Thoughts of the Emperor Marcus Aurelius Antoninus</em>. Translated by George Long, edited by Edwin Ginn, Ginn, 1893, pp. 44–45.",
+    "title": "The Thoughts of the Emperor Marcus Aurelius Antoninus",
+    "written": "0170",
+    "locator": {
+      "page": "44–45",
+      "url": "https://archive.org/details/thoughtsofempero1893marc/page/n75/mode/2up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0273",
+      "type": "book",
+      "title": "The Thoughts of the Emperor Marcus Aurelius Antoninus",
+      "contributors": [
+        {
+          "id": "a-marcus-aurelius",
+          "name": "Marcus Aurelius",
+          "role": "author",
+          "wikidata": "Q1430"
+        },
+        {
+          "id": "a-george-long",
+          "name": "George Long",
+          "role": "translator",
+          "wikidata": "Q1507776"
+        },
+        {
+          "id": "a-edwin-ginn",
+          "name": "Edwin Ginn",
+          "role": "editor"
+        }
+      ],
+      "publisher": "Ginn",
+      "issued": "1893",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "thoughtsofempero1893marc"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0022",
+        "basis": "grounded",
+        "note": "Marcus Aurelius on change and time as a river of events, for the first day of the year."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0022/",
+        "id": "ph-0022",
+        "name": "The Turning Year",
+        "scientific": "Annus vertens"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0273/",
+      "id": "e-0273",
+      "name": "The Thoughts of the Emperor Marcus Aurelius Antoninus"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

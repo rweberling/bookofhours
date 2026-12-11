@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0024/",
+  "id": "ph-0024",
+  "name": "Plough Monday",
+  "latin": "The Fool Plough",
+  "wikidata": null,
+  "hashtags": [
+    "ploughmonday",
+    "folkcustoms",
+    "farming"
+  ],
+  "gloss": {
+    "text": "The Fool Plough, in Chambers’s account: the plough the young men “dressed up with ribbons and other decorations” and dragged from house to house on the first Monday after Twelfth Day, the day the year’s ploughing was said to begin again.",
+    "source": {
+      "label": "Chambers, <em>The Book of Days</em>, vol. 1 (1863), p. 94",
+      "url": "https://archive.org/details/bookofdaysmiscel01chamuoft/page/n107/mode/1up"
+    }
+  },
+  "records": [
+    "r-0201",
+    "i-0231"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0201/",
+        "id": "r-0201",
+        "name": "“The Book of Days”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0231/",
+        "id": "i-0231",
+        "name": "Procession of the Plough on Plough Monday"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

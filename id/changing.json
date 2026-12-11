@@ -7,6 +7,7 @@
   "records": [
     "r-0128",
     "r-0130",
+    "r-0190",
     "i-0135",
     "i-0214"
   ],
@@ -21,6 +22,11 @@
         "@id": "https://earthlyhours.com/id/r-0130/",
         "id": "r-0130",
         "name": "Mark Twain, “The Weather”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0190/",
+        "id": "r-0190",
+        "name": "“Weather Lore”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0135/",

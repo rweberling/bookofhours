@@ -1,0 +1,66 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0201/",
+  "id": "r-0201",
+  "shownIn": "days",
+  "text": "<p>‘Rude though it was, the Plough procession threw a life into the dreary scenery of winter, as it came winding along the quiet rutted lanes, on its way from one village to another; for the ploughmen from many a surrounding thorpe, hamlet, and lonely farm-house united in the celebration of Plough Monday. It was nothing unusual for at least a score of the “sons of the soil” to yoke themselves with ropes to the plough, having put on clean smock-frocks in honour of the day. […]</p><p>‘But the great event of the day was when they came before some house which bore signs that the owner was well-to-do in the world, and nothing was given to them. […] then the word was given, the ploughshare driven into the ground before the door or window, the whole twenty men yoked pulling like one, and in a minute or two the ground before the house was as brown, barren, and ridgy as a newly-ploughed field.</p>",
+  "citation": {
+    "display": "A Lincolnshire correspondent, “Plough Monday,” in <a href=\"https://archive.org/details/bookofdaysmiscel01chamuoft/page/n107/mode/2up\" target=\"_blank\"><em>The Book of Days</em></a>, ed. Robert Chambers, vol. 1 (1863), pp. 94–95",
+    "bibliography": "Chambers, Robert, editor. \"Plough Monday.\" <em>The Book of Days</em>, vol. 1, W. and R. Chambers, 1863, pp. 94–95.",
+    "title": "The Book of Days",
+    "written": "1863",
+    "locator": {
+      "page": "94–95",
+      "url": "https://archive.org/details/bookofdaysmiscel01chamuoft/page/n107/mode/2up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0270",
+      "type": "book",
+      "title": "The Book of Days, vol. 1",
+      "contributors": [
+        {
+          "id": "a-robert-chambers",
+          "name": "Robert Chambers",
+          "role": "editor"
+        }
+      ],
+      "publisher": "W. and R. Chambers",
+      "issued": "1863",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "bookofdaysmiscel01chamuoft"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0024",
+        "basis": "grounded",
+        "note": "A Lincolnshire ploughman's account of the Plough Monday procession, in Chambers's Book of Days."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0024/",
+        "id": "ph-0024",
+        "name": "Plough Monday",
+        "scientific": "The Fool Plough"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0270/",
+      "id": "e-0270",
+      "name": "The Book of Days, vol. 1"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

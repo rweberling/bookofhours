@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0025/",
+  "id": "ph-0025",
+  "name": "The Nor’easter",
+  "latin": "Blizzard Warning",
+  "wikidata": null,
+  "hashtags": [
+    "noreaster",
+    "blizzard",
+    "snowstorm"
+  ],
+  "gloss": {
+    "text": "The Weather Service’s own definition, closing the warning on the card: a blizzard warning “is issued when sustained winds or frequent gusts over 35 mph are expected with considerable falling and/or blowing and drifting snow.” A nor’easter is the storm that brings them to the New England coast, named for the wind it drives ashore.",
+    "source": {
+      "label": "National Weather Service, Taunton, Mass., blizzard warning of 26 December 2010",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=WSWBOX&sdate=2010-12-25&edate=2010-12-27&fmt=text"
+    }
+  },
+  "records": [
+    "r-0194",
+    "i-0224"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0194/",
+        "id": "r-0194",
+        "name": "National Weather Service, “Urgent – Winter Weather Message”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0224/",
+        "id": "i-0224",
+        "name": "Winter Storm in the Northeastern United States"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

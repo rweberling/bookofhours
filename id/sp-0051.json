@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0051/",
+  "id": "sp-0051",
+  "name": "Oak Bullet Gall",
+  "scientific": "Disholcaspis quercusglobulus",
+  "rank": "species",
+  "hashtags": [
+    "bulletgall",
+    "galls",
+    "oaks"
+  ],
+  "gloss": {
+    "text": "The gall is a small wasp’s, which Beutenmüller called <em>Holcaspis globulus</em>, from <em>globulus</em>, “a little ball”, for the round, bullet-shaped galls it raises on white-oak twigs; it is now <em>Disholcaspis quercusglobulus</em>, “the little ball of the oak”.",
+    "source": {
+      "label": "Beutenmüller, “The Species of <em>Holcaspis</em> and Their Galls” (1909), p. 30",
+      "url": "https://archive.org/details/bulletin-american-museum-natural-history-26-029-045/page/n1/mode/1up"
+    }
+  },
+  "records": [
+    "r-0195",
+    "i-0225"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0195/",
+        "id": "r-0195",
+        "name": "William Beutenmüller, “The Species of Holcaspis and Their Galls”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0225/",
+        "id": "i-0225",
+        "name": "E. L. Beutenmüller, Galls of Holcaspis (plate VII)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

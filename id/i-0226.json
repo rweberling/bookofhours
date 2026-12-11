@@ -1,0 +1,78 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0226/",
+  "id": "i-0226",
+  "shownIn": "days",
+  "file": "images/days_sowerby_reindeer_lichen.jpg",
+  "caption": "James Sowerby, <em>Lichen rangiferinus</em>, Rein-deer Lichen, plate 173 of <a href=\"https://archive.org/details/b28775557_0003/page/n124/mode/1up\" target=\"_blank\"><em>English Botany</em></a>, vol. 3 (1794), hand-coloured engraving",
+  "alt": "A hand-coloured engraving on cream paper: a tall, pale grey-lilac tuft of finely branching lichen like a small bare tree, a smaller yellowish sprig beside it, and below, an enlarged tip with tiny brown knobs on its branch ends.",
+  "bibliography": "Sowerby, James. <em>Lichen rangiferinus</em>. Plate 173 in James Edward Smith and James Sowerby, <em>English Botany</em>, vol. 3, 1794, Wellcome Collection.",
+  "creator": {
+    "id": "a-james-sowerby",
+    "name": "James Sowerby",
+    "wikidata": "Q1235813"
+  },
+  "title": "Lichen rangiferinus (plate 173)",
+  "date": "1794",
+  "institution": "Wellcome Collection",
+  "source": {
+    "url": "https://archive.org/download/b28775557_0003/page/n124.jpg",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "edition": {
+    "id": "e-0272",
+    "type": "book",
+    "title": "English Botany, vol. 3",
+    "contributors": [
+      {
+        "id": "a-james-edward-smith",
+        "name": "James Edward Smith",
+        "role": "author",
+        "wikidata": "Q458004"
+      },
+      {
+        "id": "a-james-sowerby",
+        "name": "James Sowerby",
+        "role": "illustrator",
+        "wikidata": "Q1235813"
+      }
+    ],
+    "publisher": "the author (J. Davis)",
+    "issued": "1794",
+    "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "identifiers": {
+      "internetArchive": "b28775557_0003"
+    }
+  },
+  "locator": {
+    "url": "https://archive.org/details/b28775557_0003/page/n124/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0052"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0052/",
+        "id": "sp-0052",
+        "name": "Reindeer Lichen",
+        "scientific": "Cladonia rangiferina"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0272/",
+      "id": "e-0272",
+      "name": "English Botany, vol. 3"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

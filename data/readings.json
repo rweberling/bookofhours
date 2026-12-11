@@ -4540,5 +4540,418 @@
         }
       ]
     }
+  },
+  {
+    "id": "r-0187",
+    "shownIn": "weather",
+    "text": "<p>Then, with intervals of splendid sunshine, storm succeeds storm, heaping snow on snow, until thirty to fifty feet has fallen. But on account of its settling and compacting, and the almost constant waste from melting and evaporation, the average depth actually found at any time seldom exceeds ten feet in the forest region, or fifteen feet along the slopes of the summit peaks.</p>",
+    "citation": {
+      "display": "John Muir, “The Snow,” from <a href=\"https://archive.org/details/mountainsofcalif00muir_1/page/n53/mode/1up\" target=\"_blank\"><em>The Mountains of California</em></a> (1894), pp. 36–37",
+      "bibliography": "Muir, John. \"The Snow.\" <em>The Mountains of California</em>, The Century Co., 1894, pp. 36–37.",
+      "title": "The Mountains of California",
+      "written": "1894",
+      "locator": {
+        "page": "36–37",
+        "url": "https://archive.org/details/mountainsofcalif00muir_1/page/n53/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0262"
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["snowpack", "snow"],
+      "seasons": ["winter"]
+    }
+  },
+  {
+    "id": "r-0188",
+    "shownIn": "weather",
+    "text": "<p>An American resident in England is reported as saying that the English have an atmosphere but no climate. The reverse of this remark would apply pretty accurately to our own case. We certainly have a climate, a two-edged one that cuts both ways, threatening us with sun-stroke on the one hand and with frost-stroke on the other, but we have no atmosphere to speak of in New York and New England, except now and then during the dog-days, or the fitful and uncertain Indian Summer.</p>",
+    "citation": {
+      "display": "John Burroughs, “Winter Sunshine,” from <a href=\"https://archive.org/details/wintersunburr00burriala/page/n16/mode/1up\" target=\"_blank\"><em>Winter Sunshine</em></a> (1875; this edition 1877), p. 9",
+      "bibliography": "Burroughs, John. \"Winter Sunshine.\" <em>Winter Sunshine</em>, Hurd and Houghton, 1877, p. 9. First published 1875.",
+      "title": "Winter Sunshine",
+      "written": "1875",
+      "locator": {
+        "page": "9",
+        "url": "https://archive.org/details/wintersunburr00burriala/page/n16/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0263"
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["clear", "cold"],
+      "seasons": ["winter"]
+    }
+  },
+  {
+    "id": "r-0189",
+    "shownIn": "weather",
+    "text": "<p>The air, besides being much rarefied, is very dry. The rainfall is far below the average, dews are rare, and fogs nearly unknown. The sunshine is bright and almost constant, and three-fourths of the days are cloudless. […] Of course the rarefied air quickens respiration. All this is from hearsay.</p>",
+    "citation": {
+      "display": "Isabella L. Bird, Letter IV, from <a href=\"https://archive.org/details/lifeinrockyladys00birdrich/page/n64/mode/1up\" target=\"_blank\"><em>A Lady’s Life in the Rocky Mountains</em></a> (1879), p. 47",
+      "bibliography": "Bird, Isabella L. <em>A Lady's Life in the Rocky Mountains</em>. John Murray, 1879, p. 47.",
+      "title": "A Lady's Life in the Rocky Mountains",
+      "written": "1873",
+      "locator": {
+        "page": "47",
+        "url": "https://archive.org/details/lifeinrockyladys00birdrich/page/n64/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0264"
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["clear", "heat"],
+      "seasons": []
+    }
+  },
+  {
+    "id": "r-0190",
+    "shownIn": "weather",
+    "text": "Mackerel sky and mares’ tails<br>Make lofty ships carry low sails.<br><br>Mackerel sky, mackerel sky,<br>Never long wet and never long dry.<br><br>Mackerel scales,<br>Furl your sails.<br><br>A curdly sky<br>Will not leave the earth long dry.",
+    "citation": {
+      "display": "Richard Inwards, compiler, “Clouds,” from <a href=\"https://archive.org/details/cu31924002969099/page/n111/mode/1up\" target=\"_blank\"><em>Weather Lore</em></a> (1893), p. 94",
+      "bibliography": "Inwards, Richard, compiler. <em>Weather Lore: A Collection of Proverbs, Sayings, and Rules Concerning the Weather</em>. Elliot Stock, 1893, p. 94.",
+      "title": "Weather Lore",
+      "written": "1893",
+      "locator": {
+        "page": "94",
+        "url": "https://archive.org/details/cu31924002969099/page/n111/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0265"
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["dappled", "changing"],
+      "seasons": []
+    },
+    "display": { "verse": true }
+  },
+  {
+    "id": "r-0191",
+    "shownIn": "weather",
+    "text": "<p>In some of those matchless summer mornings when I went out to milk the little dun cow, it was hardly possible to go farther than the doorstep, for pure wonder, as I looked abroad at the sea lying still, like a vast, round mirror, the tide drawn away from the rich brown rocks, a sail or two asleep in the calm, not a sound abroad except a few bird voices; dew lying like jewel-dust sifted over everything,—diamond and ruby, sapphire, topaz, and amethyst, flashing out of the emerald deeps of the tufted grass or from the bending tops.</p>",
+    "citation": {
+      "display": "Celia Thaxter, from <a href=\"https://archive.org/details/amongislesofshoa00thax/page/n140/mode/1up\" target=\"_blank\"><em>Among the Isles of Shoals</em></a> (1873), p. 131",
+      "bibliography": "Thaxter, Celia. <em>Among the Isles of Shoals</em>. James R. Osgood, 1873, p. 131.",
+      "title": "Among the Isles of Shoals",
+      "written": "1873",
+      "locator": {
+        "page": "131",
+        "url": "https://archive.org/details/amongislesofshoa00thax/page/n140/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0266"
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["dew", "clear"],
+      "seasons": ["summer"]
+    }
+  },
+  {
+    "id": "r-0192",
+    "shownIn": "weather",
+    "text": "&nbsp;&nbsp;See, how the orient dew,<br>Shed from the bosom of the morn<br>&nbsp;&nbsp;&nbsp;&nbsp;Into the blowing roses,<br>&nbsp;&nbsp;(Yet careless of its mansion new,<br>For the clear region where ’twas born,)<br>&nbsp;&nbsp;&nbsp;&nbsp;Round in itself incloses;<br>&nbsp;&nbsp;And, in its little globe’s extent,<br>Frames, as it can, its native element.",
+    "citation": {
+      "display": "Andrew Marvell, “On a Drop of Dew,” from <a href=\"https://archive.org/details/poemsandrewmarv00marvgoog\" target=\"_blank\"><em>The Poems of Andrew Marvell</em></a>, ed. G. A. Aitken (1898), p. 96",
+      "bibliography": "Marvell, Andrew. \"On a Drop of Dew.\" <em>The Poems of Andrew Marvell</em>, edited by G. A. Aitken, Lawrence and Bullen; Charles Scribner's Sons, 1898, p. 96. First published in <em>Miscellaneous Poems</em>, 1681.",
+      "title": "On a Drop of Dew",
+      "written": "1681",
+      "locator": {
+        "page": "96",
+        "url": "https://archive.org/details/poemsandrewmarv00marvgoog",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0267"
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["dew", "clear"],
+      "seasons": []
+    },
+    "display": { "verse": true }
+  },
+  {
+    "id": "r-0193",
+    "shownIn": "weather",
+    "text": "<p>I Have very often in a Morning, when there has been a great <em>hoar-frost</em>, with an indifferently magnifying <em>Microscope</em>, observ’d the small <em>Stiriæ</em>, or Crystalline beard, which then usually covers the face of most bodies that lie open to the cold air, and found them to be generally <em>Hexangular prismatical</em> bodies, much like the long Crystals of <em>Salt-peter</em> […]. Nay, the parts of those curious branchings, or <em>vortices</em>, that usually in cold weather tarnish the surface of Glass, appear through the <em>Microscope</em> very rude and unshapen, as do most other kinds of frozen <em>Figures</em>, which to the naked eye seem exceeding neat and curious.</p>",
+    "citation": {
+      "display": "Robert Hooke, “Of several kindes of frozen Figures,” Observ. XIV, from <a href=\"https://archive.org/details/micrographia00hook/page/n139/mode/1up\" target=\"_blank\"><em>Micrographia</em></a> (1665), p. 88",
+      "bibliography": "Hooke, Robert. \"Of Several Kindes of Frozen Figures.\" <em>Micrographia</em>, Jo. Martyn and Ja. Allestry, 1665, Observ. XIV, p. 88.",
+      "title": "Micrographia",
+      "written": "1665",
+      "locator": {
+        "page": "88",
+        "url": "https://archive.org/details/micrographia00hook/page/n139/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0268"
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["frost", "cold"],
+      "seasons": ["winter"]
+    }
+  },
+  {
+    "id": "r-0194",
+    "shownIn": "days",
+    "text": "<p>...A DANGEROUS WINTER STORM APPROACHING SOUTHERN NEW ENGLAND TONIGHT THROUGH MONDAY MORNING...</p><p>* IMPACTS...EXTREMELY DANGEROUS TRAVEL CONDITIONS THIS EVENING AND OVERNIGHT. STRONG WINDS WILL COMBINE WITH THE SNOW TO CREATE BLINDING CONDITIONS WITH NEAR ZERO VISIBILITY AT TIMES TONIGHT. WIDESPREAD POWER OUTAGES ARE EXPECTED DURING THE HEIGHT OF THE STORM TONIGHT FROM BOTH THE STRONG WINDS KNOCKING DOWN POWER LINES AND THE WEIGHT OF THE HEAVY SNOW. SHOVELING SHOULD NOT BE DONE BY ANYONE WITH HEART CONDITIONS.</p><p>A BLIZZARD WARNING IS ISSUED WHEN SUSTAINED WINDS OR FREQUENT GUSTS OVER 35 MPH ARE EXPECTED WITH CONSIDERABLE FALLING AND/OR BLOWING AND DRIFTING SNOW. VISIBILITIES WILL BECOME POOR WITH WHITEOUT CONDITIONS AT TIMES. THOSE VENTURING OUTDOORS MAY BECOME LOST OR DISORIENTED...SO PERSONS IN THE WARNING AREA ARE ADVISED TO STAY INDOORS.</p>",
+    "citation": {
+      "display": "National Weather Service, Taunton, Mass., <a href=\"https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=WSWBOX&sdate=2010-12-25&edate=2010-12-27&fmt=text\" target=\"_blank\">blizzard warning for eastern Massachusetts and Rhode Island</a>, 5:32 pm, 26 December 2010 (archived by the Iowa Environmental Mesonet)",
+      "bibliography": "National Weather Service, Taunton, Mass. \"Urgent – Winter Weather Message.\" Blizzard warning, 26 Dec. 2010, 5:32 p.m. EST. Iowa Environmental Mesonet archive of NWS text products.",
+      "title": "Urgent – Winter Weather Message",
+      "written": "2010-12-26",
+      "locator": {
+        "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=WSWBOX&sdate=2010-12-25&edate=2010-12-27&fmt=text",
+        "label": "Iowa Environmental Mesonet"
+      },
+      "edition": "e-0276"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0025",
+          "basis": "grounded",
+          "note": "The warning the Weather Service sent out on the evening of 26 December 2010, as the Boxing Day blizzard came ashore."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0195",
+    "shownIn": "days",
+    "text": "<p>Gall. (Plate VII, Fig. 1, 2, 3; Plate IX, Fig. 12.) On the twigs of white oak (<em>Quercus alba</em>), chestnut oak (<em>Quercus prinus</em>), scrub chestnut oak (<em>Quercus prinoides</em>). Smooth, globular or the shape of a bullet, growing singly or in clusters of two, three or more. Yellow, sometimes tinged with red. Internally of a compact, rather hard, corky texture and containing a free, oval, yellowish brown larval cell, resembling an egg. Diameter 8 to 16 mm.</p>",
+    "citation": {
+      "display": "William Beutenmüller, “The Species of <em>Holcaspis</em> and Their Galls,” <a href=\"https://archive.org/details/bulletin-american-museum-natural-history-26-029-045/page/n1/mode/1up\" target=\"_blank\"><em>Bulletin of the American Museum of Natural History</em></a> 26 (1909), p. 30",
+      "bibliography": "Beutenmüller, William. \"The Species of <em>Holcaspis</em> and Their Galls.\" <em>Bulletin of the American Museum of Natural History</em>, vol. 26, 1909, pp. 29–45.",
+      "title": "The Species of Holcaspis and Their Galls",
+      "written": "1909",
+      "locator": {
+        "page": "30",
+        "url": "https://archive.org/details/bulletin-american-museum-natural-history-26-029-045/page/n1/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0274"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0051",
+          "basis": "grounded",
+          "note": "Beutenmüller's catalogue entry for the gall of Holcaspis globulus, on white-oak twigs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0196",
+    "shownIn": "days",
+    "text": "<p>The reindeer suffers great hardship in autumn, when, the snow being all melted away during summer, a sudden frost freezes the mountain Lichen (<em>L. rangiferinus</em>), which is his only winter food. When this fails, the animal has no other resource, for he never touches hay. His keepers fell the trees in order to supply him with the filamentous Lichens that clothe their branches; but this kind of food does not supply the place of what is natural to him. It is astonishing how he can get at his proper food through the deep snow that covers it, and by which it is protected from the severe frosts.</p>",
+    "citation": {
+      "display": "Carl Linnaeus, Lycksele Lapland, 1732, from <a href=\"https://archive.org/details/lachesislapponic01linn/page/n180/mode/1up\" target=\"_blank\"><em>Lachesis Lapponica, or A Tour in Lapland</em></a>, ed. and trans. James Edward Smith (1811), vol. 1, pp. 161–162",
+      "bibliography": "Linnaeus, Carl. <em>Lachesis Lapponica, or A Tour in Lapland</em>. Edited and translated by James Edward Smith, vol. 1, White and Cochrane, 1811, pp. 161–162.",
+      "title": "Lachesis Lapponica",
+      "written": "1732",
+      "locator": {
+        "page": "161–162",
+        "url": "https://archive.org/details/lachesislapponic01linn/page/n180/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0271"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0052",
+          "basis": "grounded",
+          "note": "Linnaeus in Lapland, 1732, on the lichen as the reindeer's only winter food."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0197",
+    "shownIn": "days",
+    "text": "A positive leap second will be introduced at the end of December 2016.<br>The sequence of dates of the UTC second markers will be:<br><br>2016 December 31, 23h 59m 59s<br>2016 December 31, 23h 59m 60s<br>2017 January 1, 0h 0m 0s",
+    "citation": {
+      "display": "International Earth Rotation and Reference Systems Service, <a href=\"https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.52\" target=\"_blank\">Bulletin C 52</a>, Paris Observatory, 6 July 2016 (signed by Christian Bizouard)",
+      "bibliography": "International Earth Rotation and Reference Systems Service. \"Bulletin C 52: UTC Time Step on the 1st of January 2017.\" Observatoire de Paris, 6 July 2016.",
+      "title": "Bulletin C 52",
+      "written": "2016-07-06",
+      "locator": { "url": "https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.52", "label": "IERS" },
+      "edition": "e-0275"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0021",
+          "basis": "grounded",
+          "note": "The bulletin that added a second to the end of 31 December 2016."
+        }
+      ]
+    },
+    "display": { "verse": true }
+  },
+  {
+    "id": "r-0198",
+    "shownIn": "days",
+    "text": "<p>42. It is no evil for things to undergo change, and no good for things to subsist in consequence of change.</p><p>43. Time is like a river made up of the events which happen, and a violent stream; for as soon as a thing has been seen, it is carried away, and another comes in its place, and this will be carried away too.</p>",
+    "citation": {
+      "display": "Marcus Aurelius, translated by George Long, book IV, 42–43, from <a href=\"https://archive.org/details/thoughtsofempero1893marc/page/n75/mode/2up\" target=\"_blank\"><em>The Thoughts of the Emperor Marcus Aurelius Antoninus</em></a> (1893), pp. 44–45",
+      "bibliography": "Marcus Aurelius. <em>The Thoughts of the Emperor Marcus Aurelius Antoninus</em>. Translated by George Long, edited by Edwin Ginn, Ginn, 1893, pp. 44–45.",
+      "title": "The Thoughts of the Emperor Marcus Aurelius Antoninus",
+      "written": "0170",
+      "locator": {
+        "page": "44–45",
+        "url": "https://archive.org/details/thoughtsofempero1893marc/page/n75/mode/2up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0273"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0022",
+          "basis": "grounded",
+          "note": "Marcus Aurelius on change and time as a river of events, for the first day of the year."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0199",
+    "shownIn": "days",
+    "text": "<p>It is no longer “very abundant” in Boston harbor, as it was in Audubon’s day, but small numbers still frequent the outer ledges in winter. And it may be seen at that season on the rocky wave-washed shores of Nahant, where its little companies enliven the winter scene along this stern and rugged coast.</p><p>Its form is peculiar for a Sandpiper. It is short, thick, wide, squat and sturdy. It stands firmly on its short strong legs and is not at all timid. Often it will allow one to approach within a few yards. It never has needed to practice dodging the summer gunners, for it never sees them nor they it. […] It may be found sunning itself contentedly when the thermometer registers near the zero mark. Small flocks may be seen even in a storm, resting at high tide, face to the wind, or chasing one another in play.</p>",
+    "citation": {
+      "display": "Edward Howe Forbush, from <a href=\"https://archive.org/details/historyofgamebir1912forb/page/n304/mode/1up\" target=\"_blank\"><em>A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States</em></a> (1912), p. 269",
+      "bibliography": "Forbush, Edward Howe. <em>A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States</em>. Massachusetts State Board of Agriculture, 1912, p. 269.",
+      "title": "A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States",
+      "written": "1912",
+      "locator": {
+        "page": "269",
+        "url": "https://archive.org/details/historyofgamebir1912forb/page/n304/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0215"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0053",
+          "basis": "grounded",
+          "note": "Forbush on the purple sandpipers that winter on the ledges of Nahant and the outer harbour."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0200",
+    "shownIn": "days",
+    "text": "<p>Brand, on the authority of a Cornishman, relates it as a custom with the Devonshire people to go after supper into the orchard, with a large milk-pan full of cider, having roasted apples pressed into it. “Out of this each person in company takes, what is called a clayen cup, that is an earthenware cup full of liquor, and standing under each of the more fruitful apple-trees, passing by those that are not good bearers, he addresses it in the following words:</p><p>‘Health to thee, good apple-tree,<br>Well to bear, pocket-fulls, hat-fulls,<br>Peck-fulls, bushel-bag-fulls!’</p><p>And then drinking up part of the contents, he throws the rest, with the fragments of the roasted apples, at the tree. At each cup the company set up a shout.”</p>",
+    "citation": {
+      "display": "William Hone, January 5 (Twelfth-night eve), from <a href=\"https://archive.org/details/everydaybookorgu01hone/page/n42/mode/1up\" target=\"_blank\"><em>The Every-Day Book</em></a>, vol. 1 (1826; 1878 printing), p. 21",
+      "bibliography": "Hone, William. <em>The Every-Day Book</em>. Vol. 1, William Tegg, 1878, p. 21. First published 1826.",
+      "title": "The Every-Day Book",
+      "written": "1826",
+      "locator": {
+        "page": "21",
+        "url": "https://archive.org/details/everydaybookorgu01hone/page/n42/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0269"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0023",
+          "basis": "grounded",
+          "note": "Hone, after Brand, on Devonshire farmers drinking to their apple trees on Twelfth-night eve."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0201",
+    "shownIn": "days",
+    "text": "<p>‘Rude though it was, the Plough procession threw a life into the dreary scenery of winter, as it came winding along the quiet rutted lanes, on its way from one village to another; for the ploughmen from many a surrounding thorpe, hamlet, and lonely farm-house united in the celebration of Plough Monday. It was nothing unusual for at least a score of the “sons of the soil” to yoke themselves with ropes to the plough, having put on clean smock-frocks in honour of the day. […]</p><p>‘But the great event of the day was when they came before some house which bore signs that the owner was well-to-do in the world, and nothing was given to them. […] then the word was given, the ploughshare driven into the ground before the door or window, the whole twenty men yoked pulling like one, and in a minute or two the ground before the house was as brown, barren, and ridgy as a newly-ploughed field.</p>",
+    "citation": {
+      "display": "A Lincolnshire correspondent, “Plough Monday,” in <a href=\"https://archive.org/details/bookofdaysmiscel01chamuoft/page/n107/mode/2up\" target=\"_blank\"><em>The Book of Days</em></a>, ed. Robert Chambers, vol. 1 (1863), pp. 94–95",
+      "bibliography": "Chambers, Robert, editor. \"Plough Monday.\" <em>The Book of Days</em>, vol. 1, W. and R. Chambers, 1863, pp. 94–95.",
+      "title": "The Book of Days",
+      "written": "1863",
+      "locator": {
+        "page": "94–95",
+        "url": "https://archive.org/details/bookofdaysmiscel01chamuoft/page/n107/mode/2up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0270"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0024",
+          "basis": "grounded",
+          "note": "A Lincolnshire ploughman's account of the Plough Monday procession, in Chambers's Book of Days."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0202",
+    "shownIn": "days",
+    "text": "<p>HWA is apparent on hemlock by the large, white, woolly ovisacs (Figure 1). The first generation is made up of sistentes (singular = sistens, from the Latin “to halt”), so-called because they have a long diapause in the first instar. The next generation is made up of individuals called progredientes (singular = progrediens, from the Latin “to proceed”) that do not have a long diapause.</p>",
+    "citation": {
+      "display": "Nathan P. Havill, Ligia C. Vieira and Scott M. Salom, <a href=\"https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf\" target=\"_blank\"><em>Biology and Control of Hemlock Woolly Adelgid</em></a> (USDA Forest Service, revised June 2016), p. 6",
+      "bibliography": "Havill, Nathan P., Ligia C. Vieira, and Scott M. Salom. <em>Biology and Control of Hemlock Woolly Adelgid</em>. FHTET-2014-05, USDA Forest Service, Forest Health Technology Enterprise Team, revised June 2016, p. 6.",
+      "title": "Biology and Control of Hemlock Woolly Adelgid",
+      "written": "2016",
+      "locator": {
+        "page": "6",
+        "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf",
+        "label": "USDA Forest Service"
+      },
+      "edition": "e-0277"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0054",
+          "basis": "grounded",
+          "note": "The Forest Service's account of the adelgid's two generations on eastern hemlock and their Latin names."
+        }
+      ]
+    }
   }
 ]

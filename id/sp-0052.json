@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0052/",
+  "id": "sp-0052",
+  "name": "Reindeer Lichen",
+  "scientific": "Cladonia rangiferina",
+  "rank": "species",
+  "hashtags": [
+    "reindeerlichen",
+    "lichens",
+    "reindeer"
+  ],
+  "gloss": {
+    "text": "<em>rangiferina</em>, “of the reindeer”, from <em>Rangifer</em>, the reindeer’s Latin name: Linnaeus’s <em>Lichen rangiferinus</em>, the reindeer’s winter food. Sowerby called it Rein-deer Lichen and Linnaeus’s translator Reindeer Moss, though it is no moss.",
+    "source": {
+      "label": "Sowerby and Smith, <em>English Botany</em>, vol. 3 (1794), plate 173",
+      "url": "https://archive.org/details/b28775557_0003/page/n123/mode/1up"
+    }
+  },
+  "records": [
+    "r-0196",
+    "i-0226"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0196/",
+        "id": "r-0196",
+        "name": "Carl Linnaeus, “Lachesis Lapponica”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0226/",
+        "id": "i-0226",
+        "name": "James Sowerby, Lichen rangiferinus (plate 173)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

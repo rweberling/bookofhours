@@ -1,0 +1,30 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0276/",
+  "id": "e-0276",
+  "type": "article",
+  "title": "Urgent – Winter Weather Message (Blizzard Warning), 532 PM EST Sun Dec 26 2010",
+  "container": "National Weather Service, Taunton, Mass., product WSWBOX",
+  "contributors": [
+    {
+      "id": "a-national-weather-service",
+      "name": "National Weather Service",
+      "role": "author"
+    }
+  ],
+  "issued": "2010-12-26",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "citedBy": [
+    "r-0194"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0194/",
+        "id": "r-0194",
+        "name": "National Weather Service, “Urgent – Winter Weather Message”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

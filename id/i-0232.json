@@ -1,0 +1,79 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0232/",
+  "id": "i-0232",
+  "shownIn": "days",
+  "file": "images/days_havill_hemlock_woolly_adelgid.jpg",
+  "caption": "Nathan Havill, USDA Forest Service, a slide-mounted adult hemlock woolly adelgid under the microscope, figure 2 of <a href=\"https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf\" target=\"_blank\"><em>Biology and Control of Hemlock Woolly Adelgid</em></a> (2016)",
+  "alt": "A microscope image on a black ground: a pale blue, nearly round insect body seen from below, its plates patterned with tiny pores, short jointed legs folded close, and the segments of its abdomen fading into the dark at the bottom.",
+  "bibliography": "Havill, Nathan. Slide-mounted adult hemlock woolly adelgid. Photograph, figure 2 in Nathan P. Havill, Ligia C. Vieira, and Scott M. Salom, <em>Biology and Control of Hemlock Woolly Adelgid</em>, USDA Forest Service, 2016, p. 2.",
+  "creator": {
+    "id": "a-nathan-p-havill",
+    "name": "Nathan P. Havill"
+  },
+  "title": "Slide-mounted HWA adult",
+  "date": "2016",
+  "institution": "USDA Forest Service",
+  "source": {
+    "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rightsNote": "a U.S. government work: a photograph by a Forest Service scientist",
+  "edition": {
+    "id": "e-0277",
+    "type": "book",
+    "title": "Biology and Control of Hemlock Woolly Adelgid (FHTET-2014-05)",
+    "contributors": [
+      {
+        "id": "a-nathan-p-havill",
+        "name": "Nathan P. Havill",
+        "role": "author"
+      },
+      {
+        "id": "a-ligia-c-vieira",
+        "name": "Ligia C. Vieira",
+        "role": "author"
+      },
+      {
+        "id": "a-scott-m-salom",
+        "name": "Scott M. Salom",
+        "role": "author"
+      }
+    ],
+    "publisher": "USDA Forest Service, Forest Health Technology Enterprise Team",
+    "issued": "2016-06",
+    "original-date": "2014",
+    "rights": "http://rightsstatements.org/vocab/CNE/1.0/"
+  },
+  "locator": {
+    "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf",
+    "label": "USDA Forest Service"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0054"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0054/",
+        "id": "sp-0054",
+        "name": "Hemlock Woolly Adelgid",
+        "scientific": "Adelges tsugae"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0277/",
+      "id": "e-0277",
+      "name": "Biology and Control of Hemlock Woolly Adelgid (FHTET-2014-05)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

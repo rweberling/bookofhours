@@ -11,7 +11,9 @@
     "i-0151",
     "i-0158",
     "i-0209",
-    "i-0211"
+    "i-0211",
+    "i-0221",
+    "i-0222"
   ],
   "related": {
     "records": [
@@ -49,6 +51,16 @@
         "@id": "https://earthlyhours.com/id/i-0211/",
         "id": "i-0211",
         "name": "Gustave Caillebotte, Paris Street; Rainy Day"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0221/",
+        "id": "i-0221",
+        "name": "Peter Henry Emerson, A Rainy Day at Flander's Weir"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0222/",
+        "id": "i-0222",
+        "name": "Kitagawa Utamaro, Women Inside a Mosquito Net During a Thunderstorm"
       }
     ]
   },

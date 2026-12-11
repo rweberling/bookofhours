@@ -1,0 +1,74 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0196/",
+  "id": "r-0196",
+  "shownIn": "days",
+  "text": "<p>The reindeer suffers great hardship in autumn, when, the snow being all melted away during summer, a sudden frost freezes the mountain Lichen (<em>L. rangiferinus</em>), which is his only winter food. When this fails, the animal has no other resource, for he never touches hay. His keepers fell the trees in order to supply him with the filamentous Lichens that clothe their branches; but this kind of food does not supply the place of what is natural to him. It is astonishing how he can get at his proper food through the deep snow that covers it, and by which it is protected from the severe frosts.</p>",
+  "citation": {
+    "display": "Carl Linnaeus, Lycksele Lapland, 1732, from <a href=\"https://archive.org/details/lachesislapponic01linn/page/n180/mode/1up\" target=\"_blank\"><em>Lachesis Lapponica, or A Tour in Lapland</em></a>, ed. and trans. James Edward Smith (1811), vol. 1, pp. 161–162",
+    "bibliography": "Linnaeus, Carl. <em>Lachesis Lapponica, or A Tour in Lapland</em>. Edited and translated by James Edward Smith, vol. 1, White and Cochrane, 1811, pp. 161–162.",
+    "title": "Lachesis Lapponica",
+    "written": "1732",
+    "locator": {
+      "page": "161–162",
+      "url": "https://archive.org/details/lachesislapponic01linn/page/n180/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0271",
+      "type": "book",
+      "title": "Lachesis Lapponica, or A Tour in Lapland, vol. 1",
+      "contributors": [
+        {
+          "id": "a-carl-linnaeus",
+          "name": "Carl Linnaeus",
+          "role": "author",
+          "wikidata": "Q1043"
+        },
+        {
+          "id": "a-james-edward-smith",
+          "name": "James Edward Smith",
+          "role": "editor",
+          "wikidata": "Q458004"
+        }
+      ],
+      "publisher": "White and Cochrane",
+      "issued": "1811",
+      "original-date": "1732",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "lachesislapponic01linn"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0052",
+        "basis": "grounded",
+        "note": "Linnaeus in Lapland, 1732, on the lichen as the reindeer's only winter food."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0052/",
+        "id": "sp-0052",
+        "name": "Reindeer Lichen",
+        "scientific": "Cladonia rangiferina"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0271/",
+      "id": "e-0271",
+      "name": "Lachesis Lapponica, or A Tour in Lapland, vol. 1"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

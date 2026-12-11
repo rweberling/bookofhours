@@ -6363,5 +6363,391 @@
       "seasons": ["winter"],
       "species": ["sp-0050"]
     }
+  },
+  {
+    "id": "i-0220",
+    "shownIn": "weather",
+    "file": "images/weather_gifford_mist_rising_catskills.jpg",
+    "caption": "Sanford Robinson Gifford, <a href=\"https://www.artic.edu/artworks/71971\" target=\"_blank\"><em>Mist Rising at Sunset in the Catskills</em></a> (c. 1861), oil on canvas",
+    "alt": "A small oil sketch: a dark wooded shore along a still lake at sunset, a band of pale mist lifting off the water and the far hills, and above them torn grey clouds edged in orange against a deep blue sky.",
+    "bibliography": "Gifford, Sanford Robinson. <em>Mist Rising at Sunset in the Catskills</em>. c. 1861, oil on canvas, Art Institute of Chicago, 1988.217.",
+    "creator": { "id": "a-sanford-robinson-gifford", "name": "Sanford Robinson Gifford" },
+    "title": "Mist Rising at Sunset in the Catskills",
+    "date": "1861~",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "1988.217",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/71971"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/30491751-fb43-fc27-51fe-d068be7b6568/full/3000,/0/default.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["mist", "fog"],
+      "seasons": ["autumn"]
+    }
+  },
+  {
+    "id": "i-0221",
+    "shownIn": "weather",
+    "file": "images/weather_emerson_rainy_day_flanders_weir.jpg",
+    "caption": "Peter Henry Emerson, <a href=\"https://www.artic.edu/artworks/145630\" target=\"_blank\"><em>A Rainy Day at Flander’s Weir</em></a>, plate XXIV from <em>The Compleat Angler</em>, vol. II (1888), photogravure",
+    "alt": "A wide grey photogravure in fine rain: a broad river in the foreground, a low weir at the right with water spilling white over it, and beyond a flat field with bare trees and a low hill dissolving into the wet air.",
+    "bibliography": "Emerson, Peter Henry. <em>A Rainy Day at Flander's Weir</em>. Photogravure, plate XXIV from <em>The Compleat Angler or the Contemplative Man's Recreation</em>, vol. II, 1888, Art Institute of Chicago, 1978.1195.24.",
+    "creator": { "id": "a-peter-henry-emerson", "name": "Peter Henry Emerson", "wikidata": "Q515839" },
+    "title": "A Rainy Day at Flander's Weir",
+    "date": "1880/1888",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "1978.1195.24",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/145630"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/6e0bb315-5d8e-ea03-47e4-ed9bc7b4d939/full/3000,/0/default.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["drizzle", "rain", "overcast"],
+      "seasons": []
+    }
+  },
+  {
+    "id": "i-0222",
+    "shownIn": "weather",
+    "file": "images/weather_utamaro_thunderstorm_mosquito_net.jpg",
+    "caption": "Kitagawa Utamaro, <a href=\"https://www.artic.edu/artworks/34813\" target=\"_blank\"><em>Women Inside a Mosquito Net During a Thunderstorm</em></a>, from the book <em>Ehon shiki no hana</em> (Picture Book: Flowers of the Four Seasons), vol. 1 (1801), colour woodblock print",
+    "alt": "A double-page woodblock print: slanting rain drives in at an open screen while a man hurries to close it and a small child clings to a woman's robe; to the right, women crouch together inside a green mosquito net hung from red cords.",
+    "bibliography": "Kitagawa Utamaro. <em>Women Inside a Mosquito Net During a Thunderstorm</em>. Colour woodblock print, from <em>Ehon shiki no hana</em>, vol. 1, 1801, Art Institute of Chicago, 1939.1654.",
+    "creator": { "id": "a-kitagawa-utamaro", "name": "Kitagawa Utamaro" },
+    "title": "Women Inside a Mosquito Net During a Thunderstorm",
+    "date": "1801",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "1939.1654",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/34813"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/1abe89f4-0654-e755-0d4a-47b60f02d943/full/3000,/0/default.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["thunder", "rain"],
+      "seasons": ["summer"]
+    }
+  },
+  {
+    "id": "i-0223",
+    "shownIn": "weather",
+    "file": "images/weather_monet_stack_of_wheat_snow_overcast.jpg",
+    "caption": "Claude Monet, <a href=\"https://www.artic.edu/artworks/16560\" target=\"_blank\"><em>Stack of Wheat (Snow Effect, Overcast Day)</em></a> (1890–91), oil on canvas",
+    "alt": "A single wheat stack, dark reddish-brown in shadow, stands in a field of snow painted in white, blue and violet; behind it a line of houses and a blue wooded hillside, and above, a pale overcast sky with the sun a faint smudge.",
+    "bibliography": "Monet, Claude. <em>Stack of Wheat (Snow Effect, Overcast Day)</em>. 1890–91, oil on canvas, Art Institute of Chicago, 1933.1155.",
+    "creator": { "id": "a-claude-monet", "name": "Claude Monet", "wikidata": "Q296" },
+    "title": "Stack of Wheat (Snow Effect, Overcast Day)",
+    "date": "1890/1891",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "1933.1155",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/16560"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/3000,/0/default.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["snowpack", "snow", "overcast", "cold"],
+      "seasons": ["winter"]
+    }
+  },
+  {
+    "id": "i-0224",
+    "shownIn": "days",
+    "file": "images/days_nasa_boxing_day_blizzard_2010.jpg",
+    "caption": "NASA Earth Observatory, <a href=\"https://science.nasa.gov/earth/earth-observatory/winter-storm-in-the-northeastern-united-states-48253/\" target=\"_blank\"><em>Winter Storm in the Northeastern United States</em></a>: the snow the Boxing Day blizzard left, seen by the MODIS camera on NASA’s Terra satellite on 28 December 2010",
+    "alt": "A satellite view of the northeastern United States from above: land from Virginia to Maine whitened with snow, the Appalachian ridges brown and bare, streaks of cloud blowing off the coast in long rows over the dark blue Atlantic, and Cape Cod curled out into the sea.",
+    "bibliography": "NASA Earth Observatory. <em>Winter Storm in the Northeastern United States</em>. Natural-colour image, MODIS, Terra satellite, 28 Dec. 2010, published 30 Dec. 2010.",
+    "credit": "NASA Earth Observatory",
+    "title": "Winter Storm in the Northeastern United States",
+    "date": "2010-12-28",
+    "institution": "NASA Earth Observatory",
+    "links": [
+      {
+        "role": "cited",
+        "label": "NASA Earth Observatory",
+        "url": "https://science.nasa.gov/earth/earth-observatory/winter-storm-in-the-northeastern-united-states-48253/"
+      }
+    ],
+    "source": {
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/48000/48253/neus_tmo_2010362_lrg.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "rightsNote": "a U.S. government work (NASA)",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0025"]
+    }
+  },
+  {
+    "id": "i-0225",
+    "shownIn": "days",
+    "file": "images/days_beutenmuller_galls_of_holcaspis.jpg",
+    "caption": "E. L. Beutenmüller, <a href=\"https://archive.org/details/bulletin-american-museum-natural-history-26-029-045/page/n18/mode/1up\" target=\"_blank\"><em>Galls of Holcaspis</em></a>, plate VII of William Beutenmüller, “The Species of <em>Holcaspis</em> and Their Galls” (1909): figs. 1–3, upper left, are the bullet galls on white oak",
+    "alt": "A plate of pen drawings of oak twigs and galls: round, smooth balls singly and in clusters on bare twigs, some cut open to show a small egg-like cell inside, a few oak leaves, and the figures numbered; signed E. L. Beutenmüller.",
+    "bibliography": "Beutenmüller, E. L. <em>Galls of Holcaspis</em>. Plate VII in William Beutenmüller, \"The Species of <em>Holcaspis</em> and Their Galls,\" <em>Bulletin of the American Museum of Natural History</em>, vol. 26, 1909.",
+    "creator": { "id": "a-e-l-beutenmuller", "name": "E. L. Beutenmüller" },
+    "title": "Galls of Holcaspis (plate VII)",
+    "date": "1909",
+    "institution": "American Museum of Natural History Library",
+    "source": {
+      "url": "https://archive.org/download/bulletin-american-museum-natural-history-26-029-045/page/n18.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": "e-0274",
+    "locator": {
+      "url": "https://archive.org/details/bulletin-american-museum-natural-history-26-029-045/page/n18/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0051"]
+    }
+  },
+  {
+    "id": "i-0226",
+    "shownIn": "days",
+    "file": "images/days_sowerby_reindeer_lichen.jpg",
+    "caption": "James Sowerby, <em>Lichen rangiferinus</em>, Rein-deer Lichen, plate 173 of <a href=\"https://archive.org/details/b28775557_0003/page/n124/mode/1up\" target=\"_blank\"><em>English Botany</em></a>, vol. 3 (1794), hand-coloured engraving",
+    "alt": "A hand-coloured engraving on cream paper: a tall, pale grey-lilac tuft of finely branching lichen like a small bare tree, a smaller yellowish sprig beside it, and below, an enlarged tip with tiny brown knobs on its branch ends.",
+    "bibliography": "Sowerby, James. <em>Lichen rangiferinus</em>. Plate 173 in James Edward Smith and James Sowerby, <em>English Botany</em>, vol. 3, 1794, Wellcome Collection.",
+    "creator": { "id": "a-james-sowerby", "name": "James Sowerby", "wikidata": "Q1235813" },
+    "title": "Lichen rangiferinus (plate 173)",
+    "date": "1794",
+    "institution": "Wellcome Collection",
+    "source": {
+      "url": "https://archive.org/download/b28775557_0003/page/n124.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "edition": "e-0272",
+    "locator": {
+      "url": "https://archive.org/details/b28775557_0003/page/n124/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0052"]
+    }
+  },
+  {
+    "id": "i-0227",
+    "shownIn": "days",
+    "file": "images/days_berthoud_astronomical_regulator.jpg",
+    "caption": "Ferdinand Berthoud, <a href=\"https://www.metmuseum.org/art/collection/search/206965\" target=\"_blank\"><em>Longcase astronomical regulator</em></a> (about 1768–70): an astronomer’s clock, kept by the stars",
+    "alt": "A tall French longcase clock veneered in black ebony and brass, with gilt-bronze mounts, a white enamel dial near the top, and a glass window in the long case showing the pendulum.",
+    "bibliography": "Berthoud, Ferdinand. <em>Longcase Astronomical Regulator</em>. About 1768–70, case of oak veneered with ebony and brass with gilt-bronze mounts, The Metropolitan Museum of Art, 1982.60.50.",
+    "creator": { "id": "a-ferdinand-berthoud", "name": "Ferdinand Berthoud" },
+    "title": "Longcase astronomical regulator",
+    "date": "1768/1770",
+    "institution": "The Metropolitan Museum of Art",
+    "shelfmark": "1982.60.50",
+    "links": [
+      {
+        "role": "cited",
+        "label": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/206965"
+      }
+    ],
+    "source": {
+      "url": "https://images.metmuseum.org/CRDImages/es/original/DP336058.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0021"]
+    }
+  },
+  {
+    "id": "i-0228",
+    "shownIn": "days",
+    "file": "images/days_met_hourglass.jpg",
+    "caption": "<a href=\"https://www.metmuseum.org/art/collection/search/202374\" target=\"_blank\"><em>Hourglass</em></a>, 18th century, glass and lacquer, The Metropolitan Museum of Art",
+    "alt": "An hourglass in a dark lacquered frame of turned posts between two round plates, its two glass bulbs joined at a narrow waist, the sand settled in the lower one.",
+    "bibliography": "<em>Hourglass</em>. 18th century, glass and lacquer, The Metropolitan Museum of Art, 202374.",
+    "credit": "Maker unknown",
+    "title": "Hourglass",
+    "date": "1700/1799",
+    "institution": "The Metropolitan Museum of Art",
+    "links": [
+      {
+        "role": "cited",
+        "label": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/202374"
+      }
+    ],
+    "source": {
+      "url": "https://images.metmuseum.org/CRDImages/es/original/170299.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0022"]
+    }
+  },
+  {
+    "id": "i-0229",
+    "shownIn": "days",
+    "file": "images/days_stubbs_nahant_hotel_plate.jpg",
+    "caption": "Joseph Stubbs, <a href=\"https://www.metmuseum.org/art/collection/search/6199\" target=\"_blank\"><em>Nahant Hotel near Boston</em></a>, transfer-printed earthenware plate made in Staffordshire for the American market (about 1825–36): the hotel on its headland, and on the rocks below it, men with guns",
+    "alt": "A deep blue and white earthenware plate with a border of flowers and scrolls; in the centre, a large hotel with a cupola stands on a rocky headland by the sea, and in the foreground figures stand and kneel on the rocks, two of them aiming guns.",
+    "bibliography": "Stubbs, Joseph. <em>Nahant Hotel near Boston</em>. About 1825–36, earthenware, transfer-printed, The Metropolitan Museum of Art, 10.57.11.",
+    "creator": { "id": "a-joseph-stubbs", "name": "Joseph Stubbs" },
+    "title": "Nahant Hotel near Boston",
+    "date": "1825/1836",
+    "institution": "The Metropolitan Museum of Art",
+    "shelfmark": "10.57.11",
+    "links": [
+      {
+        "role": "cited",
+        "label": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/6199"
+      }
+    ],
+    "source": {
+      "url": "https://images.metmuseum.org/CRDImages/ad/original/DP238086.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0053"]
+    }
+  },
+  {
+    "id": "i-0230",
+    "shownIn": "days",
+    "file": "images/days_daubigny_apple_trees_auvers.jpg",
+    "caption": "Charles François Daubigny, <a href=\"https://www.artic.edu/artworks/123608\" target=\"_blank\"><em>Apple Trees at Auvers</em></a> (1877), etching",
+    "alt": "An etching of an orchard on open ground: a row of old, low, spreading apple trees under a wide pale sky, a worn path winding through rough grass toward them.",
+    "bibliography": "Daubigny, Charles François. <em>Apple Trees at Auvers</em>. 1877, etching on chine collé, Art Institute of Chicago.",
+    "creator": { "id": "a-charles-francois-daubigny", "name": "Charles François Daubigny" },
+    "title": "Apple Trees at Auvers",
+    "date": "1877",
+    "institution": "Art Institute of Chicago",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/123608"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/a686e74a-caf3-7b00-8c33-9aa1eaf26541/full/3000,/0/default.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0023"]
+    }
+  },
+  {
+    "id": "i-0231",
+    "shownIn": "days",
+    "file": "images/days_chambers_plough_monday.jpg",
+    "caption": "<em>Procession of the Plough on Plough Monday</em>, wood engraving in <a href=\"https://archive.org/details/bookofdaysmiscel01chamuoft/page/n108/mode/1up\" target=\"_blank\"><em>The Book of Days</em></a>, ed. Robert Chambers, vol. 1 (1863), p. 95",
+    "alt": "A wood engraving of a village street of tall gabled houses: men and women in ribboned hats dance in a ring around a plough, a man in a dunce's cap plays a pipe from a barrel, a woman holds a broom, and a ploughman lies sprawled beside the ploughshare.",
+    "bibliography": "<em>Procession of the Plough on Plough Monday</em>. Wood engraving in <em>The Book of Days</em>, edited by Robert Chambers, vol. 1, W. and R. Chambers, 1863, p. 95.",
+    "credit": "The Book of Days",
+    "title": "Procession of the Plough on Plough Monday",
+    "date": "1863",
+    "institution": "University of Toronto Libraries",
+    "source": {
+      "url": "https://archive.org/download/bookofdaysmiscel01chamuoft/page/n108.jpg",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": "e-0270",
+    "locator": {
+      "url": "https://archive.org/details/bookofdaysmiscel01chamuoft/page/n108/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0024"]
+    }
+  },
+  {
+    "id": "i-0232",
+    "shownIn": "days",
+    "file": "images/days_havill_hemlock_woolly_adelgid.jpg",
+    "caption": "Nathan Havill, USDA Forest Service, a slide-mounted adult hemlock woolly adelgid under the microscope, figure 2 of <a href=\"https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf\" target=\"_blank\"><em>Biology and Control of Hemlock Woolly Adelgid</em></a> (2016)",
+    "alt": "A microscope image on a black ground: a pale blue, nearly round insect body seen from below, its plates patterned with tiny pores, short jointed legs folded close, and the segments of its abdomen fading into the dark at the bottom.",
+    "bibliography": "Havill, Nathan. Slide-mounted adult hemlock woolly adelgid. Photograph, figure 2 in Nathan P. Havill, Ligia C. Vieira, and Scott M. Salom, <em>Biology and Control of Hemlock Woolly Adelgid</em>, USDA Forest Service, 2016, p. 2.",
+    "creator": { "id": "a-nathan-p-havill", "name": "Nathan P. Havill" },
+    "title": "Slide-mounted HWA adult",
+    "date": "2016",
+    "institution": "USDA Forest Service",
+    "source": {
+      "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf",
+      "retrieved": "2026-12-11"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "rightsNote": "a U.S. government work: a photograph by a Forest Service scientist",
+    "edition": "e-0277",
+    "locator": {
+      "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf",
+      "label": "USDA Forest Service"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0054"]
+    }
   }
 ]

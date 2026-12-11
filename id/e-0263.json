@@ -1,0 +1,35 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0263/",
+  "id": "e-0263",
+  "type": "book",
+  "title": "Winter Sunshine",
+  "contributors": [
+    {
+      "id": "a-john-burroughs",
+      "name": "John Burroughs",
+      "role": "author",
+      "wikidata": "Q938841"
+    }
+  ],
+  "publisher": "Hurd and Houghton",
+  "issued": "1877",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "wintersunburr00burriala"
+  },
+  "original-date": "1875",
+  "citedBy": [
+    "r-0188"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0188/",
+        "id": "r-0188",
+        "name": "John Burroughs, “Winter Sunshine”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

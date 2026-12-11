@@ -8,10 +8,12 @@
     "r-0129",
     "r-0163",
     "r-0174",
+    "r-0187",
     "i-0127",
     "i-0128",
     "i-0160",
-    "i-0208"
+    "i-0208",
+    "i-0223"
   ],
   "related": {
     "records": [
@@ -29,6 +31,11 @@
         "@id": "https://earthlyhours.com/id/r-0174/",
         "id": "r-0174",
         "name": "John Greenleaf Whittier, “Snow-Bound: A Winter Idyl”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0187/",
+        "id": "r-0187",
+        "name": "John Muir, “The Mountains of California”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0127/",
@@ -49,6 +56,11 @@
         "@id": "https://earthlyhours.com/id/i-0208/",
         "id": "i-0208",
         "name": "Fan Qi, Album of Miscellaneous Subjects, Leaf 10"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0223/",
+        "id": "i-0223",
+        "name": "Claude Monet, Stack of Wheat (Snow Effect, Overcast Day)"
       }
     ]
   },

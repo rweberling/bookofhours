@@ -8,7 +8,8 @@
     "r-0119",
     "r-0175",
     "r-0176",
-    "i-0152"
+    "i-0152",
+    "i-0222"
   ],
   "related": {
     "records": [
@@ -31,6 +32,11 @@
         "@id": "https://earthlyhours.com/id/i-0152/",
         "id": "i-0152",
         "name": "Charles Moussette, [Spiral of Lightning in a Thunderstorm]"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0222/",
+        "id": "i-0222",
+        "name": "Kitagawa Utamaro, Women Inside a Mosquito Net During a Thunderstorm"
       }
     ]
   },

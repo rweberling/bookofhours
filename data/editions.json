@@ -4412,5 +4412,238 @@
     "issued": "1888",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": { "internetArchive": "americanwoodsexh02hougrich" }
+  },
+  {
+    "id": "e-0262",
+    "type": "book",
+    "title": "The Mountains of California",
+    "contributors": [{ "id": "a-john-muir", "name": "John Muir", "role": "author", "wikidata": "Q181654" }],
+    "publisher": "The Century Co.",
+    "issued": "1894",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "mountainsofcalif00muir_1" }
+  },
+  {
+    "id": "e-0263",
+    "type": "book",
+    "title": "Winter Sunshine",
+    "contributors": [
+      {
+        "id": "a-john-burroughs",
+        "name": "John Burroughs",
+        "role": "author",
+        "wikidata": "Q938841"
+      }
+    ],
+    "publisher": "Hurd and Houghton",
+    "issued": "1877",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "wintersunburr00burriala" },
+    "original-date": "1875"
+  },
+  {
+    "id": "e-0264",
+    "type": "book",
+    "title": "A Lady's Life in the Rocky Mountains",
+    "contributors": [{ "id": "a-isabella-bird", "name": "Isabella L. Bird", "role": "author" }],
+    "publisher": "John Murray",
+    "issued": "1879",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "lifeinrockyladys00birdrich" }
+  },
+  {
+    "id": "e-0265",
+    "type": "book",
+    "title": "Weather Lore",
+    "contributors": [{ "id": "a-richard-inwards", "name": "Richard Inwards", "role": "compiler" }],
+    "publisher": "Elliot Stock",
+    "issued": "1893",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "cu31924002969099" }
+  },
+  {
+    "id": "e-0266",
+    "type": "book",
+    "title": "Among the Isles of Shoals",
+    "contributors": [{ "id": "a-celia-thaxter", "name": "Celia Thaxter", "role": "author" }],
+    "publisher": "James R. Osgood",
+    "issued": "1873",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "amongislesofshoa00thax" }
+  },
+  {
+    "id": "e-0267",
+    "type": "book",
+    "title": "The Poems of Andrew Marvell",
+    "contributors": [
+      { "id": "a-andrew-marvell", "name": "Andrew Marvell", "role": "author" },
+      { "id": "a-george-a-aitken", "name": "G. A. Aitken", "role": "editor" }
+    ],
+    "publisher": "Lawrence and Bullen; Charles Scribner's Sons",
+    "issued": "1898",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "poemsandrewmarv00marvgoog" },
+    "original-date": "1681"
+  },
+  {
+    "id": "e-0268",
+    "type": "book",
+    "title": "Micrographia",
+    "contributors": [
+      { "id": "a-robert-hooke", "name": "Robert Hooke", "role": "author", "wikidata": "Q46830" }
+    ],
+    "publisher": "Jo. Martyn and Ja. Allestry",
+    "issued": "1665",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "micrographia00hook" }
+  },
+  {
+    "id": "e-0269",
+    "type": "book",
+    "title": "The Every-Day Book, vol. 1",
+    "contributors": [{ "id": "a-william-hone", "name": "William Hone", "role": "author" }],
+    "publisher": "William Tegg",
+    "issued": "1878",
+    "original-date": "1826",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "everydaybookorgu01hone" }
+  },
+  {
+    "id": "e-0270",
+    "type": "book",
+    "title": "The Book of Days, vol. 1",
+    "contributors": [{ "id": "a-robert-chambers", "name": "Robert Chambers", "role": "editor" }],
+    "publisher": "W. and R. Chambers",
+    "issued": "1863",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "bookofdaysmiscel01chamuoft" }
+  },
+  {
+    "id": "e-0271",
+    "type": "book",
+    "title": "Lachesis Lapponica, or A Tour in Lapland, vol. 1",
+    "contributors": [
+      {
+        "id": "a-carl-linnaeus",
+        "name": "Carl Linnaeus",
+        "role": "author",
+        "wikidata": "Q1043"
+      },
+      {
+        "id": "a-james-edward-smith",
+        "name": "James Edward Smith",
+        "role": "editor",
+        "wikidata": "Q458004"
+      }
+    ],
+    "publisher": "White and Cochrane",
+    "issued": "1811",
+    "original-date": "1732",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "lachesislapponic01linn" }
+  },
+  {
+    "id": "e-0272",
+    "type": "book",
+    "title": "English Botany, vol. 3",
+    "contributors": [
+      {
+        "id": "a-james-edward-smith",
+        "name": "James Edward Smith",
+        "role": "author",
+        "wikidata": "Q458004"
+      },
+      {
+        "id": "a-james-sowerby",
+        "name": "James Sowerby",
+        "role": "illustrator",
+        "wikidata": "Q1235813"
+      }
+    ],
+    "publisher": "the author (J. Davis)",
+    "issued": "1794",
+    "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "identifiers": { "internetArchive": "b28775557_0003" }
+  },
+  {
+    "id": "e-0273",
+    "type": "book",
+    "title": "The Thoughts of the Emperor Marcus Aurelius Antoninus",
+    "contributors": [
+      {
+        "id": "a-marcus-aurelius",
+        "name": "Marcus Aurelius",
+        "role": "author",
+        "wikidata": "Q1430"
+      },
+      {
+        "id": "a-george-long",
+        "name": "George Long",
+        "role": "translator",
+        "wikidata": "Q1507776"
+      },
+      { "id": "a-edwin-ginn", "name": "Edwin Ginn", "role": "editor" }
+    ],
+    "publisher": "Ginn",
+    "issued": "1893",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "thoughtsofempero1893marc" }
+  },
+  {
+    "id": "e-0274",
+    "type": "article",
+    "title": "The Species of Holcaspis and Their Galls",
+    "container": "Bulletin of the American Museum of Natural History",
+    "volume": "26",
+    "pages": "29–45",
+    "contributors": [{ "id": "a-william-beutenmuller", "name": "William Beutenmüller", "role": "author" }],
+    "issued": "1909",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "bulletin-american-museum-natural-history-26-029-045" }
+  },
+  {
+    "id": "e-0275",
+    "type": "article",
+    "title": "Bulletin C 52: UTC Time Step on the 1st of January 2017",
+    "container": "IERS Bulletin C",
+    "contributors": [
+      {
+        "id": "a-iers",
+        "name": "International Earth Rotation and Reference Systems Service",
+        "role": "author"
+      },
+      { "id": "a-christian-bizouard", "name": "Christian Bizouard", "role": "author" }
+    ],
+    "issued": "2016-07-06",
+    "rights": "http://rightsstatements.org/vocab/CNE/1.0/"
+  },
+  {
+    "id": "e-0276",
+    "type": "article",
+    "title": "Urgent – Winter Weather Message (Blizzard Warning), 532 PM EST Sun Dec 26 2010",
+    "container": "National Weather Service, Taunton, Mass., product WSWBOX",
+    "contributors": [
+      {
+        "id": "a-national-weather-service",
+        "name": "National Weather Service",
+        "role": "author"
+      }
+    ],
+    "issued": "2010-12-26",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0277",
+    "type": "book",
+    "title": "Biology and Control of Hemlock Woolly Adelgid (FHTET-2014-05)",
+    "contributors": [
+      { "id": "a-nathan-p-havill", "name": "Nathan P. Havill", "role": "author" },
+      { "id": "a-ligia-c-vieira", "name": "Ligia C. Vieira", "role": "author" },
+      { "id": "a-scott-m-salom", "name": "Scott M. Salom", "role": "author" }
+    ],
+    "publisher": "USDA Forest Service, Forest Health Technology Enterprise Team",
+    "issued": "2016-06",
+    "original-date": "2014",
+    "rights": "http://rightsstatements.org/vocab/CNE/1.0/"
   }
 ]

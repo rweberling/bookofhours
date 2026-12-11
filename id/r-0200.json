@@ -1,0 +1,67 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0200/",
+  "id": "r-0200",
+  "shownIn": "days",
+  "text": "<p>Brand, on the authority of a Cornishman, relates it as a custom with the Devonshire people to go after supper into the orchard, with a large milk-pan full of cider, having roasted apples pressed into it. “Out of this each person in company takes, what is called a clayen cup, that is an earthenware cup full of liquor, and standing under each of the more fruitful apple-trees, passing by those that are not good bearers, he addresses it in the following words:</p><p>‘Health to thee, good apple-tree,<br>Well to bear, pocket-fulls, hat-fulls,<br>Peck-fulls, bushel-bag-fulls!’</p><p>And then drinking up part of the contents, he throws the rest, with the fragments of the roasted apples, at the tree. At each cup the company set up a shout.”</p>",
+  "citation": {
+    "display": "William Hone, January 5 (Twelfth-night eve), from <a href=\"https://archive.org/details/everydaybookorgu01hone/page/n42/mode/1up\" target=\"_blank\"><em>The Every-Day Book</em></a>, vol. 1 (1826; 1878 printing), p. 21",
+    "bibliography": "Hone, William. <em>The Every-Day Book</em>. Vol. 1, William Tegg, 1878, p. 21. First published 1826.",
+    "title": "The Every-Day Book",
+    "written": "1826",
+    "locator": {
+      "page": "21",
+      "url": "https://archive.org/details/everydaybookorgu01hone/page/n42/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0269",
+      "type": "book",
+      "title": "The Every-Day Book, vol. 1",
+      "contributors": [
+        {
+          "id": "a-william-hone",
+          "name": "William Hone",
+          "role": "author"
+        }
+      ],
+      "publisher": "William Tegg",
+      "issued": "1878",
+      "original-date": "1826",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "everydaybookorgu01hone"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0023",
+        "basis": "grounded",
+        "note": "Hone, after Brand, on Devonshire farmers drinking to their apple trees on Twelfth-night eve."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0023/",
+        "id": "ph-0023",
+        "name": "Wassailing the Apple Trees",
+        "scientific": "Waes-hael"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0269/",
+      "id": "e-0269",
+      "name": "The Every-Day Book, vol. 1"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

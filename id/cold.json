@@ -7,11 +7,14 @@
   "records": [
     "r-0121",
     "r-0163",
+    "r-0188",
+    "r-0193",
     "i-0127",
     "i-0157",
     "i-0160",
     "i-0207",
-    "i-0208"
+    "i-0208",
+    "i-0223"
   ],
   "related": {
     "records": [
@@ -24,6 +27,16 @@
         "@id": "https://earthlyhours.com/id/r-0163/",
         "id": "r-0163",
         "name": "John Tyndall, “The Forms of Water in Clouds and Rivers, Ice and Glaciers”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0188/",
+        "id": "r-0188",
+        "name": "John Burroughs, “Winter Sunshine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0193/",
+        "id": "r-0193",
+        "name": "Robert Hooke, “Micrographia”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0127/",
@@ -49,6 +62,11 @@
         "@id": "https://earthlyhours.com/id/i-0208/",
         "id": "i-0208",
         "name": "Fan Qi, Album of Miscellaneous Subjects, Leaf 10"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0223/",
+        "id": "i-0223",
+        "name": "Claude Monet, Stack of Wheat (Snow Effect, Overcast Day)"
       }
     ]
   },

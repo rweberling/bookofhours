@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0054/",
+  "id": "sp-0054",
+  "name": "Hemlock Woolly Adelgid",
+  "scientific": "Adelges tsugae",
+  "rank": "species",
+  "hashtags": [
+    "hemlockwoollyadelgid",
+    "invasivespecies",
+    "hemlocks"
+  ],
+  "gloss": {
+    "text": "<em>tsugae</em>, “of <em>Tsuga</em>”, the hemlocks, which it feeds on. Its two generations a year on the eastern hemlock have Latin names of their own: <em>sistentes</em>, “those that halt”, and <em>progredientes</em>, “those that proceed”.",
+    "source": {
+      "label": "Havill, Vieira and Salom, <em>Biology and Control of Hemlock Woolly Adelgid</em> (USDA Forest Service, 2016), p. 6",
+      "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf"
+    }
+  },
+  "records": [
+    "r-0202",
+    "i-0232"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0202/",
+        "id": "r-0202",
+        "name": "Nathan P. Havill, Ligia C. Vieira, Scott M. Salom, “Biology and Control of Hemlock Woolly Adelgid”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0232/",
+        "id": "i-0232",
+        "name": "Nathan P. Havill, Slide-mounted HWA adult"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

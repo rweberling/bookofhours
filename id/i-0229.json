@@ -1,0 +1,51 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0229/",
+  "id": "i-0229",
+  "shownIn": "days",
+  "file": "images/days_stubbs_nahant_hotel_plate.jpg",
+  "caption": "Joseph Stubbs, <a href=\"https://www.metmuseum.org/art/collection/search/6199\" target=\"_blank\"><em>Nahant Hotel near Boston</em></a>, transfer-printed earthenware plate made in Staffordshire for the American market (about 1825–36): the hotel on its headland, and on the rocks below it, men with guns",
+  "alt": "A deep blue and white earthenware plate with a border of flowers and scrolls; in the centre, a large hotel with a cupola stands on a rocky headland by the sea, and in the foreground figures stand and kneel on the rocks, two of them aiming guns.",
+  "bibliography": "Stubbs, Joseph. <em>Nahant Hotel near Boston</em>. About 1825–36, earthenware, transfer-printed, The Metropolitan Museum of Art, 10.57.11.",
+  "creator": {
+    "id": "a-joseph-stubbs",
+    "name": "Joseph Stubbs"
+  },
+  "title": "Nahant Hotel near Boston",
+  "date": "1825/1836",
+  "institution": "The Metropolitan Museum of Art",
+  "shelfmark": "10.57.11",
+  "links": [
+    {
+      "role": "cited",
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/6199"
+    }
+  ],
+  "source": {
+    "url": "https://images.metmuseum.org/CRDImages/ad/original/DP238086.jpg",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0053"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0053/",
+        "id": "sp-0053",
+        "name": "Purple Sandpiper",
+        "scientific": "Calidris maritima"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

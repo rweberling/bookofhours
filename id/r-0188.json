@@ -1,0 +1,56 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0188/",
+  "id": "r-0188",
+  "shownIn": "weather",
+  "text": "<p>An American resident in England is reported as saying that the English have an atmosphere but no climate. The reverse of this remark would apply pretty accurately to our own case. We certainly have a climate, a two-edged one that cuts both ways, threatening us with sun-stroke on the one hand and with frost-stroke on the other, but we have no atmosphere to speak of in New York and New England, except now and then during the dog-days, or the fitful and uncertain Indian Summer.</p>",
+  "citation": {
+    "display": "John Burroughs, “Winter Sunshine,” from <a href=\"https://archive.org/details/wintersunburr00burriala/page/n16/mode/1up\" target=\"_blank\"><em>Winter Sunshine</em></a> (1875; this edition 1877), p. 9",
+    "bibliography": "Burroughs, John. \"Winter Sunshine.\" <em>Winter Sunshine</em>, Hurd and Houghton, 1877, p. 9. First published 1875.",
+    "title": "Winter Sunshine",
+    "written": "1875",
+    "locator": {
+      "page": "9",
+      "url": "https://archive.org/details/wintersunburr00burriala/page/n16/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0263",
+      "type": "book",
+      "title": "Winter Sunshine",
+      "contributors": [
+        {
+          "id": "a-john-burroughs",
+          "name": "John Burroughs",
+          "role": "author",
+          "wikidata": "Q938841"
+        }
+      ],
+      "publisher": "Hurd and Houghton",
+      "issued": "1877",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "wintersunburr00burriala"
+      },
+      "original-date": "1875"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "clear",
+      "cold"
+    ],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0263/",
+      "id": "e-0263",
+      "name": "Winter Sunshine"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

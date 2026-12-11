@@ -8,7 +8,9 @@
     "r-0181",
     "r-0182",
     "i-0213",
-    "i-0215"
+    "i-0215",
+    "i-0221",
+    "i-0223"
   ],
   "related": {
     "records": [
@@ -31,6 +33,16 @@
         "@id": "https://earthlyhours.com/id/i-0215/",
         "id": "i-0215",
         "name": "Henry Ward Ranger, Gray Day, Fishers Island Sound"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0221/",
+        "id": "i-0221",
+        "name": "Peter Henry Emerson, A Rainy Day at Flander's Weir"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0223/",
+        "id": "i-0223",
+        "name": "Claude Monet, Stack of Wheat (Snow Effect, Overcast Day)"
       }
     ]
   },

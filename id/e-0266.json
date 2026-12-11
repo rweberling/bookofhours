@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0266/",
+  "id": "e-0266",
+  "type": "book",
+  "title": "Among the Isles of Shoals",
+  "contributors": [
+    {
+      "id": "a-celia-thaxter",
+      "name": "Celia Thaxter",
+      "role": "author"
+    }
+  ],
+  "publisher": "James R. Osgood",
+  "issued": "1873",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "amongislesofshoa00thax"
+  },
+  "citedBy": [
+    "r-0191"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0191/",
+        "id": "r-0191",
+        "name": "Celia Thaxter, “Among the Isles of Shoals”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

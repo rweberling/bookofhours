@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0220/",
+  "id": "i-0220",
+  "shownIn": "weather",
+  "file": "images/weather_gifford_mist_rising_catskills.jpg",
+  "caption": "Sanford Robinson Gifford, <a href=\"https://www.artic.edu/artworks/71971\" target=\"_blank\"><em>Mist Rising at Sunset in the Catskills</em></a> (c. 1861), oil on canvas",
+  "alt": "A small oil sketch: a dark wooded shore along a still lake at sunset, a band of pale mist lifting off the water and the far hills, and above them torn grey clouds edged in orange against a deep blue sky.",
+  "bibliography": "Gifford, Sanford Robinson. <em>Mist Rising at Sunset in the Catskills</em>. c. 1861, oil on canvas, Art Institute of Chicago, 1988.217.",
+  "creator": {
+    "id": "a-sanford-robinson-gifford",
+    "name": "Sanford Robinson Gifford"
+  },
+  "title": "Mist Rising at Sunset in the Catskills",
+  "date": "1861~",
+  "institution": "Art Institute of Chicago",
+  "shelfmark": "1988.217",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/71971"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/30491751-fb43-fc27-51fe-d068be7b6568/full/3000,/0/default.jpg",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [
+      "mist",
+      "fog"
+    ],
+    "seasons": [
+      "autumn"
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

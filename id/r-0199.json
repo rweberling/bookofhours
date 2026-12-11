@@ -1,0 +1,69 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0199/",
+  "id": "r-0199",
+  "shownIn": "days",
+  "text": "<p>It is no longer “very abundant” in Boston harbor, as it was in Audubon’s day, but small numbers still frequent the outer ledges in winter. And it may be seen at that season on the rocky wave-washed shores of Nahant, where its little companies enliven the winter scene along this stern and rugged coast.</p><p>Its form is peculiar for a Sandpiper. It is short, thick, wide, squat and sturdy. It stands firmly on its short strong legs and is not at all timid. Often it will allow one to approach within a few yards. It never has needed to practice dodging the summer gunners, for it never sees them nor they it. […] It may be found sunning itself contentedly when the thermometer registers near the zero mark. Small flocks may be seen even in a storm, resting at high tide, face to the wind, or chasing one another in play.</p>",
+  "citation": {
+    "display": "Edward Howe Forbush, from <a href=\"https://archive.org/details/historyofgamebir1912forb/page/n304/mode/1up\" target=\"_blank\"><em>A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States</em></a> (1912), p. 269",
+    "bibliography": "Forbush, Edward Howe. <em>A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States</em>. Massachusetts State Board of Agriculture, 1912, p. 269.",
+    "title": "A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States",
+    "written": "1912",
+    "locator": {
+      "page": "269",
+      "url": "https://archive.org/details/historyofgamebir1912forb/page/n304/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0215",
+      "type": "book",
+      "title": "A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States",
+      "contributors": [
+        {
+          "id": "a-edward-howe-forbush",
+          "name": "Edward Howe Forbush",
+          "role": "author",
+          "wikidata": "Q5343521"
+        }
+      ],
+      "publisher": "Massachusetts State Board of Agriculture",
+      "issued": "1912",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "historyofgame00forb",
+        "oclc": "1261989",
+        "lccn": "12033596"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0053",
+        "basis": "grounded",
+        "note": "Forbush on the purple sandpipers that winter on the ledges of Nahant and the outer harbour."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0053/",
+        "id": "sp-0053",
+        "name": "Purple Sandpiper",
+        "scientific": "Calidris maritima"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0215/",
+      "id": "e-0215",
+      "name": "A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

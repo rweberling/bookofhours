@@ -1,0 +1,52 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0189/",
+  "id": "r-0189",
+  "shownIn": "weather",
+  "text": "<p>The air, besides being much rarefied, is very dry. The rainfall is far below the average, dews are rare, and fogs nearly unknown. The sunshine is bright and almost constant, and three-fourths of the days are cloudless. […] Of course the rarefied air quickens respiration. All this is from hearsay.</p>",
+  "citation": {
+    "display": "Isabella L. Bird, Letter IV, from <a href=\"https://archive.org/details/lifeinrockyladys00birdrich/page/n64/mode/1up\" target=\"_blank\"><em>A Lady’s Life in the Rocky Mountains</em></a> (1879), p. 47",
+    "bibliography": "Bird, Isabella L. <em>A Lady's Life in the Rocky Mountains</em>. John Murray, 1879, p. 47.",
+    "title": "A Lady's Life in the Rocky Mountains",
+    "written": "1873",
+    "locator": {
+      "page": "47",
+      "url": "https://archive.org/details/lifeinrockyladys00birdrich/page/n64/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0264",
+      "type": "book",
+      "title": "A Lady's Life in the Rocky Mountains",
+      "contributors": [
+        {
+          "id": "a-isabella-bird",
+          "name": "Isabella L. Bird",
+          "role": "author"
+        }
+      ],
+      "publisher": "John Murray",
+      "issued": "1879",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "lifeinrockyladys00birdrich"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "clear",
+      "heat"
+    ],
+    "seasons": []
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0264/",
+      "id": "e-0264",
+      "name": "A Lady's Life in the Rocky Mountains"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

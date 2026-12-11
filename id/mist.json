@@ -8,7 +8,8 @@
     "r-0036",
     "r-0120",
     "r-0172",
-    "i-0153"
+    "i-0153",
+    "i-0220"
   ],
   "related": {
     "records": [
@@ -31,6 +32,11 @@
         "@id": "https://earthlyhours.com/id/i-0153/",
         "id": "i-0153",
         "name": "Hasegawa Tōhaku, Pine Trees"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0220/",
+        "id": "i-0220",
+        "name": "Sanford Robinson Gifford, Mist Rising at Sunset in the Catskills"
       }
     ]
   },

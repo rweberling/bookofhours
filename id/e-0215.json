@@ -20,7 +20,8 @@
     "lccn": "12033596"
   },
   "citedBy": [
-    "r-0140"
+    "r-0140",
+    "r-0199"
   ],
   "related": {
     "citedBy": [
@@ -28,6 +29,11 @@
         "@id": "https://earthlyhours.com/id/r-0140/",
         "id": "r-0140",
         "name": "Edward Howe Forbush, “Old-squaw”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0199/",
+        "id": "r-0199",
+        "name": "Edward Howe Forbush, “A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States”"
       }
     ]
   },

@@ -1,0 +1,34 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0268/",
+  "id": "e-0268",
+  "type": "book",
+  "title": "Micrographia",
+  "contributors": [
+    {
+      "id": "a-robert-hooke",
+      "name": "Robert Hooke",
+      "role": "author",
+      "wikidata": "Q46830"
+    }
+  ],
+  "publisher": "Jo. Martyn and Ja. Allestry",
+  "issued": "1665",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "micrographia00hook"
+  },
+  "citedBy": [
+    "r-0193"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0193/",
+        "id": "r-0193",
+        "name": "Robert Hooke, “Micrographia”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

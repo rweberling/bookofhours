@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0053/",
+  "id": "sp-0053",
+  "name": "Purple Sandpiper",
+  "scientific": "Calidris maritima",
+  "rank": "species",
+  "hashtags": [
+    "purplesandpiper",
+    "sandpipers",
+    "shorebirds"
+  ],
+  "gloss": {
+    "text": "<em>maritima</em>, “of the sea”. Forbush called it <em>Arquatella maritima maritima</em> and gave its New England names: Winter Snipe, Rock-snipe, Rock-bird, Rock-plover.",
+    "source": {
+      "label": "Forbush, <em>A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts</em> (1912), p. 268",
+      "url": "https://archive.org/details/historyofgamebir1912forb/page/n303/mode/1up"
+    }
+  },
+  "records": [
+    "r-0199",
+    "i-0229"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0199/",
+        "id": "r-0199",
+        "name": "Edward Howe Forbush, “A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0229/",
+        "id": "i-0229",
+        "name": "Joseph Stubbs, Nahant Hotel near Boston"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

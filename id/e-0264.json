@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0264/",
+  "id": "e-0264",
+  "type": "book",
+  "title": "A Lady's Life in the Rocky Mountains",
+  "contributors": [
+    {
+      "id": "a-isabella-bird",
+      "name": "Isabella L. Bird",
+      "role": "author"
+    }
+  ],
+  "publisher": "John Murray",
+  "issued": "1879",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "lifeinrockyladys00birdrich"
+  },
+  "citedBy": [
+    "r-0189"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0189/",
+        "id": "r-0189",
+        "name": "Isabella L. Bird, “A Lady's Life in the Rocky Mountains”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

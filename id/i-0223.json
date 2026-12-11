@@ -1,0 +1,44 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0223/",
+  "id": "i-0223",
+  "shownIn": "weather",
+  "file": "images/weather_monet_stack_of_wheat_snow_overcast.jpg",
+  "caption": "Claude Monet, <a href=\"https://www.artic.edu/artworks/16560\" target=\"_blank\"><em>Stack of Wheat (Snow Effect, Overcast Day)</em></a> (1890–91), oil on canvas",
+  "alt": "A single wheat stack, dark reddish-brown in shadow, stands in a field of snow painted in white, blue and violet; behind it a line of houses and a blue wooded hillside, and above, a pale overcast sky with the sun a faint smudge.",
+  "bibliography": "Monet, Claude. <em>Stack of Wheat (Snow Effect, Overcast Day)</em>. 1890–91, oil on canvas, Art Institute of Chicago, 1933.1155.",
+  "creator": {
+    "id": "a-claude-monet",
+    "name": "Claude Monet",
+    "wikidata": "Q296"
+  },
+  "title": "Stack of Wheat (Snow Effect, Overcast Day)",
+  "date": "1890/1891",
+  "institution": "Art Institute of Chicago",
+  "shelfmark": "1933.1155",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/16560"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/3000,/0/default.jpg",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [
+      "snowpack",
+      "snow",
+      "overcast",
+      "cold"
+    ],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

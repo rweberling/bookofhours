@@ -1,0 +1,35 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0275/",
+  "id": "e-0275",
+  "type": "article",
+  "title": "Bulletin C 52: UTC Time Step on the 1st of January 2017",
+  "container": "IERS Bulletin C",
+  "contributors": [
+    {
+      "id": "a-iers",
+      "name": "International Earth Rotation and Reference Systems Service",
+      "role": "author"
+    },
+    {
+      "id": "a-christian-bizouard",
+      "name": "Christian Bizouard",
+      "role": "author"
+    }
+  ],
+  "issued": "2016-07-06",
+  "rights": "http://rightsstatements.org/vocab/CNE/1.0/",
+  "citedBy": [
+    "r-0197"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0197/",
+        "id": "r-0197",
+        "name": "International Earth Rotation and Reference Systems Service, Christian Bizouard, “Bulletin C 52”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

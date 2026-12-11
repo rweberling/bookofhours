@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0271/",
+  "id": "e-0271",
+  "type": "book",
+  "title": "Lachesis Lapponica, or A Tour in Lapland, vol. 1",
+  "contributors": [
+    {
+      "id": "a-carl-linnaeus",
+      "name": "Carl Linnaeus",
+      "role": "author",
+      "wikidata": "Q1043"
+    },
+    {
+      "id": "a-james-edward-smith",
+      "name": "James Edward Smith",
+      "role": "editor",
+      "wikidata": "Q458004"
+    }
+  ],
+  "publisher": "White and Cochrane",
+  "issued": "1811",
+  "original-date": "1732",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "lachesislapponic01linn"
+  },
+  "citedBy": [
+    "r-0196"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0196/",
+        "id": "r-0196",
+        "name": "Carl Linnaeus, “Lachesis Lapponica”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

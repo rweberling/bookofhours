@@ -1,0 +1,40 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0272/",
+  "id": "e-0272",
+  "type": "book",
+  "title": "English Botany, vol. 3",
+  "contributors": [
+    {
+      "id": "a-james-edward-smith",
+      "name": "James Edward Smith",
+      "role": "author",
+      "wikidata": "Q458004"
+    },
+    {
+      "id": "a-james-sowerby",
+      "name": "James Sowerby",
+      "role": "illustrator",
+      "wikidata": "Q1235813"
+    }
+  ],
+  "publisher": "the author (J. Davis)",
+  "issued": "1794",
+  "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "identifiers": {
+    "internetArchive": "b28775557_0003"
+  },
+  "citedBy": [
+    "i-0226"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0226/",
+        "id": "i-0226",
+        "name": "James Sowerby, Lichen rangiferinus (plate 173)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

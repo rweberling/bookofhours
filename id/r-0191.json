@@ -1,0 +1,54 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0191/",
+  "id": "r-0191",
+  "shownIn": "weather",
+  "text": "<p>In some of those matchless summer mornings when I went out to milk the little dun cow, it was hardly possible to go farther than the doorstep, for pure wonder, as I looked abroad at the sea lying still, like a vast, round mirror, the tide drawn away from the rich brown rocks, a sail or two asleep in the calm, not a sound abroad except a few bird voices; dew lying like jewel-dust sifted over everything,—diamond and ruby, sapphire, topaz, and amethyst, flashing out of the emerald deeps of the tufted grass or from the bending tops.</p>",
+  "citation": {
+    "display": "Celia Thaxter, from <a href=\"https://archive.org/details/amongislesofshoa00thax/page/n140/mode/1up\" target=\"_blank\"><em>Among the Isles of Shoals</em></a> (1873), p. 131",
+    "bibliography": "Thaxter, Celia. <em>Among the Isles of Shoals</em>. James R. Osgood, 1873, p. 131.",
+    "title": "Among the Isles of Shoals",
+    "written": "1873",
+    "locator": {
+      "page": "131",
+      "url": "https://archive.org/details/amongislesofshoa00thax/page/n140/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0266",
+      "type": "book",
+      "title": "Among the Isles of Shoals",
+      "contributors": [
+        {
+          "id": "a-celia-thaxter",
+          "name": "Celia Thaxter",
+          "role": "author"
+        }
+      ],
+      "publisher": "James R. Osgood",
+      "issued": "1873",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "amongislesofshoa00thax"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "dew",
+      "clear"
+    ],
+    "seasons": [
+      "summer"
+    ]
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0266/",
+      "id": "e-0266",
+      "name": "Among the Isles of Shoals"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

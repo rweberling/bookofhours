@@ -1,0 +1,72 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0225/",
+  "id": "i-0225",
+  "shownIn": "days",
+  "file": "images/days_beutenmuller_galls_of_holcaspis.jpg",
+  "caption": "E. L. Beutenmüller, <a href=\"https://archive.org/details/bulletin-american-museum-natural-history-26-029-045/page/n18/mode/1up\" target=\"_blank\"><em>Galls of Holcaspis</em></a>, plate VII of William Beutenmüller, “The Species of <em>Holcaspis</em> and Their Galls” (1909): figs. 1–3, upper left, are the bullet galls on white oak",
+  "alt": "A plate of pen drawings of oak twigs and galls: round, smooth balls singly and in clusters on bare twigs, some cut open to show a small egg-like cell inside, a few oak leaves, and the figures numbered; signed E. L. Beutenmüller.",
+  "bibliography": "Beutenmüller, E. L. <em>Galls of Holcaspis</em>. Plate VII in William Beutenmüller, \"The Species of <em>Holcaspis</em> and Their Galls,\" <em>Bulletin of the American Museum of Natural History</em>, vol. 26, 1909.",
+  "creator": {
+    "id": "a-e-l-beutenmuller",
+    "name": "E. L. Beutenmüller"
+  },
+  "title": "Galls of Holcaspis (plate VII)",
+  "date": "1909",
+  "institution": "American Museum of Natural History Library",
+  "source": {
+    "url": "https://archive.org/download/bulletin-american-museum-natural-history-26-029-045/page/n18.jpg",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0274",
+    "type": "article",
+    "title": "The Species of Holcaspis and Their Galls",
+    "container": "Bulletin of the American Museum of Natural History",
+    "volume": "26",
+    "pages": "29–45",
+    "contributors": [
+      {
+        "id": "a-william-beutenmuller",
+        "name": "William Beutenmüller",
+        "role": "author"
+      }
+    ],
+    "issued": "1909",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "bulletin-american-museum-natural-history-26-029-045"
+    }
+  },
+  "locator": {
+    "url": "https://archive.org/details/bulletin-american-museum-natural-history-26-029-045/page/n18/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0051"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0051/",
+        "id": "sp-0051",
+        "name": "Oak Bullet Gall",
+        "scientific": "Disholcaspis quercusglobulus"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0274/",
+      "id": "e-0274",
+      "name": "The Species of Holcaspis and Their Galls"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

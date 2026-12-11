@@ -1,0 +1,70 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0197/",
+  "id": "r-0197",
+  "shownIn": "days",
+  "citation": {
+    "display": "International Earth Rotation and Reference Systems Service, <a href=\"https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.52\" target=\"_blank\">Bulletin C 52</a>, Paris Observatory, 6 July 2016 (signed by Christian Bizouard)",
+    "bibliography": "International Earth Rotation and Reference Systems Service. \"Bulletin C 52: UTC Time Step on the 1st of January 2017.\" Observatoire de Paris, 6 July 2016.",
+    "title": "Bulletin C 52",
+    "written": "2016-07-06",
+    "locator": {
+      "url": "https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.52",
+      "label": "IERS"
+    },
+    "edition": {
+      "id": "e-0275",
+      "type": "article",
+      "title": "Bulletin C 52: UTC Time Step on the 1st of January 2017",
+      "container": "IERS Bulletin C",
+      "contributors": [
+        {
+          "id": "a-iers",
+          "name": "International Earth Rotation and Reference Systems Service",
+          "role": "author"
+        },
+        {
+          "id": "a-christian-bizouard",
+          "name": "Christian Bizouard",
+          "role": "author"
+        }
+      ],
+      "issued": "2016-07-06",
+      "rights": "http://rightsstatements.org/vocab/CNE/1.0/"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0021",
+        "basis": "grounded",
+        "note": "The bulletin that added a second to the end of 31 December 2016."
+      }
+    ]
+  },
+  "display": {
+    "verse": true
+  },
+  "firstLine": "A positive leap second will be introduced at the end of December 2016. …",
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0021/",
+        "id": "ph-0021",
+        "name": "The Leap Second",
+        "scientific": "23h 59m 60s"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0275/",
+      "id": "e-0275",
+      "name": "Bulletin C 52: UTC Time Step on the 1st of January 2017"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

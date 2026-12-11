@@ -6,6 +6,8 @@
   "vocabulary": "weather",
   "records": [
     "r-0122",
+    "r-0191",
+    "r-0192",
     "i-0197"
   ],
   "related": {
@@ -14,6 +16,16 @@
         "@id": "https://earthlyhours.com/id/r-0122/",
         "id": "r-0122",
         "name": "William Charles Wells, “An Essay on Dew”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0191/",
+        "id": "r-0191",
+        "name": "Celia Thaxter, “Among the Isles of Shoals”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0192/",
+        "id": "r-0192",
+        "name": "Andrew Marvell, “On a Drop of Dew”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0197/",

@@ -6,6 +6,7 @@
   "vocabulary": "weather",
   "records": [
     "r-0121",
+    "r-0193",
     "i-0207",
     "i-0210"
   ],
@@ -15,6 +16,11 @@
         "@id": "https://earthlyhours.com/id/r-0121/",
         "id": "r-0121",
         "name": "Samuel Taylor Coleridge, “Frost at Midnight”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0193/",
+        "id": "r-0193",
+        "name": "Robert Hooke, “Micrographia”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0207/",

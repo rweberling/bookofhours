@@ -1,0 +1,67 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0231/",
+  "id": "i-0231",
+  "shownIn": "days",
+  "file": "images/days_chambers_plough_monday.jpg",
+  "caption": "<em>Procession of the Plough on Plough Monday</em>, wood engraving in <a href=\"https://archive.org/details/bookofdaysmiscel01chamuoft/page/n108/mode/1up\" target=\"_blank\"><em>The Book of Days</em></a>, ed. Robert Chambers, vol. 1 (1863), p. 95",
+  "alt": "A wood engraving of a village street of tall gabled houses: men and women in ribboned hats dance in a ring around a plough, a man in a dunce's cap plays a pipe from a barrel, a woman holds a broom, and a ploughman lies sprawled beside the ploughshare.",
+  "bibliography": "<em>Procession of the Plough on Plough Monday</em>. Wood engraving in <em>The Book of Days</em>, edited by Robert Chambers, vol. 1, W. and R. Chambers, 1863, p. 95.",
+  "credit": "The Book of Days",
+  "title": "Procession of the Plough on Plough Monday",
+  "date": "1863",
+  "institution": "University of Toronto Libraries",
+  "source": {
+    "url": "https://archive.org/download/bookofdaysmiscel01chamuoft/page/n108.jpg",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0270",
+    "type": "book",
+    "title": "The Book of Days, vol. 1",
+    "contributors": [
+      {
+        "id": "a-robert-chambers",
+        "name": "Robert Chambers",
+        "role": "editor"
+      }
+    ],
+    "publisher": "W. and R. Chambers",
+    "issued": "1863",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "bookofdaysmiscel01chamuoft"
+    }
+  },
+  "locator": {
+    "url": "https://archive.org/details/bookofdaysmiscel01chamuoft/page/n108/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0024"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0024/",
+        "id": "ph-0024",
+        "name": "Plough Monday",
+        "scientific": "The Fool Plough"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0270/",
+      "id": "e-0270",
+      "name": "The Book of Days, vol. 1"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

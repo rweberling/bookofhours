@@ -7,7 +7,8 @@
   "records": [
     "r-0171",
     "r-0173",
-    "i-0158"
+    "i-0158",
+    "i-0221"
   ],
   "related": {
     "records": [
@@ -25,6 +26,11 @@
         "@id": "https://earthlyhours.com/id/i-0158/",
         "id": "i-0158",
         "name": "Alfred Stieglitz, A Wet Day on the Boulevard, Paris"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0221/",
+        "id": "i-0221",
+        "name": "Peter Henry Emerson, A Rainy Day at Flander's Weir"
       }
     ]
   },

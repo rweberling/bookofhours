@@ -231,5 +231,75 @@
         "url": "https://www.metmuseum.org/art/collection/search/446297"
       }
     }
+  },
+  {
+    "id": "ph-0021",
+    "name": "The Leap Second",
+    "latin": "23h 59m 60s",
+    "wikidata": null,
+    "hashtags": ["leapsecond", "time", "clocks"],
+    "gloss": {
+      "text": "The second that does not usually exist: the Paris Observatory’s Bulletin C 52 announced that the last minute of 31 December 2016 would run to 23 hours 59 minutes 60 seconds, keeping the clocks’ time (UTC) in step with the Earth’s slightly irregular turning.",
+      "source": {
+        "label": "IERS, Bulletin C 52 (Paris, 6 July 2016)",
+        "url": "https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.52"
+      }
+    }
+  },
+  {
+    "id": "ph-0022",
+    "name": "The Turning Year",
+    "latin": "Annus vertens",
+    "wikidata": null,
+    "hashtags": ["newyear", "time", "philosophy"],
+    "gloss": {
+      "text": "<em>Annus vertens</em>, “the turning year”, from <em>vertere</em>, to turn: the Romans’ <em>anniversarius</em>, the yearly return, comes from the same two words.",
+      "source": {
+        "label": "Lewis and Short, <em>A Latin Dictionary</em>: <em>anniversarius</em>",
+        "url": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=anniversarius"
+      }
+    }
+  },
+  {
+    "id": "ph-0023",
+    "name": "Wassailing the Apple Trees",
+    "latin": "Waes-hael",
+    "wikidata": null,
+    "hashtags": ["wassailing", "appletrees", "twelfthnight"],
+    "gloss": {
+      "text": "<em>Waes-hael</em>, as Hone spells it, the old English greeting “be well”, “be in health”, which gave the wassail its name: the spiced ale with roasted apples drunk at Christmas and on Twelfth Night, and on Twelfth-night eve drunk to the apple trees and thrown at them.",
+      "source": {
+        "label": "Hone, <em>The Every-Day Book</em>, vol. 1 (1826; 1878 printing), Twelfth Night",
+        "url": "https://archive.org/details/everydaybookorgu01hone/page/n48/mode/2up"
+      }
+    }
+  },
+  {
+    "id": "ph-0024",
+    "name": "Plough Monday",
+    "latin": "The Fool Plough",
+    "wikidata": null,
+    "hashtags": ["ploughmonday", "folkcustoms", "farming"],
+    "gloss": {
+      "text": "The Fool Plough, in Chambers’s account: the plough the young men “dressed up with ribbons and other decorations” and dragged from house to house on the first Monday after Twelfth Day, the day the year’s ploughing was said to begin again.",
+      "source": {
+        "label": "Chambers, <em>The Book of Days</em>, vol. 1 (1863), p. 94",
+        "url": "https://archive.org/details/bookofdaysmiscel01chamuoft/page/n107/mode/1up"
+      }
+    }
+  },
+  {
+    "id": "ph-0025",
+    "name": "The Nor’easter",
+    "latin": "Blizzard Warning",
+    "wikidata": null,
+    "hashtags": ["noreaster", "blizzard", "snowstorm"],
+    "gloss": {
+      "text": "The Weather Service’s own definition, closing the warning on the card: a blizzard warning “is issued when sustained winds or frequent gusts over 35 mph are expected with considerable falling and/or blowing and drifting snow.” A nor’easter is the storm that brings them to the New England coast, named for the wind it drives ashore.",
+      "source": {
+        "label": "National Weather Service, Taunton, Mass., blizzard warning of 26 December 2010",
+        "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=WSWBOX&sdate=2010-12-25&edate=2010-12-27&fmt=text"
+      }
+    }
   }
 ]

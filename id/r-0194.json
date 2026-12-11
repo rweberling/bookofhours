@@ -1,0 +1,62 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0194/",
+  "id": "r-0194",
+  "shownIn": "days",
+  "text": "<p>...A DANGEROUS WINTER STORM APPROACHING SOUTHERN NEW ENGLAND TONIGHT THROUGH MONDAY MORNING...</p><p>* IMPACTS...EXTREMELY DANGEROUS TRAVEL CONDITIONS THIS EVENING AND OVERNIGHT. STRONG WINDS WILL COMBINE WITH THE SNOW TO CREATE BLINDING CONDITIONS WITH NEAR ZERO VISIBILITY AT TIMES TONIGHT. WIDESPREAD POWER OUTAGES ARE EXPECTED DURING THE HEIGHT OF THE STORM TONIGHT FROM BOTH THE STRONG WINDS KNOCKING DOWN POWER LINES AND THE WEIGHT OF THE HEAVY SNOW. SHOVELING SHOULD NOT BE DONE BY ANYONE WITH HEART CONDITIONS.</p><p>A BLIZZARD WARNING IS ISSUED WHEN SUSTAINED WINDS OR FREQUENT GUSTS OVER 35 MPH ARE EXPECTED WITH CONSIDERABLE FALLING AND/OR BLOWING AND DRIFTING SNOW. VISIBILITIES WILL BECOME POOR WITH WHITEOUT CONDITIONS AT TIMES. THOSE VENTURING OUTDOORS MAY BECOME LOST OR DISORIENTED...SO PERSONS IN THE WARNING AREA ARE ADVISED TO STAY INDOORS.</p>",
+  "citation": {
+    "display": "National Weather Service, Taunton, Mass., <a href=\"https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=WSWBOX&sdate=2010-12-25&edate=2010-12-27&fmt=text\" target=\"_blank\">blizzard warning for eastern Massachusetts and Rhode Island</a>, 5:32 pm, 26 December 2010 (archived by the Iowa Environmental Mesonet)",
+    "bibliography": "National Weather Service, Taunton, Mass. \"Urgent – Winter Weather Message.\" Blizzard warning, 26 Dec. 2010, 5:32 p.m. EST. Iowa Environmental Mesonet archive of NWS text products.",
+    "title": "Urgent – Winter Weather Message",
+    "written": "2010-12-26",
+    "locator": {
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=WSWBOX&sdate=2010-12-25&edate=2010-12-27&fmt=text",
+      "label": "Iowa Environmental Mesonet"
+    },
+    "edition": {
+      "id": "e-0276",
+      "type": "article",
+      "title": "Urgent – Winter Weather Message (Blizzard Warning), 532 PM EST Sun Dec 26 2010",
+      "container": "National Weather Service, Taunton, Mass., product WSWBOX",
+      "contributors": [
+        {
+          "id": "a-national-weather-service",
+          "name": "National Weather Service",
+          "role": "author"
+        }
+      ],
+      "issued": "2010-12-26",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0025",
+        "basis": "grounded",
+        "note": "The warning the Weather Service sent out on the evening of 26 December 2010, as the Boxing Day blizzard came ashore."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0025/",
+        "id": "ph-0025",
+        "name": "The Nor’easter",
+        "scientific": "Blizzard Warning"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0276/",
+      "id": "e-0276",
+      "name": "Urgent – Winter Weather Message (Blizzard Warning), 532 PM EST Sun Dec 26 2010"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

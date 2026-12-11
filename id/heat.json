@@ -9,6 +9,7 @@
     "r-0162",
     "r-0176",
     "r-0180",
+    "r-0189",
     "i-0161",
     "i-0195",
     "i-0196"
@@ -34,6 +35,11 @@
         "@id": "https://earthlyhours.com/id/r-0180/",
         "id": "r-0180",
         "name": "Susan Fenimore Cooper, “Rural Hours”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0189/",
+        "id": "r-0189",
+        "name": "Isabella L. Bird, “A Lady's Life in the Rocky Mountains”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0161/",

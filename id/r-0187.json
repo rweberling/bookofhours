@@ -1,0 +1,55 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0187/",
+  "id": "r-0187",
+  "shownIn": "weather",
+  "text": "<p>Then, with intervals of splendid sunshine, storm succeeds storm, heaping snow on snow, until thirty to fifty feet has fallen. But on account of its settling and compacting, and the almost constant waste from melting and evaporation, the average depth actually found at any time seldom exceeds ten feet in the forest region, or fifteen feet along the slopes of the summit peaks.</p>",
+  "citation": {
+    "display": "John Muir, “The Snow,” from <a href=\"https://archive.org/details/mountainsofcalif00muir_1/page/n53/mode/1up\" target=\"_blank\"><em>The Mountains of California</em></a> (1894), pp. 36–37",
+    "bibliography": "Muir, John. \"The Snow.\" <em>The Mountains of California</em>, The Century Co., 1894, pp. 36–37.",
+    "title": "The Mountains of California",
+    "written": "1894",
+    "locator": {
+      "page": "36–37",
+      "url": "https://archive.org/details/mountainsofcalif00muir_1/page/n53/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0262",
+      "type": "book",
+      "title": "The Mountains of California",
+      "contributors": [
+        {
+          "id": "a-john-muir",
+          "name": "John Muir",
+          "role": "author",
+          "wikidata": "Q181654"
+        }
+      ],
+      "publisher": "The Century Co.",
+      "issued": "1894",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "mountainsofcalif00muir_1"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "snowpack",
+      "snow"
+    ],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0262/",
+      "id": "e-0262",
+      "name": "The Mountains of California"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

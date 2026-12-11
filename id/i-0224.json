@@ -1,0 +1,48 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0224/",
+  "id": "i-0224",
+  "shownIn": "days",
+  "file": "images/days_nasa_boxing_day_blizzard_2010.jpg",
+  "caption": "NASA Earth Observatory, <a href=\"https://science.nasa.gov/earth/earth-observatory/winter-storm-in-the-northeastern-united-states-48253/\" target=\"_blank\"><em>Winter Storm in the Northeastern United States</em></a>: the snow the Boxing Day blizzard left, seen by the MODIS camera on NASA’s Terra satellite on 28 December 2010",
+  "alt": "A satellite view of the northeastern United States from above: land from Virginia to Maine whitened with snow, the Appalachian ridges brown and bare, streaks of cloud blowing off the coast in long rows over the dark blue Atlantic, and Cape Cod curled out into the sea.",
+  "bibliography": "NASA Earth Observatory. <em>Winter Storm in the Northeastern United States</em>. Natural-colour image, MODIS, Terra satellite, 28 Dec. 2010, published 30 Dec. 2010.",
+  "credit": "NASA Earth Observatory",
+  "title": "Winter Storm in the Northeastern United States",
+  "date": "2010-12-28",
+  "institution": "NASA Earth Observatory",
+  "links": [
+    {
+      "role": "cited",
+      "label": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/winter-storm-in-the-northeastern-united-states-48253/"
+    }
+  ],
+  "source": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/48000/48253/neus_tmo_2010362_lrg.jpg",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rightsNote": "a U.S. government work (NASA)",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0025"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0025/",
+        "id": "ph-0025",
+        "name": "The Nor’easter",
+        "scientific": "Blizzard Warning"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

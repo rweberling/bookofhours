@@ -1,0 +1,55 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0190/",
+  "id": "r-0190",
+  "shownIn": "weather",
+  "text": "Mackerel sky and mares’ tails<br>Make lofty ships carry low sails.<br><br>Mackerel sky, mackerel sky,<br>Never long wet and never long dry.<br><br>Mackerel scales,<br>Furl your sails.<br><br>A curdly sky<br>Will not leave the earth long dry.",
+  "citation": {
+    "display": "Richard Inwards, compiler, “Clouds,” from <a href=\"https://archive.org/details/cu31924002969099/page/n111/mode/1up\" target=\"_blank\"><em>Weather Lore</em></a> (1893), p. 94",
+    "bibliography": "Inwards, Richard, compiler. <em>Weather Lore: A Collection of Proverbs, Sayings, and Rules Concerning the Weather</em>. Elliot Stock, 1893, p. 94.",
+    "title": "Weather Lore",
+    "written": "1893",
+    "locator": {
+      "page": "94",
+      "url": "https://archive.org/details/cu31924002969099/page/n111/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0265",
+      "type": "book",
+      "title": "Weather Lore",
+      "contributors": [
+        {
+          "id": "a-richard-inwards",
+          "name": "Richard Inwards",
+          "role": "compiler"
+        }
+      ],
+      "publisher": "Elliot Stock",
+      "issued": "1893",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "cu31924002969099"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "dappled",
+      "changing"
+    ],
+    "seasons": []
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0265/",
+      "id": "e-0265",
+      "name": "Weather Lore"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

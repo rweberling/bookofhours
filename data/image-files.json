@@ -342,6 +342,34 @@
         }
       ]
     },
+    "images/days_berthoud_astronomical_regulator.jpg": {
+      "bytes": 2267833,
+      "width": 2999,
+      "height": 4000,
+      "sha256": "e649154e5314bd5e261225367148166af607d421e532ebe0e05d283b8e70a31c",
+      "settings": "89e48fac760f",
+      "credit": "5c609a27c22a",
+      "copies": [
+        {
+          "file": "images/web/days_berthoud_astronomical_regulator-800.webp",
+          "width": 800,
+          "height": 1067,
+          "bytes": 64620
+        },
+        {
+          "file": "images/web/days_berthoud_astronomical_regulator-1600.webp",
+          "width": 1600,
+          "height": 2134,
+          "bytes": 208596
+        },
+        {
+          "file": "images/web/days_berthoud_astronomical_regulator-2400.webp",
+          "width": 2400,
+          "height": 3201,
+          "bytes": 429900
+        }
+      ]
+    },
     "images/days_beston_sunrise_cape_cod.jpg": {
       "bytes": 1498652,
       "width": 3400,
@@ -367,6 +395,34 @@
           "width": 2400,
           "height": 1592,
           "bytes": 481140
+        }
+      ]
+    },
+    "images/days_beutenmuller_galls_of_holcaspis.jpg": {
+      "bytes": 1297866,
+      "width": 3288,
+      "height": 5283,
+      "sha256": "73fd2a3ca526d845befe3d3f657d8f5e922ce117ebf574ba1a970eeb4ec93155",
+      "settings": "89e48fac760f",
+      "credit": "dc29fe5e8fd6",
+      "copies": [
+        {
+          "file": "images/web/days_beutenmuller_galls_of_holcaspis-800.webp",
+          "width": 800,
+          "height": 1285,
+          "bytes": 85036
+        },
+        {
+          "file": "images/web/days_beutenmuller_galls_of_holcaspis-1600.webp",
+          "width": 1600,
+          "height": 2571,
+          "bytes": 245560
+        },
+        {
+          "file": "images/web/days_beutenmuller_galls_of_holcaspis-2400.webp",
+          "width": 2400,
+          "height": 3856,
+          "bytes": 393580
         }
       ]
     },
@@ -454,6 +510,34 @@
         }
       ]
     },
+    "images/days_chambers_plough_monday.jpg": {
+      "bytes": 481012,
+      "width": 1295,
+      "height": 990,
+      "sha256": "400a9742ce2e3e7dd7e3e8eb290080f2bac9250e5b6669154385722611cb93b8",
+      "settings": "89e48fac760f",
+      "credit": "a11f8af4993b",
+      "copies": [
+        {
+          "file": "images/web/days_chambers_plough_monday-800.webp",
+          "width": 800,
+          "height": 612,
+          "bytes": 123350
+        },
+        {
+          "file": "images/web/days_chambers_plough_monday-1600.webp",
+          "width": 1295,
+          "height": 990,
+          "bytes": 244336
+        },
+        {
+          "file": "images/web/days_chambers_plough_monday-2400.webp",
+          "width": 1295,
+          "height": 990,
+          "bytes": 244336
+        }
+      ]
+    },
     "images/days_cooke_late_oyster.jpg": {
       "bytes": 695897,
       "width": 1805,
@@ -535,6 +619,34 @@
           "width": 2400,
           "height": 1679,
           "bytes": 1173726
+        }
+      ]
+    },
+    "images/days_daubigny_apple_trees_auvers.jpg": {
+      "bytes": 951507,
+      "width": 2020,
+      "height": 1200,
+      "sha256": "ba7a9324ad37a6c9de0ad6ffc34af6062387043129335f013df858ef81a80165",
+      "settings": "89e48fac760f",
+      "credit": "96b445edc8f3",
+      "copies": [
+        {
+          "file": "images/web/days_daubigny_apple_trees_auvers-800.webp",
+          "width": 800,
+          "height": 475,
+          "bytes": 109790
+        },
+        {
+          "file": "images/web/days_daubigny_apple_trees_auvers-1600.webp",
+          "width": 1600,
+          "height": 950,
+          "bytes": 353638
+        },
+        {
+          "file": "images/web/days_daubigny_apple_trees_auvers-2400.webp",
+          "width": 2020,
+          "height": 1200,
+          "bytes": 484192
         }
       ]
     },
@@ -734,6 +846,34 @@
         }
       ]
     },
+    "images/days_havill_hemlock_woolly_adelgid.jpg": {
+      "bytes": 128214,
+      "width": 712,
+      "height": 943,
+      "sha256": "f16f26e1893defc0447124933a11811c1a131d0c82ebba110f3bd0d084a3bf2a",
+      "settings": "89e48fac760f",
+      "credit": "d59f5817d0b1",
+      "copies": [
+        {
+          "file": "images/web/days_havill_hemlock_woolly_adelgid-800.webp",
+          "width": 712,
+          "height": 943,
+          "bytes": 55544
+        },
+        {
+          "file": "images/web/days_havill_hemlock_woolly_adelgid-1600.webp",
+          "width": 712,
+          "height": 943,
+          "bytes": 55544
+        },
+        {
+          "file": "images/web/days_havill_hemlock_woolly_adelgid-2400.webp",
+          "width": 712,
+          "height": 943,
+          "bytes": 55544
+        }
+      ]
+    },
     "images/days_hervey_sea_mosses.jpg": {
       "bytes": 535811,
       "width": 1970,
@@ -874,6 +1014,34 @@
         }
       ]
     },
+    "images/days_met_hourglass.jpg": {
+      "bytes": 532640,
+      "width": 1248,
+      "height": 1964,
+      "sha256": "6ca56a9ad0de95f327e42ad1578b66247482206c247ce800395dc5646c0470c1",
+      "settings": "89e48fac760f",
+      "credit": "792b6a4269d7",
+      "copies": [
+        {
+          "file": "images/web/days_met_hourglass-800.webp",
+          "width": 800,
+          "height": 1259,
+          "bytes": 48002
+        },
+        {
+          "file": "images/web/days_met_hourglass-1600.webp",
+          "width": 1248,
+          "height": 1964,
+          "bytes": 150836
+        },
+        {
+          "file": "images/web/days_met_hourglass-2400.webp",
+          "width": 1248,
+          "height": 1964,
+          "bytes": 150836
+        }
+      ]
+    },
     "images/days_michaux_american_holly.jpg": {
       "bytes": 1125836,
       "width": 2079,
@@ -986,6 +1154,34 @@
         }
       ]
     },
+    "images/days_nasa_boxing_day_blizzard_2010.jpg": {
+      "bytes": 4579539,
+      "width": 3200,
+      "height": 4114,
+      "sha256": "9008f09cf978bb26b36df418591813468d3ffd73cbc1d718b5f3673c42618a87",
+      "settings": "89e48fac760f",
+      "credit": "e9986e69d268",
+      "copies": [
+        {
+          "file": "images/web/days_nasa_boxing_day_blizzard_2010-800.webp",
+          "width": 800,
+          "height": 1028,
+          "bytes": 202538
+        },
+        {
+          "file": "images/web/days_nasa_boxing_day_blizzard_2010-1600.webp",
+          "width": 1600,
+          "height": 2057,
+          "bytes": 802690
+        },
+        {
+          "file": "images/web/days_nasa_boxing_day_blizzard_2010-2400.webp",
+          "width": 2400,
+          "height": 3086,
+          "bytes": 1697992
+        }
+      ]
+    },
     "images/days_parker_three_sisters.jpg": {
       "bytes": 2715894,
       "width": 3110,
@@ -1042,6 +1238,34 @@
         }
       ]
     },
+    "images/days_sowerby_reindeer_lichen.jpg": {
+      "bytes": 876207,
+      "width": 2200,
+      "height": 3400,
+      "sha256": "e73dc6f2036caba82a4bc6561c33a5914b6979b3c8a9665f5e5202b24c0ccd6f",
+      "settings": "89e48fac760f",
+      "credit": "1b0fd1078442",
+      "copies": [
+        {
+          "file": "images/web/days_sowerby_reindeer_lichen-800.webp",
+          "width": 800,
+          "height": 1236,
+          "bytes": 55508
+        },
+        {
+          "file": "images/web/days_sowerby_reindeer_lichen-1600.webp",
+          "width": 1600,
+          "height": 2473,
+          "bytes": 141824
+        },
+        {
+          "file": "images/web/days_sowerby_reindeer_lichen-2400.webp",
+          "width": 2200,
+          "height": 3400,
+          "bytes": 219782
+        }
+      ]
+    },
     "images/days_sowerby_turkey_tail.jpg": {
       "bytes": 505127,
       "width": 1280,
@@ -1095,6 +1319,34 @@
           "width": 2400,
           "height": 1887,
           "bytes": 145156
+        }
+      ]
+    },
+    "images/days_stubbs_nahant_hotel_plate.jpg": {
+      "bytes": 1490101,
+      "width": 3236,
+      "height": 4000,
+      "sha256": "4094a70214480bd371756315fcec4a4f941036fcdeb3568df959361b08160358",
+      "settings": "89e48fac760f",
+      "credit": "ab863f8895e5",
+      "copies": [
+        {
+          "file": "images/web/days_stubbs_nahant_hotel_plate-800.webp",
+          "width": 800,
+          "height": 989,
+          "bytes": 72216
+        },
+        {
+          "file": "images/web/days_stubbs_nahant_hotel_plate-1600.webp",
+          "width": 1600,
+          "height": 1978,
+          "bytes": 172326
+        },
+        {
+          "file": "images/web/days_stubbs_nahant_hotel_plate-2400.webp",
+          "width": 2400,
+          "height": 2967,
+          "bytes": 285524
         }
       ]
     },
@@ -5344,6 +5596,34 @@
         }
       ]
     },
+    "images/weather_emerson_rainy_day_flanders_weir.jpg": {
+      "bytes": 913115,
+      "width": 2860,
+      "height": 1195,
+      "sha256": "32686caf7422927361c50124a560a1d407768a9b20a0faa88810f481d93ae719",
+      "settings": "89e48fac760f",
+      "credit": "62753094a9ee",
+      "copies": [
+        {
+          "file": "images/web/weather_emerson_rainy_day_flanders_weir-800.webp",
+          "width": 800,
+          "height": 334,
+          "bytes": 17706
+        },
+        {
+          "file": "images/web/weather_emerson_rainy_day_flanders_weir-1600.webp",
+          "width": 1600,
+          "height": 669,
+          "bytes": 115262
+        },
+        {
+          "file": "images/web/weather_emerson_rainy_day_flanders_weir-2400.webp",
+          "width": 2400,
+          "height": 1003,
+          "bytes": 275536
+        }
+      ]
+    },
     "images/weather_emslie.jpg": {
       "bytes": 1187768,
       "width": 1280,
@@ -5453,6 +5733,34 @@
           "width": 2400,
           "height": 1536,
           "bytes": 446562
+        }
+      ]
+    },
+    "images/weather_gifford_mist_rising_catskills.jpg": {
+      "bytes": 1680646,
+      "width": 3000,
+      "height": 1961,
+      "sha256": "9745b79d20643dddffc256039c6bf04ca177c7fb63db842f8ebf63e2dfd944a0",
+      "settings": "89e48fac760f",
+      "credit": "750179314f8d",
+      "copies": [
+        {
+          "file": "images/web/weather_gifford_mist_rising_catskills-800.webp",
+          "width": 800,
+          "height": 523,
+          "bytes": 52870
+        },
+        {
+          "file": "images/web/weather_gifford_mist_rising_catskills-1600.webp",
+          "width": 1600,
+          "height": 1046,
+          "bytes": 184808
+        },
+        {
+          "file": "images/web/weather_gifford_mist_rising_catskills-2400.webp",
+          "width": 2400,
+          "height": 1569,
+          "bytes": 377464
         }
       ]
     },
@@ -5677,6 +5985,34 @@
           "width": 2400,
           "height": 1773,
           "bytes": 214168
+        }
+      ]
+    },
+    "images/weather_monet_stack_of_wheat_snow_overcast.jpg": {
+      "bytes": 1956619,
+      "width": 3000,
+      "height": 2105,
+      "sha256": "3cdaf467b1ea2ae0c691cbddec11cf85b1daecb493044ee674cc7fcc83523768",
+      "settings": "89e48fac760f",
+      "credit": "9d1a7bf6ce9b",
+      "copies": [
+        {
+          "file": "images/web/weather_monet_stack_of_wheat_snow_overcast-800.webp",
+          "width": 800,
+          "height": 561,
+          "bytes": 57052
+        },
+        {
+          "file": "images/web/weather_monet_stack_of_wheat_snow_overcast-1600.webp",
+          "width": 1600,
+          "height": 1123,
+          "bytes": 226884
+        },
+        {
+          "file": "images/web/weather_monet_stack_of_wheat_snow_overcast-2400.webp",
+          "width": 2400,
+          "height": 1684,
+          "bytes": 494628
         }
       ]
     },
@@ -5985,6 +6321,34 @@
           "width": 1755,
           "height": 1209,
           "bytes": 155654
+        }
+      ]
+    },
+    "images/weather_utamaro_thunderstorm_mosquito_net.jpg": {
+      "bytes": 2240371,
+      "width": 3000,
+      "height": 2052,
+      "sha256": "77e870b696584fa4115a9625bf7a4c7bde4e7de0ccbcd71fa83f374693ef4234",
+      "settings": "89e48fac760f",
+      "credit": "5b83f39b2be9",
+      "copies": [
+        {
+          "file": "images/web/weather_utamaro_thunderstorm_mosquito_net-800.webp",
+          "width": 800,
+          "height": 547,
+          "bytes": 111698
+        },
+        {
+          "file": "images/web/weather_utamaro_thunderstorm_mosquito_net-1600.webp",
+          "width": 1600,
+          "height": 1094,
+          "bytes": 377400
+        },
+        {
+          "file": "images/web/weather_utamaro_thunderstorm_mosquito_net-2400.webp",
+          "width": 2400,
+          "height": 1642,
+          "bytes": 692746
         }
       ]
     },

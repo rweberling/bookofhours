@@ -1,0 +1,55 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0193/",
+  "id": "r-0193",
+  "shownIn": "weather",
+  "text": "<p>I Have very often in a Morning, when there has been a great <em>hoar-frost</em>, with an indifferently magnifying <em>Microscope</em>, observ’d the small <em>Stiriæ</em>, or Crystalline beard, which then usually covers the face of most bodies that lie open to the cold air, and found them to be generally <em>Hexangular prismatical</em> bodies, much like the long Crystals of <em>Salt-peter</em> […]. Nay, the parts of those curious branchings, or <em>vortices</em>, that usually in cold weather tarnish the surface of Glass, appear through the <em>Microscope</em> very rude and unshapen, as do most other kinds of frozen <em>Figures</em>, which to the naked eye seem exceeding neat and curious.</p>",
+  "citation": {
+    "display": "Robert Hooke, “Of several kindes of frozen Figures,” Observ. XIV, from <a href=\"https://archive.org/details/micrographia00hook/page/n139/mode/1up\" target=\"_blank\"><em>Micrographia</em></a> (1665), p. 88",
+    "bibliography": "Hooke, Robert. \"Of Several Kindes of Frozen Figures.\" <em>Micrographia</em>, Jo. Martyn and Ja. Allestry, 1665, Observ. XIV, p. 88.",
+    "title": "Micrographia",
+    "written": "1665",
+    "locator": {
+      "page": "88",
+      "url": "https://archive.org/details/micrographia00hook/page/n139/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0268",
+      "type": "book",
+      "title": "Micrographia",
+      "contributors": [
+        {
+          "id": "a-robert-hooke",
+          "name": "Robert Hooke",
+          "role": "author",
+          "wikidata": "Q46830"
+        }
+      ],
+      "publisher": "Jo. Martyn and Ja. Allestry",
+      "issued": "1665",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "micrographia00hook"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "frost",
+      "cold"
+    ],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0268/",
+      "id": "e-0268",
+      "name": "Micrographia"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

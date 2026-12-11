@@ -1,0 +1,51 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0227/",
+  "id": "i-0227",
+  "shownIn": "days",
+  "file": "images/days_berthoud_astronomical_regulator.jpg",
+  "caption": "Ferdinand Berthoud, <a href=\"https://www.metmuseum.org/art/collection/search/206965\" target=\"_blank\"><em>Longcase astronomical regulator</em></a> (about 1768–70): an astronomer’s clock, kept by the stars",
+  "alt": "A tall French longcase clock veneered in black ebony and brass, with gilt-bronze mounts, a white enamel dial near the top, and a glass window in the long case showing the pendulum.",
+  "bibliography": "Berthoud, Ferdinand. <em>Longcase Astronomical Regulator</em>. About 1768–70, case of oak veneered with ebony and brass with gilt-bronze mounts, The Metropolitan Museum of Art, 1982.60.50.",
+  "creator": {
+    "id": "a-ferdinand-berthoud",
+    "name": "Ferdinand Berthoud"
+  },
+  "title": "Longcase astronomical regulator",
+  "date": "1768/1770",
+  "institution": "The Metropolitan Museum of Art",
+  "shelfmark": "1982.60.50",
+  "links": [
+    {
+      "role": "cited",
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/206965"
+    }
+  ],
+  "source": {
+    "url": "https://images.metmuseum.org/CRDImages/es/original/DP336058.jpg",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0021"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0021/",
+        "id": "ph-0021",
+        "name": "The Leap Second",
+        "scientific": "23h 59m 60s"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

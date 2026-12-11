@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0021/",
+  "id": "ph-0021",
+  "name": "The Leap Second",
+  "latin": "23h 59m 60s",
+  "wikidata": null,
+  "hashtags": [
+    "leapsecond",
+    "time",
+    "clocks"
+  ],
+  "gloss": {
+    "text": "The second that does not usually exist: the Paris Observatory’s Bulletin C 52 announced that the last minute of 31 December 2016 would run to 23 hours 59 minutes 60 seconds, keeping the clocks’ time (UTC) in step with the Earth’s slightly irregular turning.",
+    "source": {
+      "label": "IERS, Bulletin C 52 (Paris, 6 July 2016)",
+      "url": "https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.52"
+    }
+  },
+  "records": [
+    "r-0197",
+    "i-0227"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0197/",
+        "id": "r-0197",
+        "name": "International Earth Rotation and Reference Systems Service, Christian Bizouard, “Bulletin C 52”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0227/",
+        "id": "i-0227",
+        "name": "Ferdinand Berthoud, Longcase astronomical regulator"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

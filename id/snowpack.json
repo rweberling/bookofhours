@@ -6,7 +6,9 @@
   "vocabulary": "weather",
   "records": [
     "r-0174",
-    "i-0160"
+    "r-0187",
+    "i-0160",
+    "i-0223"
   ],
   "related": {
     "records": [
@@ -16,9 +18,19 @@
         "name": "John Greenleaf Whittier, “Snow-Bound: A Winter Idyl”"
       },
       {
+        "@id": "https://earthlyhours.com/id/r-0187/",
+        "id": "r-0187",
+        "name": "John Muir, “The Mountains of California”"
+      },
+      {
         "@id": "https://earthlyhours.com/id/i-0160/",
         "id": "i-0160",
         "name": "John Henry Twachtman, Icebound"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0223/",
+        "id": "i-0223",
+        "name": "Claude Monet, Stack of Wheat (Snow Effect, Overcast Day)"
       }
     ]
   },

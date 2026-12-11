@@ -1,0 +1,74 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0202/",
+  "id": "r-0202",
+  "shownIn": "days",
+  "citation": {
+    "display": "Nathan P. Havill, Ligia C. Vieira and Scott M. Salom, <a href=\"https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf\" target=\"_blank\"><em>Biology and Control of Hemlock Woolly Adelgid</em></a> (USDA Forest Service, revised June 2016), p. 6",
+    "bibliography": "Havill, Nathan P., Ligia C. Vieira, and Scott M. Salom. <em>Biology and Control of Hemlock Woolly Adelgid</em>. FHTET-2014-05, USDA Forest Service, Forest Health Technology Enterprise Team, revised June 2016, p. 6.",
+    "title": "Biology and Control of Hemlock Woolly Adelgid",
+    "written": "2016",
+    "locator": {
+      "page": "6",
+      "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf",
+      "label": "USDA Forest Service"
+    },
+    "edition": {
+      "id": "e-0277",
+      "type": "book",
+      "title": "Biology and Control of Hemlock Woolly Adelgid (FHTET-2014-05)",
+      "contributors": [
+        {
+          "id": "a-nathan-p-havill",
+          "name": "Nathan P. Havill",
+          "role": "author"
+        },
+        {
+          "id": "a-ligia-c-vieira",
+          "name": "Ligia C. Vieira",
+          "role": "author"
+        },
+        {
+          "id": "a-scott-m-salom",
+          "name": "Scott M. Salom",
+          "role": "author"
+        }
+      ],
+      "publisher": "USDA Forest Service, Forest Health Technology Enterprise Team",
+      "issued": "2016-06",
+      "original-date": "2014",
+      "rights": "http://rightsstatements.org/vocab/CNE/1.0/"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0054",
+        "basis": "grounded",
+        "note": "The Forest Service's account of the adelgid's two generations on eastern hemlock and their Latin names."
+      }
+    ]
+  },
+  "firstLine": "HWA is apparent on hemlock by the large, white, woolly ovisacs (Figure 1). …",
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0054/",
+        "id": "sp-0054",
+        "name": "Hemlock Woolly Adelgid",
+        "scientific": "Adelges tsugae"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0277/",
+      "id": "e-0277",
+      "name": "Biology and Control of Hemlock Woolly Adelgid (FHTET-2014-05)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

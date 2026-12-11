@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0222/",
+  "id": "i-0222",
+  "shownIn": "weather",
+  "file": "images/weather_utamaro_thunderstorm_mosquito_net.jpg",
+  "caption": "Kitagawa Utamaro, <a href=\"https://www.artic.edu/artworks/34813\" target=\"_blank\"><em>Women Inside a Mosquito Net During a Thunderstorm</em></a>, from the book <em>Ehon shiki no hana</em> (Picture Book: Flowers of the Four Seasons), vol. 1 (1801), colour woodblock print",
+  "alt": "A double-page woodblock print: slanting rain drives in at an open screen while a man hurries to close it and a small child clings to a woman's robe; to the right, women crouch together inside a green mosquito net hung from red cords.",
+  "bibliography": "Kitagawa Utamaro. <em>Women Inside a Mosquito Net During a Thunderstorm</em>. Colour woodblock print, from <em>Ehon shiki no hana</em>, vol. 1, 1801, Art Institute of Chicago, 1939.1654.",
+  "creator": {
+    "id": "a-kitagawa-utamaro",
+    "name": "Kitagawa Utamaro"
+  },
+  "title": "Women Inside a Mosquito Net During a Thunderstorm",
+  "date": "1801",
+  "institution": "Art Institute of Chicago",
+  "shelfmark": "1939.1654",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/34813"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/1abe89f4-0654-e755-0d4a-47b60f02d943/full/3000,/0/default.jpg",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [
+      "thunder",
+      "rain"
+    ],
+    "seasons": [
+      "summer"
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

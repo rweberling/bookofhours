@@ -1,0 +1,47 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0228/",
+  "id": "i-0228",
+  "shownIn": "days",
+  "file": "images/days_met_hourglass.jpg",
+  "caption": "<a href=\"https://www.metmuseum.org/art/collection/search/202374\" target=\"_blank\"><em>Hourglass</em></a>, 18th century, glass and lacquer, The Metropolitan Museum of Art",
+  "alt": "An hourglass in a dark lacquered frame of turned posts between two round plates, its two glass bulbs joined at a narrow waist, the sand settled in the lower one.",
+  "bibliography": "<em>Hourglass</em>. 18th century, glass and lacquer, The Metropolitan Museum of Art, 202374.",
+  "credit": "Maker unknown",
+  "title": "Hourglass",
+  "date": "1700/1799",
+  "institution": "The Metropolitan Museum of Art",
+  "links": [
+    {
+      "role": "cited",
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/202374"
+    }
+  ],
+  "source": {
+    "url": "https://images.metmuseum.org/CRDImages/es/original/170299.jpg",
+    "retrieved": "2026-12-11"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0022"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0022/",
+        "id": "ph-0022",
+        "name": "The Turning Year",
+        "scientific": "Annus vertens"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

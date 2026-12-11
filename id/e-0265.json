@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0265/",
+  "id": "e-0265",
+  "type": "book",
+  "title": "Weather Lore",
+  "contributors": [
+    {
+      "id": "a-richard-inwards",
+      "name": "Richard Inwards",
+      "role": "compiler"
+    }
+  ],
+  "publisher": "Elliot Stock",
+  "issued": "1893",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "cu31924002969099"
+  },
+  "citedBy": [
+    "r-0190"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0190/",
+        "id": "r-0190",
+        "name": "“Weather Lore”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

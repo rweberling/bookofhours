@@ -1,0 +1,61 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0192/",
+  "id": "r-0192",
+  "shownIn": "weather",
+  "text": "&nbsp;&nbsp;See, how the orient dew,<br>Shed from the bosom of the morn<br>&nbsp;&nbsp;&nbsp;&nbsp;Into the blowing roses,<br>&nbsp;&nbsp;(Yet careless of its mansion new,<br>For the clear region where ’twas born,)<br>&nbsp;&nbsp;&nbsp;&nbsp;Round in itself incloses;<br>&nbsp;&nbsp;And, in its little globe’s extent,<br>Frames, as it can, its native element.",
+  "citation": {
+    "display": "Andrew Marvell, “On a Drop of Dew,” from <a href=\"https://archive.org/details/poemsandrewmarv00marvgoog\" target=\"_blank\"><em>The Poems of Andrew Marvell</em></a>, ed. G. A. Aitken (1898), p. 96",
+    "bibliography": "Marvell, Andrew. \"On a Drop of Dew.\" <em>The Poems of Andrew Marvell</em>, edited by G. A. Aitken, Lawrence and Bullen; Charles Scribner's Sons, 1898, p. 96. First published in <em>Miscellaneous Poems</em>, 1681.",
+    "title": "On a Drop of Dew",
+    "written": "1681",
+    "locator": {
+      "page": "96",
+      "url": "https://archive.org/details/poemsandrewmarv00marvgoog",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0267",
+      "type": "book",
+      "title": "The Poems of Andrew Marvell",
+      "contributors": [
+        {
+          "id": "a-andrew-marvell",
+          "name": "Andrew Marvell",
+          "role": "author"
+        },
+        {
+          "id": "a-george-a-aitken",
+          "name": "G. A. Aitken",
+          "role": "editor"
+        }
+      ],
+      "publisher": "Lawrence and Bullen; Charles Scribner's Sons",
+      "issued": "1898",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "poemsandrewmarv00marvgoog"
+      },
+      "original-date": "1681"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "dew",
+      "clear"
+    ],
+    "seasons": []
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0267/",
+      "id": "e-0267",
+      "name": "The Poems of Andrew Marvell"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

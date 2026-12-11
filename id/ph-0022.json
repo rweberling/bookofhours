@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0022/",
+  "id": "ph-0022",
+  "name": "The Turning Year",
+  "latin": "Annus vertens",
+  "wikidata": null,
+  "hashtags": [
+    "newyear",
+    "time",
+    "philosophy"
+  ],
+  "gloss": {
+    "text": "<em>Annus vertens</em>, “the turning year”, from <em>vertere</em>, to turn: the Romans’ <em>anniversarius</em>, the yearly return, comes from the same two words.",
+    "source": {
+      "label": "Lewis and Short, <em>A Latin Dictionary</em>: <em>anniversarius</em>",
+      "url": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=anniversarius"
+    }
+  },
+  "records": [
+    "r-0198",
+    "i-0228"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0198/",
+        "id": "r-0198",
+        "name": "Marcus Aurelius, “The Thoughts of the Emperor Marcus Aurelius Antoninus”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0228/",
+        "id": "i-0228",
+        "name": "Hourglass"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

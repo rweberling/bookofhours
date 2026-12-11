@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0023/",
+  "id": "ph-0023",
+  "name": "Wassailing the Apple Trees",
+  "latin": "Waes-hael",
+  "wikidata": null,
+  "hashtags": [
+    "wassailing",
+    "appletrees",
+    "twelfthnight"
+  ],
+  "gloss": {
+    "text": "<em>Waes-hael</em>, as Hone spells it, the old English greeting “be well”, “be in health”, which gave the wassail its name: the spiced ale with roasted apples drunk at Christmas and on Twelfth Night, and on Twelfth-night eve drunk to the apple trees and thrown at them.",
+    "source": {
+      "label": "Hone, <em>The Every-Day Book</em>, vol. 1 (1826; 1878 printing), Twelfth Night",
+      "url": "https://archive.org/details/everydaybookorgu01hone/page/n48/mode/2up"
+    }
+  },
+  "records": [
+    "r-0200",
+    "i-0230"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0200/",
+        "id": "r-0200",
+        "name": "William Hone, “The Every-Day Book”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0230/",
+        "id": "i-0230",
+        "name": "Charles François Daubigny, Apple Trees at Auvers"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}
