@@ -710,7 +710,23 @@ function loadLectioData() {
 // below into the forms their code already expects, so there is one set of
 // files to edit and nothing generated in between. Records marked
 // "draft": true are kept in the files but never shown.
-const COLLECTION_FILES = ['readings', 'images', 'writing', 'vocab', 'site'];
+const COLLECTION_FILES = ['readings', 'images', 'writing', 'vocab', 'site', 'editions'];
+
+// Each edition is written once, in data/editions.json; a reading's
+// citation (and what it quotes) and an image name theirs by ID. Put the
+// edition itself back in place of the ID, as scripts/datafile.py does.
+function joinEditions(records, editions) {
+  const holders = record => record.citation
+    ? [record.citation, ...(record.citation.quotes || []).filter(q => q && typeof q === 'object')]
+    : [record];
+  for (const record of records) {
+    for (const holder of holders(record)) {
+      if (typeof holder.edition === 'string') holder.edition = editions.get(holder.edition) || { id: holder.edition };
+    }
+  }
+  return records;
+}
+
 let collectionPromise = null;
 function loadCollection() {
   if (!collectionPromise) {
@@ -719,13 +735,16 @@ function loadCollection() {
         if (!response.ok) throw new Error(`Unable to load data/${name}.json (${response.status}).`);
         return response.json();
       })
-    )).then(([readings, images, writing, vocab, site]) => ({
-      readings: readings.filter(r => !r.draft),
-      images: images.filter(i => !i.draft),
-      writing: writing.filter(w => !w.draft),
-      vocab,
-      site
-    }));
+    )).then(([readings, images, writing, vocab, site, editionList]) => {
+      const editions = new Map(editionList.map(e => [e.id, e]));
+      return {
+        readings: joinEditions(readings, editions).filter(r => !r.draft),
+        images: joinEditions(images, editions).filter(i => !i.draft),
+        writing: writing.filter(w => !w.draft),
+        vocab,
+        site
+      };
+    });
     // A failed load isn't cached, so a retry fetches again.
     collectionPromise.catch(() => { collectionPromise = null; });
   }

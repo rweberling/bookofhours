@@ -17,8 +17,10 @@ REPO=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT=os.path.abspath(sys.argv[1]) if len(sys.argv)>1 else sys.exit(__doc__)
 os.makedirs(OUT,exist_ok=True)
 shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)),'cover.html'),OUT)
-R={x['id']:x for x in json.load(open(f'{REPO}/data/readings.json'))}
-I={x['id']:x for x in json.load(open(f'{REPO}/data/images.json'))}
+sys.path.insert(0,f'{REPO}/scripts')
+from datafile import load   # joins each record's edition from data/editions.json
+R={x['id']:x for x in load('readings')}
+I={x['id']:x for x in load('images')}
 W=json.load(open(f'{REPO}/data/writing.json'))
 V={h['id']:h for h in json.load(open(f'{REPO}/data/vocab.json'))['hours']}
 HOURS=sys.argv[2:] or ['hush','convivium']

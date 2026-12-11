@@ -32,6 +32,11 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   correct a post's text in both. Read and save the posts through
   `datafile.py` (`load('lectio-data')`), which joins the two.
 - Write each fact once, on its own record; other records name it by ID.
+  Editions too (Ryan, 11 December 2026): each is written once in
+  `data/editions.json`, and readings and images name theirs by ID;
+  `datafile.py` (and `loadCollection()` in `shared.js`) joins them on
+  load and writes back only what a load changed, so always read and save
+  readings and images through `datafile.py`.
 
 ## Commands
 

@@ -11,6 +11,7 @@ is no database and nothing generated in between.
 | --- | --- |
 | `readings.json` | Readings: passages quoted from other writers, one record each (`r-`) |
 | `images.json` | Images: plates, photographs, scans and the figures in the Lectio Terra posts (`i-`) |
+| `editions.json` | Editions (`e-`): the books, articles and manuscripts the readings quote and the images come from, each written once and named by ID from the records that use it |
 | `writing.json` | Writing: the site's own words, such as versicles, phenomenon lines, and the posts' headnotes, supplementa and notes (`w-`) |
 | `lectio-data.json` | The Lectio Terra posts' records (`lt-`): title, season, subject, page, and `body`, the list of their pieces |
 | `substack/` | Each post's text as it came from Substack, `<post id>.html`: the original, kept for reference and checks |
@@ -86,9 +87,19 @@ Then each kind has its own:
   `display` (`verse`, below; `weatherUnset` for the Weather page's reading
   when no weather is set; one also tagged with conditions is drawn for
   those as well).
-- **Editions**: the edition a reading quotes is kept with the reading, in
-  `citation.edition`, so each reading reads whole in one place (editions
-  are rarely shared: the collection avoids repeating authors and works).
+- **Editions**: each edition is written once, in `editions.json` (a list
+  in ID order), and a reading names the one it quotes by ID in
+  `citation.edition` (`"edition": "e-0045"`), as an image from a printed
+  volume does in its `edition` (since 11 December 2026, when 31 editions
+  were copied onto two to four records each). Scripts never see the ID
+  alone: `datafile.py`'s `load()` puts the whole edition in its place,
+  one shared object for every record in that load that names it, and
+  `save()` writes it back to `editions.json`, only where that load
+  changed it, merged onto the file as it stands (so a script that ran
+  for a while can't put back an edition someone else changed meanwhile;
+  two different changes to one field stop the save). The pages join them
+  the same way (`loadCollection()` in `shared.js`). An edition no record
+  names is an error in `check_data.py`.
   The record always follows the edition actually quoted (Ryan, 16
   November 2026): its publisher, year and identifiers are that
   edition's, the one the passage was read in. A later or alternate
@@ -100,9 +111,8 @@ Then each kind has its own:
   Each has a neutral, permanent ID, `e-0001`, like every other record. A
   new reading takes the next free number (`copy_lectio.py` gives one to
   each passage it copies). Two readings quoting the same edition (as the
-  Hours and Dog Days quote Patrick's 1889 Heraclitus, `e-0017`) share its
-  ID, and `check_data.py` checks their copies are the same, field for field
-  (only a contributor's `role` may differ). An
+  Hours and Dog Days quote Patrick's 1889 Heraclitus, `e-0017`) name the
+  same edition. An
   edition one reading quotes inside another (`citation.quotes`) has its
   own. An image from a printed volume has an `edition` too, from the same
   series, shared with a reading quoting the same book (the Sugar Maple

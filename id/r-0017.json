@@ -18,6 +18,15 @@
       "id": "e-0017",
       "type": "book",
       "title": "On Nature",
+      "issued": "1889",
+      "original-date": "-0500~",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "fragmentsofworko00hera",
+        "openlibrary": "OL21854788M",
+        "lccn": "11010817",
+        "wikidata": "Q4406485"
+      },
       "contributors": [
         {
           "id": "a-heraclitus",
@@ -32,15 +41,6 @@
           "wikidata": "Q18910706"
         }
       ],
-      "issued": "1889",
-      "original-date": "-0500~",
-      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-      "identifiers": {
-        "internetArchive": "fragmentsofworko00hera",
-        "openlibrary": "OL21854788M",
-        "lccn": "11010817",
-        "wikidata": "Q4406485"
-      },
       "publisher": "N. Murray"
     }
   },

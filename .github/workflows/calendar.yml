@@ -14,6 +14,7 @@ on:
       - 'data/lectio-data.json'
       - 'data/readings.json'
       - 'data/images.json'
+      - 'data/editions.json'
       - 'data/species.json'
       - 'data/phenomena.json'
       - 'data/syndication.json'

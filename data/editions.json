@@ -1,0 +1,4359 @@
+[
+  {
+    "id": "e-0001",
+    "type": "book",
+    "title": "To the Lighthouse",
+    "contributors": [
+      {
+        "id": "a-virginia-woolf",
+        "name": "Virginia Woolf",
+        "role": "author",
+        "wikidata": "Q40909"
+      }
+    ],
+    "publisher": "Hogarth Press",
+    "issued": "1927",
+    "original-date": "1927",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "wikidata": "Q478016" }
+  },
+  {
+    "id": "e-0002",
+    "type": "book",
+    "title": "The Mystical Theology",
+    "contributors": [
+      {
+        "id": "a-dionysius-the-areopagite",
+        "name": "Pseudo-Dionysius the Areopagite",
+        "role": "author",
+        "wikidata": "Q312816"
+      }
+    ],
+    "issued": null,
+    "original-date": "0500~",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "dionysiusareopag00pseu",
+      "openlibrary": "OL7064638M",
+      "lccn": "20020096"
+    }
+  },
+  {
+    "id": "e-0003",
+    "type": "book",
+    "title": "Mūlamadhyamakakārikā",
+    "contributors": [
+      { "id": "a-nagarjuna", "name": "Nāgārjuna", "role": "author", "wikidata": "Q171195" },
+      {
+        "id": "a-stephen-batchelor",
+        "name": "Stephen Batchelor",
+        "role": "translator",
+        "wikidata": "Q353544"
+      }
+    ],
+    "issued": null,
+    "original-date": "0150~",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright (Batchelor, Verses from the Center, 2000)",
+    "identifiers": { "wikidata": "Q1210327" }
+  },
+  {
+    "id": "e-0004",
+    "type": "book",
+    "title": "Thomas the Obscure",
+    "contributors": [
+      {
+        "id": "a-maurice-blanchot",
+        "name": "Maurice Blanchot",
+        "role": "author",
+        "wikidata": "Q315210"
+      },
+      {
+        "id": "a-robert-lamberton",
+        "name": "Robert Lamberton",
+        "role": "translator",
+        "wikidata": "Q6302630"
+      }
+    ],
+    "publisher": "Station Hill Press",
+    "issued": "1988",
+    "original-date": "1941",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright",
+    "identifiers": {
+      "isbn": "9780882680767",
+      "oclc": "18163478",
+      "hathitrust": "001547988",
+      "lccn": "88020051",
+      "wikidata": "Q3525726"
+    }
+  },
+  {
+    "id": "e-0005",
+    "type": "book",
+    "title": "The Passion According to G.H.",
+    "contributors": [
+      {
+        "id": "a-clarice-lispector",
+        "name": "Clarice Lispector",
+        "role": "author",
+        "wikidata": "Q235955"
+      },
+      {
+        "id": "a-idra-novey",
+        "name": "Idra Novey",
+        "role": "translator",
+        "wikidata": "Q15439606"
+      }
+    ],
+    "publisher": "New Directions",
+    "issued": "2012",
+    "original-date": "1964",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright",
+    "identifiers": {
+      "isbn": "9780811219686",
+      "openlibrary": "OL25223653M",
+      "oclc": "759908624",
+      "lccn": "2012005502",
+      "wikidata": "Q9558465"
+    }
+  },
+  {
+    "id": "e-0006",
+    "type": "book",
+    "title": "Book of Hours",
+    "contributors": [
+      { "id": "a-kevin-young", "name": "Kevin Young", "role": "author", "wikidata": "Q6397805" }
+    ],
+    "publisher": "Knopf",
+    "issued": "2014",
+    "original-date": "2014",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "in copyright",
+    "identifiers": {
+      "isbn": "9780307272249",
+      "oclc": "844789963",
+      "lccn": "2013019328",
+      "openlibrary": "OL27156500M",
+      "internetArchive": "bookofhours0000youn"
+    }
+  },
+  {
+    "id": "e-0007",
+    "type": "book",
+    "title": "Silence: Lectures and Writings",
+    "contributors": [{ "id": "a-john-cage", "name": "John Cage", "role": "author", "wikidata": "Q180727" }],
+    "publisher": "Wesleyan University Press",
+    "issued": "1961",
+    "original-date": "1961",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "in copyright",
+    "identifiers": { "lccn": "61014238", "wikidata": "Q7514348" }
+  },
+  {
+    "id": "e-0008",
+    "type": "book",
+    "title": "Rampolli: Growths from a Long-Planted Root",
+    "contributors": [
+      { "id": "a-novalis", "name": "Novalis", "role": "author", "wikidata": "Q60684" },
+      {
+        "id": "a-george-macdonald",
+        "name": "George MacDonald",
+        "role": "translator",
+        "wikidata": "Q368519"
+      }
+    ],
+    "publisher": "Longmans, Green",
+    "issued": "1897",
+    "original-date": "1800",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "hathitrust": "100375999",
+      "oclc": "6436162",
+      "openlibrary": "OL25410510M",
+      "internetArchive": "rampolli00macd"
+    }
+  },
+  {
+    "id": "e-0009",
+    "type": "book",
+    "title": "Wake-Robin",
+    "contributors": [
+      {
+        "id": "a-john-burroughs",
+        "name": "John Burroughs",
+        "role": "author",
+        "wikidata": "Q938841"
+      }
+    ],
+    "publisher": "Hurd and Houghton",
+    "issued": "1871",
+    "original-date": "1871",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "hathitrust": "001027118",
+      "openlibrary": "OL6957435M",
+      "oclc": "1819857",
+      "lccn": "05021547"
+    }
+  },
+  {
+    "id": "e-0011",
+    "type": "book",
+    "title": "The Book of Disquiet",
+    "contributors": [
+      {
+        "id": "a-fernando-pessoa",
+        "name": "Fernando Pessoa",
+        "role": "author",
+        "wikidata": "Q173481"
+      },
+      {
+        "id": "a-richard-zenith",
+        "name": "Richard Zenith",
+        "role": "translator",
+        "wikidata": "Q7330152"
+      }
+    ],
+    "publisher": "Penguin",
+    "issued": "2002",
+    "original-date": "1982",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright",
+    "identifiers": { "wikidata": "Q2632627" }
+  },
+  {
+    "id": "e-0012",
+    "type": "book",
+    "title": "The Pillow Book of Sei Shōnagon",
+    "contributors": [
+      {
+        "id": "a-sei-shonagon",
+        "name": "Sei Shōnagon",
+        "role": "author",
+        "wikidata": "Q231603"
+      },
+      {
+        "id": "a-ivan-morris",
+        "name": "Ivan Morris",
+        "role": "translator",
+        "wikidata": "Q3826587"
+      }
+    ],
+    "publisher": "Columbia University Press",
+    "issued": "1971",
+    "original-date": "1002~",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright"
+  },
+  {
+    "id": "e-0013",
+    "type": "book",
+    "title": "Leaves of Grass",
+    "contributors": [
+      { "id": "a-walt-whitman", "name": "Walt Whitman", "role": "author", "wikidata": "Q81438" }
+    ],
+    "edition": "1892 ed.",
+    "publisher": "David McKay",
+    "issued": "1892",
+    "original-date": "1892",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "openlibrary": "OL16479300M",
+      "lccn": "43036789",
+      "internetArchive": "leavesofgrassinc00whitrich",
+      "oclc": "1248323",
+      "wikidata": "Q132042"
+    }
+  },
+  {
+    "id": "e-0014",
+    "type": "book",
+    "title": "The Golden Threshold",
+    "contributors": [
+      {
+        "id": "a-sarojini-naidu",
+        "name": "Sarojini Naidu",
+        "role": "author",
+        "wikidata": "Q250165"
+      }
+    ],
+    "publisher": "William Heinemann",
+    "issued": "1906",
+    "original-date": "1906",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "100326276", "oclc": "2233259", "wikidata": "Q138976623" }
+  },
+  {
+    "id": "e-0015",
+    "type": "book",
+    "title": "Four Quartets",
+    "contributors": [{ "id": "a-t-s-eliot", "name": "T. S. Eliot", "role": "author", "wikidata": "Q37767" }],
+    "publisher": "Harcourt, Brace",
+    "issued": "1943",
+    "original-date": "1942",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "in copyright — estate actively enforces",
+    "rightsNotePrivate": true,
+    "identifiers": {
+      "hathitrust": "000540494",
+      "openlibrary": "OL13537656M",
+      "oclc": "1577294",
+      "lccn": "43007996",
+      "internetArchive": "fourquartets00eliorich",
+      "wikidata": "Q2468448"
+    }
+  },
+  {
+    "id": "e-0016",
+    "type": "book",
+    "title": "Caroling Dusk: An Anthology of Verse by Negro Poets",
+    "contributors": [
+      {
+        "id": "a-helene-johnson",
+        "name": "Helene Johnson",
+        "role": "author",
+        "wikidata": "Q1601979"
+      },
+      {
+        "id": "a-countee-cullen",
+        "name": "Countee Cullen",
+        "role": "editor",
+        "wikidata": "Q1137066"
+      }
+    ],
+    "publisher": "Harper & Brothers",
+    "issued": "1927",
+    "original-date": "1926/1927",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "carolingduskanth00cull",
+      "openlibrary": "OL6707519M",
+      "lccn": "27023175"
+    }
+  },
+  {
+    "id": "e-0017",
+    "type": "book",
+    "title": "On Nature",
+    "issued": "1889",
+    "original-date": "-0500~",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "fragmentsofworko00hera",
+      "openlibrary": "OL21854788M",
+      "lccn": "11010817",
+      "wikidata": "Q4406485"
+    },
+    "contributors": [
+      { "id": "a-heraclitus", "name": "Heraclitus", "role": "author", "wikidata": "Q41155" },
+      {
+        "id": "a-g-t-w-patrick",
+        "name": "G. T. W. Patrick",
+        "role": "translator",
+        "wikidata": "Q18910706"
+      }
+    ],
+    "publisher": "N. Murray"
+  },
+  {
+    "id": "e-0018",
+    "type": "book",
+    "title": "Technique of the Drama",
+    "contributors": [
+      {
+        "id": "a-gustav-freytag",
+        "name": "Gustav Freytag",
+        "role": "author",
+        "wikidata": "Q58811"
+      },
+      { "id": "a-elias-j-macewan", "name": "Elias J. MacEwan", "role": "translator" }
+    ],
+    "edition": "3rd ed.",
+    "publisher": "Scott, Foresman",
+    "issued": "1900",
+    "original-date": "1863",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "freytagstechniqu00freyuoft", "openlibrary": "OL7168981M" }
+  },
+  {
+    "id": "e-0019",
+    "type": "book",
+    "title": "C. P. Cavafy: Collected Poems",
+    "contributors": [
+      { "id": "a-c-p-cavafy", "name": "C. P. Cavafy", "role": "author", "wikidata": "Q216980" },
+      {
+        "id": "a-edmund-keeley",
+        "name": "Edmund Keeley",
+        "role": "translator",
+        "wikidata": "Q5339604"
+      },
+      {
+        "id": "a-philip-sherrard",
+        "name": "Philip Sherrard",
+        "role": "translator",
+        "wikidata": "Q1732710"
+      }
+    ],
+    "publisher": "Princeton University Press",
+    "issued": "1975",
+    "original-date": null,
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation copyright — pending resolution",
+    "rightsNotePrivate": true,
+    "identifiers": { "openlibrary": "OL13738314M" }
+  },
+  {
+    "id": "e-0020",
+    "type": "book",
+    "title": "Gravity and Grace",
+    "contributors": [
+      { "id": "a-simone-weil", "name": "Simone Weil", "role": "author", "wikidata": "Q157309" },
+      { "id": "a-emma-crawford", "name": "Emma Crawford", "role": "translator" },
+      { "id": "a-mario-von-der-ruhr", "name": "Mario von der Ruhr", "role": "translator" }
+    ],
+    "publisher": "Routledge",
+    "issued": "2002",
+    "original-date": "1947",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright",
+    "identifiers": {
+      "isbn": "9780415290012",
+      "openlibrary": "OL3563189M",
+      "lccn": "2002031674",
+      "wikidata": "Q16569918"
+    }
+  },
+  {
+    "id": "e-0021",
+    "type": "book",
+    "title": "Sea Garden",
+    "contributors": [{ "id": "a-h-d", "name": "H.D.", "role": "author", "wikidata": "Q236469" }],
+    "publisher": "Constable",
+    "issued": "1916",
+    "original-date": "1915/1916",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "seagarden00hdhirich",
+      "oclc": "3890178",
+      "openlibrary": "OL7041086M",
+      "lccn": "17028831"
+    }
+  },
+  {
+    "id": "e-0022",
+    "type": "book",
+    "title": "Psychology: The Briefer Course",
+    "contributors": [
+      {
+        "id": "a-william-james",
+        "name": "William James",
+        "role": "author",
+        "wikidata": "Q125249"
+      }
+    ],
+    "publisher": "Henry Holt",
+    "issued": "1892",
+    "original-date": "1892",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "100330090", "oclc": "2412919", "lccn": "05002582" }
+  },
+  {
+    "id": "e-0023",
+    "type": "book",
+    "title": "The Anatomy of Melancholy",
+    "contributors": [
+      {
+        "id": "a-robert-burton",
+        "name": "Robert Burton",
+        "role": "author",
+        "wikidata": "Q259132"
+      }
+    ],
+    "issued": "1621",
+    "original-date": "1621",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "wikidata": "Q469755" }
+  },
+  {
+    "id": "e-0024",
+    "type": "book",
+    "title": "The Arcades Project",
+    "contributors": [
+      {
+        "id": "a-walter-benjamin",
+        "name": "Walter Benjamin",
+        "role": "author",
+        "wikidata": "Q61078"
+      },
+      { "id": "a-howard-eiland", "name": "Howard Eiland", "role": "translator" },
+      {
+        "id": "a-kevin-mclaughlin",
+        "name": "Kevin McLaughlin",
+        "role": "translator",
+        "wikidata": "Q28229402"
+      }
+    ],
+    "publisher": "Belknap Press of Harvard University Press",
+    "issued": "1999",
+    "original-date": null,
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright",
+    "identifiers": { "wikidata": "Q4785097" }
+  },
+  {
+    "id": "e-0025",
+    "type": "manuscript",
+    "title": null,
+    "contributors": [
+      {
+        "id": "a-emily-dickinson",
+        "name": "Emily Dickinson",
+        "role": "author",
+        "wikidata": "Q4441"
+      }
+    ],
+    "archive": "Emily Dickinson Archive, Houghton Library, Harvard University",
+    "issued": null,
+    "original-date": "1861~",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0026",
+    "type": "book",
+    "title": "Sappho: Memoir, Text, Selected Renderings, and a Literal Translation",
+    "contributors": [
+      { "id": "a-sappho", "name": "Sappho", "role": "author", "wikidata": "Q17892" },
+      {
+        "id": "a-henry-thornton-wharton",
+        "name": "Henry Thornton Wharton",
+        "role": "translator",
+        "wikidata": "Q18917198"
+      }
+    ],
+    "publisher": "John Lane",
+    "issued": "1908",
+    "original-date": "-0630~/-0580~",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "openlibrary": "OL19001214M" }
+  },
+  {
+    "id": "e-0027",
+    "type": "book",
+    "title": "Tender Buttons",
+    "contributors": [
+      {
+        "id": "a-gertrude-stein",
+        "name": "Gertrude Stein",
+        "role": "author",
+        "wikidata": "Q188385"
+      }
+    ],
+    "publisher": "Claire Marie",
+    "issued": "1914",
+    "original-date": "1914",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "openlibrary": "OL53657461M", "oclc": "1013448044", "wikidata": "Q7699617" }
+  },
+  {
+    "id": "e-0028",
+    "type": "book",
+    "title": "In Praise of Shadows",
+    "contributors": [
+      {
+        "id": "a-jun-ichiro-tanizaki",
+        "name": "Jun'ichirō Tanizaki",
+        "role": "author",
+        "wikidata": "Q316213"
+      },
+      {
+        "id": "a-thomas-j-harper",
+        "name": "Thomas J. Harper",
+        "role": "translator",
+        "wikidata": "Q138307176"
+      },
+      {
+        "id": "a-edward-g-seidensticker",
+        "name": "Edward G. Seidensticker",
+        "role": "translator",
+        "wikidata": "Q3272933"
+      }
+    ],
+    "publisher": "Leete's Island Books",
+    "issued": "1977",
+    "original-date": "1933",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright",
+    "identifiers": {
+      "isbn": "9780918172020",
+      "oclc": "3379869",
+      "lccn": "77075035",
+      "openlibrary": "OL8340612M",
+      "wikidata": "Q1368382"
+    }
+  },
+  {
+    "id": "e-0029",
+    "type": "book",
+    "title": "The Gastronomical Me",
+    "contributors": [
+      {
+        "id": "a-m-f-k-fisher",
+        "name": "M. F. K. Fisher",
+        "role": "author",
+        "wikidata": "Q272889"
+      }
+    ],
+    "publisher": "Duell, Sloan and Pearce",
+    "issued": "1943",
+    "original-date": "1943",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "in copyright — actively republished",
+    "rightsNotePrivate": true,
+    "identifiers": {
+      "hathitrust": "103315791",
+      "openlibrary": "OL6456575M",
+      "oclc": "1371130",
+      "lccn": "43017876"
+    }
+  },
+  {
+    "id": "e-0030",
+    "type": "book",
+    "title": "Poems",
+    "contributors": [
+      {
+        "id": "a-rainer-maria-rilke",
+        "name": "Rainer Maria Rilke",
+        "role": "author",
+        "wikidata": "Q76483"
+      },
+      {
+        "id": "a-jessie-lemont",
+        "name": "Jessie Lemont",
+        "role": "translator",
+        "wikidata": "Q21914478"
+      }
+    ],
+    "issued": "1918",
+    "original-date": "1918",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "hathitrust": "001905192",
+      "oclc": "1851293",
+      "lccn": "19000109",
+      "openlibrary": "OL24180188M",
+      "internetArchive": "cu31924026255822"
+    },
+    "publisher": "T. A. Wright"
+  },
+  {
+    "id": "e-0031",
+    "type": "book",
+    "title": "Haiku: This Other World",
+    "contributors": [
+      {
+        "id": "a-richard-wright",
+        "name": "Richard Wright",
+        "role": "author",
+        "wikidata": "Q319820"
+      }
+    ],
+    "publisher": "Arcade Publishing",
+    "issued": "1998",
+    "original-date": "1998",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "in copyright — estate actively protective",
+    "rightsNotePrivate": true,
+    "identifiers": {
+      "isbn": "9781559704458",
+      "oclc": "39116670",
+      "lccn": "98023049",
+      "hathitrust": "004035358",
+      "openlibrary": "OL362833M",
+      "internetArchive": "haikuthisotherwo00wrig"
+    }
+  },
+  {
+    "id": "e-0032",
+    "type": "book",
+    "title": "Watt",
+    "contributors": [
+      {
+        "id": "a-samuel-beckett",
+        "name": "Samuel Beckett",
+        "role": "author",
+        "wikidata": "Q37327"
+      }
+    ],
+    "publisher": "Olympia Press",
+    "issued": "1953",
+    "original-date": "1953",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "in copyright — estate aggressively enforces",
+    "rightsNotePrivate": true,
+    "identifiers": { "openlibrary": "OL16635912M", "wikidata": "Q1770069" }
+  },
+  {
+    "id": "e-0034",
+    "type": "book",
+    "title": "The Use of Life",
+    "contributors": [
+      {
+        "id": "a-john-lubbock",
+        "name": "John Lubbock",
+        "role": "author",
+        "wikidata": "Q312503"
+      }
+    ],
+    "issued": null,
+    "original-date": "1894",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "hathitrust": "006511871",
+      "oclc": "10656322",
+      "lccn": "14015252",
+      "wikidata": "Q94993153"
+    }
+  },
+  {
+    "id": "e-0035",
+    "type": "book",
+    "title": "The Art of England",
+    "contributors": [{ "id": "a-john-ruskin", "name": "John Ruskin", "role": "author" }],
+    "issued": null,
+    "original-date": "1884",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0036",
+    "type": "book",
+    "title": null,
+    "contributors": [{ "id": "a-jones-very", "name": "Jones Very", "role": "author", "wikidata": "Q2797629" }],
+    "issued": null,
+    "original-date": "1883/1886",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "006674010", "oclc": "2790063", "lccn": "14001079" }
+  },
+  {
+    "id": "e-0037",
+    "type": "book",
+    "title": "Sharp Eyes: A Rambler’s Calendar",
+    "identifiers": {
+      "hathitrust": "007679974",
+      "oclc": "7688631",
+      "doi": "10.5962/bhl.title.24641",
+      "wikidata": "Q112121061"
+    },
+    "contributors": [
+      {
+        "id": "a-william-hamilton-gibson",
+        "name": "William Hamilton Gibson",
+        "role": "author",
+        "wikidata": "Q8010768"
+      }
+    ],
+    "publisher": "Harper & Brothers",
+    "issued": "1904",
+    "original-date": "1892",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0038",
+    "type": "book",
+    "title": "Thoughts Out of Season, Part II",
+    "identifiers": { "internetArchive": "NietzscheSchopenhauerAsEducatorCollins" },
+    "contributors": [
+      {
+        "id": "a-friedrich-nietzsche",
+        "name": "Friedrich Nietzsche",
+        "role": "author",
+        "wikidata": "Q9358"
+      },
+      {
+        "id": "a-adrian-collins",
+        "name": "Adrian Collins",
+        "role": "translator",
+        "wikidata": "Q15627018"
+      }
+    ],
+    "publisher": "T. N. Foulis",
+    "issued": "1909",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0039",
+    "contributors": [
+      {
+        "id": "a-emily-dickinson",
+        "name": "Emily Dickinson",
+        "role": "author",
+        "wikidata": "Q4441"
+      }
+    ],
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0040",
+    "type": "book",
+    "title": "The Birds of North and Middle America: A Descriptive Catalog, part 4",
+    "identifiers": {
+      "hathitrust": "001501611",
+      "oclc": "857360",
+      "lccn": "11035036",
+      "wikidata": "Q56633702"
+    },
+    "contributors": [
+      {
+        "id": "a-robert-ridgway",
+        "name": "Robert Ridgway",
+        "role": "author",
+        "wikidata": "Q940473"
+      }
+    ],
+    "publisher": "Government Printing Office",
+    "issued": "1907",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0041",
+    "type": "book",
+    "title": "Review of Facts and Observations, Made by Naturalists, Botanists, Historians, and Travellers, on the Properties and Productions of the Sugar Maple Tree",
+    "identifiers": { "hathitrust": "011437149", "oclc": "5161201" },
+    "contributors": [{ "id": "a-e-jones", "name": "E. Jones", "role": "author" }],
+    "publisher": "E. Colyer",
+    "issued": "1832",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0042",
+    "title": "How Vermont Maple Sugar is Made",
+    "issued": "1915",
+    "identifiers": { "hathitrust": "011274049", "oclc": "18660713" },
+    "contributors": [{ "id": "a-walter-h-crockett", "name": "Walter H. Crockett", "role": "author" }],
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "publisher": "Vermont Department of Agriculture"
+  },
+  {
+    "id": "e-0043",
+    "type": "article",
+    "title": "Time is Water",
+    "container": "Annika is Dreaming",
+    "contributors": [{ "id": "a-annika-hansteen-izora", "name": "Annika Hansteen-Izora", "role": "author" }],
+    "issued": "2022-05-30",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0044",
+    "type": "book",
+    "title": "Silvical Leaflet 38: Paper Birch",
+    "identifiers": { "hathitrust": "007425308", "oclc": "21507897", "lccn": "agr09000825" },
+    "contributors": [
+      {
+        "id": "a-gifford-pinchot",
+        "name": "Gifford Pinchot",
+        "role": "author",
+        "wikidata": "Q534301"
+      }
+    ],
+    "publisher": "United States Department of Agriculture, Forest Service",
+    "issued": "1908-10-29",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "rightsNote": "a U.S. government work"
+  },
+  {
+    "id": "e-0045",
+    "links": [
+      {
+        "role": "original",
+        "label": "The Atlantic",
+        "url": "https://www.theatlantic.com/magazine/archive/1915/08/birches/645301/"
+      }
+    ],
+    "contributors": [
+      {
+        "id": "a-robert-frost",
+        "name": "Robert Frost",
+        "role": "author",
+        "wikidata": "Q168728"
+      }
+    ],
+    "title": "Mountain Interval",
+    "publisher": "Henry Holt and Company",
+    "issued": "1916",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "wikidata": "Q6925009", "lccn": "16023235" }
+  },
+  {
+    "id": "e-0046",
+    "type": "article",
+    "title": "In Honour of Mr. Howard",
+    "container": "Gold’s London Magazine",
+    "volume": "4",
+    "pages": "59–63",
+    "contributors": [
+      {
+        "id": "a-johann-wolfgang-von-goethe",
+        "name": "Johann Wolfgang von Goethe",
+        "role": "author",
+        "wikidata": "Q5879"
+      },
+      {
+        "id": "a-george-soane",
+        "name": "George Soane",
+        "role": "translator",
+        "wikidata": "Q16066130"
+      },
+      {
+        "id": "a-john-bowring",
+        "name": "John Bowring",
+        "role": "translator",
+        "wikidata": "Q332508"
+      }
+    ],
+    "issued": "1821-07",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0047",
+    "type": "article",
+    "title": "What Does It Mean to Watch Clouds? What Can It Mean?",
+    "container": "Jenny Odell’s Newsletter",
+    "contributors": [
+      {
+        "id": "a-jenny-odell",
+        "name": "Jenny Odell",
+        "role": "author",
+        "wikidata": "Q68924784"
+      }
+    ],
+    "issued": "2025-07-04",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0048",
+    "type": "book",
+    "title": "A History of the Species of Crocus",
+    "contributors": [
+      {
+        "id": "a-william-herbert",
+        "name": "William Herbert",
+        "role": "author",
+        "wikidata": "Q954928"
+      },
+      {
+        "id": "a-john-lindley",
+        "name": "John Lindley",
+        "role": "editor",
+        "wikidata": "Q378629"
+      }
+    ],
+    "publisher": "William Clowes and Sons",
+    "issued": "1847",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0049",
+    "title": "Crocus sativus, fleur du bonheur",
+    "contributors": [{ "id": "a-guillaume-barth", "name": "Guillaume Barth", "role": "author" }],
+    "publisher": "Le Fresnoy – Studio national des arts contemporains",
+    "issued": "2021",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0050",
+    "type": "book",
+    "title": "Introduction to Metaphysics",
+    "contributors": [
+      {
+        "id": "a-martin-heidegger",
+        "name": "Martin Heidegger",
+        "role": "author",
+        "wikidata": "Q48301"
+      },
+      { "id": "a-gregory-fried", "name": "Gregory Fried", "role": "translator" },
+      {
+        "id": "a-richard-polt",
+        "name": "Richard Polt",
+        "role": "translator",
+        "wikidata": "Q7328471"
+      }
+    ],
+    "publisher": "Yale University Press",
+    "issued": "2000",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright",
+    "identifiers": { "lccn": "99088479", "openlibrary": "OL59678M", "wikidata": "Q931696" }
+  },
+  {
+    "id": "e-0051",
+    "title": "The Development of the Ostrich Fern",
+    "issued": "1887",
+    "identifiers": { "hathitrust": "001993770", "oclc": "14366384" },
+    "contributors": [
+      {
+        "id": "a-douglas-houghton-campbell",
+        "name": "Douglas Houghton Campbell",
+        "role": "author",
+        "wikidata": "Q4251095"
+      }
+    ],
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "publisher": "Boston Society of Natural History"
+  },
+  {
+    "id": "e-0052",
+    "type": "book",
+    "title": "Mules and Men",
+    "contributors": [
+      {
+        "id": "a-zora-neale-hurston",
+        "name": "Zora Neale Hurston",
+        "role": "author",
+        "wikidata": "Q220480"
+      }
+    ],
+    "publisher": "Harper Perennial",
+    "issued": "1990",
+    "original-date": "1935",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": { "wikidata": "Q24255909" }
+  },
+  {
+    "id": "e-0053",
+    "type": "book",
+    "title": "Lives of Game Animals, vol. 4, part 2: Rodents, Etc.",
+    "identifiers": { "hathitrust": "001496609", "oclc": "1319978", "lccn": "25012152" },
+    "contributors": [
+      {
+        "id": "a-ernest-thompson-seton",
+        "name": "Ernest Thompson Seton",
+        "role": "author",
+        "wikidata": "Q505017"
+      }
+    ],
+    "publisher": "Doubleday, Doran",
+    "issued": "1929",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0054",
+    "type": "article",
+    "title": "Ashia Ajani Mulls Over Mullein",
+    "container": "PLANTCRAFT",
+    "contributors": [
+      { "id": "a-ashia-ajani", "name": "Ashia Ajani", "role": "author" },
+      { "id": "a-amirio-freeman", "name": "Amirio Freeman", "role": "author" }
+    ],
+    "issued": "2025-05-05",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0055",
+    "type": "book",
+    "title": "The Old Herb Doctor: His Secrets and Treatments",
+    "identifiers": { "hathitrust": "102436036", "oclc": "1319259", "lccn": "41023319" },
+    "publisher": "Hammond Book Company",
+    "issued": "1941",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "rightsNote": "published 1941; copyright not renewed (HathiTrust's copyright review, pdus)",
+    "rightsNotePrivate": true
+  },
+  {
+    "id": "e-0056",
+    "type": "book",
+    "title": "Hildegard’s Healing Plants: From Her Medieval Classic Physica",
+    "contributors": [
+      {
+        "id": "a-hildegard-of-bingen",
+        "name": "Hildegard of Bingen",
+        "role": "author",
+        "wikidata": "Q70991"
+      },
+      { "id": "a-bruce-w-hozeski", "name": "Bruce W. Hozeski", "role": "translator" }
+    ],
+    "publisher": "Beacon Press",
+    "issued": "2001",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright",
+    "identifiers": {
+      "isbn": "9780807021088",
+      "oclc": "50321536",
+      "lccn": "00012268",
+      "openlibrary": "OL7944619M",
+      "internetArchive": "hildegardshealin0000hild"
+    }
+  },
+  {
+    "id": "e-0057",
+    "type": "book",
+    "title": "The Letters of Hildegard of Bingen, vol. 3",
+    "contributors": [
+      {
+        "id": "a-hildegard-of-bingen",
+        "name": "Hildegard of Bingen",
+        "role": "author",
+        "wikidata": "Q70991"
+      },
+      { "id": "a-joseph-l-baird", "name": "Joseph L. Baird", "role": "translator" },
+      { "id": "a-radd-k-ehrman", "name": "Radd K. Ehrman", "role": "translator" }
+    ],
+    "publisher": "Oxford University Press",
+    "issued": "2004",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright"
+  },
+  {
+    "id": "e-0058",
+    "type": "book",
+    "title": "Plants in Place: A Phenomenology of the Vegetal",
+    "contributors": [
+      {
+        "id": "a-michael-marder",
+        "name": "Michael Marder",
+        "role": "author",
+        "wikidata": "Q16221045"
+      },
+      {
+        "id": "a-edward-s-casey",
+        "name": "Edward S. Casey",
+        "role": "author",
+        "wikidata": "Q17276513"
+      }
+    ],
+    "publisher": "Columbia University Press",
+    "issued": "2024",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": { "isbn": "9780231213455" }
+  },
+  {
+    "id": "e-0059",
+    "type": "article",
+    "title": "Mosses of Maine: A Brief Guide",
+    "container": "Oxford County CTS",
+    "issued": "2025-10-15",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0060",
+    "type": "book",
+    "title": "Philosophical Investigations",
+    "contributors": [
+      {
+        "id": "a-ludwig-wittgenstein",
+        "name": "Ludwig Wittgenstein",
+        "role": "author",
+        "wikidata": "Q9391"
+      },
+      {
+        "id": "a-g-e-m-anscombe",
+        "name": "G. E. M. Anscombe",
+        "role": "translator",
+        "wikidata": "Q229646"
+      }
+    ],
+    "publisher": "Basil Blackwell",
+    "issued": "1953",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright",
+    "identifiers": { "wikidata": "Q772496" }
+  },
+  {
+    "id": "e-0061",
+    "type": "book",
+    "title": "Outlines of the Mineralogy and Geology of Boston and Its Vicinity, with a Geological Map",
+    "identifiers": { "hathitrust": "012307100", "oclc": "6900683", "lccn": "05015479" },
+    "contributors": [
+      {
+        "id": "a-james-freeman-dana",
+        "name": "James Freeman Dana",
+        "role": "author",
+        "wikidata": "Q11203460"
+      },
+      {
+        "id": "a-samuel-l-dana",
+        "name": "Samuel L. Dana",
+        "role": "author",
+        "wikidata": "Q7412060"
+      }
+    ],
+    "publisher": "Cummings and Hilliard",
+    "issued": "1818",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0062",
+    "type": "book",
+    "title": "What’s O’Clock",
+    "identifiers": { "hathitrust": "000629649", "oclc": "1268281", "lccn": "25016810" },
+    "contributors": [{ "id": "a-amy-lowell", "name": "Amy Lowell", "role": "author", "wikidata": "Q265841" }],
+    "publisher": "Houghton Mifflin",
+    "issued": "1925",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0063",
+    "type": "book",
+    "title": "The Lilac",
+    "identifiers": { "hathitrust": "100451368", "oclc": "17570555" },
+    "contributors": [{ "id": "a-william-c-barry", "name": "William C. Barry", "role": "author" }],
+    "publisher": "Mount Hope Nurseries",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0064",
+    "type": "book",
+    "title": "Sorrow in Sunlight",
+    "contributors": [
+      {
+        "id": "a-ronald-firbank",
+        "name": "Ronald Firbank",
+        "role": "author",
+        "wikidata": "Q2706580"
+      }
+    ],
+    "publisher": "Brentano’s",
+    "issued": "1924",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0065",
+    "type": "article",
+    "title": "Winogradsky Rothko: Bacterial Ecosystem as Pastoral Landscape",
+    "container": "Journal of Visual Culture",
+    "volume": "7",
+    "pages": "309–334",
+    "contributors": [
+      {
+        "id": "a-jenifer-wightman",
+        "name": "Jenifer Wightman",
+        "role": "author",
+        "wikidata": "Q95646046"
+      }
+    ],
+    "issued": "2008-12",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": { "doi": "10.1177/1470412908096339" }
+  },
+  {
+    "id": "e-0066",
+    "type": "article",
+    "title": "The Old Friends Hypothesis: Evolution, Immunoregulation and Essential Microbial Inputs",
+    "container": "Frontiers in Allergy",
+    "volume": "4",
+    "identifiers": { "doi": "10.3389/falgy.2023.1220481" },
+    "contributors": [
+      {
+        "id": "a-graham-a-w-rook",
+        "name": "Graham A. W. Rook",
+        "role": "author",
+        "wikidata": "Q112435644"
+      }
+    ],
+    "issued": "2023-09-12",
+    "rights": "https://creativecommons.org/licenses/by/4.0/",
+    "rightsNote": "open access (Frontiers)"
+  },
+  {
+    "id": "e-0067",
+    "type": "article",
+    "title": "Inflammation, Sanitation, and Consternation: Loss of Contact with Coevolved, Tolerogenic Microorganisms and the Pathophysiology and Treatment of Major Depression",
+    "container": "Archives of General Psychiatry",
+    "volume": "67",
+    "pages": "1211–1224",
+    "identifiers": { "doi": "10.1001/archgenpsychiatry.2010.161" },
+    "contributors": [
+      {
+        "id": "a-charles-l-raison",
+        "name": "Charles L. Raison",
+        "role": "author",
+        "wikidata": "Q23732255"
+      },
+      {
+        "id": "a-christopher-a-lowry",
+        "name": "Christopher A. Lowry",
+        "role": "author",
+        "wikidata": "Q58885271"
+      },
+      {
+        "id": "a-graham-a-w-rook",
+        "name": "Graham A. W. Rook",
+        "role": "author",
+        "wikidata": "Q112435644"
+      }
+    ],
+    "issued": "2010-12",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0068",
+    "type": "book",
+    "title": "The Mathnawí of Jalálu’ddín Rúmí, vol. 2",
+    "identifiers": { "hathitrust": "001005718", "oclc": "1444113", "lccn": "26022478" },
+    "contributors": [
+      {
+        "id": "a-jalal-al-din-muhammad-rumi",
+        "name": "Jalāl al-Dīn Muḥammad Rūmī",
+        "role": "author",
+        "wikidata": "Q43347"
+      },
+      {
+        "id": "a-reynold-a-nicholson",
+        "name": "Reynold A. Nicholson",
+        "role": "translator",
+        "wikidata": "Q2265889"
+      }
+    ],
+    "publisher": "E. J. W. Gibb Memorial",
+    "issued": "1960",
+    "original-date": "1926",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "rightsNote": "Nicholson's translation was first published in 1926"
+  },
+  {
+    "id": "e-0069",
+    "title": "A New British Flora: British Wild Flowers in Their Natural Haunts",
+    "issued": "1919",
+    "identifiers": { "hathitrust": "001997177", "oclc": "10314294" },
+    "contributors": [
+      {
+        "id": "a-a-r-horwood",
+        "name": "A. R. Horwood",
+        "role": "author",
+        "wikidata": "Q21341246"
+      }
+    ],
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "publisher": "Gresham Publishing"
+  },
+  {
+    "id": "e-0070",
+    "type": "article",
+    "title": "Gall Insects and Their Relations to Plants",
+    "container": "The Scientific Monthly",
+    "pages": "509–525",
+    "contributors": [{ "id": "a-e-p-felt", "name": "E. P. Felt", "role": "author", "wikidata": "Q5382324" }],
+    "issued": "1918-06",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "103010505", "oclc": "21723318" }
+  },
+  {
+    "id": "e-0071",
+    "type": "book",
+    "title": "Experiments on the Generation of Insects",
+    "contributors": [
+      {
+        "id": "a-francesco-redi",
+        "name": "Francesco Redi",
+        "role": "author",
+        "wikidata": "Q311187"
+      },
+      { "id": "a-mab-bigelow", "name": "Mab Bigelow", "role": "translator" }
+    ],
+    "publisher": "Open Court",
+    "issued": "1909",
+    "original-date": "1668",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "oclc": "384568",
+      "lccn": "09030641",
+      "openlibrary": "OL7013712M",
+      "internetArchive": "experimentsongen00redi",
+      "hathitrust": "005760042",
+      "doi": "10.5962/bhl.title.8123"
+    }
+  },
+  {
+    "id": "e-0072",
+    "type": "book",
+    "title": "Bog-Trotting for Orchids",
+    "contributors": [
+      {
+        "id": "a-grace-greylock-niles",
+        "name": "Grace Greylock Niles",
+        "role": "author",
+        "wikidata": "Q21393563"
+      }
+    ],
+    "publisher": "Knickerbocker Press",
+    "issued": "1904",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "bogtrottingfo00nile",
+      "lccn": "04010080",
+      "hathitrust": "001496940",
+      "oclc": "2532378",
+      "doi": "10.5962/bhl.title.15665"
+    }
+  },
+  {
+    "id": "e-0073",
+    "type": "book",
+    "title": "Monographie des Cypripedium",
+    "identifiers": { "hathitrust": "100451015", "oclc": "80597640" },
+    "contributors": [{ "id": "a-f-desbois", "name": "F. Desbois", "role": "author" }],
+    "publisher": "Librairie Générale de Ad. Hoste",
+    "issued": "1888",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0074",
+    "type": "book",
+    "title": "All of Nature’s Fashions in Lady’s Slippers for the Northern and Eastern Parts of the United States",
+    "contributors": [{ "id": "a-c-s-young", "name": "C. S. Young", "role": "author" }],
+    "publisher": "Bradlee Whidden",
+    "issued": "1895",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "102200118", "oclc": "14091003", "lccn": "04030252" }
+  },
+  {
+    "id": "e-0075",
+    "type": "book",
+    "title": "The Essential Galileo",
+    "identifiers": {
+      "internetArchive": "essentialgalileo0000gali",
+      "oclc": "226308166",
+      "openlibrary": "OL16820783M",
+      "isbn": "9780872209374",
+      "lccn": "2008018659"
+    },
+    "contributors": [
+      {
+        "id": "a-felice-cardinal-dascoli",
+        "name": "Felice Cardinal d’Ascoli",
+        "role": "author",
+        "wikidata": "Q3068086"
+      },
+      {
+        "id": "a-maurice-a-finocchiaro",
+        "name": "Maurice A. Finocchiaro",
+        "role": "editor",
+        "wikidata": "Q55754273"
+      },
+      {
+        "id": "a-maurice-a-finocchiaro",
+        "name": "Maurice A. Finocchiaro",
+        "role": "translator",
+        "wikidata": "Q55754273"
+      }
+    ],
+    "publisher": "Hackett",
+    "issued": "2008",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "translation in copyright"
+  },
+  {
+    "id": "e-0076",
+    "type": "book",
+    "title": "Sunspots",
+    "contributors": [{ "id": "a-simon-barraclough", "name": "Simon Barraclough", "role": "author" }],
+    "publisher": "Penned in the Margins",
+    "issued": "2015",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": { "isbn": "9781908058416", "openlibrary": "OL39916251M" }
+  },
+  {
+    "id": "e-0077",
+    "type": "book",
+    "title": "The Serviceberry: Abundance and Reciprocity in the Natural World",
+    "contributors": [
+      {
+        "id": "a-robin-wall-kimmerer",
+        "name": "Robin Wall Kimmerer",
+        "role": "author",
+        "wikidata": "Q7352852"
+      }
+    ],
+    "publisher": "Scribner",
+    "issued": "2024",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": { "isbn": "9781668072240", "wikidata": "Q139586693" }
+  },
+  {
+    "id": "e-0078",
+    "type": "article",
+    "title": "The Genus Amelanchier in Eastern North America",
+    "container": "Rhodora: Journal of the New England Botanical Club",
+    "volume": "14",
+    "pages": "117–161",
+    "links": [
+      {
+        "role": "copy",
+        "label": "Biodiversity Heritage Library",
+        "url": "https://www.biodiversitylibrary.org/part/187785"
+      }
+    ],
+    "identifiers": { "hathitrust": "009125368", "oclc": "4850178" },
+    "contributors": [
+      {
+        "id": "a-k-m-wiegand",
+        "name": "K. M. Wiegand",
+        "role": "author",
+        "wikidata": "Q5958294"
+      }
+    ],
+    "issued": "1912-07",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0079",
+    "type": "book",
+    "title": "A Modern Herbal",
+    "contributors": [
+      { "id": "a-maud-grieve", "name": "Maud Grieve", "role": "author", "wikidata": "Q6792224" }
+    ],
+    "publisher": "Jonathan Cape",
+    "issued": "1931",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "published 1931; enters the U.S. public domain on 1 January 2027"
+  },
+  {
+    "id": "e-0080",
+    "type": "book",
+    "title": "Bush-Fruits: A Horticultural Monograph of Raspberries, Blackberries, Dewberries, Currants, Gooseberries, and Other Shrublike Fruits",
+    "identifiers": { "hathitrust": "009120458", "oclc": "12767094" },
+    "contributors": [
+      {
+        "id": "a-fred-w-card",
+        "name": "Fred W. Card",
+        "role": "author",
+        "wikidata": "Q21506958"
+      }
+    ],
+    "publisher": "Macmillan",
+    "issued": "1903",
+    "original-date": "1898",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0081",
+    "type": "book",
+    "title": "The Journal of Major John Norton, 1816",
+    "contributors": [
+      { "id": "a-john-norton", "name": "John Norton", "role": "author", "wikidata": "Q6250676" },
+      {
+        "id": "a-carl-f-klinck",
+        "name": "Carl F. Klinck",
+        "role": "editor",
+        "wikidata": "Q5040429"
+      },
+      {
+        "id": "a-james-j-talman",
+        "name": "James J. Talman",
+        "role": "editor",
+        "wikidata": "Q140645688"
+      }
+    ],
+    "publisher": "Champlain Society",
+    "issued": "1970",
+    "rights": "http://rightsstatements.org/vocab/UND/1.0/",
+    "rightsNote": "written 1816, first published 1970",
+    "identifiers": {
+      "oclc": "281457",
+      "lccn": "72176041",
+      "openlibrary": "OL5323360M",
+      "internetArchive": "journalofmajorjo0046nort"
+    }
+  },
+  {
+    "id": "e-0082",
+    "type": "book",
+    "title": "Flint and Feather: The Complete Poems of Emily Pauline Johnson (Tekahionwake)",
+    "contributors": [
+      {
+        "id": "a-e-pauline-johnson",
+        "name": "E. Pauline Johnson (Tekahionwake)",
+        "role": "author",
+        "wikidata": "Q2716914"
+      }
+    ],
+    "publisher": "Musson Book Company",
+    "issued": "1917",
+    "original-date": "1912",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "006678512", "oclc": "4164589" }
+  },
+  {
+    "id": "e-0083",
+    "type": "book",
+    "title": "Whitesbog Blueberries",
+    "contributors": [{ "id": "a-joseph-j-white-inc", "name": "Joseph J. White, Inc.", "role": "author" }],
+    "publisher": "Joseph J. White, Inc.",
+    "issued": "1925",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "doi": "10.5962/bhl.title.134115",
+      "internetArchive": "CAT31317944",
+      "oclc": "910167882"
+    }
+  },
+  {
+    "id": "e-0084",
+    "type": "article",
+    "title": "Fingers Stained with Fruit and Ink",
+    "container": "Sydney Review of Books",
+    "contributors": [{ "id": "a-alix-beeston", "name": "Alix Beeston", "role": "author" }],
+    "issued": "2020-06-15",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0085",
+    "type": "book",
+    "title": "The Annals of Chile",
+    "contributors": [
+      {
+        "id": "a-paul-muldoon",
+        "name": "Paul Muldoon",
+        "role": "author",
+        "wikidata": "Q2061388"
+      }
+    ],
+    "publisher": "Faber & Faber",
+    "issued": "1994",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {
+      "oclc": "32856959",
+      "openlibrary": "OL18666936M",
+      "internetArchive": "annalsofchile00paul"
+    },
+    "links": [{ "role": "original", "label": "JSTOR", "url": "https://doi.org/10.2307/29735618" }]
+  },
+  {
+    "id": "e-0086",
+    "type": "book",
+    "title": "An Illustrated Flora of the Northern United States, Canada and the British Possessions, 2nd ed., vol. 3",
+    "identifiers": { "internetArchive": "illustratedflor03brit", "openlibrary": "OL24445409M" },
+    "contributors": [
+      {
+        "id": "a-nathaniel-lord-britton",
+        "name": "Nathaniel Lord Britton",
+        "role": "author",
+        "wikidata": "Q553714"
+      },
+      {
+        "id": "a-addison-brown",
+        "name": "Addison Brown",
+        "role": "author",
+        "wikidata": "Q1149854"
+      }
+    ],
+    "publisher": "Charles Scribner’s Sons",
+    "issued": "1913",
+    "original-date": "1898",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0087",
+    "type": "article",
+    "title": "Odes, Book III: XIII",
+    "container": "Poetry in Translation",
+    "contributors": [
+      { "id": "a-horace", "name": "Horace", "role": "author", "wikidata": "Q6197" },
+      {
+        "id": "a-a-s-kline",
+        "name": "A. S. Kline",
+        "role": "translator",
+        "wikidata": "Q112502365"
+      }
+    ],
+    "issued": "2003",
+    "rights": "http://rightsstatements.org/vocab/InC-NC/1.0/",
+    "rightsNote": "the translator allows non-commercial reproduction"
+  },
+  {
+    "id": "e-0088",
+    "type": "book",
+    "title": "Catalogue général des étoiles filantes et des autres météores observés en Chine pendant vingt-quatre siècles",
+    "identifiers": { "hathitrust": "011549434", "oclc": "77784890", "lccn": "35025565" },
+    "contributors": [
+      {
+        "id": "a-edouard-biot",
+        "name": "Édouard Biot",
+        "role": "author",
+        "wikidata": "Q274233"
+      }
+    ],
+    "publisher": "Imprimerie royale",
+    "issued": "1841",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0089",
+    "type": "book",
+    "title": "Journal, vol. 2",
+    "contributors": [
+      {
+        "id": "a-henry-david-thoreau",
+        "name": "Henry David Thoreau",
+        "role": "author",
+        "wikidata": "Q131149"
+      },
+      {
+        "id": "a-bradford-torrey",
+        "name": "Bradford Torrey",
+        "role": "editor",
+        "wikidata": "Q2923472"
+      }
+    ],
+    "publisher": "Houghton Mifflin",
+    "issued": "1906",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "009430400", "oclc": "42935939", "lccn": "99597321" }
+  },
+  {
+    "id": "e-0090",
+    "type": "book",
+    "title": "Circles on the Water: Selected Poems of Marge Piercy",
+    "contributors": [
+      {
+        "id": "a-marge-piercy",
+        "name": "Marge Piercy",
+        "role": "author",
+        "wikidata": "Q273385"
+      }
+    ],
+    "publisher": "Alfred A. Knopf",
+    "issued": "1982",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {
+      "hathitrust": "000765620",
+      "oclc": "7924408",
+      "lccn": "81017210",
+      "openlibrary": "OL4271045M"
+    }
+  },
+  {
+    "id": "e-0091",
+    "type": "article",
+    "title": "Notes on Various Squashes",
+    "container": "The Poetry Review",
+    "contributors": [
+      {
+        "id": "a-padraig-regan",
+        "name": "Padraig Regan",
+        "role": "author",
+        "wikidata": "Q117744904"
+      }
+    ],
+    "issued": "2017",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0092",
+    "type": "article",
+    "title": "Poem with a Cucumber in It",
+    "container": "The American Poetry Review",
+    "volume": "36",
+    "pages": "34",
+    "contributors": [
+      { "id": "a-robert-hass", "name": "Robert Hass", "role": "author", "wikidata": "Q370513" }
+    ],
+    "issued": "2007-09/2007-10",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0093",
+    "type": "book",
+    "title": "The Thoughts of the Emperor Marcus Aurelius Antoninus",
+    "contributors": [
+      {
+        "id": "a-marcus-aurelius",
+        "name": "Marcus Aurelius",
+        "role": "author",
+        "wikidata": "Q1430"
+      },
+      {
+        "id": "a-george-long",
+        "name": "George Long",
+        "role": "translator",
+        "wikidata": "Q1507776"
+      }
+    ],
+    "publisher": "Little, Brown",
+    "issued": "1899",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0094",
+    "type": "book",
+    "title": "The Poetical Works of William Cowper",
+    "contributors": [
+      {
+        "id": "a-william-cowper",
+        "name": "William Cowper",
+        "role": "author",
+        "wikidata": "Q315537"
+      },
+      {
+        "id": "a-william-benham",
+        "name": "William Benham",
+        "role": "editor",
+        "wikidata": "Q15955418"
+      }
+    ],
+    "publisher": "Macmillan",
+    "issued": "1870",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "hathitrust": "100134106",
+      "lccn": "26011357",
+      "openlibrary": "OL23751429M",
+      "internetArchive": "poeticalworksof00cowp",
+      "wikidata": "Q19096731"
+    }
+  },
+  {
+    "id": "e-0095",
+    "type": "book",
+    "title": "The Collected Poems",
+    "contributors": [
+      {
+        "id": "a-sylvia-plath",
+        "name": "Sylvia Plath",
+        "role": "author",
+        "wikidata": "Q133054"
+      },
+      { "id": "a-ted-hughes", "name": "Ted Hughes", "role": "editor", "wikidata": "Q272194" }
+    ],
+    "publisher": "Faber & Faber",
+    "issued": "1981",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": { "oclc": "12582431", "lccn": "85114687", "openlibrary": "OL2571105M" }
+  },
+  {
+    "id": "e-0096",
+    "type": "book",
+    "title": "The Natural History",
+    "contributors": [
+      {
+        "id": "a-pliny-the-elder",
+        "name": "Pliny the Elder",
+        "role": "author",
+        "wikidata": "Q82778"
+      },
+      {
+        "id": "a-john-bostock",
+        "name": "John Bostock",
+        "role": "translator",
+        "wikidata": "Q6222522"
+      },
+      {
+        "id": "a-h-t-riley",
+        "name": "H. T. Riley",
+        "role": "translator",
+        "wikidata": "Q5729156"
+      }
+    ],
+    "publisher": "Henry G. Bohn",
+    "issued": "1855",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "009407831", "oclc": "615995", "lccn": "10000947" }
+  },
+  {
+    "id": "e-0097",
+    "type": "book",
+    "title": "Rural Hours",
+    "identifiers": {
+      "internetArchive": "ruralhours00coop",
+      "oclc": "3339732",
+      "openlibrary": "OL6947305M",
+      "lccn": "04030235",
+      "wikidata": "Q42195223"
+    },
+    "contributors": [
+      {
+        "id": "a-susan-fenimore-cooper",
+        "name": "Susan Fenimore Cooper",
+        "role": "author",
+        "wikidata": "Q4865481"
+      }
+    ],
+    "publisher": "George P. Putnam",
+    "issued": "1851",
+    "original-date": "1850",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0098",
+    "type": "book",
+    "title": "Tree Lore",
+    "identifiers": { "hathitrust": "001881232", "oclc": "12747590" },
+    "contributors": [
+      {
+        "id": "a-francis-george-heath",
+        "name": "Francis George Heath",
+        "role": "author",
+        "wikidata": "Q105764193"
+      }
+    ],
+    "publisher": "Charles H. Kelly",
+    "issued": "1912",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0099",
+    "type": "book",
+    "title": "The Golden Bough: A Study in Magic and Religion",
+    "links": [],
+    "identifiers": { "hathitrust": "100323859", "oclc": "263836", "lccn": "22021418", "wikidata": "Q651283" },
+    "contributors": [
+      {
+        "id": "a-james-george-frazer",
+        "name": "James George Frazer",
+        "role": "author",
+        "wikidata": "Q151936"
+      }
+    ],
+    "publisher": "Macmillan",
+    "issued": "1922",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0100",
+    "type": "book",
+    "title": "Smoke and Steel",
+    "identifiers": { "hathitrust": "001055000", "oclc": "906880", "lccn": "20017899" },
+    "contributors": [
+      {
+        "id": "a-carl-sandburg",
+        "name": "Carl Sandburg",
+        "role": "author",
+        "wikidata": "Q193608"
+      }
+    ],
+    "publisher": "Harcourt, Brace and Howe",
+    "issued": "1920",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0101",
+    "type": "book",
+    "title": "Pale Fire",
+    "identifiers": { "internetArchive": "in.ernet.dli.2015.458629" },
+    "contributors": [
+      {
+        "id": "a-vladimir-nabokov",
+        "name": "Vladimir Nabokov",
+        "role": "author",
+        "wikidata": "Q36591"
+      }
+    ],
+    "publisher": "Lancer Books",
+    "issued": "1963",
+    "original-date": "1962",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0102",
+    "type": "book",
+    "title": "Report on the Forests of North America (Exclusive of Mexico)",
+    "identifiers": { "hathitrust": "103315786", "oclc": "26601282", "isbn": "9780883544327" },
+    "contributors": [
+      {
+        "id": "a-charles-sprague-sargent",
+        "name": "Charles Sprague Sargent",
+        "role": "author",
+        "wikidata": "Q1066128"
+      }
+    ],
+    "publisher": "Government Printing Office",
+    "issued": "1884",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0103",
+    "type": "book",
+    "title": "The Shield of Achilles",
+    "contributors": [{ "id": "a-auden", "name": "W.H. Auden", "role": "author", "wikidata": "Q178698" }],
+    "issued": "1955",
+    "original-date": "1955",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "in copyright — quoted as fair use",
+    "rightsNotePrivate": true,
+    "identifiers": { "internetArchive": "shieldofachilles0000whau_c9s5" }
+  },
+  {
+    "id": "e-0104",
+    "type": "book",
+    "title": "Scientific Papers, Vol. 4",
+    "contributors": [
+      {
+        "id": "a-john-william-strutt",
+        "name": "John William Strutt",
+        "role": "author",
+        "wikidata": "Q83297"
+      }
+    ],
+    "publisher": "Cambridge University Press",
+    "issued": "1903",
+    "original-date": "1899",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "scientificpapers04rayliala", "oclc": "2316730", "lccn": "03015047" }
+  },
+  {
+    "id": "e-0105",
+    "type": "book",
+    "title": "Gastronomy as a Fine Art; or, The Science of Good Living",
+    "identifiers": { "hathitrust": "100499037", "oclc": "2881650" },
+    "contributors": [
+      {
+        "id": "a-jean-anthelme-brillat-savarin",
+        "name": "Jean Anthelme Brillat-Savarin",
+        "role": "author",
+        "wikidata": "Q313027"
+      },
+      { "id": "a-r-e-anderson", "name": "R. E. Anderson", "role": "translator" }
+    ],
+    "publisher": "Chatto and Windus",
+    "issued": "1877",
+    "original-date": "1826",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0106",
+    "type": "article",
+    "title": "Neotropical Anachronisms: The Fruits the Gomphotheres Ate",
+    "container": "Science",
+    "volume": "215",
+    "pages": "19–27",
+    "contributors": [
+      {
+        "id": "a-daniel-h-janzen",
+        "name": "Daniel H. Janzen",
+        "role": "author",
+        "wikidata": "Q1161184"
+      },
+      {
+        "id": "a-paul-s-martin",
+        "name": "Paul S. Martin",
+        "role": "author",
+        "wikidata": "Q2062122"
+      }
+    ],
+    "issued": "1982-01",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": { "doi": "10.1126/science.215.4528.19" }
+  },
+  {
+    "id": "e-0107",
+    "type": "book",
+    "title": "Textile Fibers Used in Eastern Aboriginal North America",
+    "identifiers": { "hathitrust": "001632236", "oclc": "1609195", "lccn": "41022534" },
+    "contributors": [{ "id": "a-a-c-whitford", "name": "A. C. Whitford", "role": "author" }],
+    "publisher": "American Museum of Natural History",
+    "issued": "1941",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "rightsNote": "a U.S. government work"
+  },
+  {
+    "id": "e-0108",
+    "type": "article",
+    "title": "Among the Drupes (Elegy for a Wasteland)",
+    "container": "Plant Perspectives",
+    "contributors": [{ "id": "a-cole-swanson", "name": "Cole Swanson", "role": "author" }],
+    "issued": "2025-02",
+    "rights": "https://creativecommons.org/licenses/by/4.0/",
+    "identifiers": { "doi": "10.3197/whppp.63845494909751" }
+  },
+  {
+    "id": "e-0109",
+    "type": "book",
+    "title": "The Retinue and Other Poems",
+    "contributors": [
+      {
+        "id": "a-katharine-lee-bates",
+        "name": "Katharine Lee Bates",
+        "role": "author",
+        "wikidata": "Q2363035"
+      }
+    ],
+    "publisher": "E. P. Dutton & Co.",
+    "issued": "1918",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "000282375", "oclc": "1497824", "lccn": "18010568" }
+  },
+  {
+    "id": "e-0110",
+    "type": "book",
+    "title": "Autumn Flowers and Fruits",
+    "contributors": [
+      {
+        "id": "a-j-francis-macbride",
+        "name": "J. Francis Macbride",
+        "role": "author",
+        "wikidata": "Q3046674"
+      }
+    ],
+    "publisher": "Field Museum of Natural History",
+    "issued": "1924-10",
+    "identifiers": {
+      "hathitrust": "100697661",
+      "internetArchive": "autumnflowersfru10macb",
+      "oclc": "7548180",
+      "openlibrary": "OL7115465M",
+      "lccn": "cd30000015"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0111",
+    "type": "book",
+    "title": "Poems: Third Series",
+    "identifiers": { "internetArchive": "poemsthirdseries00dickiala", "oclc": "10424229" },
+    "contributors": [
+      {
+        "id": "a-emily-dickinson",
+        "name": "Emily Dickinson",
+        "role": "author",
+        "wikidata": "Q4441"
+      },
+      {
+        "id": "a-mabel-loomis-todd",
+        "name": "Mabel Loomis Todd",
+        "role": "editor",
+        "wikidata": "Q2103861"
+      }
+    ],
+    "publisher": "Roberts Brothers",
+    "issued": "1896",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0112",
+    "type": "book",
+    "title": "Entangled Life: How Fungi Make Our World, Change Our Minds, and Shape Our Future",
+    "contributors": [
+      {
+        "id": "a-merlin-sheldrake",
+        "name": "Merlin Sheldrake",
+        "role": "author",
+        "wikidata": "Q89428526"
+      }
+    ],
+    "publisher": "Random House",
+    "issued": "2020",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {
+      "isbn": "9780525510314",
+      "oclc": "1127137515",
+      "lccn": "2019049709",
+      "openlibrary": "OL28089723M",
+      "wikidata": "Q98686638"
+    }
+  },
+  {
+    "id": "e-0113",
+    "type": "book",
+    "title": "An Autumn Pastoral: The Death of the Flowers",
+    "contributors": [
+      {
+        "id": "a-william-cullen-bryant",
+        "name": "William Cullen Bryant",
+        "role": "author",
+        "wikidata": "Q454840"
+      }
+    ],
+    "publisher": "Nims and Knight",
+    "issued": "1888",
+    "identifiers": { "internetArchive": "autumnpastoralde00brya", "oclc": "5749216", "lccn": "21013050" },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0114",
+    "type": "book",
+    "title": "The Human Condition",
+    "contributors": [
+      {
+        "id": "a-hannah-arendt",
+        "name": "Hannah Arendt",
+        "role": "author",
+        "wikidata": "Q60025"
+      }
+    ],
+    "publisher": "University of Chicago Press",
+    "issued": "1998",
+    "original-date": "1958",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {
+      "oclc": "38885897",
+      "lccn": "98017015",
+      "openlibrary": "OL357130M",
+      "internetArchive": "humancondition0000aren_d6m2",
+      "wikidata": "Q2006866"
+    }
+  },
+  {
+    "id": "e-0115",
+    "type": "article",
+    "title": "Chemical Changes Accompanying Abscission in Coleus Blumei",
+    "container": "Botanical Gazette",
+    "volume": "66",
+    "pages": "32–53",
+    "identifiers": { "doi": "10.1086/332301" },
+    "contributors": [
+      {
+        "id": "a-homer-c-sampson",
+        "name": "Homer C. Sampson",
+        "role": "author",
+        "wikidata": "Q82929269"
+      }
+    ],
+    "issued": "1918-07",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0116",
+    "type": "book",
+    "title": "Poems of the Past and the Present",
+    "identifiers": {
+      "hathitrust": "000433137",
+      "oclc": "52928563",
+      "lccn": "02011001",
+      "wikidata": "Q30672652"
+    },
+    "contributors": [
+      {
+        "id": "a-thomas-hardy",
+        "name": "Thomas Hardy",
+        "role": "author",
+        "wikidata": "Q132805"
+      }
+    ],
+    "publisher": "Harper & Brothers",
+    "issued": "1902",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0117",
+    "title": "Geometrical Psychology, or, The Science of Representation: An Abstract of the Theories and Diagrams of B. W. Betts",
+    "publisher": "George Redway",
+    "issued": "1887",
+    "identifiers": {
+      "internetArchive": "geometricalpsych00cook",
+      "oclc": "22040934",
+      "openlibrary": "OL24404552M"
+    }
+  },
+  {
+    "id": "e-0118",
+    "title": "The 1900 Solar Eclipse Expedition of the Astrophysical Observatory",
+    "publisher": "Smithsonian Institution",
+    "issued": "1904",
+    "identifiers": {
+      "internetArchive": "1900solareclipse00smitrich",
+      "oclc": "5899479",
+      "openlibrary": "OL7126704M",
+      "lccn": "04033116"
+    }
+  },
+  {
+    "id": "e-0119",
+    "title": "The Power of Movement in Plants",
+    "publisher": "John Murray",
+    "issued": "1880",
+    "identifiers": { "hathitrust": "008595207", "oclc": "1221788", "doi": "10.5962/bhl.title.102319" }
+  },
+  {
+    "id": "e-0120",
+    "title": "The Story of the Sun, Moon, and Stars",
+    "publisher": "Thompson & Thomas",
+    "issued": "1908",
+    "identifiers": { "hathitrust": "008630234", "oclc": "25600297" },
+    "original-date": "1898"
+  },
+  {
+    "id": "e-0121",
+    "title": "Das System der Medusen, vol. 1",
+    "publisher": "Gustav Fischer",
+    "issued": "1879",
+    "identifiers": { "internetArchive": "monographiederme11879haec", "oclc": "12433415" }
+  },
+  {
+    "id": "e-0122",
+    "title": "The Witch Hazel Family (Hamamelidaceae)",
+    "issued": "1976",
+    "identifiers": { "doi": "10.5962/p.249681" },
+    "contributors": [
+      {
+        "id": "a-richard-e-weaver",
+        "name": "Richard E. Weaver",
+        "role": "author",
+        "wikidata": "Q21612303"
+      }
+    ],
+    "type": "article",
+    "container": "Arnoldia",
+    "volume": "36",
+    "issue": "3",
+    "pages": "69–109"
+  },
+  {
+    "id": "e-0123",
+    "title": "An Illustrated Manual of British Birds",
+    "issued": "1889",
+    "identifiers": { "hathitrust": "100448239", "oclc": "78616471", "doi": "10.5962/bhl.title.13544" },
+    "contributors": [
+      {
+        "id": "a-howard-saunders",
+        "name": "Howard Saunders",
+        "role": "author",
+        "wikidata": "Q506164"
+      }
+    ],
+    "publisher": "Gurney and Jackson"
+  },
+  {
+    "id": "e-0125",
+    "title": "Sugar Maple: An American Wood",
+    "issued": "1980",
+    "identifiers": { "hathitrust": "103030992", "oclc": "6401561" },
+    "contributors": [
+      {
+        "id": "a-united-states-forest-service",
+        "name": "United States Forest Service",
+        "role": "author",
+        "wikidata": "Q1891156"
+      }
+    ],
+    "publisher": "U.S. Department of Agriculture, Forest Service"
+  },
+  {
+    "id": "e-0126",
+    "title": "Birch",
+    "issued": "1940",
+    "identifiers": { "hathitrust": "002137949", "oclc": "2752530", "lccn": "agr54000002" },
+    "contributors": [
+      {
+        "id": "a-united-states-forest-service",
+        "name": "United States Forest Service",
+        "role": "author",
+        "wikidata": "Q1891156"
+      }
+    ],
+    "publisher": "U.S. Department of Agriculture, Forest Service"
+  },
+  {
+    "id": "e-0127",
+    "title": "A Handbook of Crocus and Colchicum for Gardeners",
+    "issued": "1924",
+    "identifiers": { "hathitrust": "002010826", "oclc": "4584067", "lccn": "agr24001012" },
+    "contributors": [
+      { "id": "a-e-a-bowles", "name": "E. A. Bowles", "role": "author", "wikidata": "Q4095221" }
+    ],
+    "publisher": "M. Hopkinson"
+  },
+  {
+    "id": "e-0128",
+    "title": "The Floral Cyclus: 12 Simple Instructive Melodies Composed for the Piano",
+    "issued": "1856",
+    "identifiers": { "hathitrust": "101757298", "oclc": "68896576" },
+    "contributors": [
+      {
+        "id": "a-adolph-baumbach",
+        "name": "Adolph Baumbach",
+        "role": "author",
+        "wikidata": "Q21153774"
+      }
+    ],
+    "publisher": "S. Brainard’s Sons"
+  },
+  {
+    "id": "e-0129",
+    "title": "The Fern Lover’s Companion: A Guide for the Northeastern States and Canada",
+    "issued": "1922",
+    "identifiers": { "hathitrust": "100429762", "oclc": "6141524", "lccn": "23005467" },
+    "contributors": [{ "id": "a-george-henry-tilton", "name": "George Henry Tilton", "role": "author" }],
+    "publisher": "Little, Brown"
+  },
+  {
+    "id": "e-0131",
+    "title": "North American Fauna, No. 29: The Rabbits of North America",
+    "issued": "1909",
+    "identifiers": { "hathitrust": "007858342", "oclc": "71848387", "lccn": "78001249" },
+    "contributors": [
+      { "id": "a-e-w-nelson", "name": "E. W. Nelson", "role": "author", "wikidata": "Q536268" }
+    ],
+    "publisher": "Government Printing Office"
+  },
+  {
+    "id": "e-0133",
+    "title": "The Book of Wild Flowers: An Introduction to the Ways of Plant Life",
+    "issued": "1924",
+    "identifiers": { "hathitrust": "009164350", "oclc": "1241838", "lccn": "24031492" },
+    "publisher": "National Geographic Society"
+  },
+  {
+    "id": "e-0134",
+    "title": "British Mosses: Their Homes, Aspects, Structure, and Uses",
+    "issued": "1874",
+    "identifiers": { "internetArchive": "britishmossesthe21874trip", "oclc": "4854519" },
+    "contributors": [
+      { "id": "a-f-e-tripp", "name": "F. E. Tripp", "role": "author", "wikidata": "Q36558217" }
+    ],
+    "publisher": "George Bell and Sons"
+  },
+  {
+    "id": "e-0135",
+    "title": "Mosses With Hand-lens And Microscope: a Non-technical Hand-book of the More Common Mosses of the Northeastern United States",
+    "issued": "1900",
+    "identifiers": {
+      "hathitrust": "010668807",
+      "oclc": "1027478",
+      "lccn": "01029714",
+      "doi": "10.5962/bhl.title.33189"
+    },
+    "contributors": [
+      { "id": "a-a-j-grout", "name": "A. J. Grout", "role": "author", "wikidata": "Q21338717" }
+    ]
+  },
+  {
+    "id": "e-0136",
+    "title": "Field Evaluation of Advanced Methods of Geotechnical Instrumentation for Transit Tunneling: Final Report",
+    "issued": "1983",
+    "identifiers": { "hathitrust": "101655331", "oclc": "10178867" },
+    "publisher": "Urban Mass Transportation Administration"
+  },
+  {
+    "id": "e-0137",
+    "title": "The Origin of Continents and Oceans",
+    "issued": "1924",
+    "identifiers": { "hathitrust": "001272669", "oclc": "3010882", "wikidata": "Q3027316" },
+    "contributors": [
+      {
+        "id": "a-alfred-wegener",
+        "name": "Alfred Wegener",
+        "role": "author",
+        "wikidata": "Q76323"
+      },
+      {
+        "id": "a-j-g-a-skerl",
+        "name": "J. G. A. Skerl",
+        "role": "translator",
+        "wikidata": "Q124101378"
+      }
+    ],
+    "publisher": "E. P. Dutton"
+  },
+  {
+    "id": "e-0139",
+    "title": "Improving Duck Marshes by Weed Control",
+    "issued": "1957",
+    "identifiers": { "hathitrust": "003923103", "oclc": "1695369", "lccn": "41051406" },
+    "contributors": [
+      { "id": "a-alex-c-martin", "name": "Alex C. Martin", "role": "author" },
+      { "id": "a-ray-c-erickson", "name": "Ray C. Erickson", "role": "author" },
+      { "id": "a-john-h-steenis", "name": "John H. Steenis", "role": "author" }
+    ],
+    "publisher": "U.S. Department of the Interior, Fish and Wildlife Service"
+  },
+  {
+    "id": "e-0140",
+    "title": "The Silva of North America, vol. 4",
+    "publisher": "Houghton Mifflin",
+    "issued": "1892",
+    "identifiers": {
+      "hathitrust": "001494765",
+      "oclc": "1439327",
+      "lccn": "99000211",
+      "wikidata": "Q6145180"
+    },
+    "contributors": [
+      {
+        "id": "a-charles-sprague-sargent",
+        "name": "Charles Sprague Sargent",
+        "wikidata": "Q1066128",
+        "role": "author"
+      }
+    ]
+  },
+  {
+    "id": "e-0141",
+    "title": "Atlas of United States Trees, vol. 4",
+    "issued": "1976",
+    "identifiers": { "hathitrust": "009818689", "lccn": "79653298", "wikidata": "Q138452652" },
+    "contributors": [
+      {
+        "id": "a-elbert-l-little-jr",
+        "name": "Elbert L. Little Jr.",
+        "role": "author",
+        "wikidata": "Q2917869"
+      }
+    ],
+    "publisher": "U.S. Department of Agriculture, Forest Service"
+  },
+  {
+    "id": "e-0142",
+    "title": "Hough’s Encyclopaedia of American Woods",
+    "issued": "1957",
+    "identifiers": { "hathitrust": "003143342", "oclc": "1268560", "lccn": "57010592" },
+    "contributors": [
+      {
+        "id": "a-e-s-harrar",
+        "name": "E. S. Harrar",
+        "role": "author",
+        "wikidata": "Q133650274"
+      }
+    ],
+    "publisher": "Robert Speller & Sons"
+  },
+  {
+    "id": "e-0143",
+    "title": "The Red and White Currants",
+    "issued": "1923",
+    "identifiers": { "hathitrust": "011465852", "oclc": "18840173" },
+    "publisher": "Ohio Agricultural Experiment Station"
+  },
+  {
+    "id": "e-0144",
+    "title": "Currants and Gooseberries: Their Culture and Relation to White-Pine Blister Rust",
+    "issued": "1929-09",
+    "identifiers": { "hathitrust": "000505320", "oclc": "1696411", "lccn": "agr16000325" },
+    "publisher": "U.S. Department of Agriculture"
+  },
+  {
+    "id": "e-0145",
+    "type": "article",
+    "title": "Out of America: Tracing the Genetic Footprints of the Global Diffusion of Maize",
+    "container": "Theoretical and Applied Genetics",
+    "volume": "126",
+    "pages": "2671–2682",
+    "issued": "2013",
+    "identifiers": { "doi": "10.1007/s00122-013-2164-z" }
+  },
+  {
+    "id": "e-0146",
+    "title": "Directions for Blueberry Culture",
+    "issued": "1921",
+    "identifiers": { "hathitrust": "100199018", "oclc": "9452320" },
+    "contributors": [
+      {
+        "id": "a-frederick-v-coville",
+        "name": "Frederick V. Coville",
+        "role": "author",
+        "wikidata": "Q535104"
+      }
+    ],
+    "publisher": "Government Printing Office"
+  },
+  {
+    "id": "e-0147",
+    "title": "Flora Conspicua: A Selection of the Most Ornamental Flowering, Hardy, Exotic and Indigenous Trees, Shrubs, and Herbaceous plants, for Embellishing Flower-Gardens and Pleasure-Grounds",
+    "issued": "1826",
+    "identifiers": {
+      "internetArchive": "floraconspicuase00morr",
+      "openlibrary": "OL13520643M",
+      "lccn": "11032777",
+      "doi": "10.5962/bhl.title.7623"
+    },
+    "contributors": [
+      {
+        "id": "a-richard-morris",
+        "name": "Richard Morris",
+        "role": "author",
+        "wikidata": "Q133933920"
+      }
+    ],
+    "publisher": "Longman"
+  },
+  {
+    "id": "e-0148",
+    "title": "Atlas of United States Trees, vol. 1",
+    "issued": "1971",
+    "identifiers": { "internetArchive": "CAT87209954", "lccn": "79653298", "wikidata": "Q138452652" },
+    "contributors": [
+      {
+        "id": "a-elbert-l-little-jr",
+        "name": "Elbert L. Little Jr.",
+        "role": "author",
+        "wikidata": "Q2917869"
+      }
+    ],
+    "publisher": "U.S. Department of Agriculture, Forest Service"
+  },
+  {
+    "id": "e-0149",
+    "title": "The Natural History of Carolina, Florida and the Bahama Islands",
+    "issued": "1729",
+    "identifiers": {
+      "internetArchive": "naturalhistoryCC1V1Cate",
+      "lccn": "agr02000176",
+      "doi": "10.5962/bhl.title.62015"
+    },
+    "contributors": [
+      {
+        "id": "a-mark-catesby",
+        "name": "Mark Catesby",
+        "role": "author",
+        "wikidata": "Q334914"
+      }
+    ]
+  },
+  {
+    "id": "e-0150",
+    "type": "book",
+    "title": "The North American sylva, or A description of the forest trees of the United States, Canada and Nova Scotia",
+    "issued": "1819",
+    "identifiers": {
+      "internetArchive": "northamericansyl01michin",
+      "oclc": "4598632",
+      "openlibrary": "OL24158910M",
+      "lccn": "agr28000778",
+      "doi": "10.5962/bhl.title.42243"
+    },
+    "contributors": [
+      {
+        "id": "a-francois-andre-michaux",
+        "name": "François André Michaux",
+        "role": "author",
+        "wikidata": "Q2986883"
+      }
+    ],
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0151",
+    "title": "The Silva of North America, vol. 7",
+    "publisher": "Houghton Mifflin",
+    "issued": "1895",
+    "identifiers": {
+      "hathitrust": "001494765",
+      "oclc": "1439327",
+      "lccn": "99000211",
+      "wikidata": "Q6145180"
+    },
+    "contributors": [
+      {
+        "id": "a-charles-sprague-sargent",
+        "name": "Charles Sprague Sargent",
+        "wikidata": "Q1066128",
+        "role": "author"
+      }
+    ]
+  },
+  {
+    "id": "e-0152",
+    "type": "article",
+    "title": "Studies among the Snow Crystals during the Winter of 1901–2, with Additional Data Collected during Previous Winters",
+    "container": "Monthly Weather Review",
+    "volume": "30",
+    "pages": "607–616",
+    "issued": "1902",
+    "identifiers": { "doi": "10.1175/1520-0493-30.13.607" }
+  },
+  {
+    "id": "e-0153",
+    "title": "A Flora of the State of New-York",
+    "issued": "1843",
+    "identifiers": {
+      "internetArchive": "mobot31753002739826",
+      "doi": "10.5962/bhl.title.41405",
+      "wikidata": "Q21082392"
+    },
+    "type": "book",
+    "volume": "1",
+    "contributors": [
+      { "id": "a-john-torrey", "name": "John Torrey", "role": "author", "wikidata": "Q1346660" }
+    ],
+    "publisher": "Carroll and Cook"
+  },
+  {
+    "id": "e-0154",
+    "title": "Autumnal Leaves",
+    "issued": "1885",
+    "identifiers": { "hathitrust": "006610218", "oclc": "12747619" },
+    "type": "book",
+    "contributors": [
+      {
+        "id": "a-francis-george-heath",
+        "name": "Francis George Heath",
+        "role": "author",
+        "wikidata": "Q105764193"
+      }
+    ],
+    "publisher": "Kegan Paul, Trench, & Co.",
+    "original-date": "1881",
+    "edition": "3rd ed."
+  },
+  {
+    "id": "e-0155",
+    "type": "book",
+    "title": "The Jade Mountain: A Chinese Anthology",
+    "contributors": [
+      { "id": "a-li-shangyin", "name": "Li Shangyin", "role": "author", "wikidata": "Q203782" },
+      {
+        "id": "a-witter-bynner",
+        "name": "Witter Bynner",
+        "role": "translator",
+        "wikidata": "Q2586777"
+      },
+      {
+        "id": "a-kiang-kang-hu",
+        "name": "Kiang Kang-hu",
+        "role": "translator",
+        "wikidata": "Q466306"
+      }
+    ],
+    "publisher": "Alfred A. Knopf",
+    "issued": "1929",
+    "original-date": "0850~",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "jademountainchin00heng",
+      "oclc": "20143640",
+      "openlibrary": "OL24441208M"
+    },
+    "rightsNote": "Public domain in the United States (published 1929). Bynner died in 1968, so the translation is still in copyright where the term is the author's life plus 70 years."
+  },
+  {
+    "id": "e-0156",
+    "type": "book",
+    "title": "The Upanishads, Part II (Sacred Books of the East 15)",
+    "contributors": [
+      {
+        "id": "a-f-max-muller",
+        "name": "F. Max Müller",
+        "role": "translator",
+        "wikidata": "Q60074"
+      }
+    ],
+    "publisher": "Clarendon Press",
+    "issued": "1884",
+    "original-date": "-0700~",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "wg915" }
+  },
+  {
+    "id": "e-0157",
+    "type": "article",
+    "title": "On Dust, Fogs, and Clouds",
+    "contributors": [
+      { "id": "a-john-aitken", "name": "John Aitken", "role": "author", "wikidata": "Q1694481" }
+    ],
+    "container": "Nature",
+    "volume": "23",
+    "pages": "195–197",
+    "issued": "1880-12-30",
+    "original-date": "1880",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "doi": "10.1038/023195d0", "internetArchive": "paper-doi-10_1038_023195d0" },
+    "rightsNote": "An abstract of Aitken's paper, supplied to Nature by the Royal Society of Edinburgh; the full paper is in its Transactions, vol. 30."
+  },
+  {
+    "id": "e-0158",
+    "type": "book",
+    "title": "Fears in Solitude ... and Frost at Midnight",
+    "contributors": [
+      {
+        "id": "a-samuel-taylor-coleridge",
+        "name": "Samuel Taylor Coleridge",
+        "role": "author",
+        "wikidata": "Q82409"
+      }
+    ],
+    "publisher": "J. Johnson",
+    "issued": "1798",
+    "original-date": "1798",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "fearsinsolitudew00cole",
+      "oclc": "3780109",
+      "openlibrary": "OL13562830M",
+      "lccn": "22009804"
+    }
+  },
+  {
+    "id": "e-0159",
+    "type": "book",
+    "title": "An Essay on Dew, and Several Appearances Connected with It",
+    "contributors": [
+      {
+        "id": "a-william-charles-wells",
+        "name": "William Charles Wells",
+        "role": "author",
+        "wikidata": "Q3180413"
+      }
+    ],
+    "publisher": "Taylor and Hessey",
+    "issued": "1814",
+    "original-date": "1814",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "b21299742" }
+  },
+  {
+    "id": "e-0160",
+    "type": "book",
+    "title": "Among the Millet, and Other Poems",
+    "contributors": [
+      {
+        "id": "a-archibald-lampman",
+        "name": "Archibald Lampman",
+        "role": "author",
+        "wikidata": "Q2228698"
+      }
+    ],
+    "publisher": "J. Durie and Son",
+    "issued": "1888",
+    "original-date": "1888",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "amongmilletother00lampuoft", "openlibrary": "OL7232206M" }
+  },
+  {
+    "id": "e-0161",
+    "title": "Album primo-avrilesque",
+    "issued": "1897",
+    "identifiers": { "internetArchive": "AlbumPrimoAvrilesqueAlphonseAllaisAllaisAlphonseBtv1b86263801" }
+  },
+  { "id": "e-0162", "title": "Popular Science Monthly, vol. 13", "issued": "1878" },
+  {
+    "id": "e-0163",
+    "title": "The Book of Life; or, The Spiritual, Social, and Physical Constitution of Man",
+    "publisher": "Sivartha Publishing",
+    "issued": "1898",
+    "identifiers": { "hathitrust": "006517826", "oclc": "30136548" }
+  },
+  {
+    "id": "e-0164",
+    "title": "Nature Through Microscope & Camera",
+    "publisher": "Religious Tract Society",
+    "issued": "1905",
+    "identifiers": { "hathitrust": "100114882", "oclc": "1563671" }
+  },
+  { "id": "e-0165", "title": "The Natural System of Colours", "issued": "1766" },
+  {
+    "id": "e-0166",
+    "title": "Animal Locomotion, vol. 7",
+    "issued": "1887",
+    "identifiers": { "hathitrust": "100765852", "oclc": "3158631", "lccn": "10034162" }
+  },
+  {
+    "id": "e-0167",
+    "title": "Fragments of Science: A Series of Detached Essays, Addresses, and Reviews, vol. 1",
+    "publisher": "Longmans, Green, and Co.",
+    "issued": "1879",
+    "identifiers": { "hathitrust": "006520989", "oclc": "3510675", "internetArchive": "b21902227_0001" }
+  },
+  {
+    "id": "e-0168",
+    "type": "book",
+    "title": "The Natural History of the Rarer Lepidopterous Insects of Georgia",
+    "contributors": [
+      {
+        "id": "a-james-edward-smith",
+        "name": "James Edward Smith",
+        "role": "author",
+        "wikidata": "Q458004"
+      },
+      {
+        "id": "a-john-abbot",
+        "name": "John Abbot",
+        "role": "illustrator",
+        "wikidata": "Q303380"
+      }
+    ],
+    "publisher": "J. Edwards",
+    "issued": "1797",
+    "identifiers": { "lccn": "agr04003607", "openlibrary": "OL234364M", "doi": "10.5962/bhl.title.201" }
+  },
+  {
+    "id": "e-0169",
+    "type": "book",
+    "title": "Handbook of the Trees of New England",
+    "contributors": [
+      {
+        "id": "a-lorin-l-dame",
+        "name": "Lorin L. Dame",
+        "role": "author",
+        "wikidata": "Q18911198"
+      },
+      { "id": "a-henry-brooks", "name": "Henry Brooks", "role": "author" }
+    ],
+    "publisher": "Ginn & Company",
+    "issued": "1902",
+    "identifiers": { "hathitrust": "009259240", "oclc": "1039077" }
+  },
+  {
+    "id": "e-0170",
+    "type": "article",
+    "title": "The Management of Extracellular Ice by Petioles of Frost-resistant Herbaceous Plants",
+    "container": "Annals of Botany",
+    "volume": "94",
+    "issue": "5",
+    "pages": "665–674",
+    "contributors": [
+      { "id": "a-m-e-mccully", "name": "M. E. McCully", "role": "author" },
+      { "id": "a-m-j-canny", "name": "M. J. Canny", "role": "author" },
+      { "id": "a-c-x-huang", "name": "C. X. Huang", "role": "author" }
+    ],
+    "issued": "2004",
+    "identifiers": { "doi": "10.1093/aob/mch191" }
+  },
+  {
+    "id": "e-0171",
+    "type": "book",
+    "title": "Birch and Evergreens",
+    "publisher": "Nordstrom Nurseries",
+    "issued": "1951",
+    "contributors": [{ "id": "a-nordstrom-nurseries", "name": "Nordstrom Nurseries", "role": "author" }],
+    "identifiers": { "oclc": "1289070375", "internetArchive": "CAT31393429" }
+  },
+  {
+    "id": "e-0172",
+    "type": "book",
+    "title": "Atlas international des nuages",
+    "publisher": "Gauthier-Villars et Fils",
+    "issued": "1896"
+  },
+  {
+    "id": "e-0173",
+    "type": "book",
+    "title": "International Atlas of Clouds and of States of the Sky",
+    "publisher": "Office National Météorologique",
+    "issued": "1930",
+    "identifiers": {
+      "lccn": "34008607",
+      "openlibrary": "OL25595394M",
+      "internetArchive": "internationalatl00inte"
+    }
+  },
+  {
+    "id": "e-0174",
+    "type": "book",
+    "title": "International Cloud Atlas, vol. 2",
+    "publisher": "World Meteorological Organization",
+    "issued": "1987",
+    "contributors": [
+      {
+        "id": "a-world-meteorological-organization",
+        "name": "World Meteorological Organization",
+        "role": "author",
+        "wikidata": "Q170424"
+      }
+    ]
+  },
+  {
+    "id": "e-0175",
+    "type": "book",
+    "title": "A Monograph of the Genus Crocus",
+    "contributors": [{ "id": "a-george-maw", "name": "George Maw", "role": "author", "wikidata": "Q5877899" }],
+    "publisher": "Dulau",
+    "issued": "1886",
+    "identifiers": {
+      "oclc": "4326630",
+      "lccn": "agr17000751",
+      "openlibrary": "OL23639558M",
+      "internetArchive": "monographofgenus00mawg",
+      "doi": "10.5962/bhl.title.15481"
+    }
+  },
+  {
+    "id": "e-0176",
+    "type": "book",
+    "title": "Peter Rabbit and His Pa",
+    "contributors": [
+      { "id": "a-louise-a-field", "name": "Louise A. Field", "role": "author" },
+      { "id": "a-virginia-albert", "name": "Virginia Albert", "role": "illustrator" }
+    ],
+    "publisher": "Saalfield Publishing",
+    "issued": "1916",
+    "identifiers": { "hathitrust": "005062892", "oclc": "3695931" }
+  },
+  {
+    "id": "e-0177",
+    "type": "book",
+    "title": "Guidebook to Field Trips in Southeastern New England (MA-NH-RI)",
+    "contributors": [
+      {
+        "id": "a-margaret-d-thompson",
+        "name": "Margaret D. Thompson",
+        "role": "editor",
+        "wikidata": "Q102403470"
+      }
+    ],
+    "publisher": "New England Intercollegiate Geological Conference",
+    "issued": "2014",
+    "identifiers": { "oclc": "913438596", "openlibrary": "OL62418013M" }
+  },
+  {
+    "id": "e-0178",
+    "type": "book",
+    "title": "Répertoire de couleurs pour aider à la détermination des couleurs des fleurs, des feuillages et des fruits",
+    "publisher": "Oberthür",
+    "issued": "1905",
+    "identifiers": {
+      "oclc": "1515539",
+      "lccn": "agr05000903",
+      "openlibrary": "OL234419M",
+      "internetArchive": "rpertoiredecoule00soci"
+    },
+    "contributors": [
+      {
+        "id": "a-societe-francaise-des-chrysanthemistes",
+        "name": "Société Française des Chrysanthémistes",
+        "role": "author"
+      },
+      {
+        "id": "a-rene-oberthur",
+        "name": "René Oberthür",
+        "role": "author",
+        "wikidata": "Q3426696"
+      }
+    ]
+  },
+  {
+    "id": "e-0179",
+    "type": "article",
+    "title": "The Production of a New Extracellular Putative Long-Chain Saturated Polyester by Smooth Variants of Mycobacterium vaccae Interferes with Th1-Cytokine Production",
+    "contributors": [
+      {
+        "id": "a-elisabeth-rodriguez-guell",
+        "name": "Elisabeth Rodríguez-Güell",
+        "role": "author"
+      },
+      { "id": "a-gemma-agusti", "name": "Gemma Agustí", "role": "author" },
+      { "id": "a-merce-corominas", "name": "Mercè Corominas", "role": "author" },
+      { "id": "a-pere-joan-cardona", "name": "Pere-Joan Cardona", "role": "author" },
+      { "id": "a-isidre-casals", "name": "Isidre Casals", "role": "author" },
+      { "id": "a-teodor-parella", "name": "Teodor Parella", "role": "author" },
+      { "id": "a-marco-antonio-sempere", "name": "Marco-Antonio Sempere", "role": "author" },
+      { "id": "a-marina-luquin", "name": "Marina Luquin", "role": "author" },
+      { "id": "a-esther-julian", "name": "Esther Julián", "role": "author" }
+    ],
+    "container": "Antonie van Leeuwenhoek",
+    "volume": "90",
+    "issue": "1",
+    "pages": "93–108",
+    "issued": "2006",
+    "identifiers": { "doi": "10.1007/s10482-006-9062-1" }
+  },
+  {
+    "id": "e-0180",
+    "type": "book",
+    "title": "An Illustrated Catalogue of American Insect Galls",
+    "contributors": [{ "id": "a-e-p-felt", "name": "E. P. Felt", "role": "editor", "wikidata": "Q5382324" }],
+    "publisher": "Rensselaer",
+    "issued": "1915",
+    "identifiers": {
+      "hathitrust": "001506820",
+      "oclc": "3724581",
+      "lccn": "agr15001070",
+      "internetArchive": "illustratedcatal00thompso",
+      "doi": "10.5962/bhl.title.9342"
+    }
+  },
+  {
+    "id": "e-0181",
+    "type": "book",
+    "title": "Fifty Common Plant Galls of the Chicago Area",
+    "contributors": [
+      {
+        "id": "a-carl-f-gronemann",
+        "name": "Carl F. Gronemann",
+        "role": "author",
+        "wikidata": "Q124060582"
+      }
+    ],
+    "publisher": "Field Museum of Natural History",
+    "issued": "1930",
+    "identifiers": { "hathitrust": "006910411", "oclc": "2334206" }
+  },
+  {
+    "id": "e-0183",
+    "type": "book",
+    "title": "Annals of the Astronomical Observatory of Harvard College, vol. 8",
+    "publisher": "John Wilson and Son",
+    "issued": "1876"
+  },
+  {
+    "id": "e-0184",
+    "type": "article",
+    "title": "Historical Sunspot Records",
+    "contributors": [
+      { "id": "a-rainer-arlt", "name": "Rainer Arlt", "role": "author" },
+      { "id": "a-jose-m-vaquero", "name": "José M. Vaquero", "role": "author" }
+    ],
+    "container": "Living Reviews in Solar Physics",
+    "volume": "17",
+    "issue": "1",
+    "issued": "2020",
+    "identifiers": { "doi": "10.1007/s41116-020-0023-y" }
+  },
+  {
+    "id": "e-0185",
+    "type": "book",
+    "title": "Fruit Culture, vol. 2",
+    "publisher": "International Textbook Company",
+    "issued": "1913",
+    "identifiers": { "hathitrust": "100124215", "oclc": "16271106" }
+  },
+  {
+    "id": "e-0186",
+    "type": "book",
+    "title": "Indian Corn (Zea mays): Production, Selection, Preservation, and Germination of Its Seed, and General Principles of Planting",
+    "contributors": [
+      {
+        "id": "a-george-ashley-crosthwait",
+        "name": "George Ashley Crosthwait",
+        "role": "author"
+      }
+    ],
+    "publisher": "University of Illinois College of Agriculture",
+    "issued": "1903",
+    "identifiers": { "hathitrust": "100179353", "oclc": "421153485" }
+  },
+  {
+    "id": "e-0187",
+    "type": "article",
+    "title": "The Observed Motion and Duration of the Radiant Point of the Perseids",
+    "contributors": [
+      {
+        "id": "a-w-f-denning",
+        "name": "W. F. Denning",
+        "role": "author",
+        "wikidata": "Q594112"
+      }
+    ],
+    "container": "Monthly Notices of the Royal Astronomical Society",
+    "volume": "62",
+    "issue": "2",
+    "pages": "161–169",
+    "issued": "1901-12",
+    "identifiers": { "doi": "10.1093/mnras/62.2.161" }
+  },
+  {
+    "id": "e-0188",
+    "type": "article",
+    "title": "The August Perseïds, 1877",
+    "contributors": [
+      {
+        "id": "a-w-f-denning",
+        "name": "W. F. Denning",
+        "role": "author",
+        "wikidata": "Q594112"
+      }
+    ],
+    "container": "The Observatory",
+    "volume": "1",
+    "pages": "164–166",
+    "issued": "1877-09"
+  },
+  {
+    "id": "e-0189",
+    "type": "book",
+    "title": "La plante et ses applications ornementales",
+    "contributors": [
+      {
+        "id": "a-eugene-grasset",
+        "name": "Eugène Grasset",
+        "role": "editor",
+        "wikidata": "Q524154"
+      }
+    ],
+    "publisher": "Librairie Centrale des Beaux-Arts",
+    "issued": "1896",
+    "identifiers": {
+      "oclc": "25882386",
+      "openlibrary": "OL25591928M",
+      "internetArchive": "planteetsesappl00Gras",
+      "doi": "10.5962/bhl.title.79486"
+    }
+  },
+  {
+    "id": "e-0190",
+    "type": "article",
+    "title": "A Proposed Subspecific Classification for Cucurbita pepo",
+    "contributors": [{ "id": "a-harry-s-paris", "name": "Harry S. Paris", "role": "author" }],
+    "container": "Phytologia",
+    "volume": "61",
+    "issue": "3",
+    "pages": "133–138",
+    "issued": "1986-11"
+  },
+  {
+    "id": "e-0191",
+    "type": "book",
+    "title": "The Drawings of Antoine Nicolas Duchesne for His Natural History of the Gourds",
+    "contributors": [
+      {
+        "id": "a-antoine-nicolas-duchesne",
+        "name": "Antoine Nicolas Duchesne",
+        "role": "author",
+        "wikidata": "Q586815"
+      },
+      { "id": "a-harry-s-paris", "name": "Harry S. Paris", "role": "editor" }
+    ],
+    "publisher": "Publications scientifiques du Muséum",
+    "issued": "2007"
+  },
+  {
+    "id": "e-0192",
+    "type": "article",
+    "title": "First Known Image of Cucurbita in Europe, 1503–1508",
+    "contributors": [
+      { "id": "a-harry-s-paris", "name": "Harry S. Paris", "role": "author" },
+      { "id": "a-marie-christine-daunay", "name": "Marie-Christine Daunay", "role": "author" },
+      { "id": "a-michel-pitrat", "name": "Michel Pitrat", "role": "author" },
+      {
+        "id": "a-jules-janick",
+        "name": "Jules Janick",
+        "role": "author",
+        "wikidata": "Q61151060"
+      }
+    ],
+    "container": "Annals of Botany",
+    "volume": "98",
+    "issue": "1",
+    "pages": "41–47",
+    "issued": "2006-07",
+    "identifiers": { "doi": "10.1093/aob/mcl082" }
+  },
+  {
+    "id": "e-0193",
+    "type": "article",
+    "title": "Medieval Emergence of Sweet Melons, Cucumis melo (Cucurbitaceae)",
+    "contributors": [
+      { "id": "a-harry-s-paris", "name": "Harry S. Paris", "role": "author" },
+      { "id": "a-zohar-amar", "name": "Zohar Amar", "role": "author", "wikidata": "Q8073446" },
+      { "id": "a-efraim-lev", "name": "Efraim Lev", "role": "author", "wikidata": "Q12404175" }
+    ],
+    "container": "Annals of Botany",
+    "volume": "110",
+    "issue": "1",
+    "pages": "23–33",
+    "issued": "2012-05",
+    "identifiers": { "doi": "10.1093/aob/mcs098" }
+  },
+  {
+    "id": "e-0194",
+    "type": "article",
+    "title": "Medieval Iconography of Watermelons in Mediterranean Europe",
+    "contributors": [
+      { "id": "a-harry-s-paris", "name": "Harry S. Paris", "role": "author" },
+      { "id": "a-marie-christine-daunay", "name": "Marie-Christine Daunay", "role": "author" },
+      {
+        "id": "a-jules-janick",
+        "name": "Jules Janick",
+        "role": "author",
+        "wikidata": "Q61151060"
+      }
+    ],
+    "container": "Annals of Botany",
+    "volume": "112",
+    "issue": "5",
+    "pages": "867–879",
+    "issued": "2013",
+    "identifiers": { "doi": "10.1093/aob/mct151" }
+  },
+  {
+    "id": "e-0195",
+    "type": "book",
+    "title": "American Medical Botany, Being a Collection of the Native Medicinal Plants of the United States, vol. 2",
+    "contributors": [
+      {
+        "id": "a-jacob-bigelow",
+        "name": "Jacob Bigelow",
+        "role": "author",
+        "wikidata": "Q1236142"
+      }
+    ],
+    "publisher": "Cummings and Hilliard",
+    "issued": "1818",
+    "identifiers": { "internetArchive": "mobot31753000788221" },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0197",
+    "type": "article",
+    "title": "Light Your Candy",
+    "container": "ChemMatters",
+    "pages": "10–12",
+    "contributors": [{ "id": "a-linda-m-sweeting", "name": "Linda M. Sweeting", "role": "author" }],
+    "issued": "1990-10",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0198",
+    "type": "book",
+    "title": "Medicinal Plants, vol. 3",
+    "contributors": [
+      {
+        "id": "a-robert-bentley",
+        "name": "Robert Bentley",
+        "role": "author",
+        "wikidata": "Q2635211"
+      },
+      {
+        "id": "a-henry-trimen",
+        "name": "Henry Trimen",
+        "role": "author",
+        "wikidata": "Q2462643"
+      }
+    ],
+    "publisher": "J. & A. Churchill",
+    "issued": "1880",
+    "identifiers": { "hathitrust": "102985898", "oclc": "761372129" },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0199",
+    "type": "book",
+    "title": "Traherne’s Poems of Felicity",
+    "contributors": [
+      {
+        "id": "a-thomas-traherne",
+        "name": "Thomas Traherne",
+        "role": "author",
+        "wikidata": "Q2044035"
+      },
+      { "id": "a-h-i-bell", "name": "H. I. Bell", "role": "editor", "wikidata": "Q5989584" }
+    ],
+    "publisher": "Clarendon Press",
+    "issued": "1910",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "cihm_991945", "openlibrary": "OL25514597M", "oclc": "150605566" }
+  },
+  {
+    "id": "e-0200",
+    "type": "book",
+    "title": "Poems of Gerard Manley Hopkins, Now First Published",
+    "contributors": [
+      {
+        "id": "a-gerard-manley-hopkins",
+        "name": "Gerard Manley Hopkins",
+        "role": "author",
+        "wikidata": "Q313693"
+      },
+      {
+        "id": "a-robert-bridges",
+        "name": "Robert Bridges",
+        "role": "editor",
+        "wikidata": "Q925991"
+      }
+    ],
+    "publisher": "Humphrey Milford",
+    "issued": "1918",
+    "original-date": "1918",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "poemsofgerardman030114mbp" }
+  },
+  {
+    "id": "e-0201",
+    "type": "book",
+    "title": "Poems",
+    "contributors": [
+      {
+        "id": "a-ralph-waldo-emerson",
+        "name": "Ralph Waldo Emerson",
+        "role": "author",
+        "wikidata": "Q48226"
+      }
+    ],
+    "publisher": "Chapman, Brothers",
+    "issued": "1847",
+    "original-date": "1841",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "poemsemer00emeruoft", "openlibrary": "OL17945595M" }
+  },
+  {
+    "id": "e-0202",
+    "type": "book",
+    "title": "Mark Twain’s Speeches",
+    "contributors": [
+      { "id": "a-mark-twain", "name": "Mark Twain", "role": "author", "wikidata": "Q7245" },
+      {
+        "id": "a-william-dean-howells",
+        "name": "William Dean Howells",
+        "role": "introduction",
+        "wikidata": "Q526709"
+      }
+    ],
+    "publisher": "Harper & Brothers",
+    "issued": "1910",
+    "original-date": "1876",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "marktwainsspeech00twaiuoft", "openlibrary": "OL7199494M" }
+  },
+  {
+    "id": "e-0203",
+    "type": "book",
+    "title": "The Writings of Benjamin Franklin, vol. 9",
+    "contributors": [
+      {
+        "id": "a-benjamin-franklin",
+        "name": "Benjamin Franklin",
+        "role": "author",
+        "wikidata": "Q34969"
+      },
+      {
+        "id": "a-albert-henry-smyth",
+        "name": "Albert Henry Smyth",
+        "role": "editor",
+        "wikidata": "Q94511883"
+      }
+    ],
+    "publisher": "Macmillan",
+    "issued": "1906",
+    "original-date": "1784",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "writingsofbenjam09franuoft" }
+  },
+  {
+    "id": "e-0204",
+    "type": "book",
+    "title": "A Key into the Language of America",
+    "contributors": [
+      {
+        "id": "a-roger-williams",
+        "name": "Roger Williams",
+        "role": "author",
+        "wikidata": "Q391591"
+      }
+    ],
+    "publisher": "Gregory Dexter",
+    "issued": "1643",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "keyintolanguageo02will",
+      "oclc": "725882625",
+      "openlibrary": "OL25273820M",
+      "wikidata": "Q4657544"
+    }
+  },
+  {
+    "id": "e-0205",
+    "type": "book",
+    "title": "Journal, vol. 11",
+    "contributors": [
+      {
+        "id": "a-henry-david-thoreau",
+        "name": "Henry David Thoreau",
+        "role": "author",
+        "wikidata": "Q131149"
+      },
+      {
+        "id": "a-bradford-torrey",
+        "name": "Bradford Torrey",
+        "role": "editor",
+        "wikidata": "Q2923472"
+      }
+    ],
+    "publisher": "Houghton Mifflin",
+    "issued": "1906",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "writingsofhenryd17thorrich", "oclc": "507346", "lccn": "06004618" }
+  },
+  {
+    "id": "e-0206",
+    "title": "The American Flora, or, History of Plants and Wild Flowers, vol. 4",
+    "publisher": "Hull & Spencer",
+    "issued": "1855",
+    "identifiers": { "internetArchive": "americanfloraorh41855stro", "oclc": "4908737" }
+  },
+  {
+    "id": "e-0207",
+    "identifiers": {
+      "internetArchive": "journalsofcaptai00lewirich",
+      "oclc": "56934244",
+      "openlibrary": "OL6590313M",
+      "lccn": "16019656"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0208",
+    "identifiers": { "hathitrust": "001503354", "oclc": "610486", "lccn": "00005916" },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0209",
+    "identifiers": { "hathitrust": "009596582", "oclc": "10318677", "lccn": "01000584" },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0210",
+    "type": "book",
+    "title": "Underneath the Bough",
+    "contributors": [
+      {
+        "id": "a-michael-field",
+        "name": "Michael Field",
+        "role": "author",
+        "wikidata": "Q839369"
+      }
+    ],
+    "publisher": "Thomas B. Mosher",
+    "issued": "1898",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "hathitrust": "100323963",
+      "oclc": "4376036",
+      "lccn": "98001110",
+      "openlibrary": "OL23352920M",
+      "internetArchive": "underneathboughb00fielrich"
+    }
+  },
+  {
+    "id": "e-0211",
+    "type": "book",
+    "title": "Collected Poems",
+    "contributors": [
+      {
+        "id": "a-edward-thomas",
+        "name": "Edward Thomas",
+        "role": "author",
+        "wikidata": "Q1293865"
+      },
+      {
+        "id": "a-walter-de-la-mare",
+        "name": "Walter de la Mare",
+        "role": "foreword",
+        "wikidata": "Q981086"
+      }
+    ],
+    "publisher": "Thomas Seltzer",
+    "issued": "1921",
+    "original-date": "1918",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "006154069", "oclc": "962954", "lccn": "21018244" }
+  },
+  {
+    "id": "e-0212",
+    "type": "book",
+    "title": "Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi",
+    "contributors": [
+      {
+        "id": "a-charles-mcilvaine",
+        "name": "Charles McIlvaine",
+        "role": "author",
+        "wikidata": "Q5080838"
+      },
+      { "id": "a-robert-k-macadam", "name": "Robert K. Macadam", "role": "author" }
+    ],
+    "publisher": "Bowen-Merrill",
+    "issued": "1902",
+    "original-date": "1900",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "toadstoolsmushro00mcil",
+      "openlibrary": "OL24870552M",
+      "lccn": "07040811",
+      "doi": "10.5962/bhl.title.1638"
+    }
+  },
+  {
+    "id": "e-0213",
+    "type": "book",
+    "title": "The Forms of Water in Clouds and Rivers, Ice and Glaciers, 3rd ed.",
+    "contributors": [
+      {
+        "id": "a-john-tyndall",
+        "name": "John Tyndall",
+        "role": "author",
+        "wikidata": "Q360808"
+      }
+    ],
+    "publisher": "Henry S. King",
+    "issued": "1873",
+    "original-date": "1872",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "in.ernet.dli.2015.43950" }
+  },
+  {
+    "id": "e-0214",
+    "type": "book",
+    "title": "A Treatise on Some of the Insects Injurious to Vegetation, new edition",
+    "contributors": [
+      {
+        "id": "a-thaddeus-william-harris",
+        "name": "Thaddeus William Harris",
+        "role": "author",
+        "wikidata": "Q839975"
+      },
+      {
+        "id": "a-charles-l-flint",
+        "name": "Charles L. Flint",
+        "role": "editor",
+        "wikidata": "Q5079939"
+      }
+    ],
+    "publisher": "Crosby and Nichols",
+    "issued": "1862",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "treatiseonso00harr", "oclc": "657422", "lccn": "06031138" }
+  },
+  {
+    "id": "e-0215",
+    "type": "book",
+    "title": "A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States",
+    "contributors": [
+      {
+        "id": "a-edward-howe-forbush",
+        "name": "Edward Howe Forbush",
+        "role": "author",
+        "wikidata": "Q5343521"
+      }
+    ],
+    "publisher": "Massachusetts State Board of Agriculture",
+    "issued": "1912",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "historyofgame00forb", "oclc": "1261989", "lccn": "12033596" }
+  },
+  {
+    "id": "e-0216",
+    "type": "book",
+    "title": "The Boston Cooking-School Cook Book",
+    "contributors": [{ "id": "a-fannie-merritt-farmer", "name": "Fannie Merritt Farmer", "role": "author" }],
+    "publisher": "Little, Brown",
+    "issued": "1896",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "bostoncookingsc00collgoog",
+      "oclc": "3531608",
+      "openlibrary": "OL20591016M",
+      "lccn": "01006794"
+    }
+  },
+  {
+    "id": "e-0217",
+    "type": "book",
+    "title": "Our Native Ferns and Their Allies, 4th ed., revised",
+    "contributors": [
+      {
+        "id": "a-lucien-marcus-underwood",
+        "name": "Lucien Marcus Underwood",
+        "role": "author",
+        "wikidata": "Q3038765"
+      }
+    ],
+    "publisher": "Henry Holt",
+    "issued": "1893",
+    "original-date": "1881",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "ournativefernsa02undegoog",
+      "oclc": "123149547",
+      "openlibrary": "OL20487104M"
+    }
+  },
+  {
+    "id": "e-0218",
+    "title": "Illustrations of British Fungi (Hymenomycetes), vol. 2",
+    "issued": "1881/1891",
+    "identifiers": { "hathitrust": "001497492", "oclc": "6388296", "lccn": "01018108" }
+  },
+  {
+    "id": "e-0219",
+    "title": "The Cankerworms (USDA Department Bulletin 1238)",
+    "publisher": "U.S. Department of Agriculture",
+    "issued": "1924",
+    "identifiers": {
+      "internetArchive": "cankerworms1238port",
+      "oclc": "16724242",
+      "openlibrary": "OL33119774M",
+      "doi": "10.5962/bhl.title.64635"
+    }
+  },
+  {
+    "id": "e-0220",
+    "title": "A Report upon the Scallop Fishery of Massachusetts",
+    "publisher": "Wright & Potter",
+    "issued": "1910",
+    "identifiers": { "internetArchive": "reportuponscallo00mass", "openlibrary": "OL7097272M" }
+  },
+  {
+    "id": "e-0221",
+    "type": "book",
+    "title": "A Calendar of Sonnets",
+    "contributors": [
+      {
+        "id": "a-helen-hunt-jackson",
+        "name": "Helen Hunt Jackson",
+        "role": "author",
+        "wikidata": "Q462363"
+      }
+    ],
+    "publisher": "Roberts Brothers",
+    "issued": "1886",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "acalendarsonnet01jackgoog", "oclc": "10474605" }
+  },
+  {
+    "id": "e-0222",
+    "type": "article",
+    "title": "Psyche",
+    "publisher": "Cambridge Entomological Club",
+    "issued": "1920",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "biostor-172716" },
+    "volume": "27"
+  },
+  {
+    "id": "e-0223",
+    "title": "Coloured Figures of English Fungi or Mushrooms, vol. 2",
+    "publisher": "J. Davis",
+    "issued": "1799",
+    "identifiers": { "internetArchive": "colouredfigureso00sowe", "openlibrary": "OL23289432M" }
+  },
+  {
+    "id": "e-0224",
+    "type": "book",
+    "title": "Squashes: How to Grow Them",
+    "contributors": [
+      {
+        "id": "a-james-j-h-gregory",
+        "name": "James J. H. Gregory",
+        "role": "author",
+        "wikidata": "Q107044136"
+      }
+    ],
+    "publisher": "Orange Judd",
+    "issued": "1867",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "squasheshowtogro00gregrich",
+      "oclc": "15483957",
+      "openlibrary": "OL7057224M"
+    }
+  },
+  {
+    "id": "e-0225",
+    "type": "book",
+    "title": "Iroquois Uses of Maize and Other Food Plants (New York State Museum Bulletin 144)",
+    "contributors": [
+      {
+        "id": "a-arthur-c-parker",
+        "name": "Arthur C. Parker",
+        "role": "author",
+        "wikidata": "Q1101944"
+      }
+    ],
+    "publisher": "University of the State of New York",
+    "issued": "1910",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "iroquoisusesofma00parkrich",
+      "oclc": "3767476",
+      "openlibrary": "OL7082220M",
+      "lccn": "10033437"
+    }
+  },
+  {
+    "id": "e-0226",
+    "type": "book",
+    "title": "The North American Sylva, vol. 1",
+    "contributors": [
+      {
+        "id": "a-francois-andre-michaux",
+        "name": "François André Michaux",
+        "role": "author",
+        "wikidata": "Q2986883"
+      }
+    ],
+    "publisher": "C. d’Hautel",
+    "issued": "1819",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "northamericansyl01michin",
+      "oclc": "4598632",
+      "openlibrary": "OL24158910M",
+      "lccn": "agr28000778"
+    }
+  },
+  {
+    "id": "e-0227",
+    "type": "book",
+    "title": "Astronomy with an Opera-Glass",
+    "contributors": [
+      {
+        "id": "a-garrett-p-serviss",
+        "name": "Garrett P. Serviss",
+        "role": "author",
+        "wikidata": "Q953962"
+      }
+    ],
+    "publisher": "D. Appleton",
+    "issued": "1888",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "astronomywithop00serv", "lccn": "04004436" }
+  },
+  {
+    "id": "e-0228",
+    "type": "book",
+    "title": "The North American Sylva, vol. 2",
+    "contributors": [
+      {
+        "id": "a-francois-andre-michaux",
+        "name": "François André Michaux",
+        "role": "author",
+        "wikidata": "Q2986883"
+      }
+    ],
+    "publisher": "C. d’Hautel",
+    "issued": "1819",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "northamericansyl02inmich",
+      "oclc": "4598632",
+      "lccn": "agr28000778"
+    }
+  },
+  {
+    "id": "e-0229",
+    "type": "book",
+    "title": "Sea Mosses: A Collector’s Guide and an Introduction to the Study of Marine Algae",
+    "contributors": [
+      { "id": "a-a-b-hervey", "name": "A. B. Hervey", "role": "author", "wikidata": "Q5670534" }
+    ],
+    "publisher": "S. E. Cassino",
+    "issued": "1881",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "seamossescollect001herv",
+      "oclc": "2562381",
+      "openlibrary": "OL14138324M",
+      "lccn": "05037718"
+    }
+  },
+  {
+    "id": "e-0230",
+    "type": "article",
+    "title": "Bird-Lore",
+    "publisher": "Macmillan",
+    "issued": "1900",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "sim_bird-lore_1900-12_2_6" },
+    "volume": "2"
+  },
+  {
+    "id": "e-0231",
+    "title": "Bird-Lore, vol. 3, no. 1",
+    "publisher": "Macmillan",
+    "issued": "1901",
+    "identifiers": { "internetArchive": "sim_bird-lore_january-february-1901_3_1" }
+  },
+  {
+    "id": "e-0232",
+    "type": "book",
+    "title": "The Common Spiders of the United States",
+    "contributors": [
+      {
+        "id": "a-j-h-emerton",
+        "name": "J. H. Emerton",
+        "role": "author",
+        "wikidata": "Q3161146"
+      }
+    ],
+    "publisher": "Ginn & Company",
+    "issued": "1902",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "commonspidersofuemer", "oclc": "918133", "lccn": "02017851" }
+  },
+  {
+    "id": "e-0233",
+    "type": "book",
+    "title": "The Insect and Other Allied Pests of Orchard, Bush and Hothouse Fruits",
+    "contributors": [
+      {
+        "id": "a-fred-v-theobald",
+        "name": "Fred. V. Theobald",
+        "role": "author",
+        "wikidata": "Q3087178"
+      }
+    ],
+    "publisher": "published by the author",
+    "issued": "1909",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "insectotherallie00theoiala", "openlibrary": "OL7169961M" }
+  },
+  {
+    "id": "e-0234",
+    "type": "book",
+    "title": "The Farmer’s Almanack for the Year of Our Lord 1842",
+    "contributors": [
+      {
+        "id": "a-robert-b-thomas",
+        "name": "Robert B. Thomas",
+        "role": "author",
+        "wikidata": "Q52158808"
+      }
+    ],
+    "publisher": "Jenks & Palmer",
+    "issued": "1841",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "farmersalmanack00thom",
+      "oclc": "80514384",
+      "openlibrary": "OL25278328M"
+    }
+  },
+  {
+    "id": "e-0235",
+    "type": "book",
+    "title": "The Outermost House: A Year of Life on the Great Beach of Cape Cod",
+    "contributors": [
+      {
+        "id": "a-henry-beston",
+        "name": "Henry Beston",
+        "role": "author",
+        "wikidata": "Q14322882"
+      }
+    ],
+    "publisher": "Doubleday, Doran",
+    "issued": "1928",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "bestonoutermost2",
+      "oclc": "2228380",
+      "openlibrary": "OL6720059M",
+      "lccn": "28023978",
+      "wikidata": "Q16931647"
+    }
+  },
+  {
+    "id": "e-0236",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "009780269", "oclc": "20338489" }
+  },
+  {
+    "id": "e-0237",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "bub_gb_K5cCAAAAYAAJ", "oclc": "215059169" }
+  },
+  {
+    "id": "e-0238",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "in copyright — quoted as fair use (Ryan, 23 November 2026); to be removed if the rights holder asks",
+    "rightsNotePrivate": true
+  },
+  {
+    "id": "e-0239",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "rightsNote": "the date of first publication is disputed; treated as public domain (Ryan, 23 November 2026)",
+    "rightsNotePrivate": true,
+    "identifiers": { "internetArchive": "selectedpoemsofj0000clar", "openlibrary": "OL45641835M" }
+  },
+  {
+    "id": "e-0240",
+    "type": "article",
+    "title": "Popular Science Monthly",
+    "contributors": [
+      {
+        "id": "a-arthur-h-graves",
+        "name": "Arthur H. Graves",
+        "role": "author",
+        "wikidata": "Q18089597"
+      }
+    ],
+    "publisher": "The Science Press",
+    "issued": "1914-06",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "volume": "84"
+  },
+  {
+    "id": "e-0241",
+    "type": "book",
+    "title": "The American Beaver and His Works",
+    "contributors": [
+      {
+        "id": "a-lewis-h-morgan",
+        "name": "Lewis H. Morgan",
+        "role": "author",
+        "wikidata": "Q313458"
+      }
+    ],
+    "publisher": "J. B. Lippincott",
+    "issued": "1868",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "americanbeaverhi68morg",
+      "doi": "10.5962/bhl.title.10093",
+      "oclc": "1579785",
+      "openlibrary": "OL23272232M",
+      "lccn": "06026710"
+    }
+  },
+  {
+    "id": "e-0242",
+    "type": "book",
+    "title": "The Naturalist on the River Amazons, vol. 1",
+    "contributors": [
+      {
+        "id": "a-henry-walter-bates",
+        "name": "Henry Walter Bates",
+        "role": "author",
+        "wikidata": "Q370308"
+      }
+    ],
+    "publisher": "John Murray",
+    "issued": "1863",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "naturalistonrive01bate",
+      "lccn": "49032931",
+      "wikidata": "Q7753268"
+    }
+  },
+  {
+    "id": "e-0243",
+    "type": "article",
+    "title": "On the Meteors of January 2nd",
+    "contributors": [
+      {
+        "id": "a-daniel-kirkwood",
+        "name": "Daniel Kirkwood",
+        "role": "author",
+        "wikidata": "Q458736"
+      }
+    ],
+    "container": "Proceedings of the American Philosophical Society",
+    "volume": "13",
+    "pages": "501–502",
+    "issued": "1873",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "biostor-202633" }
+  },
+  {
+    "id": "e-0244",
+    "type": "book",
+    "title": "Hydriotaphia, Urne-Buriall, or, A Discourse of the Sepulchrall Urnes Lately Found in Norfolk. Together with The Garden of Cyrus",
+    "contributors": [
+      {
+        "id": "a-thomas-browne",
+        "name": "Thomas Browne",
+        "role": "author",
+        "wikidata": "Q313925"
+      }
+    ],
+    "publisher": "Hen. Brome",
+    "issued": "1658",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "hydriotaphiaurne00browuoft",
+      "openlibrary": "OL7126728M",
+      "doi": "10.5962/bhl.title.19239"
+    }
+  },
+  {
+    "id": "e-0245",
+    "type": "book",
+    "title": "Of the Nature of Things: A Metrical Translation",
+    "contributors": [
+      { "id": "a-lucretius", "name": "Lucretius", "role": "author", "wikidata": "Q47154" },
+      {
+        "id": "a-william-ellery-leonard",
+        "name": "William Ellery Leonard",
+        "role": "translator",
+        "wikidata": "Q1485047"
+      }
+    ],
+    "publisher": "J. M. Dent; E. P. Dutton",
+    "issued": "1916",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "ofnatureofthings00lucrrich",
+      "openlibrary": "OL7027758M",
+      "lccn": "17018731"
+    }
+  },
+  {
+    "id": "e-0246",
+    "type": "book",
+    "title": "How to Know the Ferns: A Guide to the Names, Haunts, and Habits of Our Common Ferns",
+    "contributors": [
+      {
+        "id": "a-frances-theodora-parsons",
+        "name": "Frances Theodora Parsons",
+        "role": "author",
+        "wikidata": "Q4815074"
+      }
+    ],
+    "publisher": "Charles Scribner’s Sons",
+    "issued": "1900",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "howtoknowfernsgu00pars_0" }
+  },
+  {
+    "id": "e-0247",
+    "type": "book",
+    "title": "The Ferns of North America, vol. 1",
+    "contributors": [
+      {
+        "id": "a-daniel-cady-eaton",
+        "name": "Daniel Cady Eaton",
+        "role": "author",
+        "wikidata": "Q5216728"
+      }
+    ],
+    "publisher": "S. E. Cassino",
+    "issued": "1879",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "fernsofnorthamer01eato",
+      "openlibrary": "OL14105214M",
+      "lccn": "05024143"
+    }
+  },
+  {
+    "id": "e-0248",
+    "type": "book",
+    "title": "Travels into North America, vol. 1",
+    "contributors": [
+      { "id": "a-pehr-kalm", "name": "Pehr Kalm", "role": "author", "wikidata": "Q719204" },
+      {
+        "id": "a-johann-reinhold-forster",
+        "name": "John Reinhold Forster",
+        "role": "translator",
+        "wikidata": "Q213570"
+      }
+    ],
+    "publisher": "William Eyres",
+    "issued": "1770",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "bim_eighteenth-century_travels-into-north-ameri_kalm-pehr_1770_1" }
+  },
+  {
+    "id": "e-0249",
+    "type": "book",
+    "title": "American Medical Botany, vol. 3",
+    "contributors": [
+      {
+        "id": "a-jacob-bigelow",
+        "name": "Jacob Bigelow",
+        "role": "author",
+        "wikidata": "Q1236142"
+      }
+    ],
+    "publisher": "Cummings and Hilliard",
+    "issued": "1820",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "2543055RX3.nlm.nih.gov", "oclc": "14845314", "lccn": "34032301" }
+  },
+  {
+    "id": "e-0250",
+    "type": "book",
+    "title": "Snow-Bound: A Winter Idyl",
+    "contributors": [
+      {
+        "id": "a-john-greenleaf-whittier",
+        "name": "John Greenleaf Whittier",
+        "role": "author",
+        "wikidata": "Q458372"
+      }
+    ],
+    "publisher": "Ticknor and Fields",
+    "issued": "1866",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "snowboundwinteri01whit",
+      "openlibrary": "OL14487378M",
+      "lccn": "07021855"
+    }
+  },
+  {
+    "id": "e-0251",
+    "type": "book",
+    "title": "Bleak House",
+    "contributors": [
+      {
+        "id": "a-charles-dickens",
+        "name": "Charles Dickens",
+        "role": "author",
+        "wikidata": "Q5686"
+      }
+    ],
+    "publisher": "Bradbury and Evans",
+    "issued": "1853",
+    "original-date": "1852",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "bleakhouse00dickrich",
+      "openlibrary": "OL23281904M",
+      "lccn": "06036371"
+    }
+  },
+  {
+    "id": "e-0252",
+    "type": "book",
+    "title": "Poems",
+    "contributors": [
+      {
+        "id": "a-ernest-dowson",
+        "name": "Ernest Dowson",
+        "role": "author",
+        "wikidata": "Q1231493"
+      }
+    ],
+    "publisher": "John Lane",
+    "issued": "1905",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "poemsdows00dowsuoft", "openlibrary": "OL7240318M" }
+  },
+  {
+    "id": "e-0253",
+    "type": "book",
+    "title": "Poems by Emily Dickinson, Second Series",
+    "contributors": [
+      {
+        "id": "a-emily-dickinson",
+        "name": "Emily Dickinson",
+        "role": "author",
+        "wikidata": "Q4441"
+      },
+      {
+        "id": "a-t-w-higginson",
+        "name": "T. W. Higginson",
+        "role": "editor",
+        "wikidata": "Q707838"
+      },
+      {
+        "id": "a-mabel-loomis-todd",
+        "name": "Mabel Loomis Todd",
+        "role": "editor",
+        "wikidata": "Q2103861"
+      }
+    ],
+    "publisher": "Roberts Brothers",
+    "issued": "1891",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "poemsbyemilyd00dickrich",
+      "oclc": "1107336",
+      "openlibrary": "OL7245839M"
+    }
+  },
+  {
+    "id": "e-0254",
+    "type": "book",
+    "title": "The Land of Little Rain",
+    "contributors": [
+      { "id": "a-mary-austin", "name": "Mary Austin", "role": "author", "wikidata": "Q477999" }
+    ],
+    "publisher": "Houghton, Mifflin",
+    "issued": "1903",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "cu31924030995108", "lccn": "03026358" }
+  },
+  {
+    "id": "e-0255",
+    "type": "patent",
+    "title": "Christmas-Tree Holder (U.S. Patent 703,554)",
+    "contributors": [{ "id": "a-fred-h-crum", "name": "Fred H. Crum", "role": "author" }],
+    "publisher": "United States Patent Office",
+    "issued": "1902-07-01",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0256",
+    "type": "book",
+    "title": "Poems by Emily Dickinson",
+    "contributors": [
+      {
+        "id": "a-emily-dickinson",
+        "name": "Emily Dickinson",
+        "role": "author",
+        "wikidata": "Q4441"
+      },
+      {
+        "id": "a-t-w-higginson",
+        "name": "T. W. Higginson",
+        "role": "editor",
+        "wikidata": "Q707838"
+      },
+      {
+        "id": "a-mabel-loomis-todd",
+        "name": "Mabel Loomis Todd",
+        "role": "editor",
+        "wikidata": "Q2103861"
+      }
+    ],
+    "publisher": "Roberts Brothers",
+    "issued": "1890",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "poemssucc00dickrich",
+      "oclc": "2572531",
+      "openlibrary": "OL7195116M"
+    }
+  },
+  {
+    "id": "e-0257",
+    "type": "book",
+    "title": "Journal, vol. 7",
+    "contributors": [
+      {
+        "id": "a-henry-david-thoreau",
+        "name": "Henry David Thoreau",
+        "role": "author",
+        "wikidata": "Q131149"
+      },
+      {
+        "id": "a-bradford-torrey",
+        "name": "Bradford Torrey",
+        "role": "editor",
+        "wikidata": "Q2923472"
+      }
+    ],
+    "publisher": "Houghton Mifflin",
+    "issued": "1906",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "writingsofhenryd13thorrich", "oclc": "507346", "lccn": "06004618" }
+  },
+  {
+    "id": "e-0258",
+    "type": "book",
+    "title": "Table-Talk: Essays on Men and Manners",
+    "contributors": [
+      { "id": "a-william-hazlitt", "name": "William Hazlitt", "role": "author" },
+      { "id": "a-william-carew-hazlitt", "name": "William Carew Hazlitt", "role": "editor" }
+    ],
+    "publisher": "George Bell",
+    "issued": "1878",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "007320510", "oclc": "28387688" }
+  },
+  {
+    "id": "e-0259",
+    "type": "book",
+    "title": "Motley and Other Poems",
+    "contributors": [
+      {
+        "id": "a-walter-de-la-mare",
+        "name": "Walter de la Mare",
+        "role": "author",
+        "wikidata": "Q981086"
+      }
+    ],
+    "publisher": "Henry Holt and Company",
+    "issued": "1918",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "006639643", "oclc": "1725996", "lccn": "18012940" }
+  },
+  {
+    "id": "e-0260",
+    "type": "book",
+    "title": "Collected Poems: 1950–2012",
+    "contributors": [{ "id": "a-adrienne-rich", "name": "Adrienne Rich", "role": "author" }],
+    "publisher": "W. W. Norton",
+    "issued": "2016",
+    "original-date": "1969",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "rightsNote": "in copyright — quoted as fair use (Ryan, 7 December 2026); to be removed if the rights holder asks",
+    "rightsNotePrivate": true,
+    "identifiers": {
+      "isbn": "9780393285116",
+      "oclc": "945884981",
+      "lccn": "2016009163",
+      "openlibrary": "OL27202324M"
+    }
+  },
+  {
+    "id": "e-0261",
+    "type": "book",
+    "title": "The American Woods, Part II",
+    "contributors": [{ "id": "a-romeyn-beck-hough", "name": "Romeyn B. Hough", "role": "author" }],
+    "publisher": "the author",
+    "issued": "1888",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "americanwoodsexh02hougrich" }
+  }
+]

@@ -100,7 +100,13 @@ def locators(holder):
 
 
 def load(name):
-    return json.loads((DATA / f'{name}.json').read_text())
+    records = json.loads((DATA / f'{name}.json').read_text())
+    if name in ('readings', 'images'):
+        # Each record names its edition by ID; the edition itself is in
+        # data/editions.json (datafile.py, "The editions").
+        from datafile import join_editions
+        join_editions(records)
+    return records
 
 
 def post_readings(post):
@@ -536,6 +542,19 @@ def main():
         eid = (img.get('edition') or {}).get('id')
         if img.get('edition') and not (eid and ID_FORMS['e'].match(eid)):
             errors.append(f'{img["id"]}: its edition needs an ID in the form e-0001')
+    # data/editions.json: each edition once, in ID order, and each one
+    # named by some record (a record's edition that isn't in the file
+    # stops load() above).
+    stored = json.loads((DATA / 'editions.json').read_text())
+    ids = [e.get('id') for e in stored]
+    if ids != sorted(ids) or len(ids) != len(set(ids)):
+        errors.append('data/editions.json: editions out of ID order or listed twice')
+    named = {(ed or {}).get('id') for r in readings for ed in
+             [(r.get('citation') or {}).get('edition')] + [q.get('edition') for q in (r.get('citation') or {}).get('quotes') or []]}
+    named |= {(img.get('edition') or {}).get('id') for img in images}
+    for eid in ids:
+        if eid not in named:
+            errors.append(f'data/editions.json: {eid} is named by no reading or image; remove it (and add it to data/retired-ids.json if it was published)')
     # An edition's identifiers point to authority records (data/README.md,
     # Editions); each in its own form, so a lookup can follow it.
     IDENTIFIER_FORMS = {
