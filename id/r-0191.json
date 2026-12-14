@@ -21,14 +21,17 @@
         {
           "id": "a-celia-thaxter",
           "name": "Celia Thaxter",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q3664258"
         }
       ],
       "publisher": "James R. Osgood",
       "issued": "1873",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "amongislesofshoa00thax"
+        "internetArchive": "amongislesofshoa00thax",
+        "openlibrary": "OL23276114M",
+        "lccn": "01007959"
       }
     }
   },

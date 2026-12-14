@@ -8,7 +8,8 @@
   "bibliography": "Havill, Nathan. Slide-mounted adult hemlock woolly adelgid. Photograph, figure 2 in Nathan P. Havill, Ligia C. Vieira, and Scott M. Salom, <em>Biology and Control of Hemlock Woolly Adelgid</em>, USDA Forest Service, 2016, p. 2.",
   "creator": {
     "id": "a-nathan-p-havill",
-    "name": "Nathan P. Havill"
+    "name": "Nathan P. Havill",
+    "wikidata": "Q59604140"
   },
   "title": "Slide-mounted HWA adult",
   "date": "2016",
@@ -27,7 +28,8 @@
       {
         "id": "a-nathan-p-havill",
         "name": "Nathan P. Havill",
-        "role": "author"
+        "role": "author",
+        "wikidata": "Q59604140"
       },
       {
         "id": "a-ligia-c-vieira",
@@ -43,7 +45,8 @@
     "publisher": "USDA Forest Service, Forest Health Technology Enterprise Team",
     "issued": "2016-06",
     "original-date": "2014",
-    "rights": "http://rightsstatements.org/vocab/CNE/1.0/"
+    "rights": "http://rightsstatements.org/vocab/CNE/1.0/",
+    "identifiers": {}
   },
   "locator": {
     "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf",

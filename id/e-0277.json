@@ -7,7 +7,8 @@
     {
       "id": "a-nathan-p-havill",
       "name": "Nathan P. Havill",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q59604140"
     },
     {
       "id": "a-ligia-c-vieira",
@@ -24,6 +25,7 @@
   "issued": "2016-06",
   "original-date": "2014",
   "rights": "http://rightsstatements.org/vocab/CNE/1.0/",
+  "identifiers": {},
   "citedBy": [
     "r-0202",
     "i-0232"

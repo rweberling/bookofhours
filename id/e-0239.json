@@ -7,12 +7,14 @@
     {
       "id": "a-john-clare",
       "name": "John Clare",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q981572"
     },
     {
       "id": "a-james-reeves",
       "name": "James Reeves",
-      "role": "editor"
+      "role": "editor",
+      "wikidata": "Q6141932"
     }
   ],
   "publisher": "Heinemann",

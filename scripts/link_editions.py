@@ -180,6 +180,20 @@ def bhl_doi(edition):
     return hits[0] if len(set(hits)) == 1 else None
 
 
+def other_printing(edition, issued, owner):
+    """True, and said, when the cited scan's catalogue year isn't the
+    edition's: a later printing (Frost's Mountain Interval, 1916, read in
+    a 1921 printing), whose records stay off the edition the record names
+    (Ryan, 16 November 2026)."""
+    have = re.match(r'\d{4}', str(edition.get('issued') or ''))
+    got = re.match(r'\d{4}', str(issued or ''))
+    if have and got and have.group(0) != got.group(0):
+        print(f'{owner} ({edition["id"]}): the cited scan is catalogued {got.group(0)}, '
+              f'the edition {have.group(0)}; another printing, so nothing added')
+        return True
+    return False
+
+
 def main(args):
     write = '--write' in args
     readings, images = load('readings'), load('images')
@@ -197,7 +211,9 @@ def main(args):
         found = identify(cited_url(edition.get('links'), cit.get('display'), cit.get('locator')))
         if not found:
             continue
-        ids, _, _ = found
+        ids, _, issued = found
+        if other_printing(edition, issued, r['id']):
+            continue
         have = edition.setdefault('identifiers', {})
         new = {k: v for k, v in ids.items() if k not in have}
         if new:
@@ -215,6 +231,8 @@ def main(args):
             continue
         ids, title, issued = found
         edition = img.get('edition')
+        if edition and other_printing(edition, issued, img['id']):
+            continue
         if not edition:
             edition = {'id': f'e-{next_e:04d}'}
             if title:

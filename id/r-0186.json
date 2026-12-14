@@ -21,14 +21,16 @@
         {
           "id": "a-romeyn-beck-hough",
           "name": "Romeyn B. Hough",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q18385149"
         }
       ],
       "publisher": "the author",
       "issued": "1888",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "americanwoodsexh02hougrich"
+        "internetArchive": "americanwoodsexh02hougrich",
+        "lccn": "01030999"
       }
     }
   },

@@ -245,7 +245,8 @@
     "issued": "1971",
     "original-date": "1002~",
     "rights": "http://rightsstatements.org/vocab/InC/1.0/",
-    "rightsNote": "translation in copyright"
+    "rightsNote": "translation in copyright",
+    "identifiers": {}
   },
   {
     "id": "e-0013",
@@ -517,7 +518,8 @@
     "archive": "Emily Dickinson Archive, Houghton Library, Harvard University",
     "issued": "1861~",
     "original-date": "1861~",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0026",
@@ -793,7 +795,8 @@
         "wikidata": "Q4441"
       }
     ],
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0040",
@@ -843,7 +846,8 @@
     "container": "Annika is Dreaming",
     "contributors": [{ "id": "a-annika-hansteen-izora", "name": "Annika Hansteen-Izora", "role": "author" }],
     "issued": "2022-05-30",
-    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0044",
@@ -914,7 +918,8 @@
       }
     ],
     "issued": "1821-07",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0047",
@@ -930,7 +935,8 @@
       }
     ],
     "issued": "2025-07-04",
-    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0048",
@@ -952,7 +958,8 @@
     ],
     "publisher": "William Clowes and Sons",
     "issued": "1847",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0049",
@@ -960,7 +967,8 @@
     "contributors": [{ "id": "a-guillaume-barth", "name": "Guillaume Barth", "role": "author" }],
     "publisher": "Le Fresnoy – Studio national des arts contemporains",
     "issued": "2021",
-    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0050",
@@ -1048,7 +1056,8 @@
       { "id": "a-amirio-freeman", "name": "Amirio Freeman", "role": "author" }
     ],
     "issued": "2025-05-05",
-    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0055",
@@ -1103,7 +1112,8 @@
     "publisher": "Oxford University Press",
     "issued": "2004",
     "rights": "http://rightsstatements.org/vocab/InC/1.0/",
-    "rightsNote": "translation in copyright"
+    "rightsNote": "translation in copyright",
+    "identifiers": {}
   },
   {
     "id": "e-0058",
@@ -1134,7 +1144,8 @@
     "title": "Mosses of Maine: A Brief Guide",
     "container": "Oxford County CTS",
     "issued": "2025-10-15",
-    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0060",
@@ -1216,7 +1227,8 @@
     ],
     "publisher": "Brentano’s",
     "issued": "1924",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0065",
@@ -1507,7 +1519,8 @@
     "publisher": "Jonathan Cape",
     "issued": "1931",
     "rights": "http://rightsstatements.org/vocab/InC/1.0/",
-    "rightsNote": "published 1931; enters the U.S. public domain on 1 January 2027"
+    "rightsNote": "published 1931; enters the U.S. public domain on 1 January 2027",
+    "identifiers": {}
   },
   {
     "id": "e-0080",
@@ -1596,7 +1609,8 @@
     "container": "Sydney Review of Books",
     "contributors": [{ "id": "a-alix-beeston", "name": "Alix Beeston", "role": "author" }],
     "issued": "2020-06-15",
-    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0085",
@@ -1660,7 +1674,8 @@
     ],
     "issued": "2003",
     "rights": "http://rightsstatements.org/vocab/InC-NC/1.0/",
-    "rightsNote": "the translator allows non-commercial reproduction"
+    "rightsNote": "the translator allows non-commercial reproduction",
+    "identifiers": {}
   },
   {
     "id": "e-0088",
@@ -1738,7 +1753,8 @@
       }
     ],
     "issued": "2017",
-    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0092",
@@ -1751,7 +1767,8 @@
       { "id": "a-robert-hass", "name": "Robert Hass", "role": "author", "wikidata": "Q370513" }
     ],
     "issued": "2007-09/2007-10",
-    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0093",
@@ -1773,7 +1790,8 @@
     ],
     "publisher": "Little, Brown",
     "issued": "1899",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0094",
@@ -2805,7 +2823,12 @@
     "issued": "1897",
     "identifiers": { "internetArchive": "AlbumPrimoAvrilesqueAlphonseAllaisAllaisAlphonseBtv1b86263801" }
   },
-  { "id": "e-0162", "title": "Popular Science Monthly, vol. 13", "issued": "1878" },
+  {
+    "id": "e-0162",
+    "title": "Popular Science Monthly, vol. 13",
+    "issued": "1878",
+    "identifiers": {}
+  },
   {
     "id": "e-0163",
     "title": "The Book of Life; or, The Spiritual, Social, and Physical Constitution of Man",
@@ -2820,7 +2843,12 @@
     "issued": "1905",
     "identifiers": { "hathitrust": "100114882", "oclc": "1563671" }
   },
-  { "id": "e-0165", "title": "The Natural System of Colours", "issued": "1766" },
+  {
+    "id": "e-0165",
+    "title": "The Natural System of Colours",
+    "issued": "1766",
+    "identifiers": {}
+  },
   {
     "id": "e-0166",
     "title": "Animal Locomotion, vol. 7",
@@ -2903,7 +2931,8 @@
     "type": "book",
     "title": "Atlas international des nuages",
     "publisher": "Gauthier-Villars et Fils",
-    "issued": "1896"
+    "issued": "1896",
+    "identifiers": {}
   },
   {
     "id": "e-0173",
@@ -2930,7 +2959,8 @@
         "role": "author",
         "wikidata": "Q170424"
       }
-    ]
+    ],
+    "identifiers": {}
   },
   {
     "id": "e-0175",
@@ -3063,7 +3093,8 @@
     "type": "book",
     "title": "Annals of the Astronomical Observatory of Harvard College, vol. 8",
     "publisher": "John Wilson and Son",
-    "issued": "1876"
+    "issued": "1876",
+    "identifiers": {}
   },
   {
     "id": "e-0184",
@@ -3136,7 +3167,8 @@
     "container": "The Observatory",
     "volume": "1",
     "pages": "164–166",
-    "issued": "1877-09"
+    "issued": "1877-09",
+    "identifiers": {}
   },
   {
     "id": "e-0189",
@@ -3168,7 +3200,8 @@
     "volume": "61",
     "issue": "3",
     "pages": "133–138",
-    "issued": "1986-11"
+    "issued": "1986-11",
+    "identifiers": {}
   },
   {
     "id": "e-0191",
@@ -3184,7 +3217,8 @@
       { "id": "a-harry-s-paris", "name": "Harry S. Paris", "role": "editor" }
     ],
     "publisher": "Publications scientifiques du Muséum",
-    "issued": "2007"
+    "issued": "2007",
+    "identifiers": {}
   },
   {
     "id": "e-0192",
@@ -3270,7 +3304,8 @@
     "pages": "10–12",
     "contributors": [{ "id": "a-linda-m-sweeting", "name": "Linda M. Sweeting", "role": "author" }],
     "issued": "1990-10",
-    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0198",
@@ -3455,7 +3490,12 @@
     "type": "book",
     "title": "The Journals of Captain Meriwether Lewis and Sergeant John Ordway",
     "contributors": [
-      { "id": "a-meriwether-lewis", "name": "Meriwether Lewis", "role": "author" },
+      {
+        "id": "a-meriwether-lewis",
+        "name": "Meriwether Lewis",
+        "role": "author",
+        "wikidata": "Q313492"
+      },
       { "id": "a-milo-m-quaife", "name": "Milo M. Quaife", "role": "editor" }
     ],
     "publisher": "State Historical Society of Wisconsin",
@@ -3946,7 +3986,14 @@
     "id": "e-0236",
     "type": "book",
     "title": "Prose Idylls: New and Old",
-    "contributors": [{ "id": "a-charles-kingsley", "name": "Charles Kingsley", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-charles-kingsley",
+        "name": "Charles Kingsley",
+        "role": "author",
+        "wikidata": "Q353238"
+      }
+    ],
     "publisher": "Macmillan and Co.",
     "issued": "1900",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
@@ -3960,7 +4007,11 @@
     "publisher": "The Macmillan Company",
     "issued": "1919",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "bub_gb_K5cCAAAAYAAJ", "oclc": "215059169" }
+    "identifiers": {
+      "internetArchive": "bub_gb_K5cCAAAAYAAJ",
+      "oclc": "215059169",
+      "wikidata": "Q141141808"
+    }
   },
   {
     "id": "e-0238",
@@ -3971,15 +4022,21 @@
     "issued": "2022-06-14",
     "rights": "http://rightsstatements.org/vocab/InC/1.0/",
     "rightsNote": "in copyright — quoted as fair use (Ryan, 23 November 2026); to be removed if the rights holder asks",
-    "rightsNotePrivate": true
+    "rightsNotePrivate": true,
+    "identifiers": {}
   },
   {
     "id": "e-0239",
     "type": "book",
     "title": "Selected Poems of John Clare",
     "contributors": [
-      { "id": "a-john-clare", "name": "John Clare", "role": "author" },
-      { "id": "a-james-reeves", "name": "James Reeves", "role": "editor" }
+      { "id": "a-john-clare", "name": "John Clare", "role": "author", "wikidata": "Q981572" },
+      {
+        "id": "a-james-reeves",
+        "name": "James Reeves",
+        "role": "editor",
+        "wikidata": "Q6141932"
+      }
     ],
     "publisher": "Heinemann",
     "issued": "1964",
@@ -4004,7 +4061,8 @@
     "publisher": "The Science Press",
     "issued": "1914-06",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "volume": "84"
+    "volume": "84",
+    "identifiers": {}
   },
   {
     "id": "e-0241",
@@ -4127,7 +4185,7 @@
     "publisher": "Charles Scribner’s Sons",
     "issued": "1900",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "howtoknowfernsgu00pars_0" }
+    "identifiers": { "internetArchive": "howtoknowfernsgu00pars_0", "wikidata": "Q123169050" }
   },
   {
     "id": "e-0247",
@@ -4147,7 +4205,8 @@
     "identifiers": {
       "internetArchive": "fernsofnorthamer01eato",
       "openlibrary": "OL14105214M",
-      "lccn": "05024143"
+      "lccn": "05024143",
+      "wikidata": "Q54264774"
     }
   },
   {
@@ -4225,7 +4284,8 @@
     "identifiers": {
       "internetArchive": "bleakhouse00dickrich",
       "openlibrary": "OL23281904M",
-      "lccn": "06036371"
+      "lccn": "06036371",
+      "wikidata": "Q883305"
     }
   },
   {
@@ -4288,7 +4348,7 @@
     "publisher": "Houghton, Mifflin",
     "issued": "1903",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "cu31924030995108", "lccn": "03026358" }
+    "identifiers": { "internetArchive": "cu31924030995108", "lccn": "03026358", "wikidata": "Q7745380" }
   },
   {
     "id": "e-0255",
@@ -4297,7 +4357,8 @@
     "contributors": [{ "id": "a-fred-h-crum", "name": "Fred H. Crum", "role": "author" }],
     "publisher": "United States Patent Office",
     "issued": "1902-07-01",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0256",
@@ -4360,8 +4421,18 @@
     "type": "book",
     "title": "Table-Talk: Essays on Men and Manners",
     "contributors": [
-      { "id": "a-william-hazlitt", "name": "William Hazlitt", "role": "author" },
-      { "id": "a-william-carew-hazlitt", "name": "William Carew Hazlitt", "role": "editor" }
+      {
+        "id": "a-william-hazlitt",
+        "name": "William Hazlitt",
+        "role": "author",
+        "wikidata": "Q126596"
+      },
+      {
+        "id": "a-william-carew-hazlitt",
+        "name": "William Carew Hazlitt",
+        "role": "editor",
+        "wikidata": "Q5794619"
+      }
     ],
     "publisher": "George Bell",
     "issued": "1878",
@@ -4389,7 +4460,14 @@
     "id": "e-0260",
     "type": "book",
     "title": "Collected Poems: 1950–2012",
-    "contributors": [{ "id": "a-adrienne-rich", "name": "Adrienne Rich", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-adrienne-rich",
+        "name": "Adrienne Rich",
+        "role": "author",
+        "wikidata": "Q270705"
+      }
+    ],
     "publisher": "W. W. Norton",
     "issued": "2016",
     "original-date": "1969",
@@ -4407,11 +4485,18 @@
     "id": "e-0261",
     "type": "book",
     "title": "The American Woods, Part II",
-    "contributors": [{ "id": "a-romeyn-beck-hough", "name": "Romeyn B. Hough", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-romeyn-beck-hough",
+        "name": "Romeyn B. Hough",
+        "role": "author",
+        "wikidata": "Q18385149"
+      }
+    ],
     "publisher": "the author",
     "issued": "1888",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "americanwoodsexh02hougrich" }
+    "identifiers": { "internetArchive": "americanwoodsexh02hougrich", "lccn": "01030999" }
   },
   {
     "id": "e-0262",
@@ -4421,7 +4506,12 @@
     "publisher": "The Century Co.",
     "issued": "1894",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "mountainsofcalif00muir_1" }
+    "identifiers": {
+      "internetArchive": "mountainsofcalif00muir_1",
+      "oclc": "1037535704",
+      "openlibrary": "OL271180M",
+      "lccn": "rc01000874"
+    }
   },
   {
     "id": "e-0263",
@@ -4438,7 +4528,11 @@
     "publisher": "Hurd and Houghton",
     "issued": "1877",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "wintersunburr00burriala" },
+    "identifiers": {
+      "internetArchive": "wintersunburr00burriala",
+      "openlibrary": "OL7172005M",
+      "lccn": "12018410"
+    },
     "original-date": "1875"
   },
   {
@@ -4455,34 +4549,62 @@
     "id": "e-0265",
     "type": "book",
     "title": "Weather Lore",
-    "contributors": [{ "id": "a-richard-inwards", "name": "Richard Inwards", "role": "compiler" }],
+    "contributors": [
+      {
+        "id": "a-richard-inwards",
+        "name": "Richard Inwards",
+        "role": "compiler",
+        "wikidata": "Q20643776"
+      }
+    ],
     "publisher": "Elliot Stock",
     "issued": "1893",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "cu31924002969099" }
+    "identifiers": { "internetArchive": "cu31924002969099", "oclc": "1137037", "openlibrary": "OL24168724M" }
   },
   {
     "id": "e-0266",
     "type": "book",
     "title": "Among the Isles of Shoals",
-    "contributors": [{ "id": "a-celia-thaxter", "name": "Celia Thaxter", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-celia-thaxter",
+        "name": "Celia Thaxter",
+        "role": "author",
+        "wikidata": "Q3664258"
+      }
+    ],
     "publisher": "James R. Osgood",
     "issued": "1873",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "amongislesofshoa00thax" }
+    "identifiers": {
+      "internetArchive": "amongislesofshoa00thax",
+      "openlibrary": "OL23276114M",
+      "lccn": "01007959"
+    }
   },
   {
     "id": "e-0267",
     "type": "book",
     "title": "The Poems of Andrew Marvell",
     "contributors": [
-      { "id": "a-andrew-marvell", "name": "Andrew Marvell", "role": "author" },
-      { "id": "a-george-a-aitken", "name": "G. A. Aitken", "role": "editor" }
+      {
+        "id": "a-andrew-marvell",
+        "name": "Andrew Marvell",
+        "role": "author",
+        "wikidata": "Q365935"
+      },
+      {
+        "id": "a-george-a-aitken",
+        "name": "G. A. Aitken",
+        "role": "editor",
+        "wikidata": "Q15930536"
+      }
     ],
     "publisher": "Lawrence and Bullen; Charles Scribner's Sons",
     "issued": "1898",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "poemsandrewmarv00marvgoog" },
+    "identifiers": { "internetArchive": "poemsandrewmarv00marvgoog", "oclc": "2704739", "lccn": "01018872" },
     "original-date": "1681"
   },
   {
@@ -4495,28 +4617,51 @@
     "publisher": "Jo. Martyn and Ja. Allestry",
     "issued": "1665",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "micrographia00hook" }
+    "identifiers": {
+      "internetArchive": "micrographia00hook",
+      "oclc": "2940462",
+      "lccn": "11004270",
+      "wikidata": "Q2469465"
+    }
   },
   {
     "id": "e-0269",
     "type": "book",
     "title": "The Every-Day Book, vol. 1",
-    "contributors": [{ "id": "a-william-hone", "name": "William Hone", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-william-hone",
+        "name": "William Hone",
+        "role": "author",
+        "wikidata": "Q7940852"
+      }
+    ],
     "publisher": "William Tegg",
     "issued": "1878",
     "original-date": "1826",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "everydaybookorgu01hone" }
+    "identifiers": {
+      "internetArchive": "everydaybookorgu01hone",
+      "oclc": "12279012",
+      "openlibrary": "OL23417226M"
+    }
   },
   {
     "id": "e-0270",
     "type": "book",
     "title": "The Book of Days, vol. 1",
-    "contributors": [{ "id": "a-robert-chambers", "name": "Robert Chambers", "role": "editor" }],
+    "contributors": [
+      {
+        "id": "a-robert-chambers",
+        "name": "Robert Chambers",
+        "role": "editor",
+        "wikidata": "Q515008"
+      }
+    ],
     "publisher": "W. and R. Chambers",
     "issued": "1863",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "bookofdaysmiscel01chamuoft" }
+    "identifiers": { "internetArchive": "bookofdaysmiscel01chamuoft", "openlibrary": "OL7085850M" }
   },
   {
     "id": "e-0271",
@@ -4540,7 +4685,12 @@
     "issued": "1811",
     "original-date": "1732",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "lachesislapponic01linn" }
+    "identifiers": {
+      "internetArchive": "lachesislapponic01linn",
+      "oclc": "2456941",
+      "openlibrary": "OL6953316M",
+      "lccn": "05008960"
+    }
   },
   {
     "id": "e-0272",
@@ -4563,7 +4713,7 @@
     "publisher": "the author (J. Davis)",
     "issued": "1794",
     "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "identifiers": { "internetArchive": "b28775557_0003" }
+    "identifiers": { "internetArchive": "b28775557_0003", "wikidata": "Q5378194" }
   },
   {
     "id": "e-0273",
@@ -4582,12 +4732,17 @@
         "role": "translator",
         "wikidata": "Q1507776"
       },
-      { "id": "a-edwin-ginn", "name": "Edwin Ginn", "role": "editor" }
+      { "id": "a-edwin-ginn", "name": "Edwin Ginn", "role": "editor", "wikidata": "Q5346448" }
     ],
     "publisher": "Ginn",
     "issued": "1893",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "thoughtsofempero1893marc" }
+    "identifiers": {
+      "internetArchive": "thoughtsofempero1893marc",
+      "oclc": "1495008",
+      "openlibrary": "OL23348105M",
+      "lccn": "19004082"
+    }
   },
   {
     "id": "e-0274",
@@ -4596,7 +4751,14 @@
     "container": "Bulletin of the American Museum of Natural History",
     "volume": "26",
     "pages": "29–45",
-    "contributors": [{ "id": "a-william-beutenmuller", "name": "William Beutenmüller", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-william-beutenmuller",
+        "name": "William Beutenmüller",
+        "role": "author",
+        "wikidata": "Q3568433"
+      }
+    ],
     "issued": "1909",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": { "internetArchive": "bulletin-american-museum-natural-history-26-029-045" }
@@ -4615,7 +4777,8 @@
       { "id": "a-christian-bizouard", "name": "Christian Bizouard", "role": "author" }
     ],
     "issued": "2016-07-06",
-    "rights": "http://rightsstatements.org/vocab/CNE/1.0/"
+    "rights": "http://rightsstatements.org/vocab/CNE/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0276",
@@ -4630,20 +4793,27 @@
       }
     ],
     "issued": "2010-12-26",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {}
   },
   {
     "id": "e-0277",
     "type": "book",
     "title": "Biology and Control of Hemlock Woolly Adelgid (FHTET-2014-05)",
     "contributors": [
-      { "id": "a-nathan-p-havill", "name": "Nathan P. Havill", "role": "author" },
+      {
+        "id": "a-nathan-p-havill",
+        "name": "Nathan P. Havill",
+        "role": "author",
+        "wikidata": "Q59604140"
+      },
       { "id": "a-ligia-c-vieira", "name": "Ligia C. Vieira", "role": "author" },
       { "id": "a-scott-m-salom", "name": "Scott M. Salom", "role": "author" }
     ],
     "publisher": "USDA Forest Service, Forest Health Technology Enterprise Team",
     "issued": "2016-06",
     "original-date": "2014",
-    "rights": "http://rightsstatements.org/vocab/CNE/1.0/"
+    "rights": "http://rightsstatements.org/vocab/CNE/1.0/",
+    "identifiers": {}
   }
 ]

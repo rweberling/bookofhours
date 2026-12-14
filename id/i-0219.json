@@ -8,7 +8,8 @@
   "bibliography": "Hough, Romeyn B. <em>Ostrya virginica</em>, specimen 41, wood sections. In <em>The American Woods</em>, Part II, published by the author, Lowville, N.Y., 1888.",
   "creator": {
     "id": "a-romeyn-beck-hough",
-    "name": "Romeyn B. Hough"
+    "name": "Romeyn B. Hough",
+    "wikidata": "Q18385149"
   },
   "title": "Ostrya virginica (specimen 41)",
   "date": "1888",
@@ -26,14 +27,16 @@
       {
         "id": "a-romeyn-beck-hough",
         "name": "Romeyn B. Hough",
-        "role": "author"
+        "role": "author",
+        "wikidata": "Q18385149"
       }
     ],
     "publisher": "the author",
     "issued": "1888",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": {
-      "internetArchive": "americanwoodsexh02hougrich"
+      "internetArchive": "americanwoodsexh02hougrich",
+      "lccn": "01030999"
     }
   },
   "locator": {

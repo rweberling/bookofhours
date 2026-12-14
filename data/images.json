@@ -6272,7 +6272,7 @@
     },
     "alt": "A hand-coloured star chart: Orion, seen from behind in a plumed helmet and red kilt, raises a club and a shield among gold-dotted stars, with the pale outlines of Taurus, Gemini, Monoceros, Canis Major, Lepus and the winding river Eridanus around him.",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-johannes-hevelius", "name": "Johannes Hevelius" },
+    "creator": { "id": "a-johannes-hevelius", "name": "Johannes Hevelius", "wikidata": "Q57963" },
     "title": "Table QQ: Orion",
     "date": "1690"
   },
@@ -6301,7 +6301,11 @@
       }
     ],
     "institution": "Science Museum Group",
-    "creator": { "id": "a-andrew-ainslie-common", "name": "Andrew Ainslie Common" },
+    "creator": {
+      "id": "a-andrew-ainslie-common",
+      "name": "Andrew Ainslie Common",
+      "wikidata": "Q503586"
+    },
     "title": "The Great Nebula in Orion",
     "date": "1883",
     "bibliography": "Common, Andrew Ainslie. <em>The Great Nebula in Orion</em>. 1883, photograph, Science Museum Group."
@@ -6331,7 +6335,7 @@
       }
     ],
     "institution": "The Metropolitan Museum of Art",
-    "creator": { "id": "a-nicolas-poussin", "name": "Nicolas Poussin" },
+    "creator": { "id": "a-nicolas-poussin", "name": "Nicolas Poussin", "wikidata": "Q41554" },
     "title": "Blind Orion Searching for the Rising Sun",
     "date": "1658",
     "bibliography": "Poussin, Nicolas. <em>Blind Orion Searching for the Rising Sun</em>. 1658, oil on canvas, The Metropolitan Museum of Art."
@@ -6343,7 +6347,7 @@
     "caption": "Romeyn B. Hough, <em>Ostrya virginica</em>, specimen 41 from <a href=\"https://archive.org/details/americanwoodsexh02hougrich/page/n98/mode/1up\" target=\"_blank\"><em>The American Woods</em></a>, Part II (1888): three paper-thin slices of the wood itself, cut across, along the radius and along the tangent, mounted in the book’s card",
     "alt": "A black card printed in gold: “41. Ostrya virginica, Willd. Hop-Hornbeam, Iron-wood, Lever-wood”. Three rectangular windows hold thin slices of real wood, labelled transverse, radial and tangential section: a warm brown with wavy growth rings, a pale silvery strip with fine lines, and a pinkish-tan slice with arching grain. German, French and Spanish names below.",
     "bibliography": "Hough, Romeyn B. <em>Ostrya virginica</em>, specimen 41, wood sections. In <em>The American Woods</em>, Part II, published by the author, Lowville, N.Y., 1888.",
-    "creator": { "id": "a-romeyn-beck-hough", "name": "Romeyn B. Hough" },
+    "creator": { "id": "a-romeyn-beck-hough", "name": "Romeyn B. Hough", "wikidata": "Q18385149" },
     "title": "Ostrya virginica (specimen 41)",
     "date": "1888",
     "institution": "University of California Libraries",
@@ -6371,7 +6375,11 @@
     "caption": "Sanford Robinson Gifford, <a href=\"https://www.artic.edu/artworks/71971\" target=\"_blank\"><em>Mist Rising at Sunset in the Catskills</em></a> (c. 1861), oil on canvas",
     "alt": "A small oil sketch: a dark wooded shore along a still lake at sunset, a band of pale mist lifting off the water and the far hills, and above them torn grey clouds edged in orange against a deep blue sky.",
     "bibliography": "Gifford, Sanford Robinson. <em>Mist Rising at Sunset in the Catskills</em>. c. 1861, oil on canvas, Art Institute of Chicago, 1988.217.",
-    "creator": { "id": "a-sanford-robinson-gifford", "name": "Sanford Robinson Gifford" },
+    "creator": {
+      "id": "a-sanford-robinson-gifford",
+      "name": "Sanford Robinson Gifford",
+      "wikidata": "Q615161"
+    },
     "title": "Mist Rising at Sunset in the Catskills",
     "date": "1861~",
     "institution": "Art Institute of Chicago",
@@ -6578,7 +6586,7 @@
     "caption": "Ferdinand Berthoud, <a href=\"https://www.metmuseum.org/art/collection/search/206965\" target=\"_blank\"><em>Longcase astronomical regulator</em></a> (about 1768–70): an astronomer’s clock, kept by the stars",
     "alt": "A tall French longcase clock veneered in black ebony and brass, with gilt-bronze mounts, a white enamel dial near the top, and a glass window in the long case showing the pendulum.",
     "bibliography": "Berthoud, Ferdinand. <em>Longcase Astronomical Regulator</em>. About 1768–70, case of oak veneered with ebony and brass with gilt-bronze mounts, The Metropolitan Museum of Art, 1982.60.50.",
-    "creator": { "id": "a-ferdinand-berthoud", "name": "Ferdinand Berthoud" },
+    "creator": { "id": "a-ferdinand-berthoud", "name": "Ferdinand Berthoud", "wikidata": "Q124411" },
     "title": "Longcase astronomical regulator",
     "date": "1768/1770",
     "institution": "The Metropolitan Museum of Art",
@@ -6670,7 +6678,11 @@
     "caption": "Charles François Daubigny, <a href=\"https://www.artic.edu/artworks/123608\" target=\"_blank\"><em>Apple Trees at Auvers</em></a> (1877), etching",
     "alt": "An etching of an orchard on open ground: a row of old, low, spreading apple trees under a wide pale sky, a worn path winding through rough grass toward them.",
     "bibliography": "Daubigny, Charles François. <em>Apple Trees at Auvers</em>. 1877, etching on chine collé, Art Institute of Chicago.",
-    "creator": { "id": "a-charles-francois-daubigny", "name": "Charles François Daubigny" },
+    "creator": {
+      "id": "a-charles-francois-daubigny",
+      "name": "Charles François Daubigny",
+      "wikidata": "Q252357"
+    },
     "title": "Apple Trees at Auvers",
     "date": "1877",
     "institution": "Art Institute of Chicago",
@@ -6728,7 +6740,7 @@
     "caption": "Nathan Havill, USDA Forest Service, a slide-mounted adult hemlock woolly adelgid under the microscope, figure 2 of <a href=\"https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf\" target=\"_blank\"><em>Biology and Control of Hemlock Woolly Adelgid</em></a> (2016)",
     "alt": "A microscope image on a black ground: a pale blue, nearly round insect body seen from below, its plates patterned with tiny pores, short jointed legs folded close, and the segments of its abdomen fading into the dark at the bottom.",
     "bibliography": "Havill, Nathan. Slide-mounted adult hemlock woolly adelgid. Photograph, figure 2 in Nathan P. Havill, Ligia C. Vieira, and Scott M. Salom, <em>Biology and Control of Hemlock Woolly Adelgid</em>, USDA Forest Service, 2016, p. 2.",
-    "creator": { "id": "a-nathan-p-havill", "name": "Nathan P. Havill" },
+    "creator": { "id": "a-nathan-p-havill", "name": "Nathan P. Havill", "wikidata": "Q59604140" },
     "title": "Slide-mounted HWA adult",
     "date": "2016",
     "institution": "USDA Forest Service",

@@ -29,7 +29,8 @@
         }
       ],
       "issued": "2025-05-05",
-      "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+      "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+      "identifiers": {}
     }
   },
   "lectio": {

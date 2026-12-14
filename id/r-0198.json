@@ -33,14 +33,18 @@
         {
           "id": "a-edwin-ginn",
           "name": "Edwin Ginn",
-          "role": "editor"
+          "role": "editor",
+          "wikidata": "Q5346448"
         }
       ],
       "publisher": "Ginn",
       "issued": "1893",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "thoughtsofempero1893marc"
+        "internetArchive": "thoughtsofempero1893marc",
+        "oclc": "1495008",
+        "openlibrary": "OL23348105M",
+        "lccn": "19004082"
       }
     }
   },

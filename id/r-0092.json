@@ -25,7 +25,8 @@
         }
       ],
       "issued": "2017",
-      "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+      "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+      "identifiers": {}
     }
   },
   "lectio": {

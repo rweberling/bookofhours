@@ -21,7 +21,8 @@
         {
           "id": "a-william-hone",
           "name": "William Hone",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q7940852"
         }
       ],
       "publisher": "William Tegg",
@@ -29,7 +30,9 @@
       "original-date": "1826",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "everydaybookorgu01hone"
+        "internetArchive": "everydaybookorgu01hone",
+        "oclc": "12279012",
+        "openlibrary": "OL23417226M"
       }
     }
   },

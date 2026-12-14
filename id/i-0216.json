@@ -28,7 +28,8 @@
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "creator": {
     "id": "a-johannes-hevelius",
-    "name": "Johannes Hevelius"
+    "name": "Johannes Hevelius",
+    "wikidata": "Q57963"
   },
   "title": "Table QQ: Orion",
   "date": "1690",

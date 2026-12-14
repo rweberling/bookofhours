@@ -7,19 +7,23 @@
     {
       "id": "a-andrew-marvell",
       "name": "Andrew Marvell",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q365935"
     },
     {
       "id": "a-george-a-aitken",
       "name": "G. A. Aitken",
-      "role": "editor"
+      "role": "editor",
+      "wikidata": "Q15930536"
     }
   ],
   "publisher": "Lawrence and Bullen; Charles Scribner's Sons",
   "issued": "1898",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
-    "internetArchive": "poemsandrewmarv00marvgoog"
+    "internetArchive": "poemsandrewmarv00marvgoog",
+    "oclc": "2704739",
+    "lccn": "01018872"
   },
   "original-date": "1681",
   "citedBy": [

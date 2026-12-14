@@ -21,14 +21,16 @@
         {
           "id": "a-robert-chambers",
           "name": "Robert Chambers",
-          "role": "editor"
+          "role": "editor",
+          "wikidata": "Q515008"
         }
       ],
       "publisher": "W. and R. Chambers",
       "issued": "1863",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "bookofdaysmiscel01chamuoft"
+        "internetArchive": "bookofdaysmiscel01chamuoft",
+        "openlibrary": "OL7085850M"
       }
     }
   },

@@ -29,7 +29,10 @@
       "issued": "1665",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "micrographia00hook"
+        "internetArchive": "micrographia00hook",
+        "oclc": "2940462",
+        "lccn": "11004270",
+        "wikidata": "Q2469465"
       }
     }
   },

@@ -22,7 +22,10 @@
   "original-date": "1732",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
-    "internetArchive": "lachesislapponic01linn"
+    "internetArchive": "lachesislapponic01linn",
+    "oclc": "2456941",
+    "openlibrary": "OL6953316M",
+    "lccn": "05008960"
   },
   "citedBy": [
     "r-0196"

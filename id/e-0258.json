@@ -7,12 +7,14 @@
     {
       "id": "a-william-hazlitt",
       "name": "William Hazlitt",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q126596"
     },
     {
       "id": "a-william-carew-hazlitt",
       "name": "William Carew Hazlitt",
-      "role": "editor"
+      "role": "editor",
+      "wikidata": "Q5794619"
     }
   ],
   "publisher": "George Bell",

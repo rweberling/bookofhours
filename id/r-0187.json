@@ -29,7 +29,10 @@
       "issued": "1894",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "mountainsofcalif00muir_1"
+        "internetArchive": "mountainsofcalif00muir_1",
+        "oclc": "1037535704",
+        "openlibrary": "OL271180M",
+        "lccn": "rc01000874"
       }
     }
   },

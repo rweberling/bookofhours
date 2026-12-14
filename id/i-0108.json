@@ -46,7 +46,8 @@
       }
     ],
     "publisher": "Publications scientifiques du Muséum",
-    "issued": "2007"
+    "issued": "2007",
+    "identifiers": {}
   },
   "locator": {
     "url": "https://books.openedition.org/mnhn/5164?dir=next",

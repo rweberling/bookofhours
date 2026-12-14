@@ -7,14 +7,17 @@
     {
       "id": "a-richard-inwards",
       "name": "Richard Inwards",
-      "role": "compiler"
+      "role": "compiler",
+      "wikidata": "Q20643776"
     }
   ],
   "publisher": "Elliot Stock",
   "issued": "1893",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
-    "internetArchive": "cu31924002969099"
+    "internetArchive": "cu31924002969099",
+    "oclc": "1137037",
+    "openlibrary": "OL24168724M"
   },
   "citedBy": [
     "r-0190"
