@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-13 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-14 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -7,7 +7,29 @@
   <atom:link href="https://earthlyhours.com/images.xml" rel="self" type="application/rss+xml"/>
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 13 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Map 3 — Garrett P. Serviss</title>
+    <link>https://earthlyhours.com/days/12-14/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0180/#2026</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Garrett P. Serviss, Map 3 (Gemini, Cancer and Canis Minor), from Astronomy with an Opera-Glass (1888), p. 18
+
+December 14 in The Earthly Book of Hours: Geminids.</description>
+    <enclosure url="https://earthlyhours.com/images/days_serviss_gemini.jpg" length="529918" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_serviss_gemini.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>The Parts of Crocus and Colchicum Flowers — E. A. Bowles</title>
+    <link>https://earthlyhours.com/lectio-terra/dutch-crocus/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0049/#2026</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 -0500</pubDate>
+    <description>“The Parts of Crocus and Colchicum Flowers,” from E. A. Bowles, A Handbook of Crocus and Colchicum for Gardeners (London : M. Hopkinson &amp; Company Ltd., 1924).
+
+From Lectio Terra, “Week 15: Dutch Crocus, Guillaume Barth, William Herbert”, in The Earthly Book of Hours.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/192759496.week-15-dutch-crocus-guillaume-barth-2-daffb419a6a3.jpeg" length="446856" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/192759496.week-15-dutch-crocus-guillaume-barth-2-daffb419a6a3.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>The Saffron Gatherers</title>
     <link>https://earthlyhours.com/lectio-terra/dutch-crocus/</link>
