@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-14 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-15 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -7,7 +7,14 @@
   <atom:link href="https://earthlyhours.com/year.xml" rel="self" type="application/rss+xml"/>
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 14 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>15 December: The Christmas Bird Count</title>
+    <link>https://earthlyhours.com/days/12-15/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-15#2026</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_birdlore_christmas_census-1600.webp&quot; alt=&quot;A printed magazine page headed The Christmas Bird Census, listing counts by place in small type: Scotch Lake, New Brunswick; Toronto; Keene, N.H.; Belmont and Cambridge, Mass.; Boston, Mass. (Arnold Arboretum). Each entry gives the hours, the weather, the wind and the temperature, then each bird and its number, a total, and the observer&amp;#x27;s name.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;“The Christmas Bird Census,” the first returns, from Bird-Lore 3 (January–February 1901), p. 29: New Brunswick, Toronto, Keene, Belmont and Cambridge, and the Arnold Arboretum&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;It is not many years ago that sportsmen were accustomed to meet on Christmas Day, ‘choose sides,’ and then, as representatives of the two bands resulting, hie them to the fields and woods on the cheerful mission of killing practically everything in fur or feathers that crossed their path—if they could.&lt;/p&gt;&lt;p&gt;. . . Now Bird-Lore proposes a new kind of Christmas side hunt, in the form of a Christmas bird-census, and we hope that all our readers who have the opportunity will aid us in making it a success by spending a portion of Christmas Day with the birds and sending a report of their ‘hunt’ to Bird-Lore before they retire that night.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Frank M. Chapman, “A Christmas Bird-Census”, Bird-Lore 2 (December 1900), p. 192&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-15/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>14 December: Geminids</title>
     <link>https://earthlyhours.com/days/12-14/</link>
@@ -91,13 +98,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-02#2026</guid>
     <pubDate>Wed, 02 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_usda_fall_cankerworm-1600.webp&quot; alt=&quot;A plate of seven photographs in a grid: a looping green caterpillar on a twig, a neat mass of eggs on bark, pupae, a grey male moth with wings spread, a wingless female laying eggs on a branch, pupae in cocoons, and wingless females; captioned “Fall Cankerworm.”&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;B. A. Porter and C. H. Alden, Fall Cankerworm, plate II of The Cankerworms (U.S. Department of Agriculture, 1924)&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;It was formerly supposed that the canker-worm moths came out of the ground only in the spring. It is now known that many of them rise in the autumn and in the early part of the winter. In mild and open winters I have seen them in every month from October to March. They begin to make their appearance after the first hard frosts in the autumn, usually towards the end of October, and they continue to come forth, in greater or smaller numbers, according to the mildness or severity of the weather after the frosts have begun.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Thaddeus William Harris, from A Treatise on Some of the Insects Injurious to Vegetation (1862), p. 462&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-02/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>1 December: Skim Ice</title>
-    <link>https://earthlyhours.com/days/12-01/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-01#2026</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_thin_ice_rescue_1917-1600.webp&quot; alt=&quot;A black-and-white photograph of three men in caps and long coats standing on a frozen, snow-dusted pond. One holds a long pole angled up over his shoulder; at their feet lie a short ladder and a long wooden beam on a sled-like frame, with a coil of rope. Houses and telegraph poles line the far shore, and a pale sun shows through the haze.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Central News Photo Service, A Life Saving Appliance to Protect Those Who Like to Skate on Thin Ice (1917), photograph: George Hanlon, foreman of parks for the borough of Queens, with his apparatus for reaching skaters who have fallen through&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;We have thus made ourselves acquainted with the beautiful snow-flowers self-constructed by the molecules of water in calm cold air. Do the molecules show this architectural power when ordinary water is frozen? What, for example, is the structure of the ice over which we skate in winter? Quite as wonderful as the flowers of the snow. The observation is rare, if not new, but I have seen in water slowly freezing six-rayed ice-stars formed, and floating free on the surface. A six-rayed star, moreover, is typical of the construction of all our lake ice. It is built up of such forms wonderfully interlaced.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;John Tyndall, from The Forms of Water in Clouds and Rivers, Ice and Glaciers (1872), § 96, p. 35&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-01/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
