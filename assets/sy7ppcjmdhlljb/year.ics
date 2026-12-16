@@ -1309,17 +1309,6 @@ URL:https://earthlyhours.com/days/12-12/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:essay-ahead-20261213@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Lectio Terra: Bay Scallop
-DESCRIPTION:This week's Lectio Terra essay: Bay Scallop. It comes out on th
- is day and takes this place in the calendar once it is published.\n\nIts d
- ay: https://earthlyhours.com/days/12-13/
-URL:https://earthlyhours.com/days/12-13/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dy-0015@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261214
@@ -1345,6 +1334,35 @@ DESCRIPTION:An annual bird-census\n\n“It is not many years ago that sport
  ds and woods on the…”\n\nWords: Frank M. Chapman\, 1900 · Image: Bird
  -Lore\, 1901\n\nRead the day: https://earthlyhours.com/days/12-15/
 URL:https://earthlyhours.com/days/12-15/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lt-0038-first@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Lectio Terra: Bay Scallop
+DESCRIPTION:Argopecten irradians\n\nFringed with 30 to 40 radiant blue eyes
+ \, the bay scallop (Argopecten irradians) is famous among the bivalves for
+  its ability to both see and swim (gifts it shares with its many scallop c
+ ousins). Each…\n\nWith Augustus A. Gould and W.G. Binney\, Fred Mather\,
+  Anne Waldman.\n\nRead the essay: https://earthlyhours.com/lectio-terra/at
+ lantic-bay-scallop/
+URL:https://earthlyhours.com/lectio-terra/atlantic-bay-scallop/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lt-0038@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20271215
+RRULE:FREQ=YEARLY
+SUMMARY:Lectio Terra: Bay Scallop
+DESCRIPTION:Argopecten irradians\n\nFringed with 30 to 40 radiant blue eyes
+ \, the bay scallop (Argopecten irradians) is famous among the bivalves for
+  its ability to both see and swim (gifts it shares with its many scallop c
+ ousins). Each…\n\nWith Augustus A. Gould and W.G. Binney\, Fred Mather\,
+  Anne Waldman.\n\nRead the essay: https://earthlyhours.com/lectio-terra/at
+ lantic-bay-scallop/
+URL:https://earthlyhours.com/lectio-terra/atlantic-bay-scallop/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
