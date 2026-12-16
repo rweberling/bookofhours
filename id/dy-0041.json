@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0041/",
+  "id": "dy-0041",
+  "date": "01-05",
+  "subject": "ph-0023",
+  "reading": "r-0200",
+  "image": "i-0230",
+  "related": {
+    "url": "https://earthlyhours.com/days/01-05/",
+    "week": 3,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0023/",
+      "id": "ph-0023",
+      "name": "Wassailing the Apple Trees",
+      "scientific": "Waes-hael"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0200/",
+      "id": "r-0200",
+      "name": "William Hone, “The Every-Day Book”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0230/",
+      "id": "i-0230",
+      "name": "Charles François Daubigny, Apple Trees at Auvers"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0055/",
+  "id": "sp-0055",
+  "name": "Rock Polypody",
+  "scientific": "Polypodium virginianum",
+  "rank": "species",
+  "hashtags": [
+    "polypody",
+    "ferns",
+    "evergreen"
+  ],
+  "gloss": {
+    "text": "<em>Polypodium</em>, Clute writes, “is from the Greek and means many feet”, perhaps for its branching rootstock, perhaps for its many roots; <em>virginianum</em>, “of Virginia”. Clute and Moore knew it as <em>Polypodium vulgare</em>, the common polypody; the North American plant of the rocks is now counted a species of its own.",
+    "source": {
+      "label": "Clute, <em>Our Ferns in Their Haunts</em> (1901), p. 204",
+      "url": "https://archive.org/details/ourfernsintheirh00clut/page/n295/mode/1up"
+    }
+  },
+  "records": [
+    "r-0206",
+    "i-0236"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0206/",
+        "id": "r-0206",
+        "name": "Willard N. Clute, “Our Ferns in Their Haunts”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0236/",
+        "id": "i-0236",
+        "name": "Henry Bradbury, Polypodium vulgare (plate I)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

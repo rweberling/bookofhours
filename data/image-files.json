@@ -482,6 +482,34 @@
         }
       ]
     },
+    "images/days_bradbury_nature_print_polypody.jpg": {
+      "bytes": 2832795,
+      "width": 3210,
+      "height": 4970,
+      "sha256": "04f85a6627f206ce89b054d18d3c4d12013108e3968a853709a06c9d33eef501",
+      "settings": "89e48fac760f",
+      "credit": "82eb2dfa13e2",
+      "copies": [
+        {
+          "file": "images/web/days_bradbury_nature_print_polypody-800.webp",
+          "width": 800,
+          "height": 1239,
+          "bytes": 100208
+        },
+        {
+          "file": "images/web/days_bradbury_nature_print_polypody-1600.webp",
+          "width": 1600,
+          "height": 2477,
+          "bytes": 314778
+        },
+        {
+          "file": "images/web/days_bradbury_nature_print_polypody-2400.webp",
+          "width": 2400,
+          "height": 3716,
+          "bytes": 583894
+        }
+      ]
+    },
     "images/days_browne_quincunx.jpg": {
       "bytes": 388762,
       "width": 1639,

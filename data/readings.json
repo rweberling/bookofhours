@@ -5023,5 +5023,34 @@
       "species": ["sp-0036"]
     },
     "display": { "verse": true }
+  },
+  {
+    "id": "r-0206",
+    "shownIn": "days",
+    "text": "<p>Wherever there is a shaded ledge of rocks in the northeastern States one is almost sure to find the polypody (<em>Polypodium vulgare</em>). There is no question as to choice of location with this sturdy species. All are alike to it, provided there are rocks upon which it can grow. The only preference it has is for the tops and upper shelves of the rocks where the soil is moderately dry. So characteristic is it in such situations that when one sees a fern clad rocky summit from a distance too great to discern the individual fronds he identifies them with confidence as this species.</p><p>The fronds of the polypody are thick and leathery and remain green all winter.</p>",
+    "citation": {
+      "display": "Willard N. Clute, “The Common Polypody,” from <a href=\"https://archive.org/details/ourfernsintheirh00clut/page/n279/mode/1up\" target=\"_blank\"><em>Our Ferns in Their Haunts</em></a> (1901), p. 196",
+      "bibliography": "Clute, Willard N. <em>Our Ferns in Their Haunts</em>. Frederick A. Stokes, 1901, p. 196.",
+      "title": "Our Ferns in Their Haunts",
+      "written": "1901",
+      "locator": {
+        "page": "196",
+        "url": "https://archive.org/details/ourfernsintheirh00clut/page/n279/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0281"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0055",
+          "basis": "grounded",
+          "note": "Clute on the polypody of the northeastern ledges, green all winter."
+        }
+      ]
+    }
   }
 ]

@@ -70,7 +70,20 @@
       "@id": "https://earthlyhours.com/id/e-0271/",
       "id": "e-0271",
       "name": "Lachesis Lapponica, or A Tour in Lapland, vol. 1"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0037/",
+      "id": "dy-0037",
+      "date": "12-30",
+      "url": "https://earthlyhours.com/days/12-30/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0226/",
+        "id": "i-0226",
+        "name": "James Sowerby, Lichen rangiferinus (plate 173)"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"

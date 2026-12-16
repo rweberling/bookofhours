@@ -622,5 +622,19 @@
         "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf"
       }
     }
+  },
+  {
+    "id": "sp-0055",
+    "name": "Rock Polypody",
+    "scientific": "Polypodium virginianum",
+    "rank": "species",
+    "hashtags": ["polypody", "ferns", "evergreen"],
+    "gloss": {
+      "text": "<em>Polypodium</em>, Clute writes, “is from the Greek and means many feet”, perhaps for its branching rootstock, perhaps for its many roots; <em>virginianum</em>, “of Virginia”. Clute and Moore knew it as <em>Polypodium vulgare</em>, the common polypody; the North American plant of the rocks is now counted a species of its own.",
+      "source": {
+        "label": "Clute, <em>Our Ferns in Their Haunts</em> (1901), p. 204",
+        "url": "https://archive.org/details/ourfernsintheirh00clut/page/n295/mode/1up"
+      }
+    }
   }
 ]

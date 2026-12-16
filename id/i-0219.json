@@ -66,7 +66,20 @@
       "@id": "https://earthlyhours.com/id/e-0261/",
       "id": "e-0261",
       "name": "The American Woods, Part II"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0034/",
+      "id": "dy-0034",
+      "date": "12-28",
+      "url": "https://earthlyhours.com/days/12-28/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0186/",
+        "id": "r-0186",
+        "name": "Romeyn B. Hough, “The American Woods”"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"

@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0034/",
+  "id": "dy-0034",
+  "date": "12-28",
+  "subject": "sp-0050",
+  "reading": "r-0186",
+  "image": "i-0219",
+  "related": {
+    "url": "https://earthlyhours.com/days/12-28/",
+    "week": 2,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/sp-0050/",
+      "id": "sp-0050",
+      "name": "American Hop-hornbeam",
+      "scientific": "Ostrya virginiana"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0186/",
+      "id": "r-0186",
+      "name": "Romeyn B. Hough, “The American Woods”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0219/",
+      "id": "i-0219",
+      "name": "Romeyn B. Hough, Ostrya virginica (specimen 41)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

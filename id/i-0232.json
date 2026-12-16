@@ -75,7 +75,20 @@
       "@id": "https://earthlyhours.com/id/e-0277/",
       "id": "e-0277",
       "name": "Biology and Control of Hemlock Woolly Adelgid (FHTET-2014-05)"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0043/",
+      "id": "dy-0043",
+      "date": "01-12",
+      "url": "https://earthlyhours.com/days/01-12/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0202/",
+        "id": "r-0202",
+        "name": "Nathan P. Havill, Ligia C. Vieira, Scott M. Salom, “Biology and Control of Hemlock Woolly Adelgid”"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"

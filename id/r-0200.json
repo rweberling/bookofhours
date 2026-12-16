@@ -63,7 +63,20 @@
       "@id": "https://earthlyhours.com/id/e-0269/",
       "id": "e-0269",
       "name": "The Every-Day Book, vol. 1"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0041/",
+      "id": "dy-0041",
+      "date": "01-05",
+      "url": "https://earthlyhours.com/days/01-05/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0230/",
+        "id": "i-0230",
+        "name": "Charles François Daubigny, Apple Trees at Auvers"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"

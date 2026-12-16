@@ -1,0 +1,66 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0206/",
+  "id": "r-0206",
+  "shownIn": "days",
+  "text": "<p>Wherever there is a shaded ledge of rocks in the northeastern States one is almost sure to find the polypody (<em>Polypodium vulgare</em>). There is no question as to choice of location with this sturdy species. All are alike to it, provided there are rocks upon which it can grow. The only preference it has is for the tops and upper shelves of the rocks where the soil is moderately dry. So characteristic is it in such situations that when one sees a fern clad rocky summit from a distance too great to discern the individual fronds he identifies them with confidence as this species.</p><p>The fronds of the polypody are thick and leathery and remain green all winter.</p>",
+  "citation": {
+    "display": "Willard N. Clute, “The Common Polypody,” from <a href=\"https://archive.org/details/ourfernsintheirh00clut/page/n279/mode/1up\" target=\"_blank\"><em>Our Ferns in Their Haunts</em></a> (1901), p. 196",
+    "bibliography": "Clute, Willard N. <em>Our Ferns in Their Haunts</em>. Frederick A. Stokes, 1901, p. 196.",
+    "title": "Our Ferns in Their Haunts",
+    "written": "1901",
+    "locator": {
+      "page": "196",
+      "url": "https://archive.org/details/ourfernsintheirh00clut/page/n279/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0281",
+      "type": "book",
+      "title": "Our Ferns in Their Haunts",
+      "contributors": [
+        {
+          "id": "a-willard-n-clute",
+          "name": "Willard N. Clute",
+          "role": "author"
+        }
+      ],
+      "publisher": "Frederick A. Stokes",
+      "issued": "1901",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "ourfernsintheirh00clut"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0055",
+        "basis": "grounded",
+        "note": "Clute on the polypody of the northeastern ledges, green all winter."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0055/",
+        "id": "sp-0055",
+        "name": "Rock Polypody",
+        "scientific": "Polypodium virginianum"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0281/",
+      "id": "e-0281",
+      "name": "Our Ferns in Their Haunts"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

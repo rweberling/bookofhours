@@ -40,6 +40,19 @@
         "name": "The Turning Year",
         "scientific": "Annus vertens"
       }
+    ],
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0039/",
+      "id": "dy-0039",
+      "date": "01-01",
+      "url": "https://earthlyhours.com/days/01-01/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0198/",
+        "id": "r-0198",
+        "name": "Marcus Aurelius, “The Thoughts of the Emperor Marcus Aurelius Antoninus”"
+      }
     ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",

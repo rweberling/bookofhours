@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0037/",
+  "id": "dy-0037",
+  "date": "12-30",
+  "subject": "sp-0052",
+  "reading": "r-0196",
+  "image": "i-0226",
+  "related": {
+    "url": "https://earthlyhours.com/days/12-30/",
+    "week": 2,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/sp-0052/",
+      "id": "sp-0052",
+      "name": "Reindeer Lichen",
+      "scientific": "Cladonia rangiferina"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0196/",
+      "id": "r-0196",
+      "name": "Carl Linnaeus, “Lachesis Lapponica”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0226/",
+      "id": "i-0226",
+      "name": "James Sowerby, Lichen rangiferinus (plate 173)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

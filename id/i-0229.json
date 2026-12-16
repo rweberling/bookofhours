@@ -44,6 +44,19 @@
         "name": "Purple Sandpiper",
         "scientific": "Calidris maritima"
       }
+    ],
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0040/",
+      "id": "dy-0040",
+      "date": "01-04",
+      "url": "https://earthlyhours.com/days/01-04/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0199/",
+        "id": "r-0199",
+        "name": "Edward Howe Forbush, “A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States”"
+      }
     ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",

@@ -4854,5 +4854,34 @@
     "publisher": "Coffee House Press",
     "issued": "1989",
     "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+  },
+  {
+    "id": "e-0281",
+    "type": "book",
+    "title": "Our Ferns in Their Haunts",
+    "contributors": [{ "id": "a-willard-n-clute", "name": "Willard N. Clute", "role": "author" }],
+    "publisher": "Frederick A. Stokes",
+    "issued": "1901",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "ourfernsintheirh00clut" }
+  },
+  {
+    "id": "e-0282",
+    "type": "book",
+    "title": "The Ferns of Great Britain and Ireland",
+    "contributors": [
+      { "id": "a-thomas-moore", "name": "Thomas Moore", "role": "author" },
+      {
+        "id": "a-john-lindley",
+        "name": "John Lindley",
+        "role": "editor",
+        "wikidata": "Q378629"
+      },
+      { "id": "a-henry-bradbury", "name": "Henry Bradbury", "role": "illustrator" }
+    ],
+    "publisher": "Bradbury and Evans",
+    "issued": "1855",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "mobot31753000619954" }
   }
 ]

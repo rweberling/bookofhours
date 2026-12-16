@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0281/",
+  "id": "e-0281",
+  "type": "book",
+  "title": "Our Ferns in Their Haunts",
+  "contributors": [
+    {
+      "id": "a-willard-n-clute",
+      "name": "Willard N. Clute",
+      "role": "author"
+    }
+  ],
+  "publisher": "Frederick A. Stokes",
+  "issued": "1901",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "ourfernsintheirh00clut"
+  },
+  "citedBy": [
+    "r-0206"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0206/",
+        "id": "r-0206",
+        "name": "Willard N. Clute, “Our Ferns in Their Haunts”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

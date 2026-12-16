@@ -45,6 +45,19 @@
         "name": "The Leap Second",
         "scientific": "23h 59m 60s"
       }
+    ],
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0038/",
+      "id": "dy-0038",
+      "date": "12-31",
+      "url": "https://earthlyhours.com/days/12-31/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0197/",
+        "id": "r-0197",
+        "name": "International Earth Rotation and Reference Systems Service, Christian Bizouard, “Bulletin C 52”"
+      }
     ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",

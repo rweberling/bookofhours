@@ -13,7 +13,17 @@
     "sp-0048",
     "sp-0049",
     "ph-0019",
+    "ph-0025",
+    "sp-0050",
+    "sp-0051",
+    "sp-0052",
+    "ph-0021",
+    "ph-0022",
     "ph-0015",
+    "sp-0053",
+    "ph-0023",
+    "ph-0024",
+    "sp-0054",
     "sp-0001",
     "sp-0038",
     "sp-0046",
@@ -66,10 +76,70 @@
         "wikidata": "Q47128"
       },
       {
+        "@id": "https://earthlyhours.com/id/ph-0025/",
+        "id": "ph-0025",
+        "name": "The Nor’easter",
+        "scientific": "Blizzard Warning"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0050/",
+        "id": "sp-0050",
+        "name": "American Hop-hornbeam",
+        "scientific": "Ostrya virginiana"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0051/",
+        "id": "sp-0051",
+        "name": "Oak Bullet Gall",
+        "scientific": "Disholcaspis quercusglobulus"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0052/",
+        "id": "sp-0052",
+        "name": "Reindeer Lichen",
+        "scientific": "Cladonia rangiferina"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0021/",
+        "id": "ph-0021",
+        "name": "The Leap Second",
+        "scientific": "23h 59m 60s"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0022/",
+        "id": "ph-0022",
+        "name": "The Turning Year",
+        "scientific": "Annus vertens"
+      },
+      {
         "@id": "https://earthlyhours.com/id/ph-0015/",
         "id": "ph-0015",
         "name": "Quadrantids",
         "scientific": "Quadrans Muralis"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0053/",
+        "id": "sp-0053",
+        "name": "Purple Sandpiper",
+        "scientific": "Calidris maritima"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0023/",
+        "id": "ph-0023",
+        "name": "Wassailing the Apple Trees",
+        "scientific": "Waes-hael"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0024/",
+        "id": "ph-0024",
+        "name": "Plough Monday",
+        "scientific": "The Fool Plough"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0054/",
+        "id": "sp-0054",
+        "name": "Hemlock Woolly Adelgid",
+        "scientific": "Adelges tsugae"
       },
       {
         "@id": "https://earthlyhours.com/id/sp-0001/",

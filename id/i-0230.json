@@ -44,6 +44,19 @@
         "name": "Wassailing the Apple Trees",
         "scientific": "Waes-hael"
       }
+    ],
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0041/",
+      "id": "dy-0041",
+      "date": "01-05",
+      "url": "https://earthlyhours.com/days/01-05/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0200/",
+        "id": "r-0200",
+        "name": "William Hone, “The Every-Day Book”"
+      }
     ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",

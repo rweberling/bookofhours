@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0038/",
+  "id": "dy-0038",
+  "date": "12-31",
+  "subject": "ph-0021",
+  "reading": "r-0197",
+  "image": "i-0227",
+  "related": {
+    "url": "https://earthlyhours.com/days/12-31/",
+    "week": 2,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0021/",
+      "id": "ph-0021",
+      "name": "The Leap Second",
+      "scientific": "23h 59m 60s"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0197/",
+      "id": "r-0197",
+      "name": "International Earth Rotation and Reference Systems Service, Christian Bizouard, “Bulletin C 52”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0227/",
+      "id": "i-0227",
+      "name": "Ferdinand Berthoud, Longcase astronomical regulator"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

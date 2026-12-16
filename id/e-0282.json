@@ -1,0 +1,44 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0282/",
+  "id": "e-0282",
+  "type": "book",
+  "title": "The Ferns of Great Britain and Ireland",
+  "contributors": [
+    {
+      "id": "a-thomas-moore",
+      "name": "Thomas Moore",
+      "role": "author"
+    },
+    {
+      "id": "a-john-lindley",
+      "name": "John Lindley",
+      "role": "editor",
+      "wikidata": "Q378629"
+    },
+    {
+      "id": "a-henry-bradbury",
+      "name": "Henry Bradbury",
+      "role": "illustrator"
+    }
+  ],
+  "publisher": "Bradbury and Evans",
+  "issued": "1855",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "mobot31753000619954"
+  },
+  "citedBy": [
+    "i-0236"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0236/",
+        "id": "i-0236",
+        "name": "Henry Bradbury, Polypodium vulgare (plate I)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

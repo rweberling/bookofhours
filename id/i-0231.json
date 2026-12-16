@@ -62,7 +62,20 @@
       "@id": "https://earthlyhours.com/id/e-0270/",
       "id": "e-0270",
       "name": "The Book of Days, vol. 1"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0042/",
+      "id": "dy-0042",
+      "date": "01-11",
+      "url": "https://earthlyhours.com/days/01-11/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0201/",
+        "id": "r-0201",
+        "name": "“The Book of Days”"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"

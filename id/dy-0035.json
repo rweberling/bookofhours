@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0035/",
+  "id": "dy-0035",
+  "date": "12-26",
+  "subject": "ph-0025",
+  "reading": "r-0194",
+  "image": "i-0224",
+  "related": {
+    "url": "https://earthlyhours.com/days/12-26/",
+    "week": 1,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0025/",
+      "id": "ph-0025",
+      "name": "The Nor’easter",
+      "scientific": "Blizzard Warning"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0194/",
+      "id": "r-0194",
+      "name": "National Weather Service, “Urgent – Winter Weather Message”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0224/",
+      "id": "i-0224",
+      "name": "Winter Storm in the Northeastern United States"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

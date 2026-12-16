@@ -72,7 +72,20 @@
       "@id": "https://earthlyhours.com/id/e-0272/",
       "id": "e-0272",
       "name": "English Botany, vol. 3"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0037/",
+      "id": "dy-0037",
+      "date": "12-30",
+      "url": "https://earthlyhours.com/days/12-30/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0196/",
+        "id": "r-0196",
+        "name": "Carl Linnaeus, “Lachesis Lapponica”"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"

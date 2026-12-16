@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0042/",
+  "id": "dy-0042",
+  "date": "01-11",
+  "subject": "ph-0024",
+  "reading": "r-0201",
+  "image": "i-0231",
+  "related": {
+    "url": "https://earthlyhours.com/days/01-11/",
+    "week": 4,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0024/",
+      "id": "ph-0024",
+      "name": "Plough Monday",
+      "scientific": "The Fool Plough"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0201/",
+      "id": "r-0201",
+      "name": "“The Book of Days”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0231/",
+      "id": "i-0231",
+      "name": "Procession of the Plough on Plough Monday"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

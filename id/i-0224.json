@@ -41,6 +41,19 @@
         "name": "The Nor’easter",
         "scientific": "Blizzard Warning"
       }
+    ],
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0035/",
+      "id": "dy-0035",
+      "date": "12-26",
+      "url": "https://earthlyhours.com/days/12-26/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0194/",
+        "id": "r-0194",
+        "name": "National Weather Service, “Urgent – Winter Weather Message”"
+      }
     ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",

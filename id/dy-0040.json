@@ -1,0 +1,31 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0040/",
+  "id": "dy-0040",
+  "date": "01-04",
+  "subject": "sp-0053",
+  "reading": "r-0199",
+  "image": "i-0229",
+  "related": {
+    "url": "https://earthlyhours.com/days/01-04/",
+    "week": 3,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/sp-0053/",
+      "id": "sp-0053",
+      "name": "Purple Sandpiper",
+      "scientific": "Calidris maritima"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0199/",
+      "id": "r-0199",
+      "name": "Edward Howe Forbush, “A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0229/",
+      "id": "i-0229",
+      "name": "Joseph Stubbs, Nahant Hotel near Boston"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}
