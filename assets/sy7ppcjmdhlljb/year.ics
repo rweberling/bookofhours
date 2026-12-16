@@ -11,6 +11,20 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:dy-0039@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270101
+RRULE:FREQ=YEARLY
+SUMMARY:The Turning Year
+DESCRIPTION:Annus vertens\n\n“42. It is no evil for things to undergo cha
+ nge\, and no good for things to subsist in consequence of change. 43. Time
+  is like a river made up of the events which happen\, and a violent stream
+ \; for as…”\n\nWords: Marcus Aurelius\, 0170 · Image: 1700\n\nRead th
+ e day: https://earthlyhours.com/days/01-01/
+URL:https://earthlyhours.com/days/01-01/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dy-0026@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270102
@@ -36,6 +50,34 @@ URL:https://earthlyhours.com/days/01-03/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dy-0040@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270104
+RRULE:FREQ=YEARLY
+SUMMARY:Purple Sandpiper
+DESCRIPTION:Calidris maritima\n\n“It is no longer “very abundant” in 
+ Boston harbor\, as it was in Audubon’s day\, but small numbers still fre
+ quent the outer ledges in winter. And it may be seen at that season on the
+  rocky wave-washed…”\n\nWords: Edward Howe Forbush\, 1912 · Image: Jo
+ seph Stubbs\, 1825\n\nRead the day: https://earthlyhours.com/days/01-04/
+URL:https://earthlyhours.com/days/01-04/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0041@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270105
+RRULE:FREQ=YEARLY
+SUMMARY:Wassailing the Apple Trees
+DESCRIPTION:Waes-hael\n\n“Brand\, on the authority of a Cornishman\, rela
+ tes it as a custom with the Devonshire people to go after supper into the 
+ orchard\, with a large milk-pan full of cider\, having roasted apples pres
+ sed into…”\n\nWords: William Hone\, 1826 · Image: Charles François D
+ aubigny\, 1877\n\nRead the day: https://earthlyhours.com/days/01-05/
+URL:https://earthlyhours.com/days/01-05/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:essay-ahead-20270110@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270110
@@ -47,6 +89,32 @@ URL:https://earthlyhours.com/days/01-10/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dy-0042@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270111
+RRULE:FREQ=YEARLY
+SUMMARY:Plough Monday
+DESCRIPTION:The Fool Plough\n\n“‘Rude though it was\, the Plough proces
+ sion threw a life into the dreary scenery of winter\, as it came winding a
+ long the quiet rutted lanes\, on its way from one village to another\; for
+  the ploughmen…”\n\nWords: A Lincolnshire correspondent\, 1863 · Imag
+ e: 1863\n\nRead the day: https://earthlyhours.com/days/01-11/
+URL:https://earthlyhours.com/days/01-11/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0043@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270112
+RRULE:FREQ=YEARLY
+SUMMARY:Hemlock Woolly Adelgid
+DESCRIPTION:Adelges tsugae\n\nWords: Nathan P. Havill and Ligia C. Vieira a
+ nd Scott M. Salom\, 2016 · Image: Nathan P. Havill\, 2016\n\nRead the day
+ : https://earthlyhours.com/days/01-12/
+URL:https://earthlyhours.com/days/01-12/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:essay-ahead-20270117@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270117
@@ -55,6 +123,17 @@ DESCRIPTION:This week's Lectio Terra essay: Red Fox. It comes out on this d
  ay and takes this place in the calendar once it is published.\n\nIts day: 
  https://earthlyhours.com/days/01-17/
 URL:https://earthlyhours.com/days/01-17/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:essay-ahead-20270124@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270124
+SUMMARY:Lectio Terra: this week's essay
+DESCRIPTION:This week's Lectio Terra essay. It comes out on this day and ta
+ kes this place in the calendar once it is published.\n\nIts day: https://e
+ arthlyhours.com/days/01-24/
+URL:https://earthlyhours.com/days/01-24/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1504,6 +1583,20 @@ URL:https://earthlyhours.com/days/12-25/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dy-0035@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261226
+RRULE:FREQ=YEARLY
+SUMMARY:The Nor’easter
+DESCRIPTION:Blizzard Warning\n\n“...A DANGEROUS WINTER STORM APPROACHING 
+ SOUTHERN NEW ENGLAND TONIGHT THROUGH MONDAY MORNING... * IMPACTS...EXTREME
+ LY DANGEROUS TRAVEL CONDITIONS THIS EVENING AND OVERNIGHT. STRONG WINDS WI
+ LL COMBINE…”\n\nWords: National Weather Service\, 2010 · Image: 2010\
+ n\nRead the day: https://earthlyhours.com/days/12-26/
+URL:https://earthlyhours.com/days/12-26/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:essay-ahead-20261227@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261227
@@ -1512,6 +1605,61 @@ DESCRIPTION:This week's Lectio Terra essay: River Otter. It comes out on th
  is day and takes this place in the calendar once it is published.\n\nIts d
  ay: https://earthlyhours.com/days/12-27/
 URL:https://earthlyhours.com/days/12-27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0034@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261228
+RRULE:FREQ=YEARLY
+SUMMARY:American Hop-hornbeam
+DESCRIPTION:Ostrya virginiana\n\n“A rather small tree with fine spray\, d
+ eveloping a full\, round top when growing alone\, and often with twisted t
+ runks. Its hop-like fruit\, which develops early and remains on until late
+ \, characterizes…”\n\nWords: Romeyn B. Hough\, 1888 · Image: Romeyn B
+ . Hough\, 1888\n\nRead the day: https://earthlyhours.com/days/12-28/
+URL:https://earthlyhours.com/days/12-28/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0036@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261229
+RRULE:FREQ=YEARLY
+SUMMARY:Oak Bullet Gall
+DESCRIPTION:Disholcaspis quercusglobulus\n\n“Gall. (Plate VII\, Fig. 1\, 
+ 2\, 3\; Plate IX\, Fig. 12.) On the twigs of white oak (Quercus alba)\, ch
+ estnut oak (Quercus prinus)\, scrub chestnut oak (Quercus prinoides). Smoo
+ th\, globular or the shape of a…”\n\nWords: William Beutenmüller\, 19
+ 09 · Image: E. L. Beutenmüller\, 1909\n\nRead the day: https://earthlyho
+ urs.com/days/12-29/
+URL:https://earthlyhours.com/days/12-29/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0037@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261230
+RRULE:FREQ=YEARLY
+SUMMARY:Reindeer Lichen
+DESCRIPTION:Cladonia rangiferina\n\n“The reindeer suffers great hardship 
+ in autumn\, when\, the snow being all melted away during summer\, a sudden
+  frost freezes the mountain Lichen (L. rangiferinus)\, which is his only w
+ inter food. When…”\n\nWords: Carl Linnaeus\, 1732 · Image: James Sowe
+ rby\, 1794\n\nRead the day: https://earthlyhours.com/days/12-30/
+URL:https://earthlyhours.com/days/12-30/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0038@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261231
+RRULE:FREQ=YEARLY
+SUMMARY:The Leap Second
+DESCRIPTION:23h 59m 60s\n\nWords: International Earth Rotation and Referenc
+ e Systems Service and Christian Bizouard\, 2016 · Image: Ferdinand Bertho
+ ud\, 1768\n\nRead the day: https://earthlyhours.com/days/12-31/
+URL:https://earthlyhours.com/days/12-31/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
