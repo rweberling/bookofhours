@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-15 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-16 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -7,7 +7,29 @@
   <atom:link href="https://earthlyhours.com/images.xml" rel="self" type="application/rss+xml"/>
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 15 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Plate XI — A. B. Hervey</title>
+    <link>https://earthlyhours.com/days/12-16/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0182/#2026</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Lomentaria baileyana and Nitophyllum andersonii, plate XI from A. B. Hervey, Sea Mosses: A Collector’s Guide (1881), colour plate
+
+December 16 in The Earthly Book of Hours: Sea Mosses.</description>
+    <enclosure url="https://earthlyhours.com/images/days_hervey_sea_mosses.jpg" length="535811" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_hervey_sea_mosses.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>The Crocus — Adolph Baumbach</title>
+    <link>https://earthlyhours.com/lectio-terra/dutch-crocus/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0051/#2026</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 -0500</pubDate>
+    <description>“The Crocus,” from Adolph Baumbach, The Floral Cyclus: 12 Simple Instructive Melodies Composed for the Piano (Cleveland, Ohio: S. Brainard’s Sons, 1856).
+
+From Lectio Terra, “Week 15: Dutch Crocus, Guillaume Barth, William Herbert”, in The Earthly Book of Hours.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/192759496.week-15-dutch-crocus-guillaume-barth-4-fd23e548a002.jpeg" length="1142843" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/192759496.week-15-dutch-crocus-guillaume-barth-4-fd23e548a002.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>The Christmas Bird Census — Bird-Lore</title>
     <link>https://earthlyhours.com/days/12-15/</link>

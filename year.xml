@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-15 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-16 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -7,7 +7,14 @@
   <atom:link href="https://earthlyhours.com/year.xml" rel="self" type="application/rss+xml"/>
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 15 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>16 December: Sea Mosses</title>
+    <link>https://earthlyhours.com/days/12-16/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-16#2026</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_hervey_sea_mosses-1600.webp&quot; alt=&quot;A colour plate of two pressed red seaweeds in soft coral pink on a white page: above, a fine, loosely tangled, much-branched tuft labelled Lomentaria Baileyana; below, a broader, flat, branching frond labelled Nitophyllum Andersonii. Plate XI.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Lomentaria baileyana and Nitophyllum andersonii, plate XI from A. B. Hervey, Sea Mosses: A Collector’s Guide (1881), colour plate&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;You will be surprised, also, to see what quantities of things you can find as late as November and December. Indeed, if you are to know these plants thoroughly, you must collect them at all seasons of the year. Then you will know when they come, and when they go, and when they are in their greatest perfection.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;A. B. Hervey, “Times and Places for Collecting,” from Sea Mosses: A Collector’s Guide and an Introduction to the Study of Marine Algae (1881), p. 14&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-16/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>15 December: The Christmas Bird Count</title>
     <link>https://earthlyhours.com/days/12-15/</link>
@@ -91,13 +98,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-03#2026</guid>
     <pubDate>Thu, 03 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_theobald_winter_moth-1600.webp&quot; alt=&quot;A photograph of four pinned moths on a pale ground: on the right, two males with broad, finely barred grey-brown wings spread wide; on the left, two much smaller females, dark and spidery, with only stubs where wings should be.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;F. Edenden, “Females and males of the winter moth,” fig. 37 from Fred. V. Theobald, The Insect and Other Allied Pests of Orchard, Bush and Hothouse Fruits (1909), p. 51, photograph&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;The female is greyish to greyish-brown in colour, and differs totally from the male, having the merest traces of wings, which are totally useless as organs of flight . . .&lt;/p&gt;&lt;p&gt;The males have been observed for many years to appear some days before the females. They may be seen at dusk, flying lazily along hedgerows and in the orchards and gardens. They are attracted by light. One often sees them collected on street lamps, and they occur outside windows.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Fred. V. Theobald, “The Winter Moth,” from The Insect and Other Allied Pests of Orchard, Bush and Hothouse Fruits (1909), pp. 51–52&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-03/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>2 December: Fall Cankerworm</title>
-    <link>https://earthlyhours.com/days/12-02/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-02#2026</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_usda_fall_cankerworm-1600.webp&quot; alt=&quot;A plate of seven photographs in a grid: a looping green caterpillar on a twig, a neat mass of eggs on bark, pupae, a grey male moth with wings spread, a wingless female laying eggs on a branch, pupae in cocoons, and wingless females; captioned “Fall Cankerworm.”&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;B. A. Porter and C. H. Alden, Fall Cankerworm, plate II of The Cankerworms (U.S. Department of Agriculture, 1924)&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;It was formerly supposed that the canker-worm moths came out of the ground only in the spring. It is now known that many of them rise in the autumn and in the early part of the winter. In mild and open winters I have seen them in every month from October to March. They begin to make their appearance after the first hard frosts in the autumn, usually towards the end of October, and they continue to come forth, in greater or smaller numbers, according to the mildness or severity of the weather after the frosts have begun.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Thaddeus William Harris, from A Treatise on Some of the Insects Injurious to Vegetation (1862), p. 462&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-02/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
