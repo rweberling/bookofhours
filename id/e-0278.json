@@ -1,0 +1,35 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0278/",
+  "id": "e-0278",
+  "type": "book",
+  "title": "Report on the Invertebrata of Massachusetts, Second Edition, Comprising the Mollusca",
+  "contributors": [
+    {
+      "id": "a-augustus-a-gould",
+      "name": "Augustus A. Gould",
+      "role": "author"
+    },
+    {
+      "id": "a-w-g-binney",
+      "name": "W. G. Binney",
+      "role": "editor"
+    }
+  ],
+  "publisher": "Wright and Potter, State Printers",
+  "issued": "1870",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "citedBy": [
+    "r-0203"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0203/",
+        "id": "r-0203",
+        "name": "Augustus A. Gould, “Pecten irradians”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

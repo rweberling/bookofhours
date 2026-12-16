@@ -1,0 +1,30 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0280/",
+  "id": "e-0280",
+  "type": "book",
+  "title": "Helping the Dreamer: Selected Poems, 1966–1988",
+  "contributors": [
+    {
+      "id": "a-anne-waldman",
+      "name": "Anne Waldman",
+      "role": "author"
+    }
+  ],
+  "publisher": "Coffee House Press",
+  "issued": "1989",
+  "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+  "citedBy": [
+    "r-0205"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0205/",
+        "id": "r-0205",
+        "name": "Anne Waldman, “Scallop Song”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

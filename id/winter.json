@@ -30,6 +30,7 @@
     "sp-0035",
     "ph-0018",
     "ph-0010",
+    "sp-0036",
     "ph-0011",
     "sp-0042",
     "sp-0041",
@@ -175,6 +176,13 @@
         "id": "ph-0010",
         "name": "Geminids",
         "scientific": "3200 Phaethon"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0036/",
+        "id": "sp-0036",
+        "name": "Bay Scallop",
+        "scientific": "Argopecten irradians",
+        "wikidata": "Q3018372"
       },
       {
         "@id": "https://earthlyhours.com/id/ph-0011/",

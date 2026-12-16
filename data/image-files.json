@@ -5186,6 +5186,90 @@
         }
       ]
     },
+    "images/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-1-13e762c5e717.jpeg": {
+      "bytes": 105225,
+      "width": 946,
+      "height": 763,
+      "sha256": "e91bdea44cf1fd4594dd27b44452dcf5089739233e8aefdae0158f723a53f4db",
+      "settings": "89e48fac760f",
+      "credit": "20fee74c66fe",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-1-13e762c5e717-800.webp",
+          "width": 800,
+          "height": 645,
+          "bytes": 62922
+        },
+        {
+          "file": "images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-1-13e762c5e717-1600.webp",
+          "width": 946,
+          "height": 763,
+          "bytes": 77418
+        },
+        {
+          "file": "images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-1-13e762c5e717-2400.webp",
+          "width": 946,
+          "height": 763,
+          "bytes": 77418
+        }
+      ]
+    },
+    "images/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-2-9e80a8d901b8.jpeg": {
+      "bytes": 413413,
+      "width": 1456,
+      "height": 1059,
+      "sha256": "66c6fe9b62acf39aac25087ef642475c76d1b9bce895a959e81ccf7226336f14",
+      "settings": "89e48fac760f",
+      "credit": "20fee74c66fe",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-2-9e80a8d901b8-800.webp",
+          "width": 800,
+          "height": 582,
+          "bytes": 138854
+        },
+        {
+          "file": "images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-2-9e80a8d901b8-1600.webp",
+          "width": 1456,
+          "height": 1059,
+          "bytes": 359566
+        },
+        {
+          "file": "images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-2-9e80a8d901b8-2400.webp",
+          "width": 1456,
+          "height": 1059,
+          "bytes": 359566
+        }
+      ]
+    },
+    "images/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-3-bc43e0c86541.jpeg": {
+      "bytes": 330752,
+      "width": 1456,
+      "height": 1299,
+      "sha256": "04281d237eb5704e1d1810c7ee68fb8d8a88c3dded8ebd1ef68d3fa7378ca023",
+      "settings": "89e48fac760f",
+      "credit": "20fee74c66fe",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-3-bc43e0c86541-800.webp",
+          "width": 800,
+          "height": 714,
+          "bytes": 120416
+        },
+        {
+          "file": "images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-3-bc43e0c86541-1600.webp",
+          "width": 1456,
+          "height": 1299,
+          "bytes": 289092
+        },
+        {
+          "file": "images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-3-bc43e0c86541-2400.webp",
+          "width": 1456,
+          "height": 1299,
+          "bytes": 289092
+        }
+      ]
+    },
     "images/transit_abbott.jpg": {
       "bytes": 194717,
       "width": 1297,

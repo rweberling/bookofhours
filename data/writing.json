@@ -1422,5 +1422,31 @@
       "seasons": ["winter"],
       "phenomena": ["ph-0020"]
     }
+  },
+  {
+    "id": "w-0113",
+    "kind": "headnote",
+    "shownIn": "seasons",
+    "text": "<p>Fringed with 30 to 40 radiant blue eyes, the bay scallop (<em>Argopecten irradians</em>) is famous among the bivalves for its ability to both see and swim (gifts it shares with its many scallop cousins). Each blue eye works like <a href=\"https://www.smithsonianmag.com/science-nature/what-scallops-many-eyes-can-teach-us-about-evolution-vision-180972099/\" rel=\"noopener\" target=\"_blank\">a reflecting telescope</a>, widening or narrowing in response to changing light, with a mirror at the back to focus the image. And the animal’s unusually large adductor muscle can clap its shells forcefully enough to propel water through the openings near its hinge, thereby launching itself through shallow eelgrass beds or across other coastal topographies. </p><p>Scallops belong to the family Pectinidae—from the Latin, <em>pecten</em>, meaning “comb” or “rake”—and can be found across all of the world’s oceans. These filter feeders clean our waters and make nutrients more available for plants and other animals. And they follow <a href=\"https://link.springer.com/content/pdf/10.1186/1471-2148-11-164.pdf\" rel=\"noopener\" target=\"_blank\">six primary lifestyles</a>, which surely deserve to be fodder for an online personality quiz:</p><ol><li><p>Nestlers </p></li><li><p>Cementers </p></li><li><p>Byssal attachers</p></li><li><p>Recess creators</p></li><li><p>Free-living</p></li><li><p>Gliders</p></li></ol><p>Such versatility for two dented disks and a piece of muscle! The bay scallop is known to follow lifestyles 3 and 5, in its youth and adulthood, respectively. This species ranges south from Cape Cod through the Gulf of Mexico and, due to its relatively short lifespan (just one to two years), is subject to booms and busts based on various local conditions. Its beach-scattered remains, on the other hand, may stick around for thousands of years or more, if protected from the elements.</p><p>Most humans know the bay scallop not primarily through any eye-to-eye contact, but through the small cultures and traditions that have grown up around it. Unlike the various species of sea scallops, often harvested at industrial scale, bay scallops remain a <a href=\"https://www.mvy.com/blog/post/marthas-vineyard-bay-scallops/\" rel=\"noopener\" target=\"_blank\">local, seasonal, celebratory enterprise</a> in New England. But many of these ways are waning. Since 2019, adult scallop populations in New York’s Peconic Bays have decreased <a href=\"https://www.nature.com/articles/s41598-023-33514-3\" rel=\"noopener\" target=\"_blank\">between 90% and 99%</a>. Eelgrass loss, nitrogen pollution, warm water, low oxygen, spawning stress, and parasites new or old—a scallop is a sensitive creature. </p><p>In some places, even the shells may be growing scarce. These mineral bones, aged perhaps days or aeons, make an almost-music with kicks and waves, or they crush like pistachio shells at just the right angle, as my kids like to prove. And they’ve left their imprint in human art and literature, as is evident in the <a href=\"https://www.metmuseum.org/art/collection/search?q=scallop\" rel=\"noopener\" target=\"_blank\">museum catalogs</a> and the <a href=\"https://www.theguardian.com/books/2025/sep/08/poem-of-the-week-scallop-shell-by-grace-schulman\" rel=\"noopener\" target=\"_blank\">poetic</a> <a href=\"https://haydensferryreview.com/the-eyes-of-the-scallops-ralph-sneeden\" rel=\"noopener\" target=\"_blank\">reflections</a> that <a href=\"https://magmapoetry.com/archive/magma-46/poems/scallops-for-tracy/\" rel=\"noopener\" target=\"_blank\">occasionally</a> dot the <a href=\"https://hdl.handle.net/2027/uc2.ark:/13960/t7jq1067c?urlappend=%3Bseq=244\" rel=\"noopener\" target=\"_blank\">literary</a> <a href=\"https://www.poetryfoundation.org/poems/44940/the-passionate-mans-pilgrimage\" rel=\"noopener\" target=\"_blank\">archive</a>. Indeed, their spirit lives on in any line of <a href=\"https://kitkemp.com/how-to/2024/02/the-use-of-scallops-in-design/\" rel=\"noopener\" target=\"_blank\">repeating curves or circles</a> you may encounter or design, and in any rays <a href=\"https://www.caltech.edu/about/news/the-mathematics-of-growing-a-shell\" rel=\"noopener\" target=\"_blank\">bending out from their origin</a> to clasp the sea.</p><hr>",
+    "lectio": { "post": "lt-0038" },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0036"]
+    }
+  },
+  {
+    "id": "w-0114",
+    "kind": "supplementum",
+    "shownIn": "seasons",
+    "text": "<ul><li><p>Laurel Hamers. “<a href=\"https://www.sciencenews.org/article/scallops-amazing-eyes-use-millions-tiny-square-crystals-see\" rel=\"noopener\" target=\"_blank\">Scallops’ amazing eyes use millions of tiny, square crystals to see</a>” <em>Science News </em>(2017).</p></li><li><p>Sally Laurencelle. “<a href=\"https://www.n-magazine.com/the-last-scallopers-nantucket\" rel=\"noopener\" target=\"_blank\">The Last Scallopers?</a>”, <em>N Magazine</em> (May 2026).</p></li><li><p>Erin Becker. “<a href=\"https://www.gothamcenter.org/blog/the-jewel-of-eastern-long-island-precarity-and-the-peconic-bay-scallop-industry\" rel=\"noopener\" target=\"_blank\">The Jewel of Eastern Long Island: Precarity And The Peconic Bay Scallop Industry</a>.” Gotham Center (October 6, 2020).</p></li><li><p>Pales Espinosa, et al. “<a href=\"https://www.nature.com/articles/s41598-023-33514-3\" rel=\"noopener\" target=\"_blank\">An apicomplexan parasite drives the collapse of the bay scallop population in New York</a>.” <em>Scientific Reports</em> (2023).</p></li><li><p>Jillian Reid. “<a href=\"https://www.londonmuseum.org.uk/blog/medieval-pilgrim-shell-tokens-and-st-james-way/\" rel=\"noopener\" target=\"_blank\">Medieval pilgrim shell tokens and St James’ Way</a>.” <em>London Museum</em> (2024).</p></li></ul>",
+    "lectio": { "post": "lt-0038" },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0036"]
+    }
   }
 ]

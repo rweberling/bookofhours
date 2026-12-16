@@ -15,7 +15,63 @@
   "gloss": {
     "text": "<em>Irradians</em> is Latin, “shining out”, for the ribs that radiate across the shell."
   },
-  "records": [],
+  "records": [
+    "r-0203",
+    "r-0204",
+    "r-0205",
+    "i-0233",
+    "i-0234",
+    "i-0235"
+  ],
+  "related": {
+    "seasons": [
+      {
+        "@id": "https://earthlyhours.com/id/winter/",
+        "id": "winter",
+        "name": "Winter"
+      }
+    ],
+    "posts": [
+      {
+        "id": "lt-0038",
+        "title": "Week 52: Atlantic Bay Scallop (Augustus A. Gould and W.G. Binney, Fred Mather, Anne Waldman)",
+        "published": "2026-12-15",
+        "url": "https://earthlyhours.com/lectio-terra/atlantic-bay-scallop/"
+      }
+    ],
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0203/",
+        "id": "r-0203",
+        "name": "Augustus A. Gould, “Pecten irradians”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0204/",
+        "id": "r-0204",
+        "name": "Fred Mather, “The Scallop (Pecten irradians)”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0205/",
+        "id": "r-0205",
+        "name": "Anne Waldman, “Scallop Song”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0233/",
+        "id": "i-0233",
+        "name": "Mary H. Northend, Emptying the contents of the dredge on the ‘culling’ board, where the scallops are operated from the eel grass and other debris"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0234/",
+        "id": "i-0234",
+        "name": "Decorative Paper with an Overall Scallop and Palmette Pattern in Black and Blue"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0235/",
+        "id": "i-0235",
+        "name": "Bay scallop (Pecten irradians) drawing"
+      }
+    ]
+  },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918"
 }

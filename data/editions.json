@@ -4815,5 +4815,44 @@
     "original-date": "2014",
     "rights": "http://rightsstatements.org/vocab/CNE/1.0/",
     "identifiers": {}
+  },
+  {
+    "id": "e-0278",
+    "type": "book",
+    "title": "Report on the Invertebrata of Massachusetts, Second Edition, Comprising the Mollusca",
+    "contributors": [
+      { "id": "a-augustus-a-gould", "name": "Augustus A. Gould", "role": "author" },
+      { "id": "a-w-g-binney", "name": "W. G. Binney", "role": "editor" }
+    ],
+    "publisher": "Wright and Potter, State Printers",
+    "issued": "1870",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+  },
+  {
+    "id": "e-0279",
+    "type": "article",
+    "title": "The Scallop (Pecten irradians)",
+    "container": "Popular Science Monthly",
+    "volume": "49",
+    "pages": "534–544",
+    "contributors": [{ "id": "a-fred-mather", "name": "Fred Mather", "role": "author" }],
+    "issued": "1896-08",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "links": [
+      {
+        "role": "copy",
+        "label": "Wikisource",
+        "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_49/August_1896/The_Scallop"
+      }
+    ]
+  },
+  {
+    "id": "e-0280",
+    "type": "book",
+    "title": "Helping the Dreamer: Selected Poems, 1966–1988",
+    "contributors": [{ "id": "a-anne-waldman", "name": "Anne Waldman", "role": "author" }],
+    "publisher": "Coffee House Press",
+    "issued": "1989",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
   }
 ]

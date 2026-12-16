@@ -4953,5 +4953,75 @@
         }
       ]
     }
+  },
+  {
+    "id": "r-0203",
+    "shownIn": "seasons",
+    "text": "<p>The <em>scallop-shell</em> is found abundantly about the extremity of Cape Cod, though it does not extend far along its inner shore. It is common along all its outer shore, at Nantucket, Martha's Vineyard, &amp;c., and, according to Mr. Say, is one of the most common shells along the shores of New Jersey. Cape Ann, southward (<em>Stimpson</em>); Texas (<em>Roemer</em>); Sable Island (<em>Willis</em>). <br><br>It is subject to great variation in coloring. The flatter valve is often white, and always of a lighter color than the other valve. Sometimes both valves are white, orange, ochreous, reddish, or purplish, and sometimes they are zoned or mottled with two or more of these colors. In consequence of which they are very pleasing to the eye, and are extensively employed in the manufacture of card-racks, pincushions, &amp;c.</p>",
+    "citation": {
+      "display": "Augustus A. Gould and W.G. Binney. “<a href=\"http://www.biodiversitylibrary.org/page/3141428\" rel=\"noopener\" target=\"_blank\">Pecten irradians</a>.” <em>Report on the Invertebrata of Massachusetts: Published</em> <em>Agreeably to an Order of the Legislature. Second Edition, Comprising the Mollusca</em>. Boston: Wright and Potter, State Printers, 1870. 200.",
+      "edition": "e-0278",
+      "title": "Pecten irradians",
+      "locator": {
+        "page": "200",
+        "url": "http://www.biodiversitylibrary.org/page/3141428",
+        "label": "Biodiversity Heritage Library"
+      },
+      "bibliography": "Gould, Augustus A. \"Pecten irradians.\" <em>Report on the Invertebrata of Massachusetts</em>, 2nd ed., edited by W. G. Binney, Wright and Potter, 1870, p. 200."
+    },
+    "lectio": { "post": "lt-0038", "place": 1 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0036"]
+    }
+  },
+  {
+    "id": "r-0204",
+    "shownIn": "seasons",
+    "text": "<p>The species now under consideration is rare north of Cape Cod and extends as far south as the Gulf of Mexico. In summer it is found among the eel-grass, where it breeds, and in the autumn comes into the shallow waters to feed. It moves by swimming in a dancing manner by suddenly closing its shells and ejecting the water and then taking in more. This is a beautiful sight in an aquarium, where they dance about like castanets played by an invisible hand. They are often seen in great schools, moving along, and when the tide is with them they sometimes go half a mile before dropping to the bottom. The scallop can see quite well, being furnished with a row of thirty or more beautiful blue eyes in the outer edge of the mantle of each side, the eyes increasing in number with the growth of the animal..</p>",
+    "citation": {
+      "display": "Fred Mather. “<a href=\"https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_49/August_1896/The_Scallop\" rel=\"noopener\" target=\"_blank\">THE SCALLOP (</a><em><a href=\"https://archive.org/details/popularsciencemo491896newy/page/536/mode/2up?q=castanets\" rel=\"noopener\" target=\"_blank\">Pecten irradians</a></em><a href=\"https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_49/August_1896/The_Scallop\" rel=\"noopener\" target=\"_blank\">)</a>.” <em>Popular Science Monthly </em>49 (August 1896: 534-544), 537-538.",
+      "edition": "e-0279",
+      "title": "The Scallop (Pecten irradians)",
+      "written": "1896-08",
+      "locator": {
+        "page": "537–538",
+        "url": "https://archive.org/details/popularsciencemo491896newy/page/536/mode/2up?q=castanets",
+        "label": "Internet Archive"
+      },
+      "bibliography": "Mather, Fred. \"The Scallop (<em>Pecten irradians</em>).\" <em>Popular Science Monthly</em>, vol. 49, Aug. 1896, pp. 534–544, at 537–538."
+    },
+    "lectio": { "post": "lt-0038", "place": 2 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0036"]
+    }
+  },
+  {
+    "id": "r-0205",
+    "shownIn": "seasons",
+    "text": "From a high tower poem issuing<br><br>Everything run along in creation till I end the song<br><br>Ne none fit for so wild beasts<br><br>Ne none so joyous, ne none no give no lie<br><br>Tell old woes to leave off here:<br><br>I sing this into a scallop shell with face of a pearl<br><br>&amp; leave all sorrow bye &amp; bye.",
+    "citation": {
+      "display": "Anne Waldman. “<a href=\"https://www.poetryfoundation.org/poems/43031/scallop-song\" rel=\"noopener\" target=\"_blank\">Scallop Song</a>.” From <em>Helping the Dreamer: Selected Poems, 1966-1988</em>. Minneapolis: Coffee House Press, 1989.",
+      "edition": "e-0280",
+      "title": "Scallop Song",
+      "locator": {
+        "url": "https://www.poetryfoundation.org/poems/43031/scallop-song",
+        "label": "Poetry Foundation"
+      },
+      "bibliography": "Waldman, Anne. \"Scallop Song.\" <em>Helping the Dreamer: Selected Poems, 1966–1988</em>, Coffee House Press, 1989."
+    },
+    "lectio": { "post": "lt-0038", "place": 3 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0036"]
+    },
+    "display": { "verse": true }
   }
 ]

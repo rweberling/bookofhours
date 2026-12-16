@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/import_substack.py",
-  "generatedAt": "2026-12-07T03:44:36+00:00",
+  "generatedAt": "2026-12-16T01:24:04+00:00",
   "seasons": {
     "spring": [
       {
@@ -3927,6 +3927,111 @@
             {
               "from": "r-0183",
               "text": "It breathes the spirit of the morning; its moisture, its repose, its obscurity, waiting the miracle of light to kindle it into smiles; the whole is, like the principal figure in it, “a forerunner of the dawn.”"
+            }
+          ]
+        }
+      },
+      {
+        "id": "lt-0038",
+        "aliases": [
+          "week-52-atlantic-bay-scallop-augustus"
+        ],
+        "postId": "227720338.week-52-atlantic-bay-scallop-augustus",
+        "season": "winter",
+        "title": "Week 52: Atlantic Bay Scallop (Augustus A. Gould and W.G. Binney, Fred Mather, Anne Waldman)",
+        "subtitle": "The neighborhood bivalve with dozens of diamonds for eyes",
+        "published": "2026-12-15",
+        "day": "12-15",
+        "canonicalUrl": "https://laurentia.substack.com/p/week-52-atlantic-bay-scallop-augustus",
+        "images": [
+          {
+            "src": "images/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-1-13e762c5e717.jpeg",
+            "alt": "Week 52: Atlantic Bay Scallop (Augustus A. Gould and W.G. Binney, Fred Mather, Anne Waldman)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!UwmW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4bd15c0-ae23-4cbe-96c4-0443fa4dd338_946x763.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-2-9e80a8d901b8.jpeg",
+            "alt": "Week 52: Atlantic Bay Scallop (Augustus A. Gould and W.G. Binney, Fred Mather, Anne Waldman)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!2K6K!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e779c17-6a8f-487d-91bb-3bf0cfad2f9b_3660x2661.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-3-bc43e0c86541.jpeg",
+            "alt": "Week 52: Atlantic Bay Scallop (Augustus A. Gould and W.G. Binney, Fred Mather, Anne Waldman)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!VSGJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4891f80a-37c1-4826-8f21-8ccbdf895e5b_2583x2304.jpeg"
+          }
+        ],
+        "body": [
+          {
+            "image": "i-0233"
+          },
+          {
+            "heading": "Headnote",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0113",
+            "blocks": [
+              0,
+              6
+            ]
+          },
+          {
+            "image": "i-0234"
+          },
+          {
+            "writing": "w-0113",
+            "blocks": [
+              6,
+              7
+            ]
+          },
+          {
+            "heading": "Readings",
+            "tag": "h2"
+          },
+          {
+            "reading": "r-0203"
+          },
+          {
+            "reading": "r-0204"
+          },
+          {
+            "reading": "r-0205"
+          },
+          {
+            "heading": "Supplementum",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0114",
+            "blocks": [
+              0,
+              1
+            ]
+          },
+          {
+            "image": "i-0235"
+          }
+        ],
+        "page": "lectio-terra/atlantic-bay-scallop/",
+        "subject": "sp-0036",
+        "syndication": {
+          "hashtags": [
+            "annewaldman",
+            "animalvision"
+          ],
+          "excerpts": [
+            {
+              "from": "w-0113",
+              "text": "Fringed with 30 to 40 radiant blue eyes, the bay scallop (Argopecten irradians) is famous among the bivalves for its ability to both see and swim (gifts it shares with its many scallop cousins)."
+            },
+            {
+              "from": "w-0113",
+              "text": "Each blue eye works like a reflecting telescope, widening or narrowing in response to changing light, with a mirror at the back to focus the image."
+            },
+            {
+              "from": "r-0204",
+              "text": "This is a beautiful sight in an aquarium, where they dance about like castanets played by an invisible hand."
             }
           ]
         }

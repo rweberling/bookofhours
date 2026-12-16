@@ -1,0 +1,87 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0234/",
+  "id": "i-0234",
+  "shownIn": "seasons",
+  "file": "images/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-2-9e80a8d901b8.jpeg",
+  "caption": "<em><a href=\"https://www.metmuseum.org/art/collection/search/823390\" rel=\"noopener\" target=\"_blank\">Decorative Paper with an Overall Scallop and Palmette Pattern in Black and Blue</a></em> (ca. 1780-1840). Anonymous. The Metropolitan Museum of Art.",
+  "lectio": {
+    "post": "lt-0038",
+    "place": 2
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0036"
+    ]
+  },
+  "display": {
+    "size": [
+      1456,
+      1059
+    ]
+  },
+  "credit": "Anonymous, French",
+  "title": "Decorative Paper with an Overall Scallop and Palmette Pattern in Black and Blue",
+  "date": "1780~/1840~",
+  "institution": "The Metropolitan Museum of Art",
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "links": [
+    {
+      "role": "cited",
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/823390"
+    }
+  ],
+  "alt": "Two joined sheets of block-printed paper with rows of overlapping scallop arches in black and blue-green, each arch holding a pale fan-shaped palmette.",
+  "bibliography": "<em>Decorative Paper with an Overall Scallop and Palmette Pattern in Black and Blue</em>. Ca. 1780–1840, relief print, The Metropolitan Museum of Art.",
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0036/",
+        "id": "sp-0036",
+        "name": "Bay Scallop",
+        "scientific": "Argopecten irradians",
+        "wikidata": "Q3018372"
+      }
+    ],
+    "post": {
+      "id": "lt-0038",
+      "title": "Week 52: Atlantic Bay Scallop (Augustus A. Gould and W.G. Binney, Fred Mather, Anne Waldman)",
+      "published": "2026-12-15",
+      "url": "https://earthlyhours.com/lectio-terra/atlantic-bay-scallop/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0233/",
+        "id": "i-0233",
+        "name": "Mary H. Northend, Emptying the contents of the dredge on the ‘culling’ board, where the scallops are operated from the eel grass and other debris"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0203/",
+        "id": "r-0203",
+        "name": "Augustus A. Gould, “Pecten irradians”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0204/",
+        "id": "r-0204",
+        "name": "Fred Mather, “The Scallop (Pecten irradians)”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0205/",
+        "id": "r-0205",
+        "name": "Anne Waldman, “Scallop Song”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0235/",
+        "id": "i-0235",
+        "name": "Bay scallop (Pecten irradians) drawing"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

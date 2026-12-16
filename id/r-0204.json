@@ -1,0 +1,106 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0204/",
+  "id": "r-0204",
+  "shownIn": "seasons",
+  "text": "<p>The species now under consideration is rare north of Cape Cod and extends as far south as the Gulf of Mexico. In summer it is found among the eel-grass, where it breeds, and in the autumn comes into the shallow waters to feed. It moves by swimming in a dancing manner by suddenly closing its shells and ejecting the water and then taking in more. This is a beautiful sight in an aquarium, where they dance about like castanets played by an invisible hand. They are often seen in great schools, moving along, and when the tide is with them they sometimes go half a mile before dropping to the bottom. The scallop can see quite well, being furnished with a row of thirty or more beautiful blue eyes in the outer edge of the mantle of each side, the eyes increasing in number with the growth of the animal..</p>",
+  "citation": {
+    "display": "Fred Mather. “<a href=\"https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_49/August_1896/The_Scallop\" rel=\"noopener\" target=\"_blank\">THE SCALLOP (</a><em><a href=\"https://archive.org/details/popularsciencemo491896newy/page/536/mode/2up?q=castanets\" rel=\"noopener\" target=\"_blank\">Pecten irradians</a></em><a href=\"https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_49/August_1896/The_Scallop\" rel=\"noopener\" target=\"_blank\">)</a>.” <em>Popular Science Monthly </em>49 (August 1896: 534-544), 537-538.",
+    "edition": {
+      "id": "e-0279",
+      "type": "article",
+      "title": "The Scallop (Pecten irradians)",
+      "container": "Popular Science Monthly",
+      "volume": "49",
+      "pages": "534–544",
+      "contributors": [
+        {
+          "id": "a-fred-mather",
+          "name": "Fred Mather",
+          "role": "author"
+        }
+      ],
+      "issued": "1896-08",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "links": [
+        {
+          "role": "copy",
+          "label": "Wikisource",
+          "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_49/August_1896/The_Scallop"
+        }
+      ]
+    },
+    "title": "The Scallop (Pecten irradians)",
+    "written": "1896-08",
+    "locator": {
+      "page": "537–538",
+      "url": "https://archive.org/details/popularsciencemo491896newy/page/536/mode/2up?q=castanets",
+      "label": "Internet Archive"
+    },
+    "bibliography": "Mather, Fred. \"The Scallop (<em>Pecten irradians</em>).\" <em>Popular Science Monthly</em>, vol. 49, Aug. 1896, pp. 534–544, at 537–538."
+  },
+  "lectio": {
+    "post": "lt-0038",
+    "place": 2
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0036"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0036/",
+        "id": "sp-0036",
+        "name": "Bay Scallop",
+        "scientific": "Argopecten irradians",
+        "wikidata": "Q3018372"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0279/",
+      "id": "e-0279",
+      "name": "The Scallop (Pecten irradians)"
+    },
+    "post": {
+      "id": "lt-0038",
+      "title": "Week 52: Atlantic Bay Scallop (Augustus A. Gould and W.G. Binney, Fred Mather, Anne Waldman)",
+      "published": "2026-12-15",
+      "url": "https://earthlyhours.com/lectio-terra/atlantic-bay-scallop/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0233/",
+        "id": "i-0233",
+        "name": "Mary H. Northend, Emptying the contents of the dredge on the ‘culling’ board, where the scallops are operated from the eel grass and other debris"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0234/",
+        "id": "i-0234",
+        "name": "Decorative Paper with an Overall Scallop and Palmette Pattern in Black and Blue"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0203/",
+        "id": "r-0203",
+        "name": "Augustus A. Gould, “Pecten irradians”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0205/",
+        "id": "r-0205",
+        "name": "Anne Waldman, “Scallop Song”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0235/",
+        "id": "i-0235",
+        "name": "Bay scallop (Pecten irradians) drawing"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

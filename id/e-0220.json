@@ -1,0 +1,25 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0220/",
+  "id": "e-0220",
+  "title": "A Report upon the Scallop Fishery of Massachusetts",
+  "publisher": "Wright & Potter",
+  "issued": "1910",
+  "identifiers": {
+    "internetArchive": "reportuponscallo00mass",
+    "openlibrary": "OL7097272M"
+  },
+  "citedBy": [
+    "i-0233"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0233/",
+        "id": "i-0233",
+        "name": "Mary H. Northend, Emptying the contents of the dredge on the ‘culling’ board, where the scallops are operated from the eel grass and other debris"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}

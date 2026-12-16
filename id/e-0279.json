@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0279/",
+  "id": "e-0279",
+  "type": "article",
+  "title": "The Scallop (Pecten irradians)",
+  "container": "Popular Science Monthly",
+  "volume": "49",
+  "pages": "534–544",
+  "contributors": [
+    {
+      "id": "a-fred-mather",
+      "name": "Fred Mather",
+      "role": "author"
+    }
+  ],
+  "issued": "1896-08",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "links": [
+    {
+      "role": "copy",
+      "label": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_49/August_1896/The_Scallop"
+    }
+  ],
+  "citedBy": [
+    "r-0204"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0204/",
+        "id": "r-0204",
+        "name": "Fred Mather, “The Scallop (Pecten irradians)”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918"
+}
