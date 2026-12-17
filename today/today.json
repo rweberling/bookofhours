@@ -1,30 +1,30 @@
 {
-  "builtFor": "2026-12-16",
-  "date": "12-16",
+  "builtFor": "2026-12-17",
+  "date": "12-17",
   "week": 52,
   "weekDates": "December 13–19",
   "season": "winter",
   "kind": "card",
-  "title": "December 16: Sea Mosses",
-  "description": "December 16 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Sea Mosses (Rhodophyta), in season in New England, with words by A. B. Hervey and an image by A. B. Hervey.",
+  "title": "December 17: American Holly",
+  "description": "December 17 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: American Holly (Ilex opaca), in season in New England, with words by François André Michaux and an image by Henri-Joseph Redouté.",
   "subject": {
-    "id": "sp-0042",
-    "name": "Sea Mosses",
-    "secondName": "Rhodophyta"
+    "id": "sp-0041",
+    "name": "American Holly",
+    "secondName": "Ilex opaca"
   },
-  "words": "A. B. Hervey",
-  "image": "A. B. Hervey",
-  "url": "https://earthlyhours.com/days/12-16/",
+  "words": "François André Michaux",
+  "image": "Henri-Joseph Redouté",
+  "url": "https://earthlyhours.com/days/12-17/",
   "picture": {
-    "url": "https://earthlyhours.com/images/web/days_hervey_sea_mosses-800.webp",
-    "alt": "A colour plate of two pressed red seaweeds in soft coral pink on a white page: above, a fine, loosely tangled, much-branched tuft labelled Lomentaria Baileyana; below, a broader, flat, branching frond labelled Nitophyllum Andersonii. Plate XI.",
+    "url": "https://earthlyhours.com/images/web/days_michaux_american_holly-800.webp",
+    "alt": "A botanical plate of an American holly sprig: glossy, spiny-edged leaves in dark and lighter greens along a pale stem, with a cluster of round red berries where the leaves meet. Engraved below: American Holly, Ilex opaca.",
     "width": 800,
-    "height": 1381
+    "height": 1308
   },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
-    "for": "12-16",
-    "alt": "December 16: Sea Mosses, the day’s card. A colour plate of two pressed red seaweeds in soft coral pink on a white page: above, a fine, loosely tangled, much-branched tuft labelled Lomentaria Baileyana; below, a broader, flat, branching frond labelled Nitophyllum Andersonii. Plate XI.",
-    "page": "https://earthlyhours.com/days/12-16/"
+    "for": "12-17",
+    "alt": "December 17: American Holly, the day’s card. A botanical plate of an American holly sprig: glossy, spiny-edged leaves in dark and lighter greens along a pale stem, with a cluster of round red berries where the leaves meet. Engraved below: American Holly, Ilex opaca.",
+    "page": "https://earthlyhours.com/days/12-17/"
   }
 }
