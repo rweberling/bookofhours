@@ -96,6 +96,23 @@ def same_day(day, mmdd):
     return day.strftime('%m-%d') == mmdd
 
 
+def first_showing(entry):
+    """The first day an essay is shown on: its fixed day (essay_day) in the
+    year nearest its publication. Usually the publication day itself; a
+    pinned day may fall a little before it (Bay Scallop, out on 15 December
+    2026 and pinned to its planned Sunday, the 13th), and the essay still
+    shows on that day in its first year, though it came out after."""
+    published = date.fromisoformat(entry['published'])
+    month, mday = (int(x) for x in essay_day(entry).split('-'))
+    days = []
+    for year in (published.year - 1, published.year, published.year + 1):
+        try:
+            days.append(date(year, month, mday))
+        except ValueError:          # 29 February, in a common year
+            days.append(date(year, 3, 1))
+    return min(days, key=lambda d: abs((d - published).days))
+
+
 def build(as_of):
     data = load('lectio-data')
     by_subject = subjects()
@@ -114,7 +131,7 @@ def build(as_of):
         when = format_datetime(datetime.combine(day, time(0), HOME))
         found = []
         for e in essays:
-            if same_day(day, essay_day(e)) and day >= date.fromisoformat(e['published']):
+            if same_day(day, essay_day(e)) and day >= first_showing(e):
                 title, body = essay_item(e, by_subject, alts)
                 found.append((title, f'{SITE}/{e["page"]}', body, f'{SITE}/{e["page"]}'))
         for card in days:
