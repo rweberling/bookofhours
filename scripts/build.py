@@ -19,9 +19,12 @@ from, in this order (later steps use earlier ones' output):
   6. the year's feed (year.xml)      build_year_feed.py  (a card or post, for the day it
                                                          was built for; the Syndicate
                                                          workflow moves it on each day)
-  7. record pages (id/)              build_records.py    (any record, or partials/)
-  8. sitemap and llms.txt            build_sitemap.py    (a page or reading added or gone)
-  9. Sources page                    build_sources.py    (the data it lists; needs Chrome)
+  7. the day at a fixed address      build_today.py      (today/today.json and card.jpg, for
+     (today/)                                            the day it was built for; moved on
+                                                         each day with year.xml)
+  8. record pages (id/)              build_records.py    (any record, or partials/)
+  9. sitemap and llms.txt            build_sitemap.py    (a page or reading added or gone)
+ 10. Sources page                    build_sources.py    (the data it lists; needs Chrome)
 
 It doesn't import from Substack (import_substack.py --fetch --write does
 that, and runs this too) or change any data. After it, run
@@ -72,6 +75,11 @@ def due_year():
     return stale()
 
 
+def due_today():
+    from build_today import stale
+    return stale()
+
+
 def due_records():
     from build_records import stale_pages
     return stale_pages()
@@ -98,6 +106,7 @@ STEPS = [
     ('day pages and their cards', due_days, ['build_days.py']),
     ("the year's feed", due_year, ['build_year_feed.py']),
     ('the images feed', due_images_feed, ['build_images_feed.py']),
+    ('the day at a fixed address (today/)', due_today, ['build_today.py']),
     ('record pages', due_records, ['build_records.py']),
     ('sitemap and llms.txt', due_sitemap, ['build_sitemap.py']),
     ('Sources page', due_sources, ['build_sources.py']),

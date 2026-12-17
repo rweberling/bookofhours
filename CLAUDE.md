@@ -82,7 +82,14 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   `data/syndication.json`, each linked to its page; moved on daily with
   `year.xml`; connected 4 December 2026 to Ryan's Pinterest business
   account, which claims earthlyhours.com by a TXT record in Cloudflare
-  DNS, so never move or rename `images.xml`), `build_sitemap.py`,
+  DNS, so never move or rename `images.xml`), `build_today.py`
+  (`today/`, the book's day at a fixed address for widgets and other
+  machines: `today/today.json`, what the day holds (its `kind`: a card,
+  an essay, an essay ahead or none; title, subject and second name, who
+  made the words and image, its page) and `today/card.jpg`, the day's
+  share card or its essay's first figure, else the latest day's within a
+  fortnight (`card.for` says which); built for Boston's date and moved on
+  daily with `year.xml`; never move or rename them), `build_sitemap.py`,
   `build_sources.py` (needs Chrome; see below).
 - Species registry IDs: `python3 scripts/link_species.py [--write]`.
   Edition identifiers (DOI, HathiTrust, OCLC and the like, read off the
