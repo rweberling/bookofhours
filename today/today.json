@@ -15,6 +15,12 @@
   "words": "A. B. Hervey",
   "image": "A. B. Hervey",
   "url": "https://earthlyhours.com/days/12-16/",
+  "picture": {
+    "url": "https://earthlyhours.com/images/web/days_hervey_sea_mosses-800.webp",
+    "alt": "A colour plate of two pressed red seaweeds in soft coral pink on a white page: above, a fine, loosely tangled, much-branched tuft labelled Lomentaria Baileyana; below, a broader, flat, branching frond labelled Nitophyllum Andersonii. Plate XI.",
+    "width": 800,
+    "height": 1381
+  },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
     "for": "12-16",

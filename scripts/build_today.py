@@ -15,7 +15,11 @@ Two files, whose addresses never change:
                     yet published) or "none" (no card yet); then the
                     date, week, title, description, the subject with its
                     second name, the words and the image (who made them),
-                    the page's address ("url"), and "card", the picture.
+                    the page's address ("url"), "picture" (the day's own
+                    image, or the essay's first figure, as its 800 px web
+                    copy, with its alt text and size: for a widget, which
+                    can't read the card's small print) and "card", the
+                    day's share card.
   today/card.jpg    the day's picture: a card day's own share card (a copy
                     of days/MM-DD/card.jpg), or an essay's first figure.
                     On a day with no picture of its own it stays the
@@ -68,6 +72,16 @@ def meta(page, prop):
     return unescape(m.group(1)) if m else ''
 
 
+def web_picture(book, file, alt):
+    """{url, alt, width, height} of an image's 800 px web copy, or None."""
+    info = book.files.get(file) or {}
+    copy = next((c for c in info.get('copies', []) if c['file'].endswith('-800.webp')), None)
+    if not copy:
+        return None
+    return {'url': f'{SITE}/{copy["file"]}', 'alt': alt or None,
+            'width': copy['width'], 'height': copy['height']}
+
+
 def second_name(subject):
     return subject.get('scientific') or subject.get('latin') or ''
 
@@ -79,6 +93,7 @@ class Book:
         self.subjects = {s['id']: s for s in load('species') + load('phenomena')}
         self.readings = {r['id']: r for r in load('readings')}
         self.images = {i['id']: i for i in load('images')}
+        self.files = load('image-files')['files']
         self.ahead = {e['date'][5:]: e.get('subject') or ''
                       for e in json.loads((ROOT / 'data' / 'syndication.json').read_text())
                       .get('calendar', {}).get('essaysAhead', [])}
@@ -103,6 +118,15 @@ class Book:
         return None
 
 
+def essay_picture(book, essay):
+    """The essay's first figure (its record, by the post's body)."""
+    for item in essay.get('body') or []:
+        image = book.images.get(item.get('image')) if isinstance(item, dict) else None
+        if image and not image.get('media'):
+            return web_picture(book, image.get('file'), image.get('alt'))
+    return None
+
+
 def build(as_of, book=None):
     """(today.json's text, card.jpg's source file) for the day."""
     book = book or Book()
@@ -121,7 +145,8 @@ def build(as_of, book=None):
                             'secondName': second_name(subject) or None},
                    words=reading_author(reading) or None,
                    image=(creator_names(image) or None) if image else None,
-                   url=f'{SITE}/days/{key}/')
+                   url=f'{SITE}/days/{key}/',
+                   picture=web_picture(book, image.get('file'), image.get('alt')) if image else None)
     elif essay:
         subject = book.subjects.get(essay.get('subject'), {})
         page = (ROOT / essay['page'] / 'index.html').read_text(encoding='utf-8')
@@ -129,16 +154,17 @@ def build(as_of, book=None):
                    subject={'id': subject.get('id'), 'name': subject.get('name'),
                             'secondName': second_name(subject) or None} if subject else None,
                    words=', '.join(essay.get('readings') or []) or None, image=None,
-                   url=f'{SITE}/{essay["page"]}')
+                   url=f'{SITE}/{essay["page"]}',
+                   picture=essay_picture(book, essay))
     elif key in book.ahead:
         name = book.ahead[key]
         out.update(kind='ahead', title=f'Lectio Terra: {name}' if name else 'This week’s essay',
                    description=('This week’s essay' + (f', on {name},' if name else '')
                                 + ' comes out today, and will be on its page once it is published.'),
-                   subject=None, words=None, image=None, url=f'{SITE}/days/{key}/')
+                   subject=None, words=None, image=None, url=f'{SITE}/days/{key}/', picture=None)
     else:
         out.update(kind='none', title=None, description=None, subject=None, words=None, image=None,
-                   url=f'{SITE}/seasons.html')
+                   url=f'{SITE}/seasons.html', picture=None)
     source = None
     for back in range(LOOK_BACK + 1):
         found = book.picture(as_of - timedelta(days=back))

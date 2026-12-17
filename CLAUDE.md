@@ -86,7 +86,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   (`today/`, the book's day at a fixed address for widgets and other
   machines: `today/today.json`, what the day holds (its `kind`: a card,
   an essay, an essay ahead or none; title, subject and second name, who
-  made the words and image, its page) and `today/card.jpg`, the day's
+  made the words and image, its page, and `picture`, the day's own image
+  or essay figure as its 800 px web copy, for widgets) and `today/card.jpg`, the day's
   share card or its essay's first figure, else the latest day's within a
   fortnight (`card.for` says which); built for Boston's date and moved on
   daily with `year.xml`; never move or rename them), `build_sitemap.py`,
