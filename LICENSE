@@ -13,7 +13,8 @@ Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0), for research,
 teaching and other non-commercial use with credit. data/LICENSE.md says
 exactly what that covers; the writing, the quoted texts and the images in
 those files are not part of it. Commercial use of the metadata, including
-training commercial AI systems, needs a licence (hello@earthlyhours.com).
+training commercial AI systems, needs a licence (through the Internet
+Licensing Collective, below, or hello@earthlyhours.com).
 
 This repository is public so that the site can be served from it, and the
 site is meant to be read and shared.
@@ -28,11 +29,18 @@ You're welcome to, without asking:
 - print pages for personal, devotional or classroom use.
 
 Please ask first (hello@earthlyhours.com) before copying the site or its
-writing in bulk, republishing it, using it commercially or in an app or
-platform, or using it to train AI systems. Beyond the uses above and what
-GitHub's Terms of Service allow (viewing and forking on GitHub), no part
-of this repository may be copied, republished, adapted or redistributed
-without written permission.
+writing in bulk, republishing it, or using it commercially or in an app or
+platform.
+
+AI use of the site, including training or fine-tuning AI models, AI
+answers and AI indexes, is licensed through the Internet Licensing
+Collective's standard licence (https://internetcollective.org/license),
+as https://earthlyhours.com/rsl.xml states. Anything outside that
+licence needs written permission (hello@earthlyhours.com).
+
+Beyond the uses above and what GitHub's Terms of Service allow (viewing
+and forking on GitHub), no part of this repository may be copied,
+republished, adapted or redistributed without written permission.
 
 Not covered by this notice, and keeping their own terms:
 

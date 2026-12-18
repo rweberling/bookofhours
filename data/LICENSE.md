@@ -14,7 +14,10 @@ credit it:
 
 **Commercial use needs a licence**, including training or fine-tuning
 commercial AI systems, and selling access to the data or to products built
-on it. Commercial licences are available on request: hello@earthlyhours.com.
+on it. AI use is licensed through the Internet Licensing Collective
+(https://internetcollective.org/license, as https://earthlyhours.com/rsl.xml
+states); other commercial licences are available on request:
+hello@earthlyhours.com.
 
 ## What the licence covers
 

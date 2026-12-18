@@ -1,9 +1,11 @@
 # robots.txt for earthlyhours.com
 #
 # The Earthly Book of Hours is meant to be read and shared, and search
-# engines are welcome. Training or fine-tuning AI models on it is not
-# permitted without written permission (hello@earthlyhours.com). The full
-# terms: https://github.com/rweberling/bookofhours/blob/main/LICENSE
+# engines are welcome. AI use of it, including training or fine-tuning,
+# is licensed through the Internet Licensing Collective
+# (https://internetcollective.org/license), as rsl.xml states; anything
+# outside that licence, ask: hello@earthlyhours.com. The full terms:
+# https://github.com/rweberling/bookofhours/blob/main/LICENSE
 #
 # As a condition of accessing this website, you agree to abide by the
 # following content signals:
@@ -34,7 +36,8 @@
 # COPYRIGHT AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.
 
 User-agent: *
-Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
+# AI input and training are allowed under the licence named below.
+Content-Signal: search=yes, ai-input=yes, ai-train=yes, use=reference
 # Licence terms for automated use, in RSL 1.0 (https://rslstandard.org/rsl).
 License: https://earthlyhours.com/rsl.xml
 Allow: /
