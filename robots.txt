@@ -35,6 +35,8 @@
 
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
+# Licence terms for automated use, in RSL 1.0 (https://rslstandard.org/rsl).
+License: https://earthlyhours.com/rsl.xml
 Allow: /
 # The site's build tools and sign-in service, not pages to read.
 Disallow: /scripts/

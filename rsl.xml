@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The site's licence terms for automated use, in RSL 1.0
+     (https://rslstandard.org/rsl), named by robots.txt's License: line.
+     Search is free; AI answers and AI indexes may use the site with
+     credit and a working link to the page used; training or fine-tuning
+     needs a paid licence, requested by email. It covers Ryan Weberling's
+     work (the writing, and the selection, arrangement and description),
+     not the public-domain readings and images themselves. -->
+<rsl xmlns="https://rslstandard.org/rsl">
+  <content url="/">
+    <license>
+      <permits type="usage">search</permits>
+    </license>
+    <license>
+      <permits type="usage">ai-input ai-index</permits>
+      <payment type="attribution"/>
+    </license>
+    <license>
+      <permits type="usage">ai-train</permits>
+      <payment type="training">
+        <custom>mailto:hello@earthlyhours.com</custom>
+      </payment>
+    </license>
+    <copyright type="person" contactEmail="hello@earthlyhours.com" contactUrl="https://earthlyhours.com/about.html">Ryan Weberling</copyright>
+    <terms>https://github.com/rweberling/bookofhours/blob/main/LICENSE</terms>
+  </content>
+</rsl>
