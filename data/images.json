@@ -2113,7 +2113,11 @@
       { "id": "a-alex-c-martin", "name": "Alex C. Martin" },
       { "id": "a-ray-c-erickson", "name": "Ray C. Erickson" },
       { "id": "a-john-h-steenis", "name": "John H. Steenis" }
-    ]
+    ],
+    "pin": {
+      "title": "Common reed and range map: vintage USDA wildlife illustration, 1957",
+      "about": "Tall plumed reeds at the water’s edge with two Canada geese swimming past, above a map of where the reed grows: nearly everywhere in the United States but the Southeast."
+    }
   },
   {
     "id": "i-0075",
@@ -2144,7 +2148,11 @@
     "date": "1487",
     "institution": "John Rylands Library, University of Manchester",
     "shelfmark": "Persian MS 72",
-    "credit": "John Rylands Library"
+    "credit": "John Rylands Library",
+    "pin": {
+      "title": "Rumi’s Masnavi: illuminated Persian manuscript page, 1487",
+      "about": "A page of the Masnavi, Rumi’s great poem that opens with the song of the reed flute: black calligraphy beneath a band of gold and blue illumination."
+    }
   },
   {
     "id": "i-0076",
@@ -2170,7 +2178,11 @@
       "label": "Biodiversity Heritage Library"
     },
     "creator": { "id": "a-millett-taylor-thompson", "name": "Millett Taylor Thompson" },
-    "title": "Oak Galls"
+    "title": "Oak Galls",
+    "pin": {
+      "title": "Oak galls: vintage photographs of insect galls, 1915",
+      "about": "Thirteen photographs of oak galls, round and knobbly growths on twigs, buds and leaves, from an illustrated catalogue of American insect galls."
+    }
   },
   {
     "id": "i-0077",
@@ -2218,7 +2230,11 @@
       "label": "HathiTrust"
     },
     "creator": { "id": "a-carl-f-gronemann", "name": "Carl F. Gronemann", "wikidata": "Q124060582" },
-    "title": "Wool Sower Gall"
+    "title": "Wool Sower Gall",
+    "pin": {
+      "title": "Wool sower gall on oak: vintage natural history drawing, 1930",
+      "about": "A pen drawing of an oak twig bearing a round, woolly gall, the nursery of a tiny wasp, from a Field Museum leaflet on the plant galls of Chicago."
+    }
   },
   {
     "id": "i-0079",
@@ -2248,7 +2264,11 @@
       "name": "Grace Greylock Niles",
       "wikidata": "Q21393563"
     },
-    "title": "The Pink Moccasin-Flower. (Cypripedium acaule.)"
+    "title": "The Pink Moccasin-Flower. (Cypripedium acaule.)",
+    "pin": {
+      "title": "Pink lady’s slipper orchids: vintage colour photograph, 1904",
+      "about": "Pink lady’s slippers growing in a shady wood, each tall stem with a single pouch-shaped flower, from Bog-Trotting for Orchids."
+    }
   },
   {
     "id": "i-0080",
@@ -2274,7 +2294,11 @@
       "label": "HathiTrust"
     },
     "creator": { "id": "a-c-s-young", "name": "C. S. Young" },
-    "title": "Cypripedium acaule"
+    "title": "Cypripedium acaule",
+    "pin": {
+      "title": "Lady’s slipper orchid: vintage botanical photograph, 1895",
+      "about": "A single pink lady’s slipper, one drooping pouch-shaped flower on a tall bare stem above two broad leaves."
+    }
   },
   {
     "id": "i-0081",
@@ -2304,7 +2328,11 @@
       "name": "Grace Greylock Niles",
       "wikidata": "Q21393563"
     },
-    "title": "The Pink Moccasin-Flower - The Stemless Lady’s Slipper"
+    "title": "The Pink Moccasin-Flower - The Stemless Lady’s Slipper",
+    "pin": {
+      "title": "Pink lady’s slipper dissected: vintage botanical colour plate, 1904",
+      "about": "A pink lady’s slipper taken apart, its veined pink pouch, long petals and smaller parts laid out in rows, from Bog-Trotting for Orchids."
+    }
   },
   {
     "id": "i-0082",
@@ -2336,7 +2364,11 @@
       "name": "Richard William Seale",
       "wikidata": "Q55989328"
     },
-    "title": "The Course of the Solar Maculae over the Sun’s Disk"
+    "title": "The Course of the Solar Maculae over the Sun’s Disk",
+    "pin": {
+      "title": "Sunspots crossing the sun: antique astronomical engraving",
+      "about": "An 18th-century diagram of the sun with rows of numbered dark spots crossing it, showing how the sunspots moved over several days."
+    }
   },
   {
     "id": "i-0083",
@@ -2374,7 +2406,11 @@
       "wikidata": "Q32426"
     },
     "title": "Plate IV. Solar Prominences",
-    "institution": "Wellcome Collection"
+    "institution": "Wellcome Collection",
+    "pin": {
+      "title": "Solar prominences: Trouvelot’s astronomical drawings, 1876",
+      "about": "Flame-like jets, arches and plumes of gas rising from the sun’s edge, drawn in bright red on black by Étienne Léopold Trouvelot at Harvard College Observatory."
+    }
   },
   {
     "id": "i-0084",
@@ -2427,7 +2463,11 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-c-e-faxon", "name": "C. E. Faxon", "wikidata": "Q5077268" },
-    "title": "Amelanchier Canadensis"
+    "title": "Amelanchier Canadensis",
+    "pin": {
+      "title": "Serviceberry: antique botanical engraving from The Silva of North America, 1892",
+      "about": "A branch of white serviceberry blossoms and a branch of round berries among finely toothed leaves, with close-ups of flower and fruit."
+    }
   },
   {
     "id": "i-0086",
@@ -2454,7 +2494,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
     "creator": { "id": "a-elbert-l-little-jr", "name": "Elbert L. Little Jr.", "wikidata": "Q2917869" },
-    "title": "Amelanchier arborea (Michx. f.) Fern., downy serviceberry"
+    "title": "Amelanchier arborea (Michx. f.) Fern., downy serviceberry",
+    "pin": {
+      "title": "Downy serviceberry range map: vintage USDA tree atlas, 1976",
+      "about": "Where the downy serviceberry grows, shaded red across the eastern United States and southeastern Canada."
+    }
   },
   {
     "id": "i-0087",
@@ -2489,7 +2533,11 @@
     "rightsNote": "published 1957; copyright not renewed (HathiTrust's copyright review, pdus)",
     "rightsNotePrivate": true,
     "creator": { "id": "a-e-s-harrar", "name": "E. S. Harrar", "wikidata": "Q133650274" },
-    "title": "Saskatoon Serviceberry: Transverse Section, Radial Section, Tangential Section"
+    "title": "Saskatoon Serviceberry: Transverse Section, Radial Section, Tangential Section",
+    "pin": {
+      "title": "Serviceberry wood grain: vintage wood specimen photographs, 1957",
+      "about": "Three cuts of pale, honey-coloured serviceberry wood, the end grain with its growth rings and two lengthwise cuts, from Hough’s Encyclopaedia of American Woods."
+    }
   },
   {
     "id": "i-0088",
@@ -2515,7 +2563,11 @@
       "label": "HathiTrust"
     },
     "credit": "Fruit Culture",
-    "title": "Fay’s Prolific"
+    "title": "Fay’s Prolific",
+    "pin": {
+      "title": "Red currants: vintage fruit painting, 1913",
+      "about": "Long hanging clusters of glossy, translucent red currants on a woody stem among lobed leaves, the variety Fay’s Prolific."
+    }
   },
   {
     "id": "i-0089",
@@ -2541,7 +2593,11 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "credit": "Ohio Agricultural Experiment Station",
-    "title": "Red Dutch. Raceme and detail of flower"
+    "title": "Red Dutch. Raceme and detail of flower",
+    "pin": {
+      "title": "Red currant flowers: vintage botanical photograph and diagram, 1923",
+      "about": "A drooping spray of red currant flowers beside labelled drawings of a single flower, from an Ohio agricultural bulletin."
+    }
   },
   {
     "id": "i-0090",
@@ -2568,7 +2624,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
     "credit": "U.S. Department of Agriculture",
-    "title": "A currant bush before pruning"
+    "title": "A currant bush before pruning",
+    "pin": {
+      "title": "Currant bush before pruning: vintage USDA garden drawing, 1929",
+      "about": "A pen drawing of an unpruned currant bush, a crowded fan of long bare stems, from a 1929 farmers’ bulletin."
+    }
   },
   {
     "id": "i-0091",
@@ -2597,7 +2657,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "title": "Corn Stalk-Shaped Vessel",
     "date": "0001~/0600~",
-    "credit": "Nasca artist(s)"
+    "credit": "Nasca artist(s)",
+    "pin": {
+      "title": "Ancient Nasca corn stalk vessel: Peruvian ceramic, c. 1–600 CE",
+      "about": "A painted ceramic vessel shaped like a corn stalk, with two cross-hatched ears of corn branching from its sides, made by Nasca artists in ancient Peru."
+    }
   },
   {
     "id": "i-0092",
@@ -2654,7 +2718,11 @@
     "title": "Zea mays L.",
     "date": "1892/1893",
     "institution": "Real Jardín Botánico, Madrid",
-    "credit": "Atlas des plantes de France"
+    "credit": "Atlas des plantes de France",
+    "pin": {
+      "title": "Corn plant: antique French botanical colour plate, 1892",
+      "about": "A tall corn stalk with a tasselled top and an ear peeled open to show rows of golden kernels, from an atlas of the plants of France."
+    }
   },
   {
     "id": "i-0094",
@@ -2680,7 +2748,11 @@
       "label": "HathiTrust"
     },
     "creator": { "id": "a-george-ashley-crosthwait", "name": "George Ashley Crosthwait" },
-    "title": "Plate XIV"
+    "title": "Plate XIV",
+    "pin": {
+      "title": "Corn plant: vintage agricultural photograph, 1903",
+      "about": "A single tall corn plant posed against a pale backdrop, from a University of Illinois study of seed corn."
+    }
   },
   {
     "id": "i-0095",
@@ -2710,7 +2782,11 @@
     "rightsNote": "a U.S. government work",
     "creator": { "id": "a-j-marion-shull", "name": "J. Marion Shull", "wikidata": "Q17421821" },
     "title": "Vaccinium corymbosum: Stanley",
-    "institution": "National Agricultural Library"
+    "institution": "National Agricultural Library",
+    "pin": {
+      "title": "Highbush blueberries: vintage USDA watercolour",
+      "about": "A cluster of round, dusty blue highbush blueberries alone on a large cream sheet, from the USDA Pomological Watercolor Collection."
+    }
   },
   {
     "id": "i-0096",
@@ -2737,7 +2813,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
     "creator": { "id": "a-frederick-v-coville", "name": "Frederick V. Coville", "wikidata": "Q535104" },
-    "title": "Plate XII. Blueberry Propagation Frames"
+    "title": "Plate XII. Blueberry Propagation Frames",
+    "pin": {
+      "title": "Blueberry propagation frames: vintage USDA photographs, 1921",
+      "about": "Long rows of low wooden cold frames for raising blueberry plants, from Frederick Coville’s directions for blueberry culture."
+    }
   },
   {
     "id": "i-0097",
@@ -2763,6 +2843,10 @@
       "page": "Cover",
       "url": "https://archive.org/details/CAT31317944/page/n2/mode/1up",
       "label": "Internet Archive"
+    },
+    "pin": {
+      "title": "Whitesbog Blueberries: vintage seed catalogue cover, 1925",
+      "about": "A painted branch heavy with blueberries on the cover of a New Jersey nursery’s catalogue, from the first farm to grow cultivated blueberries."
     }
   },
   {
@@ -2789,7 +2873,11 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-william-clark", "name": "William Clark" },
-    "title": "Asclepias tuberosa. Tuberous Swallow-wort"
+    "title": "Asclepias tuberosa. Tuberous Swallow-wort",
+    "pin": {
+      "title": "Butterfly weed: antique hand-coloured botanical plate, 1826",
+      "about": "A sturdy stem crowned by a broad cluster of bright orange butterfly weed flowers, with its seed pod and flower parts, from Flora Conspicua."
+    }
   },
   {
     "id": "i-0099",
@@ -2853,7 +2941,11 @@
     "title": "Sirius",
     "date": "0820~/0840~",
     "institution": "British Library",
-    "shelfmark": "Harley MS 647"
+    "shelfmark": "Harley MS 647",
+    "pin": {
+      "title": "Sirius the dog star: medieval astronomical manuscript, 9th century",
+      "about": "The dog star drawn as a large dog whose body is made of lines of tiny written text, from the Harley Aratus, made in Rheims around 820–840."
+    }
   },
   {
     "id": "i-0101",
@@ -2888,7 +2980,11 @@
     },
     "title": "Plate a03507",
     "date": "1899-05-02",
-    "institution": "Harvard College Observatory"
+    "institution": "Harvard College Observatory",
+    "pin": {
+      "title": "Sirius on a glass astronomical plate: Harvard College Observatory, 1899",
+      "about": "A glass photographic plate of the night sky with the blurred disc of Sirius and hundreds of faint stars circled and numbered in ink."
+    }
   },
   {
     "id": "i-0102",
@@ -2917,7 +3013,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "title": "It’s Dog Days, But ‘Dog Days’ Is Biggest Hoax Yet",
     "date": "1909-08-02",
-    "credit": "The Tacoma Times"
+    "credit": "The Tacoma Times",
+    "pin": {
+      "title": "Dog Days: vintage newspaper cartoon, 1909",
+      "about": "A bulldog’s head bursting through an August calendar page, from a 1909 newspaper calling the dog days the biggest hoax yet."
+    }
   },
   {
     "id": "i-0103",
@@ -2942,7 +3042,11 @@
       "url": "https://ui.adsabs.harvard.edu/scan/manifest/1901MNRAS..62..161D",
       "label": "NASA ADS"
     },
-    "creator": { "id": "a-w-f-denning", "name": "W. F. Denning", "wikidata": "Q594112" }
+    "creator": { "id": "a-w-f-denning", "name": "W. F. Denning", "wikidata": "Q594112" },
+    "pin": {
+      "title": "Perseid meteor radiant: antique star chart, 1901",
+      "about": "The moving point the Perseid meteors seem to come from, traced night by night from mid-July through August across Andromeda, Perseus and Cassiopeia."
+    }
   },
   {
     "id": "i-0104",
@@ -2967,7 +3071,11 @@
       "url": "https://ui.adsabs.harvard.edu/scan/manifest/1877Obs.....1..164D",
       "label": "NASA ADS"
     },
-    "creator": { "id": "a-w-f-denning", "name": "W. F. Denning", "wikidata": "Q594112" }
+    "creator": { "id": "a-w-f-denning", "name": "W. F. Denning", "wikidata": "Q594112" },
+    "pin": {
+      "title": "Perseid meteor count: Victorian astronomer’s observation table, 1877",
+      "about": "A night’s watch of the August Perseids in 1877, the meteors counted half hour by half hour, with notes on the weather."
+    }
   },
   {
     "id": "i-0105",
@@ -3000,7 +3108,11 @@
       "name": "NASA/MSFC Meteoroid Environment Office"
     },
     "title": "Perseid meteors photo collage",
-    "date": "2011-08-10/2011-08-15"
+    "date": "2011-08-10/2011-08-15",
+    "pin": {
+      "title": "Perseid meteors: NASA photograph collage, 2011",
+      "about": "About fifty night-sky photographs, each catching a single bright streak of a Perseid meteor, from NASA’s Meteoroid Environment Office."
+    }
   },
   {
     "id": "i-0106",
@@ -3026,7 +3138,11 @@
       "label": "Biodiversity Heritage Library"
     },
     "creator": { "id": "a-m-p-verneuil", "name": "M. P. Verneuil", "wikidata": "Q971442" },
-    "title": "Courd, Courge, Der Kürbiss"
+    "title": "Courd, Courge, Der Kürbiss",
+    "pin": {
+      "title": "Gourds: Art Nouveau design plate by Eugène Grasset, 1896",
+      "about": "Orange bottle gourds, pale yellow flowers, broad leaves and twining blue tendrils, worked into an Art Nouveau pattern with matching borders."
+    }
   },
   {
     "id": "i-0107",
@@ -3082,7 +3198,11 @@
       "name": "Antoine Nicolas Duchesne",
       "wikidata": "Q586815"
     },
-    "title": "67. 18 Juin 1771"
+    "title": "67. 18 Juin 1771",
+    "pin": {
+      "title": "Striped squash: 18th-century pencil drawing by Duchesne, 1771",
+      "about": "A large striped squash drawn in pencil by Antoine Nicolas Duchesne for his natural history of the gourds."
+    }
   },
   {
     "id": "i-0109",
@@ -3104,7 +3224,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "edition": "e-0192",
     "locator": { "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2803533/", "label": "PubMed Central" },
-    "creator": { "id": "a-jean-bourdichon", "name": "Jean Bourdichon", "wikidata": "Q348333" }
+    "creator": { "id": "a-jean-bourdichon", "name": "Jean Bourdichon", "wikidata": "Q348333" },
+    "pin": {
+      "title": "Gourds and cucumbers: illuminated borders from a French book of hours, 1503–1508",
+      "about": "Gourds and cucumbers climbing on gold grounds among snails and butterflies, from the Grandes Heures of Anne of Brittany: the first known European pictures of squash."
+    }
   },
   {
     "id": "i-0110",
@@ -3133,7 +3257,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-fede-galizia", "name": "Fede Galizia", "wikidata": "Q2428749" },
     "title": "Still Life with Apples, Pears, Cucumbers, Figs, Plums, and a Melon",
-    "date": "1625~/1630~"
+    "date": "1625~/1630~",
+    "pin": {
+      "title": "Still life with melon and cucumbers: Fede Galizia, c. 1625",
+      "about": "A basket of pears and apples, a bowl of figs and plums, a cut melon and cucumbers on a wooden ledge, painted by Fede Galizia."
+    }
   },
   {
     "id": "i-0111",
@@ -3157,6 +3285,10 @@
     "locator": {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380595/figure/MCS098F2/",
       "label": "PubMed Central"
+    },
+    "pin": {
+      "title": "Melon plant: medieval Arabic herbal painting, 1082",
+      "about": "A melon plant with twining stems, dark leaves and round yellow melons, from an Arabic Dioscorides copied in Samarqand."
     }
   },
   {
@@ -3180,7 +3312,11 @@
     "creator": { "id": "a-juan-sanchez-cotan", "name": "Juan Sánchez Cotán", "wikidata": "Q919806" },
     "title": "Still Life with Quince, Cabbage, Melon, and Cucumber",
     "date": "1602~",
-    "institution": "San Diego Museum of Art"
+    "institution": "San Diego Museum of Art",
+    "pin": {
+      "title": "Quince, cabbage, melon and cucumber: Sánchez Cotán still life, c. 1602",
+      "about": "A quince and a cabbage hanging on strings in a stone window, with a cut melon and a cucumber on the ledge below, against black."
+    }
   },
   {
     "id": "i-0113",
@@ -3210,7 +3346,11 @@
     "creator": { "id": "a-johnson-photography-studio", "name": "Johnson Photography Studio" },
     "title": "[Man Cutting Watermelon]",
     "date": "1898~/1903~",
-    "institution": "The Metropolitan Museum of Art"
+    "institution": "The Metropolitan Museum of Art",
+    "pin": {
+      "title": "Giant watermelon: vintage trick photograph, c. 1900",
+      "about": "A man with a knife beside a watermelon taller than he is, cut open with a huge slice in front, a tall-tale photograph from around 1900."
+    }
   },
   {
     "id": "i-0114",
@@ -3243,7 +3383,11 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3747804/figure/MCT151F2/",
       "label": "PubMed Central"
     },
-    "title": "Images of watermelon drawn from approx. 1385 to 1395"
+    "title": "Images of watermelon drawn from approx. 1385 to 1395",
+    "pin": {
+      "title": "Watermelons in medieval manuscripts, c. 1385–1395",
+      "about": "Six medieval paintings of watermelons: people picking and eating them among climbing vines, a market scene and crowded gardens."
+    }
   },
   {
     "id": "i-0115",
@@ -3276,7 +3420,11 @@
     "creator": [
       { "id": "a-w-duke-sons-and-co", "name": "W. Duke, Sons & Co.", "wikidata": "Q66734555" },
       { "id": "a-knapp-and-company", "name": "Knapp & Company" }
-    ]
+    ],
+    "pin": {
+      "title": "The Watermelon: Victorian cigarette card costume, 1889",
+      "about": "The actress Rose Coghlan dressed as a watermelon, a slice for a hat, on a cigarette card from a series of fancy-dress costumes."
+    }
   },
   {
     "id": "i-0116",
@@ -3306,7 +3454,11 @@
     "rightsNote": "the painter died in 1944",
     "creator": { "id": "a-piet-mondrian", "name": "Piet Mondrian", "wikidata": "Q151803" },
     "title": "Field with Oak Trees at Dusk",
-    "date": "1907/1908"
+    "date": "1907/1908",
+    "pin": {
+      "title": "Field with oak trees at dusk: Piet Mondrian painting, 1907–1908",
+      "about": "Dark, rust-red oak trees across a flat field under a smoky brown and violet sky, from Mondrian’s years before abstraction."
+    }
   },
   {
     "id": "i-0117",
@@ -3333,7 +3485,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
     "creator": { "id": "a-elbert-l-little-jr", "name": "Elbert L. Little Jr.", "wikidata": "Q2917869" },
-    "title": "Map 180-E. northern red oak, Quercus rubra L."
+    "title": "Map 180-E. northern red oak, Quercus rubra L.",
+    "pin": {
+      "title": "Northern red oak range map: vintage USDA tree atlas, 1971",
+      "about": "Where the northern red oak grows, shaded across the eastern United States from Minnesota and Nova Scotia south to Georgia."
+    }
   },
   {
     "id": "i-0118",
@@ -3359,7 +3515,11 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-mark-catesby", "name": "Mark Catesby", "wikidata": "Q334914" },
-    "title": "Red Oak and The Pigeon of Passage"
+    "title": "Red Oak and The Pigeon of Passage",
+    "pin": {
+      "title": "Passenger pigeon on red oak: Mark Catesby engraving, 1731",
+      "about": "A grey-blue, rosy-breasted passenger pigeon perched on a large red oak leaf with acorns, from Catesby’s Natural History of Carolina."
+    }
   },
   {
     "id": "i-0119",
@@ -3385,7 +3545,11 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-p-j-redoute", "name": "P. J. Redouté", "wikidata": "Q551638" },
-    "title": "Red Oak. Quercus rubra"
+    "title": "Red Oak. Quercus rubra",
+    "pin": {
+      "title": "Red oak leaf and acorns: antique botanical engraving, 1819",
+      "about": "A large, sharply lobed red oak leaf with two acorns, one cut in half, from Michaux’s The North American Sylva."
+    }
   },
   {
     "id": "i-0120",
@@ -3415,7 +3579,11 @@
     "creator": { "id": "a-bertha-e-jaques", "name": "Bertha E. Jaques", "wikidata": "Q15996445" },
     "title": "Young Leaves and Blossoms of Hickory Tree",
     "date": "1910~",
-    "institution": "Smithsonian American Art Museum"
+    "institution": "Smithsonian American Art Museum",
+    "pin": {
+      "title": "Hickory leaves and blossoms: cyanotype by Bertha Jaques, c. 1910",
+      "about": "Young hickory leaflets and drooping catkins in white on deep blue, sun prints by the Chicago artist Bertha E. Jaques."
+    }
   },
   {
     "id": "i-0121",
@@ -3445,7 +3613,11 @@
     "creator": { "id": "a-sophia-thoreau", "name": "Sophia Thoreau", "wikidata": "Q71351370" },
     "title": "Inscribed hickory leaves in memory of her brother, Henry",
     "date": "1868",
-    "institution": "Concord Museum"
+    "institution": "Concord Museum",
+    "pin": {
+      "title": "Sophia Thoreau’s inscribed hickory leaf, 1868",
+      "about": "A dried golden hickory leaf covered in faded handwriting, written by Sophia Thoreau in memory of her brother Henry."
+    }
   },
   {
     "id": "i-0122",
@@ -3471,7 +3643,11 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-c-e-faxon", "name": "C. E. Faxon", "wikidata": "Q5077268" },
-    "title": "Hicoria ovata"
+    "title": "Hicoria ovata",
+    "pin": {
+      "title": "Shagbark hickory: antique botanical engraving, 1895",
+      "about": "A large compound leaf above a pair of hickory nuts in their husks, with drawings of the nut opened and cut through, from The Silva of North America."
+    }
   },
   {
     "id": "i-0123",
@@ -4030,7 +4206,11 @@
     ],
     "partOf": "USDA Pomological Watercolor Collection",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "rightsNote": "a U.S. government work"
+    "rightsNote": "a U.S. government work",
+    "pin": {
+      "title": "Pawpaw fruit: vintage USDA watercolour, 1924",
+      "about": "Two pawpaws, one whole and dark, one cut open to show creamy yellow flesh and glossy brown seeds, from the USDA Pomological Watercolor Collection."
+    }
   },
   {
     "id": "i-0139",
@@ -4058,7 +4238,11 @@
       "label": "Biodiversity Heritage Library"
     },
     "bibliography": "Abbot, John. \"Papilio Ajax. Annona Palustris.\" <em>The Natural History of the Rarer Lepidopterous Insects of Georgia</em>, by James Edward Smith, T. Bensley for J. Edwards, 1797, tab. 4.",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "pin": {
+      "title": "Zebra swallowtail on pawpaw: John Abbot engraving, 1797",
+      "about": "A pawpaw branch with a pale green caterpillar and two black-and-white zebra swallowtail butterflies, from Abbot’s insects of Georgia."
+    }
   },
   {
     "id": "i-0140",
@@ -4088,7 +4272,11 @@
         "url": "https://daytonart.emuseum.com/objects/451/still-life-with-pawpaws"
       }
     ],
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "pin": {
+      "title": "Still life with pawpaws: 19th-century American painting, c. 1870",
+      "about": "A cluster of pale green pawpaws hanging from a twig beside dark water, painted by Edward Edmondson Jr. of Dayton, Ohio."
+    }
   },
   {
     "id": "i-0141",
@@ -4118,7 +4306,11 @@
       }
     ],
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "rightsNote": "the painter died in 1932"
+    "rightsNote": "the painter died in 1932",
+    "pin": {
+      "title": "Staghorn sumac in autumn: Emil Carlsen painting, 1883",
+      "about": "A thicket of staghorn sumac, deep red cones of fruit above feathery rust-red leaves against a blue sky, with two small pale butterflies."
+    }
   },
   {
     "id": "i-0142",
@@ -4148,7 +4340,11 @@
     "creator": [
       { "id": "a-lorin-l-dame", "name": "Lorin L. Dame", "wikidata": "Q18911198" },
       { "id": "a-henry-brooks", "name": "Henry Brooks" }
-    ]
+    ],
+    "pin": {
+      "title": "Staghorn sumac: vintage botanical plate from a New England tree guide, 1902",
+      "about": "A long compound leaf, a cone of fruit, sprays of flowers and a hairy twig of staghorn sumac, from the Handbook of the Trees of New England."
+    }
   },
   {
     "id": "i-0143",
@@ -4208,7 +4404,11 @@
       }
     ],
     "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "credit": "Botanical Research Institute of Texas"
+    "credit": "Botanical Research Institute of Texas",
+    "pin": {
+      "title": "Staghorn sumac herbarium specimen, 1966",
+      "about": "A pressed staghorn sumac on a herbarium sheet, its leaves faded to tan and a deep red cone of fruit at the base, with handwritten labels."
+    }
   },
   {
     "id": "i-0145",
@@ -4238,7 +4438,11 @@
         "url": "https://americanart.si.edu/artwork/indian-pipe-monotropa-uniflora-26082"
       }
     ],
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "pin": {
+      "title": "Ghost pipe: Mary Vaux Walcott botanical watercolour, 1926",
+      "about": "A cluster of pale, waxy ghost pipes, each stem bowing into a drooping bell-shaped flower, painted for the Smithsonian’s North American Wild Flowers."
+    }
   },
   {
     "id": "i-0146",
@@ -4269,7 +4473,11 @@
       }
     ],
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "rightsNote": "the painter died in 1932"
+    "rightsNote": "the painter died in 1932",
+    "pin": {
+      "title": "Indian pipe painting given to Emily Dickinson, c. 1882",
+      "about": "Ghostly white Indian pipe plants painted on a small black panel by Mabel Loomis Todd as a gift for Emily Dickinson, who loved the flower."
+    }
   },
   {
     "id": "i-0147",
@@ -4295,7 +4503,11 @@
     "title": "Monotropa uniflora. Indian pipe",
     "bibliography": "Torrey, John. \"<em>Monotropa uniflora</em>. Indian Pipe.\" <em>A Flora of the State of New-York</em>, vol. 1, Carroll and Cook, 1843.",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-john-torrey", "name": "John Torrey", "wikidata": "Q1346660" }
+    "creator": { "id": "a-john-torrey", "name": "John Torrey", "wikidata": "Q1346660" },
+    "pin": {
+      "title": "Indian pipe: antique hand-coloured botanical plate, 1843",
+      "about": "Three pale, scaly stems of Indian pipe rising from a small root ball, with details of the flower and seed capsule, from A Flora of the State of New-York."
+    }
   },
   {
     "id": "i-0148",
@@ -4328,7 +4540,11 @@
     "shelfmark": "2015.201",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "the photographer died in 1931; the Met doesn't mark it open access",
-    "rightsNotePrivate": true
+    "rightsNotePrivate": true,
+    "pin": {
+      "title": "Frost on a window: Wilson Bentley photograph, c. 1910",
+      "about": "Dense, fern-like feathers of ice crystals on a windowpane, photographed by Wilson Bentley, the Vermont farmer famous for his snowflakes."
+    }
   },
   {
     "id": "i-0149",
@@ -4358,6 +4574,10 @@
       "id": "a-francis-george-heath",
       "name": "Francis George Heath",
       "wikidata": "Q105764193"
+    },
+    "pin": {
+      "title": "Autumn leaves: Victorian colour plate of maple and spindle leaves, 1881",
+      "about": "Eighteen numbered autumn leaves, lobed maples in reds and oranges and narrow spindle-tree leaves in purples and browns, from Heath’s Autumnal Leaves."
     }
   },
   {
@@ -4390,7 +4610,11 @@
       { "id": "a-m-e-mccully", "name": "M. E. McCully" },
       { "id": "a-m-j-canny", "name": "M. J. Canny" },
       { "id": "a-c-x-huang", "name": "C. X. Huang" }
-    ]
+    ],
+    "pin": {
+      "title": "Frozen plant stems under the microscope: 19th-century drawings, 1869",
+      "about": "Engraved cross-sections of frost-frozen leaf stalks, rings of cells around open cavities where the ice formed."
+    }
   },
   {
     "id": "i-0151",
@@ -4537,7 +4761,11 @@
       "label": "HathiTrust"
     },
     "bibliography": "Bentley, Robert, and Henry Trimen. \"Gaultheria procumbens.\" <em>Medicinal Plants</em>, vol. 3, J. &amp; A. Churchill, 1880, plate 164.",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "pin": {
+      "title": "Wintergreen: antique hand-coloured botanical plate, 1880",
+      "about": "Two stems of wintergreen, one with pink-and-white bell flowers and one with red berries, from Bentley and Trimen’s Medicinal Plants."
+    }
   },
   {
     "id": "i-0156",
@@ -4565,7 +4793,11 @@
     },
     "bibliography": "Bigelow, Jacob. \"Gaultheria procumbens.\" <em>American Medical Botany, Being a Collection of the Native Medicinal Plants of the United States</em>, vol. 2, Cummings and Hilliard, 1818, plate XXII.",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "creator": { "id": "a-jacob-bigelow", "name": "Jacob Bigelow", "wikidata": "Q1236142" }
+    "creator": { "id": "a-jacob-bigelow", "name": "Jacob Bigelow", "wikidata": "Q1236142" },
+    "pin": {
+      "title": "Wintergreen: antique botanical engraving on toned paper",
+      "about": "Two leafy stems of wintergreen with small white bell flowers rising from a creeping root, with nine drawings of its flower and fruit."
+    }
   },
   {
     "id": "i-0157",
@@ -4845,7 +5077,11 @@
     "title": "Of the Squirrel",
     "date": "1658",
     "creator": { "id": "a-edward-topsell", "name": "Edward Topsell", "wikidata": "Q3048705" },
-    "institution": "University of Houston Libraries"
+    "institution": "University of Houston Libraries",
+    "pin": {
+      "title": "Of the Squirrel: 17th-century woodcut from Topsell’s bestiary, 1658",
+      "about": "A squirrel crouched with ears pricked and teeth bared, its huge feathery tail streaming over its back, from The History of Four-Footed Beasts and Serpents."
+    }
   },
   {
     "id": "i-0166",
@@ -4874,7 +5110,11 @@
         "label": "Organization of American Historians",
         "url": "https://www.oah.org/publications/jah/teaching-the-jah/the-urbanization-of-the-eastern-gray-squirrel-in-the-united-states/exercise-5-scramble-a-nut/"
       }
-    ]
+    ],
+    "pin": {
+      "title": "Squirrels mob a man: vintage Harvard Lampoon cartoon, 1903",
+      "about": "A crowd of park squirrels climbing a man’s legs and begging at his shoes, captioned “Hi, Mister! Scramble a Nut?”"
+    }
   },
   {
     "id": "i-0167",
@@ -4905,7 +5145,11 @@
     "date": "1500/1599",
     "institution": "Herzog August Bibliothek",
     "shelfmark": "Cod. Guelf. 74.1 Aug. 2°",
-    "credit": "Anonymous"
+    "credit": "Anonymous",
+    "pin": {
+      "title": "Squirrel and octahedron: 16th-century geometry manuscript painting",
+      "about": "A large pale-blue octahedron balanced on one point, with a tiny russet squirrel sitting at its foot, from a German book of geometric drawings."
+    }
   },
   {
     "id": "i-0168",
@@ -5529,7 +5773,11 @@
       { "id": "a-t-f-goodall", "name": "T. F. Goodall", "wikidata": "Q21460246" }
     ],
     "institution": "The Metropolitan Museum of Art",
-    "shelfmark": "2008.669 (1–40)"
+    "shelfmark": "2008.669 (1–40)",
+    "pin": {
+      "title": "Water lilies and reeds: P. H. Emerson photograph of the Norfolk Broads, 1886",
+      "about": "White water lilies on still water before a wall of tall reeds, a photograph from Life and Landscape on the Norfolk Broads."
+    }
   },
   {
     "id": "i-0189",
@@ -5590,7 +5838,11 @@
     "date": "1876~/1881~",
     "creator": { "id": "a-martin-johnson-heade", "name": "Martin Johnson Heade", "wikidata": "Q3123472" },
     "institution": "The Metropolitan Museum of Art",
-    "shelfmark": "1985.117"
+    "shelfmark": "1985.117",
+    "pin": {
+      "title": "Newburyport Meadows: Martin Johnson Heade painting, c. 1876",
+      "about": "A flat green salt marsh dotted with haystacks, sunlight breaking through storm clouds, painted on the Massachusetts coast by Martin Johnson Heade."
+    }
   },
   {
     "id": "i-0191",
@@ -6362,7 +6614,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-johannes-hevelius", "name": "Johannes Hevelius", "wikidata": "Q57963" },
     "title": "Table QQ: Orion",
-    "date": "1690"
+    "date": "1690",
+    "pin": {
+      "title": "Orion constellation: Hevelius hand-coloured star atlas, 1690",
+      "about": "Orion in a plumed helmet raising his club and shield among gold stars, with Taurus, Gemini and the river Eridanus around him, from Hevelius’s Uranographia."
+    }
   },
   {
     "id": "i-0217",
@@ -6396,7 +6652,11 @@
     },
     "title": "The Great Nebula in Orion",
     "date": "1883",
-    "bibliography": "Common, Andrew Ainslie. <em>The Great Nebula in Orion</em>. 1883, photograph, Science Museum Group."
+    "bibliography": "Common, Andrew Ainslie. <em>The Great Nebula in Orion</em>. 1883, photograph, Science Museum Group.",
+    "pin": {
+      "title": "Orion Nebula: early astronomical photograph by Andrew Common, 1883",
+      "about": "The Orion Nebula, a ragged cloud of glowing gas, in one of the first photographs of a nebula, a 60-minute exposure taken in a London garden."
+    }
   },
   {
     "id": "i-0218",
@@ -6426,7 +6686,11 @@
     "creator": { "id": "a-nicolas-poussin", "name": "Nicolas Poussin", "wikidata": "Q41554" },
     "title": "Blind Orion Searching for the Rising Sun",
     "date": "1658",
-    "bibliography": "Poussin, Nicolas. <em>Blind Orion Searching for the Rising Sun</em>. 1658, oil on canvas, The Metropolitan Museum of Art."
+    "bibliography": "Poussin, Nicolas. <em>Blind Orion Searching for the Rising Sun</em>. 1658, oil on canvas, The Metropolitan Museum of Art.",
+    "pin": {
+      "title": "Blind Orion Searching for the Rising Sun: Nicolas Poussin painting, 1658",
+      "about": "The giant Orion striding through a wooded landscape with a small man on his shoulders to guide him toward the sunrise."
+    }
   },
   {
     "id": "i-0219",
@@ -6900,7 +7164,11 @@
     "date": "1910",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "alt": "A photograph of a man in a cap and oilskin coat lifting a rope-net dredge over a boat’s wooden culling board, where scallops, eelgrass and weed spill from the net.",
-    "bibliography": "Northend, Mary H. \"Emptying the contents of the dredge on the ‘culling’ board.\" Photograph, fig. 113 in <em>A Report upon the Scallop Fishery of Massachusetts</em>, Wright &amp; Potter, 1910, p. 230."
+    "bibliography": "Northend, Mary H. \"Emptying the contents of the dredge on the ‘culling’ board.\" Photograph, fig. 113 in <em>A Report upon the Scallop Fishery of Massachusetts</em>, Wright &amp; Potter, 1910, p. 230.",
+    "pin": {
+      "title": "Scallop fishing: vintage photograph of a Massachusetts dredge boat, 1910",
+      "about": "A fisherman emptying a scallop dredge onto the culling board, scallops and eelgrass spilling from the net, photographed by Mary H. Northend."
+    }
   },
   {
     "id": "i-0234",
@@ -6930,7 +7198,11 @@
       }
     ],
     "alt": "Two joined sheets of block-printed paper with rows of overlapping scallop arches in black and blue-green, each arch holding a pale fan-shaped palmette.",
-    "bibliography": "<em>Decorative Paper with an Overall Scallop and Palmette Pattern in Black and Blue</em>. Ca. 1780–1840, relief print, The Metropolitan Museum of Art."
+    "bibliography": "<em>Decorative Paper with an Overall Scallop and Palmette Pattern in Black and Blue</em>. Ca. 1780–1840, relief print, The Metropolitan Museum of Art.",
+    "pin": {
+      "title": "Scallop pattern: antique block-printed decorative paper, c. 1780–1840",
+      "about": "Rows of overlapping scallop arches in black and blue-green, each holding a pale fan-shaped palmette."
+    }
   },
   {
     "id": "i-0235",
@@ -6959,7 +7231,11 @@
       }
     ],
     "alt": "An engraving of a single scallop shell seen from above, its ribs fanning out from the hinge and crossed by fine growth lines, labelled “Fig. 8.”",
-    "bibliography": "\"Bay scallop (<em>Pecten irradians</em>) drawing.\" Engraving, fig. 8. NOAA Central Library, Historical Fisheries Collection."
+    "bibliography": "\"Bay scallop (<em>Pecten irradians</em>) drawing.\" Engraving, fig. 8. NOAA Central Library, Historical Fisheries Collection.",
+    "pin": {
+      "title": "Bay scallop shell: vintage NOAA engraving",
+      "about": "A single bay scallop shell seen from above, its ribs fanning out from the hinge, from NOAA’s historical fisheries collection."
+    }
   },
   {
     "id": "i-0236",
