@@ -14,6 +14,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
 
+# The credit line carried by the site's machine-readable copies (the
+# record JSON, today/today.json, the feeds' <copyright>) and llms.txt, so
+# whoever quotes the book, an AI answer included, can lead back to it
+# (Ryan, 18 December 2026). Change it here and in llms.txt together.
+SUPPORT_URL = 'https://earthlyhours.com/editions.html'
+CREDIT = ('From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. '
+          'Please credit it and link the page you quote. The book is kept by its '
+          f'readers: the calendar, postcards and editions are at {SUPPORT_URL}')
+FEED_CREDIT = ('The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). '
+               f'Credit and link when quoting; support the book at {SUPPORT_URL}')
+
 _SCALAR = r'(?:"(?:[^"\\\n]|\\.)*"|-?[\d.]+|null|true|false)'
 _PAIR = r'"[^"\n]+": ' + _SCALAR
 _OBJ = re.compile(r'\{\n\s*(' + _PAIR + r'(?:,\n\s*' + _PAIR + r')*)\n\s*\}')

@@ -43,7 +43,7 @@ from html import escape, unescape
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from datafile import load, save  # noqa: E402
+from datafile import FEED_CREDIT, load, save  # noqa: E402
 from copy_lectio import EMPTY_EDGE, SUBSTACK_LINE  # noqa: E402
 from post_render import render_post_body  # noqa: E402
 
@@ -479,6 +479,7 @@ def feed(data, by_subject, alts=None):
             f'  <atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>\n'
             '  <description>Weekly species studies, with readings and images, from The Earthly Book of Hours.</description>\n'
             '  <language>en</language>\n'
+            f'  <copyright>{escape(FEED_CREDIT)}</copyright>\n'
             + updated + ''.join(items) +
             '</channel>\n</rss>\n')
 

@@ -50,7 +50,7 @@ from html import escape, unescape
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from datafile import creator_names, creators, load, text_with_notes  # noqa: E402
+from datafile import CREDIT, SUPPORT_URL, creator_names, creators, load, text_with_notes  # noqa: E402
 from build_shared import render as render_shared  # noqa: E402
 from weeks import _offset as weeks_offset, essay_day, season_of_week, week_days, week_of  # noqa: E402
 
@@ -1047,7 +1047,8 @@ def record_json(col, rid):
     r = without_private_notes(r)
     related = clean_ld(related_json(col, rid))
     r = {'@id': f'{SITE}/id/{rid}/', **r, **({'related': related} if related else {}),
-         'license': 'https://creativecommons.org/licenses/by-nc/4.0/', 'dataset': DOI}
+         'license': 'https://creativecommons.org/licenses/by-nc/4.0/', 'dataset': DOI,
+         'creditText': CREDIT, 'support': SUPPORT_URL}
     return json.dumps(r, ensure_ascii=False, indent=2) + '\n'
 
 

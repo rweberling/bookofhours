@@ -42,7 +42,7 @@ from zoneinfo import ZoneInfo
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
-from datafile import load, text_with_notes  # noqa: E402
+from datafile import FEED_CREDIT, load, text_with_notes  # noqa: E402
 from syndicate import OPEN_RIGHTS, plain  # noqa: E402
 from build_lectio_pages import essay_item, posts, subjects  # noqa: E402
 from weeks import essay_day  # noqa: E402
@@ -157,6 +157,7 @@ def build(as_of):
             'season each day, with an image and a reading, and each week its Lectio Terra essay. '
             'It comes round again every year.</description>\n'
             '  <language>en</language>\n'
+            f'  <copyright>{escape(FEED_CREDIT)}</copyright>\n'
             f'  <lastBuildDate>{format_datetime(datetime.combine(as_of, time(0), HOME))}</lastBuildDate>\n'
             + ''.join(items) +
             '</channel>\n</rss>\n')

@@ -40,7 +40,7 @@ from zoneinfo import ZoneInfo
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
-from datafile import load  # noqa: E402
+from datafile import FEED_CREDIT, load  # noqa: E402
 from syndicate import OPEN_RIGHTS, plain  # noqa: E402
 from arena import block_title  # noqa: E402
 from build_lectio_pages import posts  # noqa: E402
@@ -156,6 +156,7 @@ def build(as_of):
             'art, literature and ecology: the image of each day, and the figures of the Lectio Terra '
             'essays, each linked to its page.</description>\n'
             '  <language>en</language>\n'
+            f'  <copyright>{escape(FEED_CREDIT)}</copyright>\n'
             f'  <lastBuildDate>{format_datetime(datetime.combine(as_of, time(0), HOME))}</lastBuildDate>\n'
             + ''.join(items) +
             '</channel>\n</rss>\n')

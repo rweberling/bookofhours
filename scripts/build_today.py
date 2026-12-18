@@ -48,7 +48,7 @@ from zoneinfo import ZoneInfo
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
-from datafile import creator_names, load  # noqa: E402
+from datafile import CREDIT, SUPPORT_URL, creator_names, load  # noqa: E402
 from build_days import range_words, reading_author, week_keys  # noqa: E402
 from build_lectio_pages import posts  # noqa: E402
 from build_year_feed import first_showing  # noqa: E402
@@ -176,6 +176,7 @@ def build(as_of, book=None):
             break
     else:
         out['card'] = None
+    out['credit'] = {'text': CREDIT, 'support': SUPPORT_URL}
     return json.dumps(out, ensure_ascii=False, indent=2) + '\n', source
 
 
