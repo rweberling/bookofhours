@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-17 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-18 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,33 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Thu, 17 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Farmer’s Almanack December page, 1842: antique woodcut of Capricorn</title>
+    <link>https://earthlyhours.com/days/12-18/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0186/#2026</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 -0500</pubDate>
+    <description>A worn December page from an old New England farmer’s almanac, calculated for Boston: a woodcut of the goat of Capricorn, a winter verse, and the weather day by day.
+
+December 18 in The Earthly Book of Hours, a day-by-day year of nature, art and words: see the full image and the reading that goes with it.
+
+December, from The Farmer’s Almanack for 1842, calculated for Boston (1841), p. 29: a woodcut of Capricorn, a verse, the day-by-day weather and the Farmer’s Calendar</description>
+    <enclosure url="https://earthlyhours.com/images/days_farmers_almanack_december_1842.jpg" length="2002456" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_farmers_almanack_december_1842.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Ostrich fern development: antique botanical microscope plate, 1887</title>
+    <link>https://earthlyhours.com/lectio-terra/ostrich-fern/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0054/#2026</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Fifteen microscope drawings of an ostrich fern growing from a few cells into a tiny young fern, from a Boston naturalist’s study.
+
+From “Lectio Terra: Ostrich Fern” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+“Development of the Ostrich Fern,” Plate 6 from The Development of the Ostrich Fern, Douglas Houghton Campbell (Boston: Society of Natural History, April 1887).</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/192408338.week-16-ostrich-fern-martin-heidegger-3-fcab5e16f57a.jpeg" length="1056125" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/192408338.week-16-ostrich-fern-martin-heidegger-3-fcab5e16f57a.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>American Holly, Ilex opaca — Henri-Joseph Redouté</title>
     <link>https://earthlyhours.com/days/12-17/</link>

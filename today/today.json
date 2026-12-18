@@ -1,31 +1,31 @@
 {
-  "builtFor": "2026-12-17",
-  "date": "12-17",
+  "builtFor": "2026-12-18",
+  "date": "12-18",
   "week": 52,
   "weekDates": "December 13–19",
   "season": "winter",
   "kind": "card",
-  "title": "December 17: American Holly",
-  "description": "December 17 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: American Holly (Ilex opaca), in season in New England, with words by François André Michaux and an image by Henri-Joseph Redouté.",
+  "title": "December 18: The Sun Standing Still",
+  "description": "December 18 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: The Sun Standing Still (Solstitium), in season in New England, with words by Robert B. Thomas and an image by Robert B. Thomas.",
   "subject": {
-    "id": "sp-0041",
-    "name": "American Holly",
-    "secondName": "Ilex opaca"
+    "id": "ph-0012",
+    "name": "The Sun Standing Still",
+    "secondName": "Solstitium"
   },
-  "words": "François André Michaux",
-  "image": "Henri-Joseph Redouté",
-  "url": "https://earthlyhours.com/days/12-17/",
+  "words": "Robert B. Thomas",
+  "image": "Robert B. Thomas",
+  "url": "https://earthlyhours.com/days/12-18/",
   "picture": {
-    "url": "https://earthlyhours.com/images/web/days_michaux_american_holly-800.webp",
-    "alt": "A botanical plate of an American holly sprig: glossy, spiny-edged leaves in dark and lighter greens along a pale stem, with a cluster of round red berries where the leaves meet. Engraved below: American Holly, Ilex opaca.",
+    "url": "https://earthlyhours.com/images/web/days_farmers_almanack_december_1842-800.webp",
+    "alt": "A worn almanac page headed December hath 31 days, 1842, with a woodcut of a horned goat in an oval frame of leaves, a six-line verse beginning Stern winter reigns o'er all the land, and below it a column of days with holidays and weather notes (Look out for a snow; Clear and quite cold; Snow is near) beside a column of prose headed Farmer's Calendar.",
     "width": 800,
-    "height": 1308
+    "height": 1506
   },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
-    "for": "12-17",
-    "alt": "December 17: American Holly, the day’s card. A botanical plate of an American holly sprig: glossy, spiny-edged leaves in dark and lighter greens along a pale stem, with a cluster of round red berries where the leaves meet. Engraved below: American Holly, Ilex opaca.",
-    "page": "https://earthlyhours.com/days/12-17/"
+    "for": "12-18",
+    "alt": "December 18: The Sun Standing Still, the day’s card. A worn almanac page headed December hath 31 days, 1842, with a woodcut of a horned goat in an oval frame of leaves, a six-line verse beginning Stern winter reigns o'er all the land, and below it a column of days with holidays and weather notes (Look out for a snow; Clear and quite cold; Snow is near) beside a column of prose headed Farmer's Calendar.",
+    "page": "https://earthlyhours.com/days/12-18/"
   },
   "credit": {
     "text": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
