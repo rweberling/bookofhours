@@ -10,13 +10,13 @@
 <rsl xmlns="https://rslstandard.org/rsl">
   <content url="/">
     <license>
-      <permits type="usage">search</permits>
-    </license>
-    <license>
       <permits type="usage">ai-all</permits>
       <payment>
         <standard>https://internetcollective.org/license</standard>
       </payment>
+    </license>
+    <license>
+      <permits type="usage">search</permits>
     </license>
     <copyright type="person" contactEmail="hello@earthlyhours.com" contactUrl="https://earthlyhours.com/about.html">Ryan Weberling</copyright>
     <terms>https://github.com/rweberling/bookofhours/blob/main/LICENSE</terms>
