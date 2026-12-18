@@ -721,6 +721,17 @@ def main():
         check_date(iid, 'date', img.get('date'))
         check_rights(iid, img.get('rights'))
         check_links(iid, img.get('links'))
+        # pin: the Pinterest feed's title and line (build_images_feed.py).
+        pin = img.get('pin')
+        if pin is not None:
+            if not isinstance(pin, dict) or set(pin) - {'title', 'about'} or not pin.get('title') or not pin.get('about'):
+                errors.append(f'{iid}: pin needs a title and an about line, and nothing else')
+            elif len(pin['title']) > 100:
+                errors.append(f'{iid}: pin title is over 100 characters (Pinterest cuts it)')
+        elif (img.get('rights') or '').startswith(('http://rightsstatements.org/vocab/NoC-US',
+                                                   'https://creativecommons.org/publicdomain')) \
+                and img.get('shownIn') in ('days', 'seasons'):
+            gaps[iid].append('pin (Pinterest title and line)')
         if img.get('edition'):
             check_edition_links(iid, img['edition'])
             for loc in locators(img):

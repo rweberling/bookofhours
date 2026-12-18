@@ -230,6 +230,8 @@ def describe(day, subject, reading, image):
 def card_digest(day, subject, reading, image):
     """What the share card is drawn from."""
     digest = hashlib.sha256()
+    # The image's pin (its Pinterest text) isn't drawn on the card.
+    image = {k: v for k, v in image.items() if k != 'pin'}
     digest.update(json.dumps([day, subject, reading, image], sort_keys=True, ensure_ascii=False).encode())
     for path in CARD_CODE:
         digest.update(path.read_bytes())

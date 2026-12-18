@@ -22,6 +22,15 @@ or a public-domain mark, as on Bluesky and Are.na):
                essay first, so the back catalogue arrives over a few
                months rather than all at once; linked to the essay's page.
 
+Each pin's text (Ryan, 18 December 2026: Pinterest is searched, so the
+title says what the picture is in the words people search for): the
+image's `pin` record, `title` ("Bayberry: antique botanical engraving,
+1820") and `about` (one line on what it shows), then a line on what waits
+at the link, then the caption as its source. An image with no `pin` falls
+back to its work and maker as the title and its caption alone. Pinterest
+takes each item once, by its guid, so new text reaches only the pins still
+to come; a day's image returns as a new pin each year.
+
 The newest 60 items, newest first. The picture is the master file where
 it is a JPEG or PNG (Pinterest is surest of those), else the largest web
 copy. Like year.xml it depends on the date: the Syndicate workflow
@@ -98,7 +107,9 @@ def entries(as_of):
             continue
         name = subjects.get(card['subject']) or card['subject']
         out.append((when, image, f'{SITE}/days/{card["date"]}/',
-                    f'{when:%B} {when.day} in The Earthly Book of Hours: {name}.'))
+                    f'{when:%B} {when.day} in The Earthly Book of Hours: {name}.',
+                    f'{when:%B} {when.day} in The Earthly Book of Hours, a day-by-day year of nature, '
+                    'art and words: see the full image and the reading that goes with it.'))
     figures = []
     for _, post in posts(load('lectio-data')):
         if not (post.get('page') and post.get('published')):
@@ -112,8 +123,11 @@ def entries(as_of):
         when = since + timedelta(days=k)
         if when > as_of:
             break
+        name = subjects.get(post.get('subject')) or ''
         out.append((when, image, f'{SITE}/{post["page"]}',
-                    f'From Lectio Terra, “{post["title"]}”, in The Earthly Book of Hours.'))
+                    f'From Lectio Terra, “{post["title"]}”, in The Earthly Book of Hours.',
+                    (f'From “Lectio Terra: {name}”' if name else 'From a Lectio Terra essay')
+                    + ' in The Earthly Book of Hours: see it with the essay’s readings and notes.'))
     out.sort(key=lambda e: (e[0], e[1]['id']), reverse=True)
     return out[:KEEP]
 
@@ -121,17 +135,21 @@ def entries(as_of):
 def build(as_of):
     files = load('image-files')['files']
     items = []
-    for when, image, link, where in entries(as_of):
+    for when, image, link, where, invite in entries(as_of):
         pic = picture(image, files)
         if not pic:
             continue
         path, mime, size = pic
         url = f'{SITE}/{path}'
         caption = plain(image.get('caption'))
-        description = (caption + '\n\n' + where) if caption else where
+        pin = image.get('pin') or {}
+        if pin.get('about'):
+            description = '\n\n'.join(x for x in (pin['about'], invite, caption) if x)
+        else:
+            description = (caption + '\n\n' + where) if caption else where
         if len(description) > 500:
             description = description[:497].rsplit(' ', 1)[0] + '…'
-        title = block_title(image)
+        title = pin.get('title') or block_title(image)
         if len(title) > 100:
             title = title[:99].rsplit(' ', 1)[0] + '…'
         items.append(

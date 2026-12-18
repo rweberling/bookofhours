@@ -218,7 +218,11 @@ Then each kind has its own:
   isn't a printed book: a manuscript, a print series), `links` (where the work was cited from: `cited`, and any
   `copy`), `furtherReading` (pages worth reading next, below),
   `source` (the exact file downloaded and when: `url`, `retrieved`),
-  `rights` (a
+  `pin` (for an open-rights image the Pinterest feed carries:
+  `title`, what the picture is in the words people search for, under
+  100 characters, "Bayberry: antique botanical engraving, 1820"; and
+  `about`, one plain line on what it shows; `build_images_feed.py` adds
+  where it links and the caption), `rights` (a
   [RightsStatements.org](https://rightsstatements.org) or Creative Commons
   URI) and `rightsNote` (a word on it, where the status needs one; with
   `"rightsNotePrivate": true` it's a working note, kept here but not

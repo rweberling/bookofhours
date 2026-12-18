@@ -159,8 +159,10 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   links to laurentia.substack.com on its pages, feeds or llms.txt; an
   imported post's line asking for Substack comments becomes an email
   link, in both the record and its Substack copy. Before
-  pushing an import, give every new figure its `alt` (look at the image)
-  and its `rights` (clear cases applied and logged in the Rights review
+  pushing an import, give every new figure its `alt` (look at the image),
+  its `pin` where its rights are open (the Pinterest feed's title and
+  line, `data/README.md`; Ryan, 18 December 2026, and the same for each
+  new day's image when it is built) and its `rights` (clear cases applied and logged in the Rights review
   sheet, the rest "needs Ryan"; Ryan, 15 November 2026): the push posts
   the essay to Bluesky at once with its shareable figures, and a posted
   image's alt text can't be changed. Also before pushing, draft the

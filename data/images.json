@@ -1479,7 +1479,11 @@
       "name": "Douglas Houghton Campbell",
       "wikidata": "Q4251095"
     },
-    "title": "Development of the Ostrich Fern"
+    "title": "Development of the Ostrich Fern",
+    "pin": {
+      "title": "Ostrich fern development: antique botanical microscope plate, 1887",
+      "about": "Fifteen microscope drawings of an ostrich fern growing from a few cells into a tiny young fern, from a Boston naturalist’s study."
+    }
   },
   {
     "id": "i-0055",
@@ -1513,7 +1517,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-john-james-audubon", "name": "John James Audubon", "wikidata": "Q182882" },
     "title": "Lepus sylvaticus, Grey Rabbit",
-    "date": "1845"
+    "date": "1845",
+    "pin": {
+      "title": "Audubon cottontail rabbits: vintage hand-coloured lithograph, 1845",
+      "about": "Three eastern cottontails, one leaping, one crouched and a young one beside it, from Audubon and Bachman’s Quadrupeds of North America."
+    }
   },
   {
     "id": "i-0056",
@@ -1540,7 +1548,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
     "creator": { "id": "a-e-w-nelson", "name": "E. W. Nelson", "wikidata": "Q536268" },
-    "title": "Distribution in North America of rabbits of the genus Sylvilagus"
+    "title": "Distribution in North America of rabbits of the genus Sylvilagus",
+    "pin": {
+      "title": "Cottontail rabbit range map of North America: vintage scientific map, 1909",
+      "about": "Where the cottontail rabbits live, shaded across North and Central America, from a 1909 government survey of American rabbits."
+    }
   },
   {
     "id": "i-0057",
@@ -1567,7 +1579,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a U.S. government work",
     "creator": { "id": "a-e-w-nelson", "name": "E. W. Nelson", "wikidata": "Q536268" },
-    "title": "Skulls of Sylvilagus"
+    "title": "Skulls of Sylvilagus",
+    "pin": {
+      "title": "Rabbit skulls: vintage scientific photograph plate, 1909",
+      "about": "Seven cottontail skulls on black, seen from above and from the side, from a 1909 government survey of American rabbits."
+    }
   },
   {
     "id": "i-0058",
@@ -1602,7 +1618,11 @@
     "creator": { "id": "a-j-curtis", "name": "J. Curtis", "wikidata": "Q327944" },
     "title": "Common Mullein (Verbascum thapsus) with an Associated Moth and Its Anatomical Segments",
     "date": "1831",
-    "institution": "Wellcome Collection"
+    "institution": "Wellcome Collection",
+    "pin": {
+      "title": "Common mullein and moth: antique hand-coloured botanical etching, 1831",
+      "about": "A tall spike of yellow mullein flowers above woolly leaves, with a moth and small drawings of its parts, from an 1831 English etching."
+    }
   },
   {
     "id": "i-0059",
@@ -1628,7 +1648,11 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "credit": "National Geographic Society",
-    "title": "Common Mullein"
+    "title": "Common Mullein",
+    "pin": {
+      "title": "Common mullein: vintage wildflower painting, National Geographic, 1915",
+      "about": "A tall mullein with its spike of small yellow flowers above soft grey-green leaves, from National Geographic’s Book of Wild Flowers."
+    }
   },
   {
     "id": "i-0060",
@@ -1655,7 +1679,11 @@
       "url": "https://hdl.handle.net/2027/mdp.39015081412507?urlappend=%3Bseq=27%3Bownerid=13510798902415519-31",
       "label": "HathiTrust"
     },
-    "date": "1916"
+    "date": "1916",
+    "pin": {
+      "title": "Rabbit among mullein: vintage children’s book illustration, 1916",
+      "about": "A rabbit in a blue jacket standing among tall flowering mullein stalks, from Peter Rabbit and His Pa, an American children’s book of 1916."
+    }
   },
   {
     "id": "i-0061",
@@ -1681,7 +1709,11 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-f-e-tripp", "name": "F. E. Tripp", "wikidata": "Q36558217" },
-    "title": "Plate XXXIII. HYPNEAE (continued)"
+    "title": "Plate XXXIII. HYPNEAE (continued)",
+    "pin": {
+      "title": "Mosses: antique hand-coloured botanical plate, 1874",
+      "about": "About twenty small studies of feathery green moss shoots, leaves and spore capsules, from a Victorian book of British mosses."
+    }
   },
   {
     "id": "i-0062",
@@ -1707,7 +1739,11 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-mary-v-thayer", "name": "Mary V. Thayer" },
-    "title": "Mosses"
+    "title": "Mosses",
+    "pin": {
+      "title": "Feather mosses: vintage botanical pen drawings, 1900",
+      "about": "Pen drawings of two feather mosses, their branches, curled leaves and spore capsules, from a hand-lens guide to the mosses of the Northeast."
+    }
   },
   {
     "id": "i-0063",
@@ -1734,7 +1770,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "rightsNote": "a report for the Urban Mass Transportation Administration, written by contractors",
     "credit": "D. E. Thompson et al.",
-    "title": "Structure discontinuities, Porter Square pilot tunnel"
+    "title": "Structure discontinuities, Porter Square pilot tunnel",
+    "pin": {
+      "title": "Bedrock under Cambridge, Massachusetts: photograph in the Porter Square tunnel",
+      "about": "The fractured dark rock under Cambridge, lit by a lamp in the pilot tunnel dug for the Porter Square subway station."
+    }
   },
   {
     "id": "i-0064",
@@ -1760,7 +1800,11 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-alfred-wegener", "name": "Alfred Wegener", "wikidata": "Q76323" },
-    "title": "Reconstruction of the continental blocks for the Great Ice Age"
+    "title": "Reconstruction of the continental blocks for the Great Ice Age",
+    "pin": {
+      "title": "Wegener’s continental drift map: the continents in the Ice Age, 1922",
+      "about": "Alfred Wegener’s map of the northern continents fitted together during the last Ice Age, with the edges of the ice sheets dashed in."
+    }
   },
   {
     "id": "i-0065",
@@ -1816,6 +1860,10 @@
       "id": "a-u-s-geological-survey",
       "name": "U.S. Geological Survey",
       "wikidata": "Q193755"
+    },
+    "pin": {
+      "title": "Geologic map of the United States: the USGS National Geologic Map Database",
+      "about": "A patchwork of bright colours across the United States, each colour a different kind of bedrock."
     }
   },
   {
@@ -1875,7 +1923,11 @@
       },
       { "id": "a-rene-oberthur", "name": "René Oberthür", "wikidata": "Q3426696" }
     ],
-    "title": "Lilas"
+    "title": "Lilas",
+    "pin": {
+      "title": "Lilac colour swatches: antique French colour guide, 1905",
+      "about": "Four swatches of lilac, each a little deeper than the last, from a French guide to naming the colours of flowers."
+    }
   },
   {
     "id": "i-0069",
@@ -1904,7 +1956,11 @@
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "title": "Flower Fancies: Calendar with Text; Depicting Lilacs",
     "date": "1865",
-    "institution": "New York Public Library"
+    "institution": "New York Public Library",
+    "pin": {
+      "title": "Lilac calendar: Victorian illustrated calendar, 1865",
+      "about": "Two pages of an 1865 calendar framed in sprays of purple lilac, with a lilac poem hand-lettered in brown."
+    }
   },
   {
     "id": "i-0070",
@@ -2023,7 +2079,11 @@
     },
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "creator": { "id": "a-l-r-j-horn", "name": "L. R. J. Horn" },
-    "title": "Reed Swamp at the Margin of a Norfolk Broad"
+    "title": "Reed Swamp at the Margin of a Norfolk Broad",
+    "pin": {
+      "title": "Reed swamp: vintage photograph of reeds on a Norfolk Broad, 1919",
+      "about": "Reeds growing out of still water at the edge of a Norfolk Broad in England, from A New British Flora."
+    }
   },
   {
     "id": "i-0074",
@@ -5400,6 +5460,10 @@
       "weather": [],
       "seasons": ["winter"],
       "phenomena": ["ph-0012"]
+    },
+    "pin": {
+      "title": "Farmer’s Almanack December page, 1842: antique woodcut of Capricorn",
+      "about": "A worn December page from an old New England farmer’s almanac, calculated for Boston: a woodcut of the goat of Capricorn, a winter verse, and the weather day by day."
     }
   },
   {
@@ -5428,6 +5492,10 @@
       "weather": [],
       "seasons": ["winter"],
       "phenomena": ["ph-0013"]
+    },
+    "pin": {
+      "title": "Sunrise from Cape Cod: vintage photograph from The Outermost House, 1928",
+      "about": "A misty sunrise over the Atlantic from the dunes of Cape Cod, from Henry Beston’s book of a year on the Great Beach."
     }
   },
   {
@@ -5848,6 +5916,10 @@
       "weather": [],
       "seasons": ["winter"],
       "phenomena": ["ph-0016"]
+    },
+    "pin": {
+      "title": "The quincunx: Thomas Browne’s lattice diagram from The Garden of Cyrus, 1658",
+      "about": "A 17th-century diagram of the quincunx, the pattern of five that Browne found everywhere in nature, with Quintilian’s motto: what is more beautiful, from whatever side you look?"
     }
   },
   {
@@ -5872,6 +5944,10 @@
       "weather": [],
       "seasons": ["winter"],
       "phenomena": ["ph-0017"]
+    },
+    "pin": {
+      "title": "Earth on the winter solstice from a million miles away: NASA EPIC photograph",
+      "about": "The whole Earth on the December solstice, Antarctica in full sunlight and the north tipped away into the dark, photographed from deep space by NASA’s EPIC camera."
     }
   },
   {
@@ -5899,6 +5975,10 @@
       "weather": [],
       "seasons": ["winter"],
       "species": ["sp-0048"]
+    },
+    "pin": {
+      "title": "Christmas fern: antique botanical chromolithograph, 1879",
+      "about": "A whole Christmas fern, its evergreen fronds rising from a scaly rootstock, from Eaton’s Ferns of North America."
     }
   },
   {
@@ -5927,6 +6007,10 @@
       "weather": [],
       "seasons": ["winter"],
       "species": ["sp-0049"]
+    },
+    "pin": {
+      "title": "Bayberry: antique botanical engraving, 1820",
+      "about": "A bayberry twig crowded with small grey berries, the wax berries New Englanders once boiled down for candles, from Bigelow’s American Medical Botany."
     }
   },
   {
@@ -6167,6 +6251,10 @@
     "locator": {
       "url": "https://patentimages.storage.googleapis.com/87/a2/5f/b229528d8f1299/US703554-drawings-page-1.png",
       "label": "Google Patents"
+    },
+    "pin": {
+      "title": "Christmas tree stand patent drawing, 1902",
+      "about": "The patent drawing for a 1902 Christmas tree holder: a stand on four curved legs that comes apart, to be put away until next Christmas."
     }
   },
   {
@@ -6366,6 +6454,10 @@
       "weather": [],
       "seasons": ["winter"],
       "species": ["sp-0050"]
+    },
+    "pin": {
+      "title": "Hop-hornbeam wood specimens: real wood slices in an antique book, 1888",
+      "about": "Three paper-thin slices of real hop-hornbeam wood mounted in a gold-printed card, from Hough’s The American Woods."
     }
   },
   {
@@ -6521,6 +6613,10 @@
       "weather": [],
       "seasons": ["winter"],
       "phenomena": ["ph-0025"]
+    },
+    "pin": {
+      "title": "Nor’easter snow from space: NASA satellite view of the Northeast",
+      "about": "The Northeast whitened by the 2010 Boxing Day blizzard, from Virginia to Maine, with Cape Cod curled out into the Atlantic, seen by NASA’s Terra satellite."
     }
   },
   {
@@ -6549,6 +6645,10 @@
       "weather": [],
       "seasons": ["winter"],
       "species": ["sp-0051"]
+    },
+    "pin": {
+      "title": "Oak bullet galls: antique entomology plate, 1909",
+      "about": "Pen drawings of round galls on bare oak twigs, some cut open to show the gall wasp’s cell inside, from a 1909 study of gall wasps."
     }
   },
   {
@@ -6577,6 +6677,10 @@
       "weather": [],
       "seasons": ["winter"],
       "species": ["sp-0052"]
+    },
+    "pin": {
+      "title": "Reindeer lichen: antique hand-coloured botanical engraving, 1794",
+      "about": "A pale tuft of reindeer lichen branching like a small bare tree, from Sowerby’s English Botany."
     }
   },
   {
@@ -6608,6 +6712,10 @@
       "weather": [],
       "seasons": ["winter"],
       "phenomena": ["ph-0021"]
+    },
+    "pin": {
+      "title": "Astronomical regulator clock: 18th-century French longcase clock",
+      "about": "An astronomer’s clock in ebony and brass by Ferdinand Berthoud, made about 1768–70 to keep time by the stars."
     }
   },
   {
@@ -6638,6 +6746,10 @@
       "weather": [],
       "seasons": ["winter"],
       "phenomena": ["ph-0022"]
+    },
+    "pin": {
+      "title": "Antique hourglass: 18th-century lacquered sand timer",
+      "about": "An 18th-century hourglass in a dark lacquered frame, its sand run down into the lower bulb."
     }
   },
   {
