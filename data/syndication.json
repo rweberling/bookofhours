@@ -212,6 +212,14 @@
       "stream": "day",
       "post": "dy-0028",
       "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n4zjctwkrv2d"
+    },
+    {
+      "date": "2026-12-19",
+      "stream": "weather",
+      "conditions": ["overcast"],
+      "reading": "r-0181",
+      "image": "i-0223",
+      "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n52d4mgamn2s"
     }
   ],
   "essays": {
