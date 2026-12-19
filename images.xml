@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-18 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-19 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,33 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>The quincunx: Thomas Browne’s lattice diagram from The Garden of Cyrus, 1658</title>
+    <link>https://earthlyhours.com/days/12-19/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0201/#2026</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 -0500</pubDate>
+    <description>A 17th-century diagram of the quincunx, the pattern of five that Browne found everywhere in nature, with Quintilian’s motto: what is more beautiful, from whatever side you look?
+
+December 19 in The Earthly Book of Hours, a day-by-day year of nature, art and words: see the full image and the reading that goes with it.
+
+The quincunx, facing the title page of Thomas Browne’s The Garden of Cyrus (1658), with its motto from Quintilian: “What is more beautiful than the quincunx, which, from…</description>
+    <enclosure url="https://earthlyhours.com/images/days_browne_quincunx.jpg" length="388762" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_browne_quincunx.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Audubon cottontail rabbits: vintage hand-coloured lithograph, 1845</title>
+    <link>https://earthlyhours.com/lectio-terra/eastern-cottontail/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0055/#2026</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Three eastern cottontails, one leaping, one crouched and a young one beside it, from Audubon and Bachman’s Quadrupeds of North America.
+
+From “Lectio Terra: Eastern Cottontail” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+“Lepus Sylvaticus, Grey Rabbit. Natural Size. Old &amp; young.” Lithograph from John James Audubon and John Bachman, The Viviparous Quadrupeds of North America, Vol. 1 (New York: J.J. Audubon, 1845).</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/193964785.week-17-eastern-cottontail-zora-neale-1-613f6cf604e0.jpeg" length="355905" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/193964785.week-17-eastern-cottontail-zora-neale-1-613f6cf604e0.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Farmer’s Almanack December page, 1842: antique woodcut of Capricorn</title>
     <link>https://earthlyhours.com/days/12-18/</link>

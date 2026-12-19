@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-18 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-19 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -8,7 +8,14 @@
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>19 December: The Longest Nights</title>
+    <link>https://earthlyhours.com/days/12-19/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-19#2026</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_browne_quincunx-1600.webp&quot; alt=&quot;A printed diagram: five rows of small open circles joined by straight lines into a lattice of diamonds, each circle at a crossing. Below, in italic script: Quid Quincunce speciosius, qui, in quam cunq; partem spectaueris, rectus est: Quintilian.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;The quincunx, facing the title page of Thomas Browne’s The Garden of Cyrus (1658), with its motto from Quintilian: “What is more beautiful than the quincunx, which, from whatever side you look at it, is straight?”&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;But the Quincunx of Heaven runs low, and ’tis time to close the five ports of knowledge; We are unwilling to spin out our awaking thoughts into the phantasmes of sleep, which often continueth præcogitations; making Cables of Cobwebbes and Wildernesses of handsome Groves.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Thomas Browne, from The Garden of Cyrus (1658), ch. V, p. 200&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-19/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>18 December: The Sun Standing Still</title>
     <link>https://earthlyhours.com/days/12-18/</link>
@@ -99,13 +106,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/lectio-terra/orion/#2026</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98-1600.webp&quot; alt=&quot;A hand-coloured star chart: Orion, seen from behind in a plumed helmet and red kilt, raises a club and a shield among gold-dotted stars, with the pale outlines of Taurus, Gemini, Monoceros, Canis Major, Lepus and the winding river Eridanus around him.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;William Hazlitt, Walter de la Mare, Adrienne Rich&lt;/em&gt;&lt;/p&gt;&lt;p&gt;I’ve never really been able to identify constellations. Even the easy ones—yes, even the Big Dipper, which, it turns out, isn&amp;#x27;t technically a constellation at all but an asterism tucked inside the Great Bear, Ursa Major—always seemed a bit ambiguous to me, difficult to trace or to find a second time after someone painstakingly explains it all. Who decided which muddle of points was a bear, and…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/lectio-terra/orion/&quot;&gt;Read the post&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>5 December: Princess Pine</title>
-    <link>https://earthlyhours.com/days/12-05/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-05#2026</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_weir_christmas_greens-1600.webp&quot; alt=&quot;An etching of a woman seated by a window, working evergreen garlands in her lap, while a small girl in a white dress stands beside her holding a sprig; a wreath hangs in the window above them.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Julian Alden Weir, Christmas Greens (1889), etching&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;The Fern allies have also played their appointed part in the domestic and decorative economy of this and other generations. The scouring-rushes served our ancestors for keeping white their floors and wooden-ware in the days when carpets were a luxury. The trailing stems of various species of &lt;em&gt;Lycopodium&lt;/em&gt; have long been valued for holiday decorations; while their burning spores have flashed in triumphal processions, and have added their glow to the fervor of political campaigns.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Lucien Marcus Underwood, from Our Native Ferns and Their Allies (1881; 4th ed. 1893), p. ix&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-05/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

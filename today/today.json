@@ -1,31 +1,31 @@
 {
-  "builtFor": "2026-12-18",
-  "date": "12-18",
+  "builtFor": "2026-12-19",
+  "date": "12-19",
   "week": 52,
   "weekDates": "December 13–19",
   "season": "winter",
   "kind": "card",
-  "title": "December 18: The Sun Standing Still",
-  "description": "December 18 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: The Sun Standing Still (Solstitium), in season in New England, with words by Robert B. Thomas and an image by Robert B. Thomas.",
+  "title": "December 19: The Longest Nights",
+  "description": "December 19 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: The Longest Nights (Bruma), in season in New England, with words by Thomas Browne and an image by Thomas Browne.",
   "subject": {
-    "id": "ph-0012",
-    "name": "The Sun Standing Still",
-    "secondName": "Solstitium"
+    "id": "ph-0016",
+    "name": "The Longest Nights",
+    "secondName": "Bruma"
   },
-  "words": "Robert B. Thomas",
-  "image": "Robert B. Thomas",
-  "url": "https://earthlyhours.com/days/12-18/",
+  "words": "Thomas Browne",
+  "image": "Thomas Browne",
+  "url": "https://earthlyhours.com/days/12-19/",
   "picture": {
-    "url": "https://earthlyhours.com/images/web/days_farmers_almanack_december_1842-800.webp",
-    "alt": "A worn almanac page headed December hath 31 days, 1842, with a woodcut of a horned goat in an oval frame of leaves, a six-line verse beginning Stern winter reigns o'er all the land, and below it a column of days with holidays and weather notes (Look out for a snow; Clear and quite cold; Snow is near) beside a column of prose headed Farmer's Calendar.",
+    "url": "https://earthlyhours.com/images/web/days_browne_quincunx-800.webp",
+    "alt": "A printed diagram: five rows of small open circles joined by straight lines into a lattice of diamonds, each circle at a crossing. Below, in italic script: Quid Quincunce speciosius, qui, in quam cunq; partem spectaueris, rectus est: Quintilian.",
     "width": 800,
-    "height": 1506
+    "height": 975
   },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
-    "for": "12-18",
-    "alt": "December 18: The Sun Standing Still, the day’s card. A worn almanac page headed December hath 31 days, 1842, with a woodcut of a horned goat in an oval frame of leaves, a six-line verse beginning Stern winter reigns o'er all the land, and below it a column of days with holidays and weather notes (Look out for a snow; Clear and quite cold; Snow is near) beside a column of prose headed Farmer's Calendar.",
-    "page": "https://earthlyhours.com/days/12-18/"
+    "for": "12-19",
+    "alt": "December 19: The Longest Nights, the day’s card. A printed diagram: five rows of small open circles joined by straight lines into a lattice of diamonds, each circle at a crossing. Below, in italic script: Quid Quincunce speciosius, qui, in quam cunq; partem spectaueris, rectus est: Quintilian.",
+    "page": "https://earthlyhours.com/days/12-19/"
   },
   "credit": {
     "text": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
