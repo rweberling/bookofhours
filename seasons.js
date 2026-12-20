@@ -381,6 +381,13 @@ function dayNotes(notes) {
 // The week around a day, above it: its number and dates, its essay, and
 // its days, each with its subject, the one showing marked. The essay's
 // own day (its publication date) leads to the essay.
+// A week's eighth day, noted on that day (Ryan, 20 December 2026);
+// WEEK_NOTES in scripts/build_days.py keeps the same.
+const WEEK_NOTES = {
+  '12-20': 'The year\u2019s eve: Week 52\u2019s eighth day. Fifty-two weeks of seven leave one day over, and it falls here, before the year turns at the solstice.',
+  '02-29': 'Leap day: Week 10\u2019s eighth day, kept once every four years.',
+};
+
 function renderWeek(week, currentKey, days, subjects) {
   const nav = document.getElementById('season-week');
   const byDate = new Map(days.map(d => [d.date, d]));
@@ -407,7 +414,7 @@ function renderWeek(week, currentKey, days, subjects) {
   weekPageLinks = new Map(weekPages.map(k => [k, byDate.has(k) ? dayHref(k, byDate.get(k)) : essays.get(k).href]));
   weekPageKey = currentKey;
   if (weekPages.length > 1) document.getElementById('season-turn-part').hidden = false;
-  nav.innerHTML = `<p class="season-week-head">${week.threshold ? 'The year\u2019s eve' : `Week ${week.week} · ${weekRangeWords(week)}`}</p>${essayLine}<ol class="season-week-days">${items}</ol>`;
+  nav.innerHTML = `<p class="season-week-head">${week.threshold ? 'The year\u2019s eve' : `Week ${week.week} · ${weekRangeWords(week)}`}</p>${WEEK_NOTES[currentKey] ? `<p class="season-week-note">${escapeHTML(WEEK_NOTES[currentKey])}</p>` : ''}${essayLine}<ol class="season-week-days">${items}</ol>`;
   nav.hidden = false;
 }
 

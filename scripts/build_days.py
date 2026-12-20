@@ -142,6 +142,14 @@ def card_html(reading, image):
 
 # ── The week, as renderWeek() in seasons.js writes it ───────────────────
 
+# A week's eighth day, noted on that day (Ryan, 20 December 2026);
+# WEEK_NOTES in seasons.js keeps the same.
+WEEK_NOTES = {
+    '12-20': 'The year’s eve: Week 52’s eighth day. Fifty-two weeks of seven leave one day over, and it falls here, before the year turns at the solstice.',
+    '02-29': 'Leap day: Week 10’s eighth day, kept once every four years.',
+}
+
+
 def week_keys(key):
     """The week's days ("MM-DD"), its number (None on 20 December) and season."""
     m, d = (int(x) for x in key.split('-'))
@@ -239,8 +247,10 @@ def week_html(key, by_date, essays, names, by_subject, ahead=None):
         else:
             items.append(f'<li class="season-week-empty">{label}</li>')
     head = 'The year’s eve' if number is None else f'Week {number} · {range_words(keys)}'
+    note = WEEK_NOTES.get(key)
+    note_line = f'<p class="season-week-note">{esc(note)}</p>' if note else ''
     pages = sum(1 for k in keys if k in by_date or k in found)
-    return (f'<p class="season-week-head">{head}</p>{essay_line}'
+    return (f'<p class="season-week-head">{head}</p>{note_line}{essay_line}'
             f'<ol class="season-week-days">{"".join(items)}</ol>'), pages
 
 
