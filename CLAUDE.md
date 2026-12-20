@@ -273,7 +273,11 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   there; once the essay is imported the page forwards to it. `days/ahead.json`
   (built) carries the coming essays to `seasons.js`. Each day page shows the card with
   the week above: its number and dates, its essay
-  (the post published within the week) and its seven days. On the
+  (the post published within the week; a week can hold more than one,
+  published or coming, each on its own day: Week 1 of 2026 has Snowy Owl
+  on the 21st and White Pine on the 27th, Ryan, 19 December 2026;
+  `essays_of_week()` and `fulfilled()` in `build_days.py`, `weekEssays()`
+  in `seasons.js`) and its seven days. On the
   essay's own day it opens the essay with the same header. With no card
   it shows the season's essays as before. On a day (or an essay's day),
   "turn the page" goes round the week's pages, its cards and its essay,

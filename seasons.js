@@ -208,8 +208,7 @@ async function showPostWeek(entry) {
   if (week.threshold) return;
   const dates = new Set(days.map(d => d.date));
   if (!week.days.some(d => dates.has(d.key))) return;
-  const own = essayOfWeek(week);
-  if (!own || own.id !== essay.id) return;
+  if (!essaysOfWeek(week).some(e => e.id === essay.id)) return;
   renderWeek(week, key, days, await loadSubjects());
 }
 
@@ -238,11 +237,39 @@ function dayWords(month, day) {
 // The week's essay: the post published within the week, any year (the
 // latest, if more than one).
 function essayOfWeek(week) {
-  const keys = new Set(week.days.map(d => d.key));
-  const posts = Object.values(lectioSeasons || {}).flat()
-    .filter(e => e.published && keys.has(essayDayKey(e)))
+  const posts = essaysOfWeek(week).slice()
     .sort((a, b) => b.published.localeCompare(a.published));
   return posts[0] || null;
+}
+
+// Every post kept on a day of the week, in day order. A week can hold
+// more than one (Week 1 of 2026: Snowy Owl on the solstice and White Pine
+// on its Sunday); essays_of_week() in scripts/build_days.py keeps the same.
+function essaysOfWeek(week) {
+  const keys = new Set(week.days.map(d => d.key));
+  return Object.values(lectioSeasons || {}).flat()
+    .filter(e => e.published && keys.has(essayDayKey(e)))
+    .sort((a, b) => essayDayKey(a).localeCompare(essayDayKey(b)));
+}
+
+// The week's essay days: {MM-DD: {name, href, essay}}, each published
+// post on its day, and each coming essay (days/ahead.json, which leaves
+// out the ones already published) on its placeholder page; not a day
+// with a card. week_html() in scripts/build_days.py keeps the same.
+function weekEssays(week, byDate) {
+  const found = new Map();
+  if (week.threshold) return found;
+  for (const essay of essaysOfWeek(week)) {
+    const k = essayDayKey(essay);
+    if (!found.has(k)) found.set(k, { name: resolveSpeciesFields(essay).species, href: postAddress(essay.season || season.key, essay), essay });
+  }
+  for (const d of week.days) {
+    if (aheadDays.has(d.key) && !found.has(d.key)) {
+      found.set(d.key, { name: aheadDays.get(d.key) || '', href: `/days/${d.key}/`, essay: null });
+    }
+  }
+  for (const k of [...found.keys()]) if (byDate.has(k)) found.delete(k);
+  return new Map([...found.entries()].sort((a, b) => a[0].localeCompare(b[0])));
 }
 
 // Where a day is read: its own page once released, else (a draft) here
@@ -357,35 +384,27 @@ function dayNotes(notes) {
 function renderWeek(week, currentKey, days, subjects) {
   const nav = document.getElementById('season-week');
   const byDate = new Map(days.map(d => [d.date, d]));
-  const essay = week.threshold ? null : essayOfWeek(week);
-  let essayKey = essay ? essayDayKey(essay) : null;
-  let essayName = essay ? resolveSpeciesFields(essay).species : '';
-  let essayHref = essay ? postAddress(essay.season || season.key, essay) : '';
-  // A coming essay, not yet published: its day's page is a placeholder
-  // (days/ahead.json, scripts/build_days.py's week_html() keeps the same).
-  if (!essay && !week.threshold) {
-    const coming = week.days.find(d => aheadDays.has(d.key));
-    if (coming) {
-      essayKey = coming.key;
-      essayName = aheadDays.get(coming.key) || 'This week\u2019s essay';
-      essayHref = `/days/${coming.key}/`;
-    }
-  }
-  const essayLine = essayKey
-    ? `<p class="season-week-essay">This week\u2019s study: <a href="${escapeHTML(essayHref)}">${escapeHTML(essayName)}</a></p>`
+  // The week's essays (most weeks one): each published post on its day,
+  // and each coming essay on its day's placeholder page (days/ahead.json).
+  const essays = weekEssays(week, byDate);
+  const essayName = e => e.name || 'This week\u2019s essay';
+  const links = [...essays.values()].map(e => `<a href="${escapeHTML(e.href)}">${escapeHTML(essayName(e))}</a>`);
+  const essayLine = links.length
+    ? `<p class="season-week-essay">This week\u2019s ${links.length > 1 ? 'studies' : 'study'}: ${links.join(' and ')}</p>`
     : '';
   const items = week.days.map(d => {
     const card = byDate.get(d.key);
+    const own = essays.get(d.key);
     const name = card ? (subjects.get(card.subject) || {}).name || ''
-      : d.key === essayKey ? essayName : '';
+      : own ? essayName(own) : '';
     const label = `<span class="season-week-date">${d.day}</span>${name ? ` <span class="season-week-subject">${escapeHTML(name)}</span>` : ''}`;
     if (d.key === currentKey) return `<li aria-current="date">${label}</li>`;
-    if (card) return `<li><a href="${escapeHTML(dayHref(d.key, card, essay))}">${label}</a></li>`;
-    if (d.key === essayKey) return `<li><a href="${escapeHTML(essayHref)}">${label}</a></li>`;
+    if (card) return `<li><a href="${escapeHTML(dayHref(d.key, card))}">${label}</a></li>`;
+    if (own) return `<li><a href="${escapeHTML(own.href)}">${label}</a></li>`;
     return `<li class="season-week-empty">${label}</li>`;
   }).join('');
-  weekPages = week.days.map(d => d.key).filter(k => byDate.has(k) || k === essayKey);
-  weekPageLinks = new Map(weekPages.map(k => [k, byDate.has(k) ? dayHref(k, byDate.get(k), essay) : essayHref]));
+  weekPages = week.days.map(d => d.key).filter(k => byDate.has(k) || essays.has(k));
+  weekPageLinks = new Map(weekPages.map(k => [k, byDate.has(k) ? dayHref(k, byDate.get(k)) : essays.get(k).href]));
   weekPageKey = currentKey;
   if (weekPages.length > 1) document.getElementById('season-turn-part').hidden = false;
   nav.innerHTML = `<p class="season-week-head">${week.threshold ? 'The year\u2019s eve' : `Week ${week.week} · ${weekRangeWords(week)}`}</p>${essayLine}<ol class="season-week-days">${items}</ol>`;
@@ -435,8 +454,8 @@ async function dayToShow() {
   if (days.length && /^\d\d-\d\d$/.test(key)) {
     const [month, dayOfMonth] = key.split('-').map(Number);
     const week = weekOf(month, dayOfMonth);
-    const essay = !week.threshold && essayOfWeek(week);
-    if (essay && essayDayKey(essay) === key) return onward(dayHref(key, null, essay));
+    const essay = !week.threshold && essaysOfWeek(week).find(e => essayDayKey(e) === key);
+    if (essay) return onward(dayHref(key, null, essay));
   }
   // A coming essay's day: its placeholder page.
   if (aheadDays.has(key)) return onward(`/days/${key}/`);
@@ -1133,22 +1152,20 @@ async function buildPaneDays() {
   const [km, kd] = key.split('-').map(Number);
   const week = weekOf(km, kd, isLeapYear(now.getFullYear()));
   const byDate = new Map(days.map(d => [d.date, d]));
-  const essay = week.threshold ? null : essayOfWeek(week);
-  const essayKey = essay ? essayDayKey(essay) : null;
-  // A coming essay, not yet published: named, and linked to its day's
-  // placeholder page (days/ahead.json), as in the week strip.
-  const coming = !essay && !week.threshold ? week.days.find(d => aheadDays.has(d.key)) : null;
+  // The week's essays, published or coming (days/ahead.json), as in the
+  // week strip.
+  const essays = weekEssays(week, byDate);
   const rows = week.days.map(d => {
     const card = byDate.get(d.key);
+    const own = essays.get(d.key);
     const here = d.key === key;
     let what = '<span class="pane-day-none" aria-hidden="true">\u00b7</span>';
     if (card) {
       what = `<a href="${escapeHTML(dayHref(d.key, card))}">${escapeHTML((subjects.get(card.subject) || {}).name || '')}</a>`;
-    } else if (d.key === essayKey) {
-      what = `<a href="${escapeHTML(dayHref(d.key, null, essay))}"><em>The week\u2019s essay:</em> ${escapeHTML(resolveSpeciesFields(essay).species)}</a>`;
-    } else if (coming && d.key === coming.key) {
-      const name = aheadDays.get(d.key);
-      what = `<a href="/days/${d.key}/"><em>The week\u2019s essay${name ? ':' : ', to come'}</em>${name ? ` ${escapeHTML(name)}` : ''}</a>`;
+    } else if (own && own.essay) {
+      what = `<a href="${escapeHTML(dayHref(d.key, null, own.essay))}"><em>The week\u2019s essay:</em> ${escapeHTML(own.name)}</a>`;
+    } else if (own) {
+      what = `<a href="${escapeHTML(own.href)}"><em>The week\u2019s essay${own.name ? ':' : ', to come'}</em>${own.name ? ` ${escapeHTML(own.name)}` : ''}</a>`;
     }
     return `<li${here ? ' aria-current="date"' : ''}><span class="pane-day-date">${MONTH_NAMES[d.month - 1]} ${d.day}</span><span class="pane-day-what">${here ? '<span class="pane-day-here" aria-hidden="true">\u2726</span> ' : ''}${what}</span></li>`;
   }).join('');
