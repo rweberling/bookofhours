@@ -227,8 +227,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
 ## The days (begun Thanksgiving 2026)
 
 - The Seasons' year runs in 52 fixed weeks counted from the winter
-  solstice: Week 1 begins 21 December; 20 December stands outside the
-  weeks; 29 February joins Week 10; a week's season is its middle day's
+  solstice: Week 1 begins 21 December; 20 December, the year's eve, is
+  Week 52's eighth day (13–20 December; Ryan, 20 December 2026, in place
+  of a one-day "week" outside the weeks); 29 February joins Week 10; a week's season is its middle day's
   (13 weeks each). `scripts/weeks.py [MM-DD]` says which week a date is
   in; `weekOf()` in `shared.js` keeps the same rule.
 - Lectio Terra post titles ("Week NN:") carry the week the study was meant
@@ -333,7 +334,7 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   least 2035 (the postcards' table), Week 1's first day, so a winter
   solstice card (Snowy Owl) needs no mark. In 2026 Snowy Owl is instead
   the essay on the solstice itself, Monday 21 December (Week 1's first
-  day), and 20 December, outside the weeks, gets an ordinary card as the
+  day), and 20 December, Week 52's eighth day, gets an ordinary card as the
   solstice eve, with no essay that Sunday (Ryan, 15 November 2026).
 - The first cards go live on Thanksgiving, 26 November 2026 (Week 49:
   Thursday to Saturday), then Week 50 in full; it's a trial of how well

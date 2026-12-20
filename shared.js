@@ -89,13 +89,13 @@ function monthDayKey(month, day) {
 }
 
 // The week a month and day fall in: { week, season, days: [{month, day,
-// key}, ...seven] }, or { threshold: true } for 20 December. 29 February
-// is in Week 10, and its days include it in a leap year (pass `leap`).
+// key}, ...seven] }. 20 December, the year's eve, is Week 52's eighth day
+// (Ryan, 20 December 2026); 29 February is in Week 10, and its days include
+// it in a leap year (pass `leap`). (No week is a `threshold` any longer.)
 function weekOf(month, day, leap = false) {
   if (month === 2 && day === 29) return weekNumbered(10, true);
   const offset = (dayOfYear(month, day) - dayOfYear(WEEK_ONE.month, WEEK_ONE.day) + 365) % 365;
-  if (offset === 364) return { threshold: true, season: 'winter', days: [{ month, day, key: monthDayKey(month, day) }] };
-  return weekNumbered(Math.floor(offset / 7) + 1, leap);
+  return weekNumbered(Math.min(Math.floor(offset / 7) + 1, 52), leap);
 }
 
 function weekNumbered(week, leap = false) {
@@ -105,6 +105,8 @@ function weekNumbered(week, leap = false) {
     const { month, day } = monthDayOf(start + i);
     days.push({ month, day, key: monthDayKey(month, day) });
     if (leap && month === 2 && day === 28) days.push({ month: 2, day: 29, key: '02-29' });
+    // 20 December, the year's eve, is Week 52's eighth day (Ryan, 20 December 2026).
+    if (week === 52 && month === 12 && day === 19) days.push({ month: 12, day: 20, key: '12-20' });
   }
   const middle = monthDayOf(start + 3);
   return { week, season: SEASONS.find(s => s.months.includes(middle.month)).key, days };

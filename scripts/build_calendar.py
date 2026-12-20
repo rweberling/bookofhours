@@ -65,7 +65,7 @@ SITE = 'https://earthlyhours.com'
 NAME = 'The Earthly Book of Hours'
 STAMP = '20261112T000000Z'     # DTSTAMP: fixed, so the same data gives the same file
 YEARS_EVE = (
-    "The year's eve: the day that stands outside the fifty-two weeks of "
+    "The year's eve: the eighth and last day of Week 52 in "
     "The Earthly Book of Hours, before the year turns at the winter solstice."
 )
 
