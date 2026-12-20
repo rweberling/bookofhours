@@ -78,6 +78,8 @@ const load = name => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${name}
     const page = await browser.newPage({viewport: {width, height: 900}});
     const errors = [];
     page.on('pageerror', e => { if (!/dfos/i.test(e.message)) errors.push(e.message); });
+    // Anything the Content-Security-Policy in partials/head.html refuses.
+    page.on('console', m => { if (/Content Security Policy/i.test(m.text())) errors.push(`refused by the security policy: ${m.text().slice(0, 200)}`); });
     await page.goto(base + url, {waitUntil: 'networkidle'});
     // Measure the page at rest: no fades or slides under way.
     await page.addStyleTag({content: '*{animation:none!important;transition:none!important;opacity:1!important}'});
