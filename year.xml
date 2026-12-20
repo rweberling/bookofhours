@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-19 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-20 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -8,7 +8,14 @@
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Sat, 19 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>20 December: Solstice Eve</title>
+    <link>https://earthlyhours.com/days/12-20/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-20#2026</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_beston_sunrise_cape_cod-1600.webp&quot; alt=&quot;A misty black-and-white photograph looking out to sea from a dark bank of sand: low cloud across the sky, a bright band of light on the far water, and long pale lines of surf curling toward the shore. Captioned Sunrise from Cape Cod.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Bradford, Sunrise from Cape Cod, plate from Henry Beston, The Outermost House (1928), photograph&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;The sun, this December morning, has come to the end of his southern journey, he climbs the whitish sky to the south over the white fury of the Orleans shoals, and takes on a silvery quality from the pallor of the sky. On such a morning went ancient peoples to their hills, and cried to the pale god to return to their woods and fields . . .&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Henry Beston, “Midwinter,” from The Outermost House (1928), pp. 62–63&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-20/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>19 December: The Longest Nights</title>
     <link>https://earthlyhours.com/days/12-19/</link>
@@ -99,13 +106,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-07#2026</guid>
     <pubDate>Mon, 07 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_inness_winter_sky-1600.webp&quot; alt=&quot;An oil painting of a snowy marsh at sunset: a red sun sits low behind a dark clump of trees, a pale gold band of sky opens under heavy grey and red clouds, a small flock of birds crosses it, and still water runs through the snow in the foreground.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;George Inness, A Winter Sky (1866)&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;The lakes of ice gleam bluer than the lakes&lt;br&gt;Of water ’neath the summer sunshine gleamed:&lt;br&gt;Far fairer than when placidly it streamed,&lt;br&gt;The brook its frozen architecture makes,&lt;br&gt;And under bridges white its swift way takes.&lt;br&gt;Snow comes and goes as messenger who dreamed&lt;br&gt;Might linger on the road; or one who deemed&lt;br&gt;His message hostile gently for their sakes&lt;br&gt;Who listened might reveal it by degrees.&lt;br&gt;We gird against the cold of winter wind&lt;br&gt;Our loins now with mighty bands of sleep,&lt;br&gt;In longest, darkest nights take rest and ease,&lt;br&gt;And every shortening day, as shadows creep&lt;br&gt;O’er the brief noontide, fresh surprises find.&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Helen Hunt Jackson, “December,” from A Calendar of Sonnets (1886)&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-07/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Lectio Terra: Orion</title>
-    <link>https://earthlyhours.com/lectio-terra/orion/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/lectio-terra/orion/#2026</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98-1600.webp&quot; alt=&quot;A hand-coloured star chart: Orion, seen from behind in a plumed helmet and red kilt, raises a club and a shield among gold-dotted stars, with the pale outlines of Taurus, Gemini, Monoceros, Canis Major, Lepus and the winding river Eridanus around him.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;William Hazlitt, Walter de la Mare, Adrienne Rich&lt;/em&gt;&lt;/p&gt;&lt;p&gt;I’ve never really been able to identify constellations. Even the easy ones—yes, even the Big Dipper, which, it turns out, isn&amp;#x27;t technically a constellation at all but an asterism tucked inside the Great Bear, Ursa Major—always seemed a bit ambiguous to me, difficult to trace or to find a second time after someone painstakingly explains it all. Who decided which muddle of points was a bear, and…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/lectio-terra/orion/&quot;&gt;Read the post&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

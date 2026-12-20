@@ -1,31 +1,31 @@
 {
-  "builtFor": "2026-12-19",
-  "date": "12-19",
-  "week": 52,
-  "weekDates": "December 13–19",
+  "builtFor": "2026-12-20",
+  "date": "12-20",
+  "week": null,
+  "weekDates": null,
   "season": "winter",
   "kind": "card",
-  "title": "December 19: The Longest Nights",
-  "description": "December 19 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: The Longest Nights (Bruma), in season in New England, with words by Thomas Browne and an image by Thomas Browne.",
+  "title": "December 20: Solstice Eve",
+  "description": "December 20 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Solstice Eve (Shab-e Yaldā), in season in New England, with words by Henry Beston and an image by Bradford.",
   "subject": {
-    "id": "ph-0016",
-    "name": "The Longest Nights",
-    "secondName": "Bruma"
+    "id": "ph-0013",
+    "name": "Solstice Eve",
+    "secondName": "Shab-e Yaldā"
   },
-  "words": "Thomas Browne",
-  "image": "Thomas Browne",
-  "url": "https://earthlyhours.com/days/12-19/",
+  "words": "Henry Beston",
+  "image": "Bradford",
+  "url": "https://earthlyhours.com/days/12-20/",
   "picture": {
-    "url": "https://earthlyhours.com/images/web/days_browne_quincunx-800.webp",
-    "alt": "A printed diagram: five rows of small open circles joined by straight lines into a lattice of diamonds, each circle at a crossing. Below, in italic script: Quid Quincunce speciosius, qui, in quam cunq; partem spectaueris, rectus est: Quintilian.",
+    "url": "https://earthlyhours.com/images/web/days_beston_sunrise_cape_cod-800.webp",
+    "alt": "A misty black-and-white photograph looking out to sea from a dark bank of sand: low cloud across the sky, a bright band of light on the far water, and long pale lines of surf curling toward the shore. Captioned Sunrise from Cape Cod.",
     "width": 800,
-    "height": 975
+    "height": 531
   },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
-    "for": "12-19",
-    "alt": "December 19: The Longest Nights, the day’s card. A printed diagram: five rows of small open circles joined by straight lines into a lattice of diamonds, each circle at a crossing. Below, in italic script: Quid Quincunce speciosius, qui, in quam cunq; partem spectaueris, rectus est: Quintilian.",
-    "page": "https://earthlyhours.com/days/12-19/"
+    "for": "12-20",
+    "alt": "December 20: Solstice Eve, the day’s card. A misty black-and-white photograph looking out to sea from a dark bank of sand: low cloud across the sky, a bright band of light on the far water, and long pale lines of surf curling toward the shore. Captioned Sunrise from Cape Cod.",
+    "page": "https://earthlyhours.com/days/12-20/"
   },
   "credit": {
     "text": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",

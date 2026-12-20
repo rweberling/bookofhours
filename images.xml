@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-19 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-20 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,33 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Sat, 19 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Sunrise from Cape Cod: vintage photograph from The Outermost House, 1928</title>
+    <link>https://earthlyhours.com/days/12-20/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0187/#2026</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 -0500</pubDate>
+    <description>A misty sunrise over the Atlantic from the dunes of Cape Cod, from Henry Beston’s book of a year on the Great Beach.
+
+December 20 in The Earthly Book of Hours, a day-by-day year of nature, art and words: see the full image and the reading that goes with it.
+
+Bradford, Sunrise from Cape Cod, plate from Henry Beston, The Outermost House (1928), photograph</description>
+    <enclosure url="https://earthlyhours.com/images/days_beston_sunrise_cape_cod.jpg" length="1498652" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_beston_sunrise_cape_cod.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Cottontail rabbit range map of North America: vintage scientific map, 1909</title>
+    <link>https://earthlyhours.com/lectio-terra/eastern-cottontail/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0056/#2026</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Where the cottontail rabbits live, shaded across North and Central America, from a 1909 government survey of American rabbits.
+
+From “Lectio Terra: Eastern Cottontail” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+“Distribution in North America of rabbits of the genus Sylvilagus,” from E. W. Nelson, North American Fauna, No. 29: The Rabbits of North America (Washington, DC: Government Printing Office, 1909), p. 43.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/193964785.week-17-eastern-cottontail-zora-neale-2-81be58c5b2f5.jpeg" length="819015" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/193964785.week-17-eastern-cottontail-zora-neale-2-81be58c5b2f5.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>The quincunx: Thomas Browne’s lattice diagram from The Garden of Cyrus, 1658</title>
     <link>https://earthlyhours.com/days/12-19/</link>
