@@ -325,8 +325,15 @@ async function exportSubscribers(env, url) {
   await subscribersTable(env);
   const since = /^\d{4}-\d{2}-\d{2}$/.test(url.searchParams.get('since') || '') ? Date.parse(url.searchParams.get('since') + 'T00:00:00Z') : 0;
   const { results } = await env.DB.prepare('SELECT email, added_at, source FROM subscribers WHERE added_at >= ? ORDER BY added_at').bind(since).all();
-  const cell = v => /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v;
-  const lines = ['email,added,source', ...results.map(r => [r.email, new Date(r.added_at).toISOString().slice(0, 10), r.source || ''].map(cell).join(','))];
+  const cell = v => /[",\n\r]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v;
+  // The page a sign-up came from is sent by the browser, so it could be
+  // anything: one beginning =, +, - or @ (or a tab or return) would run
+  // as a formula when the file is opened in Sheets or Excel, so it gets
+  // an apostrophe in front, which spreadsheets show as plain text. The
+  // addresses are left as they are, to import cleanly; the form's own
+  // check (EMAIL) already refuses the brackets a formula would need.
+  const plain = v => /^[=+\-@\t\r]/.test(v) ? `'${v}` : v;
+  const lines = ['email,added,source', ...results.map(r => [r.email, new Date(r.added_at).toISOString().slice(0, 10), plain(r.source || '')].map(cell).join(','))];
   const day = new Date().toISOString().slice(0, 10);
   return new Response(lines.join('\n') + '\n', { headers: {
     'Content-Type': 'text/csv; charset=utf-8',
