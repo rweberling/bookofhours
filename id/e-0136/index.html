@@ -2,16 +2,12 @@
 <html lang="en" class="record-page">
 <head>
 <!-- shared:head, from partials/head.html (run scripts/build_shared.py); edit it there -->
-<!-- Security (steward's review, 18 December 2026). GitHub Pages can't send
-     headers, so the policy rides here, first in the head, ahead of every
-     script it governs. It names each outside host the pages use: the
-     Google tag and Cloudflare's counter (analytics), Turnstile (the
-     letters form), jsDelivr (the DFOS client on sign-in), the sign-in
-     Worker, Open-Meteo (the Weather page) and YouTube's no-cookie player
-     (the essays' videos). A new outside host must be added here, or the
-     browser refuses it (scripts/check_pages.js reports the refusal).
-     Inline scripts and styles stay allowed: the pages use both. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com https://challenges.cloudflare.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self' data:; connect-src 'self' https://earthlyhours-auth.earthlyhours-com.workers.dev https://api.open-meteo.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://cloudflareinsights.com https://cdn.jsdelivr.net; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; media-src 'self' blob:; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<!-- Security (steward's review, 18 December 2026; trimmed 20 December at
+     Ryan's word). GitHub Pages can't send headers, so the policy rides
+     here, first in the head. Only the parts that never need upkeep: no
+     plugins, and no <base> pointing off the site. It lists no outside
+     hosts, so a new embed or service needs no change here. -->
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" type="image/png" href="/images/emblemicon/favicon-96x96.png" sizes="96x96">
 <link rel="icon" type="image/svg+xml" href="/images/emblemicon/favicon.svg">
