@@ -197,7 +197,12 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   the one page for every way to take the book away or support it: the
   calendar (`#calendar`), letters and feeds, postcards, the editions,
   support (Ryan, 28 November 2026). New offerings go there, not in new
-  menu items. The Seasons menu's middle item is "Today".
+  menu items. `catalogue.html` ("The Catalogue", in the Scriptorium menu
+  above it; Ryan, 20 December 2026) shows the same things as a gallery,
+  each linking to its page or shop, and `calendar.html` is the
+  calendar's own page (earthlyhours.com/calendar, with a link card),
+  sold there through the Stripe payment link; DFOS stays offered too.
+  Editions & Subscriptions is unchanged for now. The Seasons menu's middle item is "Today".
 - "keep this page" (`keep.js`) is on the Hours, Weather and Seasons
   pages (and the post pages). It opens a pane, made by `keep.js`, with
   the page drawn as a card on a canvas (wide 1200×630 or tall

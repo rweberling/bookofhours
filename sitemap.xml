@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://earthlyhours.com/about.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://earthlyhours.com/days/01-01/</loc></url>
-  <url><loc>https://earthlyhours.com/days/01-02/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://earthlyhours.com/days/01-04/</loc></url>
-  <url><loc>https://earthlyhours.com/days/01-05/</loc></url>
-  <url><loc>https://earthlyhours.com/days/01-11/</loc></url>
-  <url><loc>https://earthlyhours.com/days/01-12/</loc></url>
+  <url><loc>https://earthlyhours.com/about.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://earthlyhours.com/calendar.html</loc></url>
+  <url><loc>https://earthlyhours.com/catalogue.html</loc></url>
+  <url><loc>https://earthlyhours.com/days/01-01/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/01-02/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/01-04/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/01-05/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/01-11/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/01-12/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/days/11-23/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://earthlyhours.com/days/11-24/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/days/11-25/</loc><lastmod>2026-12-08</lastmod></url>
@@ -33,15 +35,15 @@
   <url><loc>https://earthlyhours.com/days/12-18/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/days/12-19/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/days/12-20/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://earthlyhours.com/days/12-22/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://earthlyhours.com/days/12-23/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://earthlyhours.com/days/12-24/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://earthlyhours.com/days/12-25/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://earthlyhours.com/days/12-26/</loc></url>
-  <url><loc>https://earthlyhours.com/days/12-28/</loc></url>
-  <url><loc>https://earthlyhours.com/days/12-29/</loc></url>
-  <url><loc>https://earthlyhours.com/days/12-30/</loc></url>
-  <url><loc>https://earthlyhours.com/days/12-31/</loc></url>
+  <url><loc>https://earthlyhours.com/days/12-22/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/12-23/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/12-24/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/12-25/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/12-26/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/12-28/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/12-29/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/12-30/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/days/12-31/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/editions.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/hours-incipit.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/id/autumn/</loc><lastmod>2026-12-08</lastmod></url>
@@ -325,8 +327,8 @@
   <url><loc>https://earthlyhours.com/id/e-0278/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/e-0279/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/e-0280/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/e-0281/</loc></url>
-  <url><loc>https://earthlyhours.com/id/e-0282/</loc></url>
+  <url><loc>https://earthlyhours.com/id/e-0281/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/e-0282/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/fog/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://earthlyhours.com/id/frost/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://earthlyhours.com/id/fulcrum/</loc><lastmod>2026-12-08</lastmod></url>
@@ -544,20 +546,20 @@
   <url><loc>https://earthlyhours.com/id/i-0216/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://earthlyhours.com/id/i-0217/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://earthlyhours.com/id/i-0218/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/i-0219/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/i-0219/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/i-0220/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://earthlyhours.com/id/i-0221/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://earthlyhours.com/id/i-0222/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://earthlyhours.com/id/i-0223/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/i-0224/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/i-0225/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/i-0226/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/i-0227/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/i-0228/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/i-0229/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/i-0230/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/i-0231/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/i-0232/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/i-0224/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/i-0225/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/i-0226/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/i-0227/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/i-0228/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/i-0229/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/i-0230/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/i-0231/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/i-0232/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/i-0233/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/i-0234/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/i-0235/</loc><lastmod>2026-12-16</lastmod></url>
@@ -586,11 +588,11 @@
   <url><loc>https://earthlyhours.com/id/ph-0018/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/id/ph-0019/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://earthlyhours.com/id/ph-0020/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/ph-0021/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/ph-0022/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/ph-0023/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/ph-0024/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/ph-0025/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/ph-0021/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/ph-0022/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/ph-0023/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/ph-0024/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/ph-0025/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/puddles/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0001/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0002/</loc><lastmod>2026-12-08</lastmod></url>
@@ -775,7 +777,7 @@
   <url><loc>https://earthlyhours.com/id/r-0183/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0184/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0185/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/r-0186/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/r-0186/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0187/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0188/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0189/</loc><lastmod>2026-12-11</lastmod></url>
@@ -783,15 +785,15 @@
   <url><loc>https://earthlyhours.com/id/r-0191/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0192/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0193/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/r-0194/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/r-0195/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/r-0196/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/r-0197/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/r-0198/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/r-0199/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/r-0200/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/r-0201/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/r-0202/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/r-0194/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/r-0195/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/r-0196/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/r-0197/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/r-0198/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/r-0199/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/r-0200/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/r-0201/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/r-0202/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0203/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0204/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0205/</loc><lastmod>2026-12-16</lastmod></url>
@@ -847,12 +849,12 @@
   <url><loc>https://earthlyhours.com/id/sp-0047/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/id/sp-0048/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/id/sp-0049/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/sp-0050/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/sp-0051/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/sp-0052/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/sp-0053/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/sp-0054/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/sp-0055/</loc></url>
+  <url><loc>https://earthlyhours.com/id/sp-0050/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/sp-0051/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/sp-0052/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/sp-0053/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/sp-0054/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/sp-0055/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/id/spring/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/id/summer/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/id/thunder/</loc><lastmod>2026-12-11</lastmod></url>
@@ -860,7 +862,7 @@
   <url><loc>https://earthlyhours.com/id/void/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/id/wind/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/id/winter/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://earthlyhours.com/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://earthlyhours.com/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://earthlyhours.com/lectio-terra/american-robin/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/lectio-terra/atlantic-bay-scallop/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/lectio-terra/butterfly-weed/</loc><lastmod>2026-12-08</lastmod></url>
@@ -877,7 +879,7 @@
   <url><loc>https://earthlyhours.com/lectio-terra/fen-and-wetland/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/lectio-terra/first-frost/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/lectio-terra/ghost-pipe/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://earthlyhours.com/lectio-terra/great-mullein/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://earthlyhours.com/lectio-terra/great-mullein/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://earthlyhours.com/lectio-terra/highbush-blueberry/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/lectio-terra/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://earthlyhours.com/lectio-terra/living-soil/</loc><lastmod>2026-12-08</lastmod></url>
@@ -902,7 +904,7 @@
   <url><loc>https://earthlyhours.com/lectio-terra/wool-sower-wasp/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/seasons-incipit.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/seasons.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://earthlyhours.com/sources.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://earthlyhours.com/sources.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://earthlyhours.com/weather-incipit.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://earthlyhours.com/weather.html</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>

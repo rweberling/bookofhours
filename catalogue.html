@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- shared:head, from partials/head.html (run scripts/build_shared.py); edit it there -->
+<link rel="icon" type="image/png" href="images/emblemicon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="images/emblemicon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="images/emblemicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/emblemicon/favicon-16x16.png">
+<link rel="shortcut icon" href="images/emblemicon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="images/emblemicon/apple-touch-icon.png">
+<link rel="manifest" href="images/emblemicon/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Lectio Terra" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The Year" href="year.xml">
+<meta name="apple-mobile-web-app-title" content="Earthly Hours">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<!-- Analytics, on earthlyhours.com only: a copy served anywhere else (a
+     local test server, say) counts nothing.
+     Cloudflare Web Analytics: cookieless page counts. Runs alongside the
+     Google tag for now, to compare the two. (If the site is ever proxied
+     through Cloudflare, turn off its automatic setup, or visits count twice.)
+     Google tag (gtag.js); display_mode tells home-screen visits from browser ones. -->
+<script>
+  // The site maker's own visits: opening any page with ?me marks this
+  // browser (?notme unmarks it). Its visits then go to Google Analytics as
+  // internal traffic, which the Internal traffic data filter leaves out,
+  // and Cloudflare's counter, which has no such filter, isn't loaded at
+  // all (Ryan, 8 December 2026). The mark is in localStorage, which Safari
+  // clears after about a week away, as it does the analytics cookie.
+  var earthlyMe = false;
+  try {
+    var query = new URLSearchParams(location.search);
+    if (query.has('me')) localStorage.setItem('earthlyhours-me', '1');
+    if (query.has('notme')) localStorage.removeItem('earthlyhours-me');
+    if (query.has('me') || query.has('notme')) {
+      query.delete('me'); query.delete('notme');
+      history.replaceState(history.state, '', location.pathname + (query.toString() ? '?' + query : '') + location.hash);
+    }
+    earthlyMe = localStorage.getItem('earthlyhours-me') === '1';
+  } catch (e) {}
+  if (/(^|\.)earthlyhours\.com$/.test(location.hostname)) {
+    [earthlyMe ? null : ['https://static.cloudflareinsights.com/beacon.min.js', { cfBeacon: '{"token": "512cda5e961b4191b6f08cbcb80fc315"}' }],
+     ['https://www.googletagmanager.com/gtag/js?id=G-P4407N365M', {}]].filter(Boolean).forEach(function (item) {
+      var script = document.createElement('script');
+      script.async = true; script.src = item[0];
+      Object.keys(item[1]).forEach(function (key) { script.dataset[key] = item[1][key]; });
+      document.head.appendChild(script);
+    });
+  }
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var gaSettings = {
+    display_mode: (window.matchMedia('(display-mode: standalone)').matches
+      || window.navigator.standalone === true) ? 'standalone' : 'browser'
+  };
+  if (earthlyMe) gaSettings.traffic_type = 'internal';
+  gtag('config', 'G-P4407N365M', gaSettings);
+</script>
+<!-- /shared:head -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Things to take away from The Earthly Book of Hours: the year in your calendar, postcards, letters and feeds, and the print and digital editions beginning in 2027.">
+<meta name="application-name" content="The Earthly Book of Hours">
+<meta name="author" content="Ryan Weberling">
+<meta property="og:title" content="The Catalogue — The Earthly Book of Hours">
+<meta property="og:description" content="The year in your calendar, postcards, letters and feeds, and the editions beginning in 2027.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Earthly Book of Hours">
+<meta property="og:image" content="https://earthlyhours.com/c/w26/1/1.jpg">
+<meta property="og:image:width" content="1800">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Orion the hunter from Hevelius’s star atlas of 1690, the first of the winter solstice postcards.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://earthlyhours.com/catalogue.html">
+<link rel="canonical" href="https://earthlyhours.com/catalogue.html">
+<title>The Catalogue — The Earthly Book of Hours</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- shared:frame, from partials/frame.html (run scripts/build_shared.py); edit it there -->
+<div class="outer-frame"></div>
+<div class="corner corner-tl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-tr">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-bl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-br">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<!-- /shared:frame -->
+
+<main class="page paratext catalogue-page">
+
+  <p class="publication-name">The Earthly Book of Hours</p>
+
+  <div class="rule-ornament" aria-hidden="true">
+    <div class="line"></div>
+    <div class="lozenge">✦</div>
+    <div class="diamond"></div>
+    <div class="lozenge">✦</div>
+    <div class="line"></div>
+  </div>
+
+  <p class="page-kicker">Horae Terrenae</p>
+  <h1 class="page-title">The Catalogue</h1>
+  <p class="page-subtitle">Things to take away from the book</p>
+
+  <!-- The catalogue (Ryan, 20 December 2026): a gallery of what can be had,
+       each linking to its own page or shop. Editions & Subscriptions
+       (editions.html) stays as it is for now. -->
+  <article class="content-block catalogue-block">
+    <p>The book is free to read here, every hour, day, season and weather. These are the things to take with you.</p>
+
+    <div class="catalogue-grid">
+      <a class="catalogue-item catalogue-feature" href="calendar.html">
+        <img src="days/12-17/card.jpg" alt="The day’s card for December 17, American Holly: Redouté’s engraved holly sprig beside a passage from Michaux." width="1200" height="630">
+        <span class="catalogue-item-label">In your calendar · $5</span>
+        <span class="catalogue-item-title">The year, a day at a time</span>
+        <span class="catalogue-item-text">A species or phenomenon of the season for every day, with an image and a reading, and each week’s essay, as all-day events in your own calendar.</span>
+        <span class="catalogue-item-link">See the calendar →</span>
+      </a>
+
+      <a class="catalogue-item catalogue-feature" href="https://otherwise.metalabel.com/wintersolstice26?variantId=1" target="_blank" rel="noopener">
+        <span class="offering-cards catalogue-cards">
+          <img src="c/w26/1/1-thumb.webp" alt="Orion, from Johannes Hevelius’s star atlas (1690)" width="480" height="320">
+          <img src="c/w26/2/2-thumb.webp" alt="The aurora borealis, drawn by É. L. Trouvelot (1872)" width="480" height="320">
+          <img src="c/w26/3/3-thumb.webp" alt="A snowy owl, from Audubon’s Birds of America" width="480" height="320">
+          <img src="c/w26/4/4-thumb.webp" alt="Paper birch in winter, from New England Trees in Winter (1911)" width="480" height="320">
+          <img src="c/w26/5/5-thumb.webp" alt="Vernal witch hazel, from Curtis’s Botanical Magazine (1914)" width="480" height="320">
+        </span>
+        <span class="catalogue-item-label">In print · a set of five</span>
+        <span class="catalogue-item-title">Winter Solstice postcards</span>
+        <span class="catalogue-item-text">Orion, the aurora, the snowy owl, paper birch and witch hazel, each with a QR code to its page here. On Metalabel.</span>
+        <span class="catalogue-item-link">Order the set ↗</span>
+      </a>
+    </div>
+
+    <div class="catalogue-grid catalogue-small">
+      <a class="catalogue-item" href="#letters">
+        <span class="catalogue-item-label">By email · free</span>
+        <span class="catalogue-item-title">Letters from Otherwise</span>
+        <span class="catalogue-item-text">New weekly readings and occasional print offerings.</span>
+        <span class="catalogue-item-link">Subscribe →</span>
+      </a>
+      <a class="catalogue-item" href="editions.html#letters-and-feeds">
+        <span class="catalogue-item-label">For feed readers · free</span>
+        <span class="catalogue-item-title">The feeds</span>
+        <span class="catalogue-item-text">The Year, each day’s card and essay on its day, and the essays alone.</span>
+        <span class="catalogue-item-link">The feeds →</span>
+      </a>
+      <a class="catalogue-item" href="editions.html#editions">
+        <span class="catalogue-item-label">Print and digital · 2027</span>
+        <span class="catalogue-item-title">The editions</span>
+        <span class="catalogue-item-text">A volume for the Hours, one for each season, and a weather collation, each with a digital edition that works offline.</span>
+        <span class="catalogue-item-link">Read more →</span>
+      </a>
+      <a class="catalogue-item" href="https://otherwise.dfos.com/p/earthlyhours" target="_blank" rel="noopener">
+        <span class="catalogue-item-label">On DFOS</span>
+        <span class="catalogue-item-title">Support the project</span>
+        <span class="catalogue-item-text">Become a supporter in the Otherwise space, where the project keeps its workshop.</span>
+        <span class="catalogue-item-link">Support ↗</span>
+      </a>
+    </div>
+  </article>
+
+  <footer class="page-footer">
+    <div class="rule-ornament" style="max-width:260px; margin-bottom:0;" aria-hidden="true">
+      <div class="line"></div>
+      <div class="diamond"></div>
+      <div class="line"></div>
+    </div>
+    <p class="colophon">A project of <a href="https://otherwise.dfos.com" target="_blank">Otherwise</a></p>
+  </footer>
+
+</main>
+
+<!-- shared:nav, from partials/nav.html (run scripts/build_shared.py); edit it there -->
+<nav class="site-nav" id="site-nav">
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-hours-trigger">The Hours</button>
+    <div class="nav-hours-menu" id="nav-hours-menu">
+      <a href="hours-incipit.html">Incipit</a>
+      <a href="index.html">The Current Hour</a>
+      <a href="index.html#wander">Wander the Hours</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-seasons-trigger">The Seasons</button>
+    <div class="nav-hours-menu" id="nav-seasons-menu">
+      <a href="seasons-incipit.html">Incipit</a>
+      <a href="seasons.html">Today</a>
+      <a href="seasons.html#wander">Wander the Seasons</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-weather-trigger">The Weather</button>
+    <div class="nav-hours-menu" id="nav-weather-menu">
+      <a href="weather-incipit.html">Incipit</a>
+      <a href="weather.html">The Current Weather</a>
+      <a href="weather.html#wander">Wander the Weather</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <a href="about.html">About</a>
+  <span class="nav-divider">✦</span>
+  <a href="sources.html">Sources</a>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-projects-trigger">The Scriptorium</button>
+    <div class="nav-hours-menu nav-end-menu" id="nav-projects-menu">
+      <a href="#letters">Letters from Otherwise</a>
+      <a href="catalogue.html">The Catalogue</a>
+      <a href="editions.html">Editions &amp; Subscriptions</a>
+      <a href="https://otherwise.dfos.com" target="_blank" rel="noopener">Otherwise on DFOS <span class="ext-arrow" aria-hidden="true">↗</span></a>
+      <button class="install-btn" id="install-btn" type="button">Add to Home Screen</button>
+      <p class="install-tip" id="install-tip"></p>
+    </div>
+  </div>
+</nav>
+<!-- /shared:nav -->
+
+<script src="shared.js"></script>
+<script src="atmosphere.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>
