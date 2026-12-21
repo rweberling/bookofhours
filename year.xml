@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-20 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-21 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -8,7 +8,7 @@
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Sun, 20 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 00:00:00 -0500</lastBuildDate>
   <item>
     <title>20 December: Solstice Eve</title>
     <link>https://earthlyhours.com/days/12-20/</link>
@@ -99,13 +99,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-08#2026</guid>
     <pubDate>Tue, 08 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_michaux_white_oak-1600.webp&quot; alt=&quot;A botanical plate of a white oak twig: large, deeply lobed green leaves with rounded fingers, and at the base two brown acorns sitting in warty grey cups. Engraved below: White Oak, Quercus alba.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Pierre-Joseph Redouté (drawing) and Bessin (engraving), White Oak, plate 1 from François André Michaux, The North American Sylva, vol. 1 (1819), colour-printed stipple engraving&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;In the fall they change to a bright violet colour, and form an agreeable contrast with the surrounding foliage which has not yet suffered by the frost.&lt;/p&gt;&lt;p&gt;This is the only Oak on which a few of the dried leaves persist till the circulation is renewed in the spring. By this peculiarity and by the whiteness of the bark, from which it derives its name, it is easily distinguished in the winter.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;François André Michaux, “White Oak,” from The North American Sylva, vol. 1 (1819), p. 19&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-08/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>7 December: Earliest Sunset</title>
-    <link>https://earthlyhours.com/days/12-07/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-07#2026</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_inness_winter_sky-1600.webp&quot; alt=&quot;An oil painting of a snowy marsh at sunset: a red sun sits low behind a dark clump of trees, a pale gold band of sky opens under heavy grey and red clouds, a small flock of birds crosses it, and still water runs through the snow in the foreground.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;George Inness, A Winter Sky (1866)&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;The lakes of ice gleam bluer than the lakes&lt;br&gt;Of water ’neath the summer sunshine gleamed:&lt;br&gt;Far fairer than when placidly it streamed,&lt;br&gt;The brook its frozen architecture makes,&lt;br&gt;And under bridges white its swift way takes.&lt;br&gt;Snow comes and goes as messenger who dreamed&lt;br&gt;Might linger on the road; or one who deemed&lt;br&gt;His message hostile gently for their sakes&lt;br&gt;Who listened might reveal it by degrees.&lt;br&gt;We gird against the cold of winter wind&lt;br&gt;Our loins now with mighty bands of sleep,&lt;br&gt;In longest, darkest nights take rest and ease,&lt;br&gt;And every shortening day, as shadows creep&lt;br&gt;O’er the brief noontide, fresh surprises find.&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Helen Hunt Jackson, “December,” from A Calendar of Sonnets (1886)&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-07/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

@@ -1,26 +1,17 @@
 {
-  "builtFor": "2026-12-20",
-  "date": "12-20",
-  "week": 52,
-  "weekDates": "December 13–20",
+  "builtFor": "2026-12-21",
+  "date": "12-21",
+  "week": 1,
+  "weekDates": "December 21–27",
   "season": "winter",
-  "kind": "card",
-  "title": "December 20: Solstice Eve",
-  "description": "December 20 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Solstice Eve (Shab-e Yaldā), in season in New England, with words by Henry Beston and an image by Bradford.",
-  "subject": {
-    "id": "ph-0013",
-    "name": "Solstice Eve",
-    "secondName": "Shab-e Yaldā"
-  },
-  "words": "Henry Beston",
-  "image": "Bradford",
-  "url": "https://earthlyhours.com/days/12-20/",
-  "picture": {
-    "url": "https://earthlyhours.com/images/web/days_beston_sunrise_cape_cod-800.webp",
-    "alt": "A misty black-and-white photograph looking out to sea from a dark bank of sand: low cloud across the sky, a bright band of light on the far water, and long pale lines of surf curling toward the shore. Captioned Sunrise from Cape Cod.",
-    "width": 800,
-    "height": 531
-  },
+  "kind": "ahead",
+  "title": "Lectio Terra: Snowy Owl",
+  "description": "This week’s essay, on Snowy Owl, comes out today, and will be on its page once it is published.",
+  "subject": null,
+  "words": null,
+  "image": null,
+  "url": "https://earthlyhours.com/days/12-21/",
+  "picture": null,
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
     "for": "12-20",
