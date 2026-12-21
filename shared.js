@@ -1029,7 +1029,7 @@ const SUBSCRIBE = {
   siteKey: /^(localhost|127\.0\.0\.1)$/.test(location.hostname)
     ? '1x00000000000000000000AA'
     : '0x4AAAAAAF2e6SL85amyATjD',
-  label: 'Letters from Otherwise',
+  label: 'The Letters',
   text: 'New weekly readings and occasional print offerings, sent via email.',
   note: 'Your address is kept privately and used only for these letters. Each has a link to unsubscribe.',
   thanks: 'Thank you. The next letter will find you.'

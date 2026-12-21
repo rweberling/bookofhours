@@ -414,7 +414,7 @@ def contents(data, by_subject):
     """lectio-terra/ itself: every post with a page, by season, in the
     Seasons Incipit's page (its frame, menu and type)."""
     url = f'{SITE}/lectio-terra/'
-    description = 'Lectio Terra: every weekly species study, by season, with its readers and date.'
+    description = 'The essays, Lectio Terra: every weekly essay of The Earthly Book of Hours, by season, with its readers and date.'
     sections = []
     for season, items in data['seasons'].items():
         rows = []
@@ -435,14 +435,14 @@ def contents(data, by_subject):
     t = CONTENTS_TEMPLATE.read_text(encoding='utf-8')
     t = replace_once(t, r'<head>\n', '<head>\n<!-- Built by scripts/build_lectio_pages.py from data/lectio-data.json and seasons-incipit.html; edit those, not this. -->\n<base href="/">\n')
     t = replace_once(t, r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{description}">')
-    t = replace_once(t, r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="Lectio Terra: Contents — The Earthly Book of Hours">')
+    t = replace_once(t, r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="The Essays — The Earthly Book of Hours">')
     t = replace_once(t, r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{description}">')
     t = replace_once(t, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">')
     t = replace_once(t, r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">')
-    t = replace_once(t, r'<title>[^<]*</title>', '<title>Lectio Terra: Contents — The Earthly Book of Hours</title>')
+    t = replace_once(t, r'<title>[^<]*</title>', '<title>The Essays — The Earthly Book of Hours</title>')
     t = replace_once(t, r'<p class="page-kicker">[^<]*</p>', '<p class="page-kicker">The Seasons</p>')
-    t = replace_once(t, r'<h1 class="page-title">[^<]*</h1>', '<h1 class="page-title">Lectio Terra</h1>')
-    t = replace_once(t, r'<p class="page-subtitle">[^<]*</p>', '<p class="page-subtitle">Contents</p>')
+    t = replace_once(t, r'<h1 class="page-title">[^<]*</h1>', '<h1 class="page-title">The Essays</h1>')
+    t = replace_once(t, r'<p class="page-subtitle">[^<]*</p>', '<p class="page-subtitle">Lectio Terra, a weekly essay through the year</p>')
     t = replace_once(t, r'<article class="content-block">.*?</article>',
                      '<article class="content-block lectio-contents">\n' + '\n\n'.join(sections) + '\n  </article>', re.S)
     t = replace_once(t, r'<div class="turn-the-page visible incipit-onward">.*?</div>',

@@ -397,7 +397,7 @@ function renderWeek(week, currentKey, days, subjects) {
   const essayName = e => e.name || 'This week\u2019s essay';
   const links = [...essays.values()].map(e => `<a href="${escapeHTML(e.href)}">${escapeHTML(essayName(e))}</a>`);
   const essayLine = links.length
-    ? `<p class="season-week-essay">This week\u2019s ${links.length > 1 ? 'studies' : 'study'}: ${links.join(' and ')}</p>`
+    ? `<p class="season-week-essay">This week\u2019s ${links.length > 1 ? 'essays' : 'essay'}: ${links.join(' and ')}</p>`
     : '';
   const items = week.days.map(d => {
     const card = byDate.get(d.key);

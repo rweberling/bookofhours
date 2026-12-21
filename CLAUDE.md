@@ -212,6 +212,18 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   Worker are kept as they were, so turning it back on is that one word
   (`?gate=preview` shows it in one browser). The plan this follows is
   "Front door and offer (plan)" in Site Project Notes.
+- Names readers see (the naming pass, 21 December 2026, from that plan):
+  The Earthly Book of Hours is the one name for the whole (page kickers,
+  the 404 page; "Horae Terrenae" only in the About page's history). The
+  weekly posts are "the essays" in plain use ("This week's essay", the
+  contents page `lectio-terra/` titled The Essays), with Lectio Terra
+  kept as their series title (essay titles, the essays' footer "A weekly
+  essay from Lectio Terra"). A day's footer reads "A day in the Seasons".
+  Otherwise is the publisher (Otherwise Editions, the shop pages); the
+  letters are "The Letters". DFOS, Substack, Are.na and Pinterest are
+  plumbing: not in the menu or explained on the pages; DFOS stays on the
+  Catalogue, Editions and Calendar pages as a way to pay until the offer
+  page replaces them (and The Scriptorium with it).
 - Weighting lives in `shared.js` (`pickAtmosphereAware`, one lean for
   both pages): weather matches and the current season lean the picks
   (season tags only add weight, ×3). On the Hours page only the first

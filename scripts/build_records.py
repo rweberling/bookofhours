@@ -158,7 +158,7 @@ PAGE = '''<!DOCTYPE html>
     : p === '/' || p === '/index.html' || p.startsWith('/days/') ? 'Today'
     : p === '/weather.html' ? 'The Weather'
     : p === '/seasons.html' ? 'The Seasons'
-    : p === '/lectio-terra/' ? 'Lectio Terra'
+    : p === '/lectio-terra/' ? 'The Essays'
     : p.startsWith('/lectio-terra/') ? 'the essay'
     : p === '/sources.html' ? 'Sources'
     : p === '/id/' ? 'The Records'

@@ -230,7 +230,7 @@ def week_html(key, by_date, essays, names, by_subject, ahead=None):
                 found[k] = (ahead[k] or 'This week’s essay', f'/days/{k}/')
     found = {k: found[k] for k in sorted(found) if k not in by_date}
     links = [f'<a href="{esc(href)}">{esc(name)}</a>' for name, href in found.values()]
-    essay_line = (f'<p class="season-week-essay">This week’s {"studies" if len(links) > 1 else "study"}: '
+    essay_line = (f'<p class="season-week-essay">This week’s {"essays" if len(links) > 1 else "essay"}: '
                   f'{" and ".join(links)}</p>') if links else ''
     items = []
     for k in keys:
@@ -348,6 +348,8 @@ def render(template, day, ctx):
     turnable = pages > 1 or len(ctx['lectio']['seasons'].get(season) or []) > 1
 
     t = template
+    t = replace_once(t, r'<p class="colophon"><span>A weekly essay from <a href="seasons-incipit.html">Lectio Terra</a></span></p>',
+                     '<p class="colophon"><span>A day in <a href="seasons-incipit.html">the Seasons</a></span></p>')
     t = replace_once(t, r'<head>\n', '<head>\n<!-- Built by scripts/build_days.py from data/days.json and seasons.html; edit those, not this. -->\n<base href="/">\n')
     t = replace_once(t, r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(description)}">')
     t = replace_once(t, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{esc(title)}">')
@@ -394,19 +396,21 @@ def render_ahead(template, key, name, ctx):
     url = f'{SITE}/days/{key}/'
     when = date_words(key)
     named = name or 'This week’s essay'
-    title = f'{when}: Lectio Terra, {name}' if name else f'{when}: this week’s essay'
+    title = f'{when}: {name}, this week’s essay' if name else f'{when}: this week’s essay'
     subject = next((s for s in ctx['subjects'].values() if name and s.get('name') == name), {})
-    description = (f'{when} in The Earthly Book of Hours: this week’s Lectio Terra essay'
+    description = (f'{when} in The Earthly Book of Hours: this week’s essay'
                    + (f', on {name},' if name else '') + ' comes out today and will be here once it is published.')
     week, _ = week_html(key, ctx['by_date'], ctx['essays'], ctx['names'], ctx['subjects'], ctx['ahead'])
     _, _, season = week_keys(key)
     note = re.sub(r'<(?!/?(em|i)\b)[^>]+>', '', ((subject.get('gloss') or {}).get('text')) or '')
-    body = (f'<p>This week’s <em>Lectio Terra</em> essay{", on " + esc(name) + "," if name else ""} '
+    body = (f'<p>This week’s essay{", on " + esc(name) + "," if name else ""} '
             f'comes out on {when}, and will be here once it is published.</p>'
             + (f'<p>{note}</p>' if note else '')
             + '<p>To have it by email, subscribe to <a href="#letters">the letters</a>. '
               'The week’s other days are above.</p>')
     t = template
+    t = replace_once(t, r'<p class="colophon"><span>A weekly essay from <a href="seasons-incipit.html">Lectio Terra</a></span></p>',
+                     '<p class="colophon"><span>A day in <a href="seasons-incipit.html">the Seasons</a></span></p>')
     t = replace_once(t, r'<head>\n', '<head>\n<!-- Built by scripts/build_days.py from data/syndication.json (calendar.essaysAhead) and seasons.html; edit those, not this. -->\n<base href="/">\n<meta name="robots" content="noindex">\n')
     t = replace_once(t, r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(description)}">')
     t = replace_once(t, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{esc(title)}">')
