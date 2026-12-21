@@ -68,11 +68,11 @@
 <!-- /shared:head -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ways to take The Earthly Book of Hours with you: the daily calendar, letters and feeds, postcards, and the print and digital editions beginning in 2027.">
+<meta name="description" content="Keep The Earthly Book of Hours: read it free (the letters, the feeds, on your home screen), keep the year in your own calendar, or own a part of it (postcards, and the print and digital editions beginning in 2027).">
 <meta name="application-name" content="The Earthly Book of Hours">
 <meta name="author" content="Ryan Weberling">
-<meta property="og:title" content="Editions &amp; Subscriptions — The Earthly Book of Hours">
-<meta property="og:description" content="The daily calendar, letters and feeds, postcards, and the print and digital editions beginning in 2027.">
+<meta property="og:title" content="Keep the Book — The Earthly Book of Hours">
+<meta property="og:description" content="Read it free, keep the year in your own calendar, or own a part of it: postcards, and the editions beginning in 2027.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Earthly Book of Hours">
 <meta property="og:image" content="https://earthlyhours.com/images/emblemicon/og-card.jpg">
@@ -82,7 +82,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://earthlyhours.com/editions.html">
 <link rel="canonical" href="https://earthlyhours.com/editions.html">
-<title>Editions &amp; Subscriptions — The Earthly Book of Hours</title>
+<title>Keep the Book — The Earthly Book of Hours</title>
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -119,7 +119,7 @@
 </div>
 <!-- /shared:frame -->
 
-<main class="page paratext">
+<main class="page paratext catalogue-page">
 
   <p class="publication-name">The Earthly Book of Hours</p>
 
@@ -132,30 +132,75 @@
   </div>
 
   <p class="page-kicker">The Earthly Book of Hours</p>
-<h1 class="page-title">Editions &amp; Subscriptions</h1>
+  <h1 class="page-title">Keep the Book</h1>
+  <p class="page-subtitle">Read it free, keep the year, own a part of it</p>
 
   <!-- earthlyhours.com/editions: the address printed in the editions, and
        the one page for every way to take the book with you (Ryan, 28
-       November 2026). Later: verifying an edition (the signing key and
-       DFOS identity), the list of volumes and versions, downloads, and
-       lost keys. -->
-  <article class="content-block">
-    <p>
-      The book is free to read here, every hour, day, season, and weather forecast.
-    </p>
+       November 2026), since 22 December 2026 "Keep the Book", in the menu
+       by that name, with the Catalogue's gallery at its head (catalogue.html
+       now forwards here). Later: an annual bundle (Ryan, 22 December 2026:
+       moving toward one; it would take the DFOS line's place), verifying an
+       edition (the signing key and DFOS identity), the list of volumes and
+       versions, downloads, and lost keys. -->
+  <article class="content-block catalogue-block">
+    <p>The book is free to read here, every hour, day, season and weather. These are the ways to keep it with you.</p>
+
+    <div class="catalogue-grid">
+      <a class="catalogue-item catalogue-feature" href="calendar.html">
+        <img src="days/12-17/card.jpg" alt="The day’s card for December 17, American Holly: Redouté’s engraved holly sprig beside a passage from Michaux." width="1200" height="630">
+        <span class="catalogue-item-label">Keep the year · $5</span>
+        <span class="catalogue-item-title">The year, a day at a time</span>
+        <span class="catalogue-item-text">A species or phenomenon of the season for every day, with an image and a reading, and each week’s essay, as all-day events in your own calendar.</span>
+        <span class="catalogue-item-link">See the calendar →</span>
+      </a>
+
+      <a class="catalogue-item catalogue-feature" href="https://otherwise.metalabel.com/wintersolstice26?variantId=1" target="_blank" rel="noopener">
+        <span class="offering-cards catalogue-cards">
+          <img src="c/w26/1/1-thumb.webp" alt="Orion, from Johannes Hevelius’s star atlas (1690)" width="480" height="320">
+          <img src="c/w26/2/2-thumb.webp" alt="The aurora borealis, drawn by É. L. Trouvelot (1872)" width="480" height="320">
+          <img src="c/w26/3/3-thumb.webp" alt="A snowy owl, from Audubon’s Birds of America" width="480" height="320">
+          <img src="c/w26/4/4-thumb.webp" alt="Paper birch in winter, from New England Trees in Winter (1911)" width="480" height="320">
+          <img src="c/w26/5/5-thumb.webp" alt="Vernal witch hazel, from Curtis’s Botanical Magazine (1914)" width="480" height="320">
+        </span>
+        <span class="catalogue-item-label">Own a part of it · a set of five</span>
+        <span class="catalogue-item-title">Winter Solstice postcards</span>
+        <span class="catalogue-item-text">Orion, the aurora, the snowy owl, paper birch and witch hazel, each with a QR code to its page here. On Metalabel.</span>
+        <span class="catalogue-item-link">Order the set ↗</span>
+      </a>
+    </div>
+
+    <div class="catalogue-grid catalogue-small">
+      <a class="catalogue-item" href="#letters">
+        <span class="catalogue-item-label">Read free · by email</span>
+        <span class="catalogue-item-title">The Letters</span>
+        <span class="catalogue-item-text">New weekly readings and occasional print offerings.</span>
+        <span class="catalogue-item-link">Subscribe →</span>
+      </a>
+      <a class="catalogue-item" href="#letters-and-feeds">
+        <span class="catalogue-item-label">Read free · in a feed reader</span>
+        <span class="catalogue-item-title">The feeds</span>
+        <span class="catalogue-item-text">The Year, each day’s card and essay on its day, and the essays alone.</span>
+        <span class="catalogue-item-link">The feeds →</span>
+      </a>
+      <div class="catalogue-item catalogue-install">
+        <span class="catalogue-item-label">Read free · on your phone</span>
+        <span class="catalogue-item-title">On your home screen</span>
+        <span class="catalogue-item-text">The book as an app of its own, opening on today.</span>
+        <button class="install-btn" id="install-btn" type="button">Add to Home Screen</button>
+        <p class="install-tip" id="install-tip"></p>
+      </div>
+      <a class="catalogue-item" href="#editions">
+        <span class="catalogue-item-label">Own a part of it · 2027</span>
+        <span class="catalogue-item-title">The editions</span>
+        <span class="catalogue-item-text">A volume for the Hours, one for each season, and a weather collation, each with a digital edition that works offline.</span>
+        <span class="catalogue-item-link">Read more →</span>
+      </a>
+    </div>
+
+    <h2 class="content-subhead" id="calendar">Keep the year</h2>
 
     <p>
-      These are the ways to take the project with you.
-    </p>
-
-    <h2 class="content-subhead" id="letters-and-feeds">Letters and feeds</h2>
-
-    <p>
-      <strong>Letters from Otherwise:</strong> new weekly readings and occasional print offerings, by email.
-      <a href="#letters">Subscribe to the letters</a>.
-    </p>
-
-    <p id="calendar">
       <strong>The year, a day at a time:</strong> one species or phenomenon for each day, with a historical image and a reading,
       and each week’s essay, as quiet all-day events in your own calendar (Apple, Google, Outlook and others):
       the day’s subject, the opening of its reading, and a link to its page.
@@ -168,44 +213,41 @@
       For a reminder each morning, set your calendar’s default alert for all-day events to the day itself.
     </p>
 
+    <h2 class="content-subhead" id="letters-and-feeds">Read free</h2>
+
+    <p>
+      <strong>The Letters:</strong> new weekly readings and occasional print offerings, by email.
+      <a href="#letters">Subscribe to the letters</a>.
+    </p>
+
     <p>
       <strong>For feed readers:</strong> <a href="year.xml">The Year</a>, each day’s card and essay on its day, and <a href="feed.xml">the essays</a> alone.
     </p>
 
-    <h2 class="content-subhead" id="postcards">Postcards</h2>
+    <h2 class="content-subhead" id="postcards">Own a part of it</h2>
 
     <p>
-      Small printed sets of images from the collection. The first is a set of five for the winter solstice: Hevelius’s <em>Orion</em>,
+      <strong>Postcards:</strong> small printed sets of images from the collection. The first is a set of five for the winter solstice: Hevelius’s <em>Orion</em>,
       Trouvelot’s aurora of March 1, 1872, Audubon’s snowy owl, a paper birch in winter from a 1911 Connecticut bulletin,
       and the vernal witch hazel from <em>Curtis’s Botanical Magazine</em>, sold as a set through
       <a href="https://otherwise.metalabel.com/wintersolstice26?variantId=1" target="_blank" rel="noopener">Otherwise on Metalabel</a>.
-    </p>
-
-    <p>
       Each card carries a QR code that leads to a page on this site with the full citation, a link to the digital original in its library or archive,
       and, where there is one, the card’s essay.
       The address is a page rather than a redirect, so a printed link keeps working.
     </p>
 
-    <h2 class="content-subhead" id="editions">The editions</h2>
-
-    <p>
-      In 2027, Otherwise Editions will begin publishing <em>The Earthly Book of Hours</em> in print and in digital editions:
+    <p id="editions">
+      <strong>The editions:</strong> in 2027, Otherwise Editions will begin publishing <em>The Earthly Book of Hours</em> in print and in digital editions:
       a volume for the Hours, one for each season of the year, and a weather-themed collation.
-    </p>
-
-    <p>
       Each volume will come with a key that opens your digital edition: a single, self-contained file that grows as volumes are added,
       opens in any web browser, works offline, and is meant to still open in years to come.
       It never reports back when you read it, and your key works on your own device — at least, that is the blueprint design.
       To hear when editions are ready, write to <a href="mailto:editions@earthlyhours.com">editions@earthlyhours.com</a>, or subscribe to the letters above.
     </p>
 
-    <h2 class="content-subhead" id="support">Support the project</h2>
-
-    <p>
-      <a href="https://otherwise.dfos.com/p/earthlyhours" target="_blank" rel="noopener">Become a supporter</a> on DFOS, in the
-      <a href="https://otherwise.dfos.com" target="_blank" rel="noopener">Otherwise</a> space, where the project keeps its workshop.
+    <p class="catalogue-aside" id="support">
+      The project also keeps a workshop on DFOS, in the <a href="https://otherwise.dfos.com" target="_blank" rel="noopener">Otherwise</a> space,
+      where you can <a href="https://otherwise.dfos.com/p/earthlyhours" target="_blank" rel="noopener">become a supporter</a>.
     </p>
   </article>
 
@@ -258,16 +300,7 @@
   <span class="nav-divider">✦</span>
   <a href="sources.html">Sources</a>
   <span class="nav-divider">✦</span>
-  <div class="nav-hours-group">
-    <button class="nav-hours-trigger" id="nav-projects-trigger">The Scriptorium</button>
-    <div class="nav-hours-menu nav-end-menu" id="nav-projects-menu">
-      <a href="#letters">The Letters</a>
-      <a href="catalogue.html">The Catalogue</a>
-      <a href="editions.html">Editions &amp; Subscriptions</a>
-      <button class="install-btn" id="install-btn" type="button">Add to Home Screen</button>
-      <p class="install-tip" id="install-tip"></p>
-    </div>
-  </div>
+  <a href="editions.html">Keep the Book</a>
 </nav>
 <!-- /shared:nav -->
 

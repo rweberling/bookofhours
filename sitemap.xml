@@ -2,7 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://earthlyhours.com/about.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/calendar.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://earthlyhours.com/catalogue.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/days/01-01/</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/days_met_hourglass-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/days/01-02/</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/days_hall_quadrans_muralis-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/days/01-04/</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/days_stubbs_nahant_hotel_plate-1600.webp</image:loc></image:image></url>
@@ -903,10 +902,10 @@
   <url><loc>https://earthlyhours.com/lectio-terra/wintergreen/</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/224012070.week-43-wintergreen-jacob-bigelow-2-bee7bdc51dbb-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/224012070.week-43-wintergreen-jacob-bigelow-3-cd7d375afbf4-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/lectio-terra/witch-hazel/</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/189159604.week-10-witch-hazel-friedrich-nietzsche-1-c165fe52c430-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/lectio-terra/wool-sower-wasp/</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/199327746.week-24-wool-sower-wasp-ep-felt-francesco-1-6cb71e4bb4b7-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/199327746.week-24-wool-sower-wasp-ep-felt-francesco-3-966babe61d36-1600.webp</image:loc></image:image></url>
-  <url><loc>https://earthlyhours.com/seasons/autumn/</loc></url>
-  <url><loc>https://earthlyhours.com/seasons/spring/</loc></url>
-  <url><loc>https://earthlyhours.com/seasons/summer/</loc></url>
-  <url><loc>https://earthlyhours.com/seasons/winter/</loc></url>
+  <url><loc>https://earthlyhours.com/seasons/autumn/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://earthlyhours.com/seasons/spring/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://earthlyhours.com/seasons/summer/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://earthlyhours.com/seasons/winter/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/seasons-incipit.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/seasons.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/sources.html</loc><lastmod>2026-12-21</lastmod></url>

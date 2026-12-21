@@ -206,7 +206,10 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   forces an hour.
 - The menu (`partials/nav.html`): Today (a plain link to `/`) · The Hours
   · The Weather · The Seasons (Incipit · The Current Season · Wander the
-  Seasons; Wander lists every essay) · About · Sources · The Scriptorium.
+  Seasons; Wander lists every essay) · About · Sources · Keep the Book
+  (a plain link to `editions.html`; The Scriptorium dropdown went on 22
+  December 2026, its letters link and Add to Home Screen moving onto
+  that page).
 - The Current Season (Ryan, 22 December 2026): a page for each season,
   `seasons/<season>/`, built by `build_seasons.py` (in `build.py`'s
   sequence) from the days and essays, set out as a calendar page in a
@@ -270,16 +273,19 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   first decides which pieces can appear; the lean then applies on every
   turn, and the reading also leans toward the image's tags.
 - The Hours frame crops every image to 4:3; the lightbox shows it whole.
-- `editions.html` ("Editions & Subscriptions", in the Scriptorium menu) is
-  the one page for every way to take the book away or support it: the
-  calendar (`#calendar`), letters and feeds, postcards, the editions,
-  support (Ryan, 28 November 2026). New offerings go there, not in new
-  menu items. `catalogue.html` ("The Catalogue", in the Scriptorium menu
-  above it; Ryan, 20 December 2026) shows the same things as a gallery,
-  each linking to its page or shop, and `calendar.html` is the
-  calendar's own page (earthlyhours.com/calendar, with a link card),
-  sold there through the Stripe payment link; DFOS stays offered too.
-  Editions & Subscriptions is unchanged for now.
+- `editions.html`, "Keep the Book" (Ryan, 22 December 2026; the address
+  printed in the editions), is the one page for every way to take the
+  book away or support it, in three ways: Keep the year (the $5
+  calendar, `#calendar`; Ryan: the calendar is the paid tier for now),
+  Own a part of it (postcards, `#postcards`; the editions, `#editions`)
+  and Read free (the letters, the feeds, `#letters-and-feeds`, and Add to
+  Home Screen, `#install-btn`, which nav.js words for the device). The
+  Catalogue's gallery is its head; `catalogue.html` forwards there. The
+  DFOS supporter line stays at the foot (`#support`) until the annual
+  bundle Ryan is moving toward takes its place. New offerings go there,
+  not in new menu items. `calendar.html` is the calendar's own page
+  (earthlyhours.com/calendar, with a link card), sold there through the
+  Stripe payment link; DFOS stays offered too.
 - "keep this page" (`keep.js`) is on the Hours, Weather and Seasons
   pages (and the post pages). It opens a pane, made by `keep.js`, with
   the page drawn as a card on a canvas (wide 1200×630 or tall
