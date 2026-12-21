@@ -398,26 +398,25 @@ function renderWeek(week, currentKey, days, subjects) {
   // and each coming essay on its day's placeholder page (days/ahead.json).
   const essays = weekEssays(week, byDate);
   const essayName = e => e.name || 'This week\u2019s essay';
-  const links = [...essays.values()].map(e => `<a href="${escapeHTML(e.href)}">${escapeHTML(essayName(e))}</a>`);
-  const essayLine = links.length
-    ? `<p class="season-week-essay">This week\u2019s ${links.length > 1 ? 'essays' : 'essay'}: ${links.join(' and ')}</p>`
-    : '';
+  // Red-letter days (Ryan, 22 December 2026): the essay days in rubric
+  // red in the strip itself, as build_days.py writes them.
+  const red = ' class="red-letter" title="The week\u2019s essay"';
   const items = week.days.map(d => {
     const card = byDate.get(d.key);
     const own = essays.get(d.key);
     const name = card ? (subjects.get(card.subject) || {}).name || ''
       : own ? essayName(own) : '';
     const label = `<span class="season-week-date">${d.day}</span>${name ? ` <span class="season-week-subject">${escapeHTML(name)}</span>` : ''}`;
-    if (d.key === currentKey) return `<li aria-current="date">${label}</li>`;
+    if (d.key === currentKey) return `<li${own && !card ? red : ''} aria-current="date">${label}</li>`;
     if (card) return `<li><a href="${escapeHTML(dayHref(d.key, card))}">${label}</a></li>`;
-    if (own) return `<li><a href="${escapeHTML(own.href)}">${label}</a></li>`;
+    if (own) return `<li${red}><a href="${escapeHTML(own.href)}">${label}</a></li>`;
     return `<li class="season-week-empty">${label}</li>`;
   }).join('');
   weekPages = week.days.map(d => d.key).filter(k => byDate.has(k) || essays.has(k));
   weekPageLinks = new Map(weekPages.map(k => [k, byDate.has(k) ? dayHref(k, byDate.get(k)) : essays.get(k).href]));
   weekPageKey = currentKey;
   if (weekPages.length > 1) document.getElementById('season-turn-part').hidden = false;
-  nav.innerHTML = `<p class="season-week-head">${week.threshold ? 'The year\u2019s eve' : `Week ${week.week} · ${weekRangeWords(week)}`}</p>${WEEK_NOTES[currentKey] ? `<p class="season-week-note">${escapeHTML(WEEK_NOTES[currentKey])}</p>` : ''}${essayLine}<ol class="season-week-days">${items}</ol>`;
+  nav.innerHTML = `<p class="season-week-head">${week.threshold ? 'The year\u2019s eve' : `Week ${week.week} · ${weekRangeWords(week)}`}</p>${WEEK_NOTES[currentKey] ? `<p class="season-week-note">${escapeHTML(WEEK_NOTES[currentKey])}</p>` : ''}<ol class="season-week-days">${items}</ol>`;
   nav.hidden = false;
 }
 

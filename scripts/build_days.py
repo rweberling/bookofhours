@@ -229,9 +229,10 @@ def week_html(key, by_date, essays, names, by_subject, ahead=None):
             if k in (ahead or {}) and k not in found:
                 found[k] = (ahead[k] or 'This week’s essay', f'/days/{k}/')
     found = {k: found[k] for k in sorted(found) if k not in by_date}
-    links = [f'<a href="{esc(href)}">{esc(name)}</a>' for name, href in found.values()]
-    essay_line = (f'<p class="season-week-essay">This week’s {"essays" if len(links) > 1 else "essay"}: '
-                  f'{" and ".join(links)}</p>') if links else ''
+    # Red-letter days (Ryan, 22 December 2026): the essay days are set in
+    # rubric red in the strip itself, as feasts were in a calendar, in place
+    # of a separate line naming them (renderWeek() in seasons.js the same).
+    red = ' class="red-letter" title="The week’s essay"'
     items = []
     for k in keys:
         card = by_date.get(k)
@@ -240,18 +241,18 @@ def week_html(key, by_date, essays, names, by_subject, ahead=None):
         label = f'<span class="season-week-date">{day}</span>' + (
             f' <span class="season-week-subject">{esc(name)}</span>' if name else '')
         if k == key:
-            items.append(f'<li aria-current="date">{label}</li>')
+            items.append(f'<li{red if k in found else ""} aria-current="date">{label}</li>')
         elif card:
             items.append(f'<li><a href="/days/{k}/">{label}</a></li>')
         elif k in found:
-            items.append(f'<li><a href="{esc(found[k][1])}">{label}</a></li>')
+            items.append(f'<li{red}><a href="{esc(found[k][1])}">{label}</a></li>')
         else:
             items.append(f'<li class="season-week-empty">{label}</li>')
     head = 'The year’s eve' if number is None else f'Week {number} · {range_words(keys)}'
     note = WEEK_NOTES.get(key)
     note_line = f'<p class="season-week-note">{esc(note)}</p>' if note else ''
     pages = sum(1 for k in keys if k in by_date or k in found)
-    return (f'<p class="season-week-head">{head}</p>{note_line}{essay_line}'
+    return (f'<p class="season-week-head">{head}</p>{note_line}'
             f'<ol class="season-week-days">{"".join(items)}</ol>'), pages
 
 

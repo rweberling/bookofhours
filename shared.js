@@ -994,8 +994,11 @@ function showCalendarRubric() {
     p.classList.add('calendar-rubric');
     return p;
   };
+  // One ask a page (Ryan, 22 December 2026): on a day (and the home
+  // page, which is one), the calendar's line, under the turn/keep row;
+  // an essay asks for the letters instead.
   const turn = document.querySelector('.season-reading .season-turn');
-  if (turn) turn.before(line(true));
+  if (turn && document.body.dataset.day) turn.after(line(true));
   const pane = document.querySelector('#season-pane .dial-legend');
   if (pane) pane.after(line(false));
 }
@@ -1169,7 +1172,8 @@ function showSubscribe() {
   const follow = document.querySelector('.postcard-follow');
   if (follow) {
     if (!document.querySelector('main .subscribe') && !lettersState().subscribed) follow.after(subscribeForm());
-  } else if (!document.querySelector('main .subscribe') && lettersCardWanted()) {
+  } else if (!document.querySelector('main .subscribe') && lettersCardWanted()
+             && !document.body.dataset.day) {   // a day asks for the calendar instead
     const footer = document.querySelector('main.hours-page > .page-footer, main.season-reading > .page-footer');
     if (footer) footer.before(pageCard());
   }

@@ -238,6 +238,17 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   essay's subtitle gives its own day ("Winter ✦ December 6"), as a day's
   does. The menu never breaks an item across lines (`white-space:
   nowrap`; it tightens below 1360 px).
+- The days' manuscript touches and one ask (Ryan, 22 December 2026, from
+  the audit's sections 3 and 4): in the week strip the essay days are
+  red-letter days, in rubric red (`li.red-letter`, in `build_days.py`
+  and `renderWeek()` alike), in place of a separate line naming the
+  week's essays; the day showing is in ink with a gold ✦. A day's
+  reading opens with the Hours' red versal initial (`#day-quote::first-letter`).
+  Each page asks for one thing: a day (and the home page on a day) the
+  calendar's line, under the turn/keep row, and no letters card; an
+  essay the letters card, and no calendar line (`showCalendarRubric()`,
+  `showSubscribe()` in `shared.js`). The Hours and Weather are as they
+  were. No catchword under "turn the page" (Ryan: not sure about it).
 - Weighting lives in `shared.js` (`pickAtmosphereAware`, one lean for
   both pages): weather matches and the current season lean the picks
   (season tags only add weight, ×3). On the Hours page only the first

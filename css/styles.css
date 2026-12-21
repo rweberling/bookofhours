@@ -1687,6 +1687,8 @@ body:has(.keep-pane.open) { overflow: hidden; }
 }
 .solstice-rubric .rubric-dismiss:hover, .solstice-rubric .rubric-dismiss:focus-visible { opacity: 1; }
 .season-reading .solstice-rubric { margin: -16px auto 30px; }
+/* On a day, the calendar's line comes after the page's own actions. */
+.season-reading .season-turn + .solstice-rubric { margin: 22px auto 0; }
 .weather-card .solstice-rubric { margin: -6px 0 18px; padding: 0 22px 0 0; text-align: left; font-size: 14px; }
 .weather-card .solstice-rubric .rubric-label { font-size: 12px; }
 .solstice-rubric.in-pane { margin: 18px auto 36px; padding: 0; font-size: 14px; }
@@ -2669,7 +2671,15 @@ a.pane-link { text-decoration: none; }
 .season-week-days a:hover, .season-week-days a:focus-visible { color: var(--accent); }
 .season-week-days .season-week-date { font-variant-numeric: oldstyle-nums; }
 .season-week-days .season-week-subject { font-style: italic; }
-.season-week-days li[aria-current] { color: var(--accent); }
+/* Red-letter days (Ryan, 22 December 2026): the week's essays in rubric
+   red, as feasts in a calendar; the day showing is in ink, marked with a
+   gold star, so red means the essay only. */
+.season-week-days li[aria-current] { color: var(--ink); }
+.season-week-days li[aria-current] .season-week-date::before {
+  content: '\2726'; color: var(--gold); font-style: normal;
+  font-size: 0.75em; margin-right: 0.35em; vertical-align: 0.1em;
+}
+.season-week-days li.red-letter, .season-week-days li.red-letter a { color: var(--accent); }
 .season-week-days .season-week-empty { opacity: 0.55; }
 /* On narrow screens the week keeps to one line: only the day showing
    names its subject. */
@@ -2681,6 +2691,18 @@ a.pane-link { text-decoration: none; }
 @media print { .season-week { display: none; } }
 
 #season-reading-body .day-figure { margin-top: 0; }
+/* The day's reading opens with the versal initial the Hours readings
+   have (Ryan, 22 December 2026): blackletter, in rubric red. */
+#season-reading-body #day-quote::first-letter {
+  float: left;
+  font-family: var(--font-title); font-style: normal;
+  font-size: 3.35em; line-height: 0.82;
+  color: var(--accent);
+  margin: 0.08em 0.1em 0 -0.02em;
+}
+#season-reading-body #day-quote:has(.verse-line)::first-letter {
+  float: none; font-size: 1.9em; line-height: 0; margin: 0 0.04em 0 0;
+}
 #season-reading-body .post-rule.day-rule { margin: 28px auto 30px; }
 /* The day's reading is set as an essay's passages are: the same small
    inset that marks them as quoted words, and whole paragraphs. The
