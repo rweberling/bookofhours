@@ -16,6 +16,8 @@ from, in this order (later steps use earlier ones' output):
   5. day pages and their cards       build_days.py       (a released day, its records or
                                                          week, seasons.html or partials/;
                                                          a card needs Chrome to draw)
+     The Current Season             build_seasons.py    (a season's page each, seasons/<season>/,
+                                                         from the days and essays)
   6. the year's feed (year.xml)      build_year_feed.py  (a card or post, for the day it
                                                          was built for; the Syndicate
                                                          workflow moves it on each day)
@@ -70,6 +72,11 @@ def due_images_feed():
     return stale()
 
 
+def due_seasons():
+    from build_seasons import stale_pages
+    return stale_pages()
+
+
 def due_year():
     from build_year_feed import stale
     return stale()
@@ -104,6 +111,7 @@ STEPS = [
     ('postcard pages', due_postcards, ['build_postcards.py']),
     ('post pages and the RSS feed', due_posts, ['build_lectio_pages.py', '--all']),
     ('day pages and their cards', due_days, ['build_days.py']),
+    ('The Current Season pages', due_seasons, ['build_seasons.py']),
     ("the year's feed", due_year, ['build_year_feed.py']),
     ('the images feed', due_images_feed, ['build_images_feed.py']),
     ('the day at a fixed address (today/)', due_today, ['build_today.py']),

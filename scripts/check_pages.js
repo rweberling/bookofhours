@@ -173,6 +173,21 @@ const load = name => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${name}
     }
   }
 
+  // The Current Season (scripts/build_seasons.py): each season's page opens
+  // without script errors and lists its weeks' days; /seasons/ goes on to one.
+  if (!wanted.length) {
+    for (const season of ['winter', 'spring', 'summer', 'autumn']) {
+      const {page, errors} = await open(`/seasons/${season}/`);
+      errors.forEach(e => fail(`seasons/${season}`, `script error: ${e}`));
+      const n = await page.evaluate(() => document.querySelectorAll('.kalendar .kal-day').length);
+      if (n < 91) fail(`seasons/${season}`, `${n} days listed, not 91 or more`);
+      await page.close();
+    }
+    const {page} = await open('/seasons/');
+    if (!/^\/seasons\/(winter|spring|summer|autumn)\/$/.test(new URL(page.url()).pathname)) fail('/seasons/', `went to ${page.url()}`);
+    await page.close();
+  }
+
   // The Hours' old addresses (before 21 December 2026 the Hours were the
   // home page): keep cards, Bluesky posts and the hour links still reach them.
   if (!wanted.length) {

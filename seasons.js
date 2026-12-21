@@ -1253,6 +1253,7 @@ async function initialiseSeason() {
 
   try {
     lectioSeasons = (await loadLectioData()).seasons;
+    const params0 = new URLSearchParams(window.location.search);
     const today = await dayToShow();
     if (today && today.go) {
       window.location.replace(today.go);
@@ -1260,6 +1261,14 @@ async function initialiseSeason() {
     }
     if (today && today.day) {
       await showDay(today.day, today.days);
+    } else if (!params0.has('season') && !params0.has('entry') && window.location.hash !== '#wander') {
+      // A day with no card yet: its season's page (The Current Season,
+      // scripts/build_seasons.py), at the day's line.
+      const asked = params0.get('day');
+      const now = new Date();
+      const [m, d] = asked && /^\d\d-\d\d$/.test(asked) ? asked.split('-').map(Number) : [now.getMonth() + 1, now.getDate()];
+      window.location.replace(`/seasons/${weekOf(m, d).season}/#d-${monthDayKey(m, d)}`);
+      return;
     } else {
       const { key, entryId } = seasonFromURL();
       showSeasonEntry(key, entryId);

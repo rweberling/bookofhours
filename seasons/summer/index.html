@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Built by scripts/build_seasons.py from data/ and seasons-incipit.html; edit those, not this. -->
+<base href="/">
+<!-- shared:head, from partials/head.html (run scripts/build_shared.py); edit it there -->
+<!-- Security (steward's review, 18 December 2026; trimmed 20 December at
+     Ryan's word). GitHub Pages can't send headers, so the policy rides
+     here, first in the head. Only the parts that never need upkeep: no
+     plugins, and no <base> pointing off the site. It lists no outside
+     hosts, so a new embed or service needs no change here. -->
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" href="/images/emblemicon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/emblemicon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/emblemicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/emblemicon/favicon-16x16.png">
+<link rel="shortcut icon" href="/images/emblemicon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/emblemicon/apple-touch-icon.png">
+<link rel="manifest" href="/images/emblemicon/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Lectio Terra" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The Year" href="/year.xml">
+<meta name="apple-mobile-web-app-title" content="Earthly Hours">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<!-- Analytics, on earthlyhours.com only: a copy served anywhere else (a
+     local test server, say) counts nothing.
+     Cloudflare Web Analytics: cookieless page counts. Runs alongside the
+     Google tag for now, to compare the two. (If the site is ever proxied
+     through Cloudflare, turn off its automatic setup, or visits count twice.)
+     Google tag (gtag.js); display_mode tells home-screen visits from browser ones. -->
+<script>
+  // The site maker's own visits: opening any page with ?me marks this
+  // browser (?notme unmarks it). Its visits then go to Google Analytics as
+  // internal traffic, which the Internal traffic data filter leaves out,
+  // and Cloudflare's counter, which has no such filter, isn't loaded at
+  // all (Ryan, 8 December 2026). The mark is in localStorage, which Safari
+  // clears after about a week away, as it does the analytics cookie.
+  var earthlyMe = false;
+  try {
+    var query = new URLSearchParams(location.search);
+    if (query.has('me')) localStorage.setItem('earthlyhours-me', '1');
+    if (query.has('notme')) localStorage.removeItem('earthlyhours-me');
+    if (query.has('me') || query.has('notme')) {
+      query.delete('me'); query.delete('notme');
+      history.replaceState(history.state, '', location.pathname + (query.toString() ? '?' + query : '') + location.hash);
+    }
+    earthlyMe = localStorage.getItem('earthlyhours-me') === '1';
+  } catch (e) {}
+  if (/(^|\.)earthlyhours\.com$/.test(location.hostname)) {
+    [earthlyMe ? null : ['https://static.cloudflareinsights.com/beacon.min.js', { cfBeacon: '{"token": "512cda5e961b4191b6f08cbcb80fc315"}' }],
+     ['https://www.googletagmanager.com/gtag/js?id=G-P4407N365M', {}]].filter(Boolean).forEach(function (item) {
+      var script = document.createElement('script');
+      script.async = true; script.src = item[0];
+      Object.keys(item[1]).forEach(function (key) { script.dataset[key] = item[1][key]; });
+      document.head.appendChild(script);
+    });
+  }
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var gaSettings = {
+    display_mode: (window.matchMedia('(display-mode: standalone)').matches
+      || window.navigator.standalone === true) ? 'standalone' : 'browser'
+  };
+  if (earthlyMe) gaSettings.traffic_type = 'internal';
+  gtag('config', 'G-P4407N365M', gaSettings);
+</script>
+<!-- /shared:head -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Summer in The Earthly Book of Hours, May 31 – August 29: a species or phenomenon for each day, with a historical image and a reading, and each week’s essay.">
+<meta name="application-name" content="The Earthly Book of Hours">
+<meta name="author" content="Ryan Weberling">
+<meta property="og:title" content="Summer: The Current Season — The Earthly Book of Hours">
+<meta property="og:description" content="Summer in The Earthly Book of Hours, May 31 – August 29: a species or phenomenon for each day, with a historical image and a reading, and each week’s essay.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Earthly Book of Hours">
+<meta property="og:image" content="https://earthlyhours.com/images/emblemicon/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The emblem of The Earthly Book of Hours: an engraved sundial, its band of hours beneath a radiant sun.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://earthlyhours.com/seasons/summer/">
+<link rel="canonical" href="https://earthlyhours.com/seasons/summer/">
+<title>Summer: The Current Season — The Earthly Book of Hours</title>
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<!-- shared:frame, from partials/frame.html (run scripts/build_shared.py); edit it there -->
+<div class="outer-frame"></div>
+<div class="corner corner-tl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-tr">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-bl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-br">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<!-- /shared:frame -->
+
+<main class="page threshold">
+
+  <p class="publication-name">The Earthly Book of Hours</p>
+
+  <div class="rule-ornament" aria-hidden="true">
+    <div class="line"></div>
+    <div class="lozenge">✦</div>
+    <div class="diamond"></div>
+    <div class="lozenge">✦</div>
+    <div class="line"></div>
+  </div>
+
+  <p class="page-kicker">The Seasons</p>
+  <h1 class="page-title">Summer</h1>
+  <p class="page-subtitle">The Current Season ✦ May 31 – August 29</p>
+
+  <article class="content-block kalendar">
+  <div class="kal-head">
+    <svg class="kal-emblem" id="kal-emblem" viewBox="0 0 24 24" fill="none" aria-hidden="true"></svg>
+    <p class="kal-turnings"><span class="turn">Solstice <em>June 21</em></span><span class="sep" aria-hidden="true">·</span><span class="turn">Cross-quarter <em>August 7</em></span><span class="sep" aria-hidden="true">·</span><span class="turn">Equinox <em>September 22</em></span></p>
+    <p class="kal-intro">Thirteen weeks, from May 31 to August 29: a species or phenomenon for each day, and in red, each week’s essay. Days not yet written stand empty until they are.</p>
+  </div>
+  <section class="kal-week" data-week="24"><h2 class="kal-week-head">Week 24<span class="kal-range">May 31 – June 6</span></h2><ul class="kal-days"><li class="kal-month">May</li><li class="kal-day kal-empty" id="d-05-31" data-day="05-31"><span class="kal-date">31</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-month">June</li><li class="kal-day kal-empty" id="d-06-01" data-day="06-01"><span class="kal-date">1</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-02" data-day="06-02"><span class="kal-date">2</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-03" data-day="06-03"><span class="kal-date">3</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-04" data-day="06-04"><span class="kal-date">4</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-05" data-day="06-05"><span class="kal-date">5</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day red-letter" id="d-06-06" data-day="06-06"><span class="kal-date">6</span><span class="kal-what"><a href="/lectio-terra/wool-sower-wasp/">Wool Sower Wasp</a><span class="kal-kind">the week’s essay</span></span></li></ul></section><section class="kal-week" data-week="25"><h2 class="kal-week-head">Week 25<span class="kal-range">June 7–13</span></h2><ul class="kal-days"><li class="kal-day kal-empty" id="d-06-07" data-day="06-07"><span class="kal-date">7</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-08" data-day="06-08"><span class="kal-date">8</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-09" data-day="06-09"><span class="kal-date">9</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-10" data-day="06-10"><span class="kal-date">10</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-11" data-day="06-11"><span class="kal-date">11</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day red-letter" id="d-06-12" data-day="06-12"><span class="kal-date">12</span><span class="kal-what"><a href="/lectio-terra/pink-ladys-slipper/">Pink Lady’s Slipper</a><span class="kal-kind">the week’s essay</span></span></li><li class="kal-day kal-empty" id="d-06-13" data-day="06-13"><span class="kal-date">13</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li></ul></section><section class="kal-week" data-week="26"><h2 class="kal-week-head">Week 26<span class="kal-range">June 14–20</span></h2><ul class="kal-days"><li class="kal-day kal-empty" id="d-06-14" data-day="06-14"><span class="kal-date">14</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-15" data-day="06-15"><span class="kal-date">15</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-16" data-day="06-16"><span class="kal-date">16</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-17" data-day="06-17"><span class="kal-date">17</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-18" data-day="06-18"><span class="kal-date">18</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day red-letter" id="d-06-19" data-day="06-19"><span class="kal-date">19</span><span class="kal-what"><a href="/lectio-terra/sunspots/">Sunspots</a><span class="kal-kind">the week’s essay</span></span></li><li class="kal-day kal-empty" id="d-06-20" data-day="06-20"><span class="kal-date">20</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li></ul></section><section class="kal-week" data-week="27"><h2 class="kal-week-head">Week 27<span class="kal-range">June 21–27</span></h2><ul class="kal-days"><li class="kal-day kal-empty" id="d-06-21" data-day="06-21"><span class="kal-date">21</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span><span class="kal-turn">The summer solstice</span></span></li><li class="kal-day kal-empty" id="d-06-22" data-day="06-22"><span class="kal-date">22</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-23" data-day="06-23"><span class="kal-date">23</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-24" data-day="06-24"><span class="kal-date">24</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-25" data-day="06-25"><span class="kal-date">25</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-26" data-day="06-26"><span class="kal-date">26</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-27" data-day="06-27"><span class="kal-date">27</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li></ul></section><section class="kal-week" data-week="28"><h2 class="kal-week-head">Week 28<span class="kal-range">June 28 – July 4</span></h2><ul class="kal-days"><li class="kal-day red-letter" id="d-06-28" data-day="06-28"><span class="kal-date">28</span><span class="kal-what"><a href="/lectio-terra/serviceberry/">Serviceberry</a><span class="kal-kind">the week’s essay</span></span></li><li class="kal-day kal-empty" id="d-06-29" data-day="06-29"><span class="kal-date">29</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-06-30" data-day="06-30"><span class="kal-date">30</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-month">July</li><li class="kal-day kal-empty" id="d-07-01" data-day="07-01"><span class="kal-date">1</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-02" data-day="07-02"><span class="kal-date">2</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-03" data-day="07-03"><span class="kal-date">3</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-04" data-day="07-04"><span class="kal-date">4</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li></ul></section><section class="kal-week" data-week="29"><h2 class="kal-week-head">Week 29<span class="kal-range">July 5–11</span></h2><ul class="kal-days"><li class="kal-day kal-empty" id="d-07-05" data-day="07-05"><span class="kal-date">5</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-06" data-day="07-06"><span class="kal-date">6</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-07" data-day="07-07"><span class="kal-date">7</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-08" data-day="07-08"><span class="kal-date">8</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-09" data-day="07-09"><span class="kal-date">9</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day red-letter" id="d-07-10" data-day="07-10"><span class="kal-date">10</span><span class="kal-what"><a href="/lectio-terra/red-currant/">Red Currant</a><span class="kal-kind">the week’s essay</span></span></li><li class="kal-day kal-empty" id="d-07-11" data-day="07-11"><span class="kal-date">11</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li></ul></section><section class="kal-week" data-week="30"><h2 class="kal-week-head">Week 30<span class="kal-range">July 12–18</span></h2><ul class="kal-days"><li class="kal-day kal-empty" id="d-07-12" data-day="07-12"><span class="kal-date">12</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-13" data-day="07-13"><span class="kal-date">13</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-14" data-day="07-14"><span class="kal-date">14</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-15" data-day="07-15"><span class="kal-date">15</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-16" data-day="07-16"><span class="kal-date">16</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-17" data-day="07-17"><span class="kal-date">17</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-18" data-day="07-18"><span class="kal-date">18</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li></ul></section><section class="kal-week" data-week="31"><h2 class="kal-week-head">Week 31<span class="kal-range">July 19–25</span></h2><ul class="kal-days"><li class="kal-day red-letter" id="d-07-19" data-day="07-19"><span class="kal-date">19</span><span class="kal-what"><a href="/lectio-terra/corn/">Corn</a><span class="kal-kind">the week’s essay</span></span></li><li class="kal-day kal-empty" id="d-07-20" data-day="07-20"><span class="kal-date">20</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-21" data-day="07-21"><span class="kal-date">21</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-22" data-day="07-22"><span class="kal-date">22</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-23" data-day="07-23"><span class="kal-date">23</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-24" data-day="07-24"><span class="kal-date">24</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day red-letter" id="d-07-25" data-day="07-25"><span class="kal-date">25</span><span class="kal-what"><a href="/lectio-terra/highbush-blueberry/">Highbush Blueberry</a><span class="kal-kind">the week’s essay</span></span></li></ul></section><section class="kal-week" data-week="32"><h2 class="kal-week-head">Week 32<span class="kal-range">July 26 – August 1</span></h2><ul class="kal-days"><li class="kal-day kal-empty" id="d-07-26" data-day="07-26"><span class="kal-date">26</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-27" data-day="07-27"><span class="kal-date">27</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-28" data-day="07-28"><span class="kal-date">28</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-29" data-day="07-29"><span class="kal-date">29</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-30" data-day="07-30"><span class="kal-date">30</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-07-31" data-day="07-31"><span class="kal-date">31</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-month">August</li><li class="kal-day red-letter" id="d-08-01" data-day="08-01"><span class="kal-date">1</span><span class="kal-what"><a href="/lectio-terra/butterfly-weed/">Butterfly Weed</a><span class="kal-kind">the week’s essay</span></span></li></ul></section><section class="kal-week" data-week="33"><h2 class="kal-week-head">Week 33<span class="kal-range">August 2–8</span></h2><ul class="kal-days"><li class="kal-day kal-empty" id="d-08-02" data-day="08-02"><span class="kal-date">2</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-03" data-day="08-03"><span class="kal-date">3</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-04" data-day="08-04"><span class="kal-date">4</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-05" data-day="08-05"><span class="kal-date">5</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-06" data-day="08-06"><span class="kal-date">6</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day red-letter" id="d-08-07" data-day="08-07"><span class="kal-date">7</span><span class="kal-what"><a href="/lectio-terra/dog-days/">Dog Days</a><span class="kal-kind">the week’s essay</span><span class="kal-turn">Cross-quarter day, midway to the equinox</span></span></li><li class="kal-day kal-empty" id="d-08-08" data-day="08-08"><span class="kal-date">8</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li></ul></section><section class="kal-week" data-week="34"><h2 class="kal-week-head">Week 34<span class="kal-range">August 9–15</span></h2><ul class="kal-days"><li class="kal-day kal-empty" id="d-08-09" data-day="08-09"><span class="kal-date">9</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-10" data-day="08-10"><span class="kal-date">10</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-11" data-day="08-11"><span class="kal-date">11</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-12" data-day="08-12"><span class="kal-date">12</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-13" data-day="08-13"><span class="kal-date">13</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day red-letter" id="d-08-14" data-day="08-14"><span class="kal-date">14</span><span class="kal-what"><a href="/lectio-terra/perseids/">Perseids</a><span class="kal-kind">the week’s essay</span></span></li><li class="kal-day kal-empty" id="d-08-15" data-day="08-15"><span class="kal-date">15</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li></ul></section><section class="kal-week" data-week="35"><h2 class="kal-week-head">Week 35<span class="kal-range">August 16–22</span></h2><ul class="kal-days"><li class="kal-day kal-empty" id="d-08-16" data-day="08-16"><span class="kal-date">16</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-17" data-day="08-17"><span class="kal-date">17</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-18" data-day="08-18"><span class="kal-date">18</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-19" data-day="08-19"><span class="kal-date">19</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-20" data-day="08-20"><span class="kal-date">20</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-21" data-day="08-21"><span class="kal-date">21</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day red-letter" id="d-08-22" data-day="08-22"><span class="kal-date">22</span><span class="kal-what"><a href="/lectio-terra/cucurbits/">Cucurbits</a><span class="kal-kind">the week’s essay</span></span></li></ul></section><section class="kal-week" data-week="36"><h2 class="kal-week-head">Week 36<span class="kal-range">August 23–29</span></h2><ul class="kal-days"><li class="kal-day kal-empty" id="d-08-23" data-day="08-23"><span class="kal-date">23</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-24" data-day="08-24"><span class="kal-date">24</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-25" data-day="08-25"><span class="kal-date">25</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-26" data-day="08-26"><span class="kal-date">26</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-27" data-day="08-27"><span class="kal-date">27</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day kal-empty" id="d-08-28" data-day="08-28"><span class="kal-date">28</span><span class="kal-what"><span class="kal-blank"></span><span class="visually-hidden">not yet written</span></span></li><li class="kal-day red-letter" id="d-08-29" data-day="08-29"><span class="kal-date">29</span><span class="kal-what"><a href="/lectio-terra/melons-and-cucumbers/">Melons and Cucumbers</a><span class="kal-kind">the week’s essay</span></span></li></ul></section>
+</article>
+
+  <div class="turn-the-page visible incipit-onward"><span class="ttp-bracket">[</span><a class="page-action" href="/">today</a><span class="ttp-sep" aria-hidden="true">|</span><a class="page-action" href="/seasons.html#wander">wander the seasons</a><span class="ttp-bracket">]</span></div>
+  <p class="incipit-rooms"><a href="/seasons/winter/">Winter</a><span class="sep" aria-hidden="true">✦</span><a href="/seasons/spring/">Spring</a><span class="sep" aria-hidden="true">✦</span><span aria-current="page">Summer</span><span class="sep" aria-hidden="true">✦</span><a href="/seasons/autumn/">Autumn</a></p>
+
+  <footer class="page-footer">
+    <div class="rule-ornament" style="max-width:260px; margin-bottom:0;" aria-hidden="true">
+      <div class="line"></div>
+      <div class="diamond"></div>
+      <div class="line"></div>
+    </div>
+    <p class="colophon"><span>A project of <a href="/editions.html">Otherwise</a></span></p>
+  </footer>
+
+</main>
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER NAV BAR
+════════════════════════════════════════════════ -->
+<!-- shared:nav, from partials/nav.html (run scripts/build_shared.py); edit it there -->
+<nav class="site-nav" id="site-nav">
+  <a class="nav-today" href="/">Today</a>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-hours-trigger">The Hours</button>
+    <div class="nav-hours-menu" id="nav-hours-menu">
+      <a href="/hours-incipit.html">Incipit</a>
+      <a href="/hours/">The Current Hour</a>
+      <a href="/hours/#wander">Wander the Hours</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-weather-trigger">The Weather</button>
+    <div class="nav-hours-menu" id="nav-weather-menu">
+      <a href="/weather-incipit.html">Incipit</a>
+      <a href="/weather.html">The Current Weather</a>
+      <a href="/weather.html#wander">Wander the Weather</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-seasons-trigger">The Seasons</button>
+    <div class="nav-hours-menu" id="nav-seasons-menu">
+      <a href="/seasons-incipit.html">Incipit</a>
+      <a class="active" href="/seasons/">The Current Season</a>
+      <a href="/seasons.html#wander">Wander the Seasons</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <a href="/about.html">About</a>
+  <span class="nav-divider">✦</span>
+  <a href="/sources.html">Sources</a>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-projects-trigger">The Scriptorium</button>
+    <div class="nav-hours-menu nav-end-menu" id="nav-projects-menu">
+      <a href="#letters">The Letters</a>
+      <a href="/catalogue.html">The Catalogue</a>
+      <a href="/editions.html">Editions &amp; Subscriptions</a>
+      <button class="install-btn" id="install-btn" type="button">Add to Home Screen</button>
+      <p class="install-tip" id="install-tip"></p>
+    </div>
+  </div>
+</nav>
+<!-- /shared:nav -->
+
+<script src="shared.js"></script>
+<script src="atmosphere.js"></script>
+<script src="nav.js"></script>
+    
+<script>
+(function () {
+  var d = new Date();
+  var k = String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  var li = document.querySelector('.kalendar li[data-day="' + k + '"]');
+  if (li) li.setAttribute('aria-current', 'date');
+  var emblem = document.getElementById('kal-emblem');
+  if (emblem && typeof SEASON_EMBLEMS !== 'undefined') emblem.innerHTML = SEASON_EMBLEMS['summer'] || '';
+})();
+</script>
+</body>
+</html>

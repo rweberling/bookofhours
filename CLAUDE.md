@@ -205,8 +205,21 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   2026; `<base href="/">`, links root-absolute). `?block=hush` (etc.)
   forces an hour.
 - The menu (`partials/nav.html`): Today (a plain link to `/`) · The Hours
-  · The Weather · The Seasons (Incipit · Wander the Seasons; Wander lists
-  every essay) · About · Sources · The Scriptorium. Wander is open to
+  · The Weather · The Seasons (Incipit · The Current Season · Wander the
+  Seasons; Wander lists every essay) · About · Sources · The Scriptorium.
+- The Current Season (Ryan, 22 December 2026): a page for each season,
+  `seasons/<season>/`, built by `build_seasons.py` (in `build.py`'s
+  sequence) from the days and essays, set out as a calendar page in a
+  book of hours: the season's turning points (their usual dates in
+  Boston), then its 13 weeks, a line a day (date, subject and second
+  name, linked to its page; the essays, published or coming, in red; the
+  months in red blackletter where they turn; days not yet written left
+  empty), today marked in the browser with a gold star and band.
+  `seasons/` goes on to the season it is now (by the reader's month), and
+  is the menu's link; each day's line is `#d-MM-DD`, where
+  `seasons.html?day=` sends a day with no card. Not Wander: Wander
+  browses all four seasons' essays; this is where the year stands, every
+  day of one season. Wander is open to
   everyone: the DFOS gate is off (`DFOS_GATE = false` in `nav.js`, Ryan,
   21 December 2026); the sign-in, key-holder code, `dfos-siwd.js` and the
   Worker are kept as they were, so turning it back on is that one word

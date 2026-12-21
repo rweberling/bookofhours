@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Built by scripts/build_seasons.py; edit that, not this. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>The Current Season — The Earthly Book of Hours</title>
+<script>
+/* The season it is now, by the reader's own date (the site's seasons are
+   by month: winter December to February, and so on). */
+(function () {
+  var m = new Date().getMonth() + 1;
+  var s = m === 12 || m <= 2 ? 'winter' : m <= 5 ? 'spring' : m <= 8 ? 'summer' : 'autumn';
+  location.replace('/seasons/' + s + '/' + location.hash);
+})();
+</script>
+</head>
+<body>
+<p>The Current Season: <a href="/seasons/winter/">Winter</a> · <a href="/seasons/spring/">Spring</a> ·
+<a href="/seasons/summer/">Summer</a> · <a href="/seasons/autumn/">Autumn</a></p>
+</body>
+</html>

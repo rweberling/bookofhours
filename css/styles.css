@@ -3192,3 +3192,38 @@ a.record-mark::after { inset: -6px -8px; }
   .catalogue-days { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media print { .catalogue-button { color: var(--ink); background: none; border: 0.5px solid; } }
+
+/* ── The Current Season (scripts/build_seasons.py; Ryan, 22 December 2026)
+   A season set out as a calendar page in a book of hours: its turning
+   points, then its weeks, a line a day; the essays in red, the months in
+   red blackletter where they turn, today with a gold star and band. The
+   selectors carry the page's own article so the Incipit's text styles
+   don't reach in. */
+main .content-block.kalendar { max-width: 620px; }
+main .content-block.kalendar .kal-head { text-align: center; margin-bottom: 30px; }
+main .content-block.kalendar .kal-emblem { width: 46px; height: 46px; color: var(--gold); display: block; margin: 0 auto 14px; }
+main .content-block.kalendar p.kal-turnings { font-family: var(--font-label); font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0 16px; text-align: center; }
+main .content-block.kalendar .kal-turnings .turn { white-space: nowrap; }
+main .content-block.kalendar .kal-turnings em { font-family: var(--font-text); font-style: italic; text-transform: none; letter-spacing: 0.03em; font-size: 15px; margin-left: 0.4em; color: var(--accent); }
+main .content-block.kalendar .kal-turnings .sep { color: var(--gold); margin: 0 0.7em; letter-spacing: 0; }
+main .content-block.kalendar p.kal-intro { font-style: italic; color: var(--ink-faint); font-size: 16px; line-height: 1.6; max-width: 30em; margin: 0 auto; text-align: center; }
+main .content-block.kalendar .kal-week { margin: 26px 0 0; }
+main .content-block.kalendar h2.kal-week-head { font-family: var(--font-label); font-weight: 400; font-size: 12px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); margin: 0 0 6px; border-bottom: 0.5px solid var(--rule); padding-bottom: 6px; display: flex; justify-content: space-between; align-items: baseline; }
+main .content-block.kalendar .kal-range { font-family: var(--font-text); text-transform: none; letter-spacing: 0.04em; font-style: italic; font-size: 14px; color: var(--ink-faint); }
+main .content-block.kalendar ul.kal-days { list-style: none; margin: 0; padding: 0; }
+main .content-block.kalendar ul.kal-days li { list-style: none; margin: 0; padding: 3px 0; }
+main .content-block.kalendar ul.kal-days li::before, main .content-block.kalendar ul.kal-days li::marker { content: none; display: none; }
+main .content-block.kalendar .kal-day { display: flex; gap: 14px; align-items: baseline; font-size: 17px; line-height: 1.45; }
+main .content-block.kalendar .kal-date { width: 2.2em; text-align: right; font-variant-numeric: oldstyle-nums; color: var(--ink-faint); flex: none; }
+main .content-block.kalendar .kal-what a { color: var(--ink); text-decoration: none; }
+main .content-block.kalendar .kal-what a:hover, main .content-block.kalendar .kal-what a:focus-visible { color: var(--accent); }
+main .content-block.kalendar .kal-latin { color: var(--ink-faint); font-size: 14px; margin-left: 0.6em; }
+main .content-block.kalendar .kal-kind { font-style: italic; font-size: 14px; margin-left: 0.6em; }
+main .content-block.kalendar .kal-day.red-letter, main .content-block.kalendar .kal-day.red-letter .kal-what a, main .content-block.kalendar .kal-day.red-letter .kal-date { color: var(--accent); }
+main .content-block.kalendar .kal-turn { display: block; font-style: italic; font-size: 13px; color: var(--gold); }
+main .content-block.kalendar .kal-empty .kal-blank { display: inline-block; width: 7em; border-bottom: 0.5px dotted var(--rule); transform: translateY(-4px); }
+main .content-block.kalendar .kal-day[aria-current] .kal-date::before { content: '\2726'; color: var(--gold); font-size: 0.7em; margin-right: 0.3em; vertical-align: 0.15em; }
+main .content-block.kalendar .kal-day[aria-current] { background: color-mix(in srgb, var(--gold) 9%, transparent); }
+main .content-block.kalendar ul.kal-days li.kal-month { font-family: var(--font-title); font-size: 24px; color: var(--accent); margin: 14px 0 2px; padding-left: calc(2.2em * 17 / 24 + 14px); }
+@media (max-width: 600px) { main .content-block.kalendar .kal-latin { display: none; } main .content-block.kalendar .kal-day { font-size: 16px; } }
+@media print { main .content-block.kalendar .kal-day[aria-current] { background: none; } }
