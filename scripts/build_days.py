@@ -50,6 +50,7 @@ sys.path.insert(0, str(HERE))
 from datafile import creator_names, load  # noqa: E402
 from build_lectio_pages import (latin_name, posts, replace_once, rootify, subject_name,  # noqa: E402
                                 web_version, WEB_WIDTHS)
+from image_ld import image_ld  # noqa: E402
 from weeks import essay_day, season_of_week, week_days, week_of  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
@@ -292,7 +293,7 @@ def card_digest(day, subject, reading, image):
     return digest.hexdigest()[:10]
 
 
-def json_ld(day, subject, url, card, title, description):
+def json_ld(day, subject, url, card, title, description, image=None):
     name = subject.get('name') or ''
     page = {
         '@context': 'https://schema.org',
@@ -304,6 +305,11 @@ def json_ld(day, subject, url, card, title, description):
         'mainEntity': {'@id': f'{SITE}/id/{day["id"]}/'},
         'isPartOf': {'@type': 'WebSite', 'name': BOOK, 'url': f'{SITE}/'},
     }
+    # The day's picture, for Google Images, where its rights are open.
+    shown = image_ld(image, f'{SITE}/{web_version(image["file"], 1600)}') \
+        if image and (image.get('file') or '').startswith('images/') else None
+    if shown:
+        page['primaryImageOfPage'] = shown
     if subject:
         about = {'@type': 'Thing', '@id': f'{SITE}/id/{subject["id"]}/', 'name': name}
         if latin_name(subject):
@@ -361,7 +367,7 @@ def render(template, day, ctx):
     t = replace_once(t, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">')
     t = replace_once(t, r'<!-- No fixed canonical link here:[^\n]*\n', f'<link rel="canonical" href="{url}">\n')
     t = replace_once(t, r'<title>[^<]*</title>', f'<title>{esc(title)} — {BOOK}</title>')
-    t = replace_once(t, r'</head>', json_ld(day, subject, url, card, title, description) + '</head>')
+    t = replace_once(t, r'</head>', json_ld(day, subject, url, card, title, description, image) + '</head>')
 
     t = replace_once(t, r'<body class="season-reading-page">', f'<body class="season-reading-page" data-day="{key}">')
     t = replace_once(t, r'\s*<!-- For readers and crawlers without JavaScript[^\n]*\n\s*<noscript>.*?</noscript>', '', re.S)

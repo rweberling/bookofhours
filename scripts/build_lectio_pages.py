@@ -49,6 +49,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import FEED_CREDIT, load, save  # noqa: E402
 from copy_lectio import EMPTY_EDGE, SUBSTACK_LINE  # noqa: E402
 from post_render import render_post_body  # noqa: E402
+from image_ld import image_ld  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://earthlyhours.com'
@@ -149,6 +150,23 @@ def records():
     return _BY_ID
 
 
+def figure_records(entry):
+    """A post's image records, in the order its body shows them."""
+    found = []
+
+    def walk(items):
+        for item in items or []:
+            if not isinstance(item, dict):
+                continue
+            for rid in [item.get('image'), *(item.get('figures') or [])]:
+                r = records().get(rid) if isinstance(rid, str) else None
+                if r and r not in found:
+                    found.append(r)
+            walk(item.get('items'))
+    walk(entry.get('body'))
+    return found
+
+
 def body_html(entry, page, post_pages, alts):
     """The post rebuilt from the collection (post_render.py), as the
     Seasons page shows it; a post without a list of its pieces, as
@@ -200,8 +218,15 @@ def json_ld(entry, subject, url, image, description='', modified=None):
     if entry.get('published'):
         data['datePublished'] = entry['published']
         data['dateModified'] = max(modified or entry['published'], entry['published'])
-    if image:
-        data['image'] = image
+    # The first figure, then every figure whose rights are open, described
+    # for Google Images (image_ld.py).
+    figures = [image_ld(r, f'{SITE}/{web_version(r["file"], 1600)}') for r in figure_records(entry)
+               if (r.get('file') or '').startswith('images/')]
+    figures = [f for f in figures if f]
+    shown = [f for f in figures if f['contentUrl'] != image]
+    first = next((f for f in figures if f['contentUrl'] == image), image or None)
+    if first or shown:
+        data['image'] = [x for x in [first, *shown] if x] if shown else first
     # Each study is kept from one place (data/site.json's "place").
     place = load('site').get('place')
     data = {k: v for k, v in data.items() if v is not None}

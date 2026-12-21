@@ -90,7 +90,11 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   or essay figure as its 800 px web copy, for widgets) and `today/card.jpg`, the day's
   share card or its essay's first figure, else the latest day's within a
   fortnight (`card.for` says which); built for Boston's date and moved on
-  daily with `year.xml`; never move or rename them), `build_sitemap.py`,
+  daily with `year.xml`; never move or rename them), `build_sitemap.py`
+  (each page with its open-rights pictures, read from the image metadata
+  that `scripts/image_ld.py` writes on record, day and essay pages for
+  Google Images; essays' dateModified is kept in
+  `lectio-terra/modified.json`),
   `build_sources.py` (needs Chrome; see below).
 - Species registry IDs: `python3 scripts/link_species.py [--write]`.
   Edition identifiers (DOI, HathiTrust, OCLC and the like, read off the

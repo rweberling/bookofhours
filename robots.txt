@@ -36,8 +36,10 @@
 # COPYRIGHT AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.
 
 User-agent: *
-# AI input and training are allowed under the licence named below.
-Content-Signal: search=yes, ai-input=yes, ai-train=yes, use=reference
+# AI input is allowed under the licence named below. Training is not:
+# the training crawlers are blocked below; ask about training under the
+# licence (rsl.xml).
+Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
 # Licence terms for automated use, in RSL 1.0 (https://rslstandard.org/rsl).
 License: https://earthlyhours.com/rsl.xml
 Allow: /

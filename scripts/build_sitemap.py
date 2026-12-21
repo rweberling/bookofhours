@@ -12,6 +12,9 @@ record page, which names the day's own page) is listed once. Then each Seasons r
 its own page (lectio-terra/<name>/, from build_lectio_pages.py) if it has
 one, else seasons.html?season=…&entry=…: the address seasons.js gives it
 as canonical. Each page's lastmod is the date of its last commit.
+Each page's open-rights pictures are listed with it (<image:image>), read
+from the image metadata in its JSON-LD (scripts/image_ld.py), so Google
+Images finds them, even those the browser draws in.
 
 build_postcards.py and import_substack.py (with --write) run this when
 they finish, so new postcards and readings are listed without a separate
@@ -42,6 +45,28 @@ SKIP_DIRS = {'partials', 'scripts', 'worker', 'node_modules', 'fonts', 'images',
 
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"')
 NOINDEX = re.compile(r'<meta name="robots" content="[^"]*noindex', re.I)
+LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
+
+
+def page_images(html):
+    """The contentUrl of every ImageObject in a page's JSON-LD, in order."""
+    found = []
+
+    def walk(node):
+        if isinstance(node, dict):
+            if node.get('@type') == 'ImageObject' and node.get('contentUrl') and node['contentUrl'] not in found:
+                found.append(node['contentUrl'])
+            for v in node.values():
+                walk(v)
+        elif isinstance(node, list):
+            for v in node:
+                walk(v)
+    for block in LD.findall(html):
+        try:
+            walk(json.loads(block))
+        except ValueError:
+            pass
+    return found
 
 
 def pages():
@@ -76,35 +101,44 @@ def post_address(season, entry):
 
 
 def addresses():
-    """(address, lastmod or None) for every page the sitemap should list."""
+    """(address, lastmod or None, [image URLs]) for every page the sitemap should list."""
     entries = []
     for rel in pages():
         html = (ROOT / rel).read_text(encoding='utf-8')
         if NOINDEX.search(html) or rel.name == '404.html':
             continue
-        entries.append((address(rel, html), last_commit_date(rel)))
+        entries.append((address(rel, html), last_commit_date(rel), page_images(html)))
 
     readings = json.loads((ROOT / 'data' / 'lectio-data.json').read_text(encoding='utf-8'))
     for season, items in readings['seasons'].items():
         for entry in items:
             if not entry.get('page'):   # a post page is listed with the pages above
-                entries.append((post_address(season, entry), None))
+                entries.append((post_address(season, entry), None, []))
     # One entry an address: a day's record page (id/dy-NNNN/) names its
     # day's page (days/MM-DD/) as canonical, so the two are listed once,
     # with the later date.
-    by_address = {}
-    for loc, lastmod in entries:
+    by_address, images = {}, {}
+    for loc, lastmod, pictures in entries:
         if loc not in by_address or (lastmod or '') > (by_address[loc] or ''):
             by_address[loc] = lastmod
-    return list(by_address.items())
+        images.setdefault(loc, [])
+        images[loc] += [p for p in pictures if p not in images[loc]]
+    return [(loc, lastmod, images[loc]) for loc, lastmod in by_address.items()]
 
 
 def stale_addresses():
-    """Addresses the site has but sitemap.xml lacks, and the reverse."""
+    """Addresses the site has but sitemap.xml lacks, and the reverse; a
+    page's picture counts as "<address> (image <url>)"."""
     listed = set()
     if SITEMAP.exists():
-        listed = {unescape(loc) for loc in re.findall(r'<loc>([^<]+)</loc>', SITEMAP.read_text(encoding='utf-8'))}
-    current = {loc for loc, _ in addresses()}
+        for url in re.findall(r'<url>(.*?)</url>', SITEMAP.read_text(encoding='utf-8')):
+            loc = unescape(re.search(r'<loc>([^<]+)</loc>', url).group(1))
+            listed.add(loc)
+            listed.update(f'{loc} (image {unescape(img)})' for img in re.findall(r'<image:loc>([^<]+)</image:loc>', url))
+    current = set()
+    for loc, _, pictures in addresses():
+        current.add(loc)
+        current.update(f'{loc} (image {img})' for img in pictures)
     return sorted(current - listed), sorted(listed - current)
 
 
@@ -128,10 +162,13 @@ def llms_stale():
 def main():
     entries = addresses()
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
-             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for loc, lastmod in entries:
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+             ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
+    for loc, lastmod, pictures in entries:
         lines.append(f'  <url><loc>{escape(loc)}</loc>'
-                     + (f'<lastmod>{lastmod}</lastmod>' if lastmod else '') + '</url>')
+                     + (f'<lastmod>{lastmod}</lastmod>' if lastmod else '')
+                     + ''.join(f'<image:image><image:loc>{escape(p)}</image:loc></image:image>' for p in pictures)
+                     + '</url>')
     lines.append('</urlset>')
     SITEMAP.write_text('\n'.join(lines) + '\n', encoding='utf-8')
     print(f'Wrote sitemap.xml: {len(entries)} addresses.')

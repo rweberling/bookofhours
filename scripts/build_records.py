@@ -52,6 +52,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import CREDIT, SUPPORT_URL, creator_names, creators, load, text_with_notes  # noqa: E402
 from build_shared import render as render_shared  # noqa: E402
+from image_ld import OPEN, PD, image_ld, is_open, person_ld  # noqa: E402,F401
 from weeks import _offset as weeks_offset, essay_day, season_of_week, week_days, week_of  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -60,8 +61,6 @@ SITE = 'https://earthlyhours.com'
 DOI = 'https://doi.org/10.5281/zenodo.23603918'
 INDEXED = True
 
-PD = ('http://rightsstatements.org/vocab/NoC-US/1.0/', 'https://creativecommons.org/publicdomain/')
-OPEN = PD + ('https://creativecommons.org/licenses/by/', 'https://creativecommons.org/licenses/by-sa/')
 
 RIGHTS_WORDS = {
     'http://rightsstatements.org/vocab/NoC-US/1.0/': 'In the public domain in the United States',
@@ -220,10 +219,6 @@ def link(rid, label=None):
 
 def ext(url, label):
     return f'<a href="{escape(url)}" target="_blank">{label}</a>'
-
-
-def is_open(rights):
-    return bool(rights) and rights.startswith(OPEN)
 
 
 def rights_words(uri):
@@ -649,29 +644,13 @@ def image_page(col, r):
           'name': r.get('title') or plain(r.get('caption'))[:120], 'url': f'{SITE}/id/{r["id"]}/',
           'creator': [person_ld(p) for p in creators(r)],
           'dateCreated': r.get('date'), 'description': r.get('alt'),
-          'image': image_ld(r, picture, rights) if not small and picture else None, 'thumbnailUrl': picture,
+          'image': (image_ld(r, picture) or picture) if not small else None, 'thumbnailUrl': picture,
           'isBasedOn': f'{SITE}/id/{ed["id"]}/' if ed.get('id') else None,
           'about': subjects_ld(col, r), 'license': rights,
           'subjectOf': {'@type': 'WebPage', 'url': SITE + way[0]} if way else None,
           'isPartOf': {'@type': 'Collection', 'name': 'The Earthly Book of Hours', 'url': f'{SITE}/id/'}}
     return title, plain(title), '\n\n'.join(b for b in body if b), ld, {
         'description': about, 'way': way, 'image': picture if not small else None}
-
-
-def image_ld(r, picture, rights):
-    """The picture as Google's image metadata reads it (contentUrl, license,
-    acquireLicensePage, creditText): open-rights pictures only, so Google
-    Images can mark them as reusable. The record page says the rights."""
-    page = f'{SITE}/id/{r["id"]}/'
-    names = [p['name'] for p in creators(r)]
-    credit = ', '.join(names) or None
-    if r.get('institution'):
-        credit = f'{credit}, {r["institution"]}' if credit else r['institution']
-    out = {'@type': 'ImageObject', 'contentUrl': picture, 'url': picture,
-           'license': rights, 'acquireLicensePage': page,
-           'creditText': credit, 'creator': [person_ld(p) for p in creators(r)] or None,
-           'caption': r.get('alt')}
-    return {k: v for k, v in out.items() if v}
 
 
 def edition_page(col, eid):
@@ -911,13 +890,6 @@ def term_page(col, tid):
         way = (f'/seasons.html?season={tid}', f'Open the Seasons at {t["label"]}')
     ld['description'] = about
     return escape(t['label']), t['label'], '\n\n'.join(b for b in body if b), ld, {'description': about, 'way': way}
-
-
-def person_ld(p):
-    out = {'@type': 'Person', 'name': p['name']}
-    if p.get('wikidata'):
-        out['sameAs'] = f'https://www.wikidata.org/wiki/{p["wikidata"]}'
-    return out
 
 
 def subjects_ld(col, r):
