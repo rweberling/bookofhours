@@ -37,7 +37,10 @@ the template. Run this after editing a post, seasons.html or partials/
 import json
 import re
 import sys
+import hashlib
+import subprocess
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from email.utils import format_datetime
 from html import escape, unescape
 from pathlib import Path
@@ -50,6 +53,11 @@ from post_render import render_post_body  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://earthlyhours.com'
 TEMPLATE = ROOT / 'seasons.html'
+# Each post's content digest and the date it last changed, for the
+# Article's dateModified (written by main(), read by pages()).
+MODIFIED = ROOT / 'lectio-terra' / 'modified.json'
+ORCID = 'https://orcid.org/0000-0003-1310-694X'
+HOME = ZoneInfo('America/New_York')
 CONTENTS_TEMPLATE = ROOT / 'seasons-incipit.html'   # the contents page, lectio-terra/
 LECTIO = ROOT / 'data' / 'lectio-data.json'
 AUTHOR = 'Ryan Weberling'
@@ -175,7 +183,7 @@ def body_html(entry, page, post_pages, alts):
     return html.replace('href="#', f'href="{page}#')
 
 
-def json_ld(entry, subject, url, image, description=''):
+def json_ld(entry, subject, url, image, description='', modified=None):
     data = {
         '@context': 'https://schema.org',
         '@type': 'Article',
@@ -184,13 +192,14 @@ def json_ld(entry, subject, url, image, description=''):
         'alternativeHeadline': tagline(entry) or None,
         'description': description or None,
         'url': url,
-        'author': {'@type': 'Person', 'name': AUTHOR},
+        'author': {'@type': 'Person', 'name': AUTHOR, 'url': ORCID, 'sameAs': ORCID},
         'isPartOf': {'@type': 'CreativeWorkSeries', 'name': 'Lectio Terra',
                      'url': f'{SITE}/lectio-terra/'},
         'publisher': {'@type': 'Organization', 'name': 'The Earthly Book of Hours', 'url': f'{SITE}/'},
     }
     if entry.get('published'):
         data['datePublished'] = entry['published']
+        data['dateModified'] = max(modified or entry['published'], entry['published'])
     if image:
         data['image'] = image
     # Each study is kept from one place (data/site.json's "place").
@@ -308,7 +317,7 @@ def rootify(html):
             + m.group(3), part)
     return ''.join(parts)
 
-def render(template, season, entry, subject, alone, post_pages, alts):
+def render(template, season, entry, subject, alone, post_pages, alts, modified=None):
     page = entry['page']
     url = f'{SITE}/{page}'
     name = subject_name(entry, subject)
@@ -330,7 +339,7 @@ def render(template, season, entry, subject, alone, post_pages, alts):
     t = replace_once(t, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">')
     t = replace_once(t, r'<!-- No fixed canonical link here:[^\n]*\n', f'<link rel="canonical" href="{url}">\n' + standard_site_link(entry))
     t = replace_once(t, r'<title>[^<]*</title>', f'<title>{escape(title)} — The Earthly Book of Hours</title>')
-    t = replace_once(t, r'</head>', citation_tags(entry, title) + json_ld(entry, subject, url, image, describe(entry, subject)) + '</head>')
+    t = replace_once(t, r'</head>', citation_tags(entry, title) + json_ld(entry, subject, url, image, describe(entry, subject), modified) + '</head>')
 
     t = replace_once(t, r'<body class="season-reading-page">',
                      f'<body class="season-reading-page" data-season="{season}" data-entry="{entry["id"]}">')
@@ -484,7 +493,40 @@ def feed(data, by_subject, alts=None):
             '</channel>\n</rss>\n')
 
 
-def pages():
+def first_change(entry):
+    """For a post the ledger doesn't hold yet: the last change to its
+    Substack copy (where its text is corrected), else its publication."""
+    copy = ROOT / 'data' / 'substack' / f'{entry["id"]}.html'
+    try:
+        when = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', str(copy)], cwd=ROOT,
+                              capture_output=True, text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        when = ''
+    return max(when, entry.get('published') or '') or None
+
+
+def modified_dates(data, by_subject, post_pages, alts):
+    """{post id: {digest, date}}: a post's date moves on only when what it
+    says changes (its body, title, description or readers), not the frame."""
+    ledger = json.loads(MODIFIED.read_text(encoding='utf-8')) if MODIFIED.exists() else {}
+    today = datetime.now(HOME).date().isoformat()
+    out = {}
+    for _, entry in posts(data):
+        if not entry.get('page'):
+            continue
+        subject = by_subject.get(entry.get('subject'))
+        said = '\n'.join([subject_name(entry, subject), describe(entry, subject), ', '.join(readers(entry)),
+                          entry.get('published') or '', body_html(entry, entry['page'], post_pages, alts)])
+        digest = hashlib.sha256(said.encode('utf-8')).hexdigest()[:16]
+        held = ledger.get(entry['id'])
+        if held and held.get('digest') == digest:
+            out[entry['id']] = held
+        else:
+            out[entry['id']] = {'digest': digest, 'date': today if held else first_change(entry)}
+    return out
+
+
+def pages(ledger=None):
     """{path: html} for every post with a page, the contents page and the feed."""
     data = load('lectio-data')
     template = TEMPLATE.read_text(encoding='utf-8')
@@ -493,9 +535,13 @@ def pages():
     # Each post's page by its ID and old IDs, for links between posts.
     post_pages = {key: entry['page'] for _, entry in posts(data) if entry.get('page')
                   for key in [entry['id'], *(entry.get('aliases') or [])]}
+    dates = modified_dates(data, by_subject, post_pages, alts)
+    if ledger is not None:
+        ledger.update(dates)
     built = {ROOT / entry['page'] / 'index.html':
              render(template, season, entry, by_subject.get(entry.get('subject')),
-                    len(data['seasons'][season]) < 2, post_pages, alts)
+                    len(data['seasons'][season]) < 2, post_pages, alts,
+                    (dates.get(entry['id']) or {}).get('date'))
              for season, entry in posts(data) if entry.get('page')}
     if built:
         built[ROOT / 'lectio-terra' / 'index.html'] = contents(data, by_subject)
@@ -505,8 +551,16 @@ def pages():
 
 def stale_pages():
     """Post pages that no longer match their post or the template."""
-    return [path.relative_to(ROOT).as_posix() for path, html in pages().items()
-            if not path.exists() or path.read_text(encoding='utf-8') != html]
+    ledger = {}
+    stale = [path.relative_to(ROOT).as_posix() for path, html in pages(ledger).items()
+             if not path.exists() or path.read_text(encoding='utf-8') != html]
+    if ledger and (not MODIFIED.exists() or ledger_text(ledger) != MODIFIED.read_text(encoding='utf-8')):
+        stale.append(MODIFIED.relative_to(ROOT).as_posix())
+    return stale
+
+
+def ledger_text(ledger):
+    return json.dumps(dict(sorted(ledger.items())), ensure_ascii=False, indent=1) + '\n'
 
 
 def main(args):
@@ -521,7 +575,11 @@ def main(args):
     if assign_pages(data, wanted, everything):
         # Written as import_substack.py writes it.
         save('lectio-data', data)
-    for path, html in pages().items():
+    ledger = {}
+    built = pages(ledger)
+    if ledger:
+        built[MODIFIED] = ledger_text(ledger)
+    for path, html in built.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         if not path.exists() or path.read_text(encoding='utf-8') != html:
             path.write_text(html, encoding='utf-8')

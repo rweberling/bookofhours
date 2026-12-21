@@ -649,13 +649,29 @@ def image_page(col, r):
           'name': r.get('title') or plain(r.get('caption'))[:120], 'url': f'{SITE}/id/{r["id"]}/',
           'creator': [person_ld(p) for p in creators(r)],
           'dateCreated': r.get('date'), 'description': r.get('alt'),
-          'image': picture if not small else None, 'thumbnailUrl': picture,
+          'image': image_ld(r, picture, rights) if not small and picture else None, 'thumbnailUrl': picture,
           'isBasedOn': f'{SITE}/id/{ed["id"]}/' if ed.get('id') else None,
           'about': subjects_ld(col, r), 'license': rights,
           'subjectOf': {'@type': 'WebPage', 'url': SITE + way[0]} if way else None,
           'isPartOf': {'@type': 'Collection', 'name': 'The Earthly Book of Hours', 'url': f'{SITE}/id/'}}
     return title, plain(title), '\n\n'.join(b for b in body if b), ld, {
         'description': about, 'way': way, 'image': picture if not small else None}
+
+
+def image_ld(r, picture, rights):
+    """The picture as Google's image metadata reads it (contentUrl, license,
+    acquireLicensePage, creditText): open-rights pictures only, so Google
+    Images can mark them as reusable. The record page says the rights."""
+    page = f'{SITE}/id/{r["id"]}/'
+    names = [p['name'] for p in creators(r)]
+    credit = ', '.join(names) or None
+    if r.get('institution'):
+        credit = f'{credit}, {r["institution"]}' if credit else r['institution']
+    out = {'@type': 'ImageObject', 'contentUrl': picture, 'url': picture,
+           'license': rights, 'acquireLicensePage': page,
+           'creditText': credit, 'creator': [person_ld(p) for p in creators(r)] or None,
+           'caption': r.get('alt')}
+    return {k: v for k, v in out.items() if v}
 
 
 def edition_page(col, eid):
