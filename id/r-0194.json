@@ -21,7 +21,8 @@
         {
           "id": "a-national-weather-service",
           "name": "National Weather Service",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q1066823"
         }
       ],
       "issued": "2010-12-26",

@@ -8,7 +8,8 @@
   "bibliography": "Bradbury, Henry. <em>Polypodium vulgare</em>. Nature-printed plate I in Thomas Moore, <em>The Ferns of Great Britain and Ireland</em>, edited by John Lindley, Bradbury and Evans, 1855.",
   "creator": {
     "id": "a-henry-bradbury",
-    "name": "Henry Bradbury"
+    "name": "Henry Bradbury",
+    "wikidata": "Q3132653"
   },
   "title": "Polypodium vulgare (plate I)",
   "date": "1855",
@@ -37,14 +38,16 @@
       {
         "id": "a-henry-bradbury",
         "name": "Henry Bradbury",
-        "role": "illustrator"
+        "role": "illustrator",
+        "wikidata": "Q3132653"
       }
     ],
     "publisher": "Bradbury and Evans",
     "issued": "1855",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": {
-      "internetArchive": "mobot31753000619954"
+      "internetArchive": "mobot31753000619954",
+      "openlibrary": "OL6958238M"
     }
   },
   "locator": {

@@ -724,9 +724,11 @@
     "type": "book",
     "title": "The Art of England",
     "contributors": [{ "id": "a-john-ruskin", "name": "John Ruskin", "role": "author" }],
-    "issued": null,
+    "issued": "1884",
     "original-date": "1884",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "hathitrust": "100585556", "oclc": "1403218", "lccn": "09020051" },
+    "publisher": "John Wiley & Sons"
   },
   {
     "id": "e-0036",
@@ -1113,7 +1115,7 @@
     "issued": "2004",
     "rights": "http://rightsstatements.org/vocab/InC/1.0/",
     "rightsNote": "translation in copyright",
-    "identifiers": {}
+    "identifiers": { "isbn": "9780195168372", "openlibrary": "OL7390841M" }
   },
   {
     "id": "e-0058",
@@ -2932,7 +2934,7 @@
     "title": "Atlas international des nuages",
     "publisher": "Gauthier-Villars et Fils",
     "issued": "1896",
-    "identifiers": {}
+    "identifiers": { "openlibrary": "OL13865987M" }
   },
   {
     "id": "e-0173",
@@ -3731,7 +3733,11 @@
     "title": "A Report upon the Scallop Fishery of Massachusetts",
     "publisher": "Wright & Potter",
     "issued": "1910",
-    "identifiers": { "internetArchive": "reportuponscallo00mass", "openlibrary": "OL7097272M" }
+    "identifiers": {
+      "internetArchive": "reportuponscallo00mass",
+      "openlibrary": "OL7097272M",
+      "doi": "10.5962/bhl.title.998"
+    }
   },
   {
     "id": "e-0221",
@@ -4437,7 +4443,7 @@
     "publisher": "George Bell",
     "issued": "1878",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "hathitrust": "007320510", "oclc": "28387688" }
+    "identifiers": { "hathitrust": "007320510", "oclc": "28387688", "wikidata": "Q7673114" }
   },
   {
     "id": "e-0259",
@@ -4772,7 +4778,8 @@
       {
         "id": "a-iers",
         "name": "International Earth Rotation and Reference Systems Service",
-        "role": "author"
+        "role": "author",
+        "wikidata": "Q530278"
       },
       { "id": "a-christian-bizouard", "name": "Christian Bizouard", "role": "author" }
     ],
@@ -4789,7 +4796,8 @@
       {
         "id": "a-national-weather-service",
         "name": "National Weather Service",
-        "role": "author"
+        "role": "author",
+        "wikidata": "Q1066823"
       }
     ],
     "issued": "2010-12-26",
@@ -4821,12 +4829,18 @@
     "type": "book",
     "title": "Report on the Invertebrata of Massachusetts, Second Edition, Comprising the Mollusca",
     "contributors": [
-      { "id": "a-augustus-a-gould", "name": "Augustus A. Gould", "role": "author" },
-      { "id": "a-w-g-binney", "name": "W. G. Binney", "role": "editor" }
+      {
+        "id": "a-augustus-a-gould",
+        "name": "Augustus A. Gould",
+        "role": "author",
+        "wikidata": "Q770126"
+      },
+      { "id": "a-w-g-binney", "name": "W. G. Binney", "role": "editor", "wikidata": "Q8009503" }
     ],
     "publisher": "Wright and Potter, State Printers",
     "issued": "1870",
-    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "oclc": "1330047", "lccn": "06023478", "openlibrary": "OL6971624M" }
   },
   {
     "id": "e-0279",
@@ -4835,7 +4849,9 @@
     "container": "Popular Science Monthly",
     "volume": "49",
     "pages": "534–544",
-    "contributors": [{ "id": "a-fred-mather", "name": "Fred Mather", "role": "author" }],
+    "contributors": [
+      { "id": "a-fred-mather", "name": "Fred Mather", "role": "author", "wikidata": "Q5495879" }
+    ],
     "issued": "1896-08",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "links": [
@@ -4844,26 +4860,48 @@
         "label": "Wikisource",
         "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_49/August_1896/The_Scallop"
       }
-    ]
+    ],
+    "identifiers": { "internetArchive": "popularsciencemo491896newy" }
   },
   {
     "id": "e-0280",
     "type": "book",
     "title": "Helping the Dreamer: Selected Poems, 1966–1988",
-    "contributors": [{ "id": "a-anne-waldman", "name": "Anne Waldman", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-anne-waldman",
+        "name": "Anne Waldman",
+        "role": "author",
+        "wikidata": "Q2851328"
+      }
+    ],
     "publisher": "Coffee House Press",
     "issued": "1989",
-    "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "identifiers": {
+      "isbn": "9780918273505",
+      "oclc": "19848711",
+      "lccn": "89015706",
+      "openlibrary": "OL26368835M",
+      "internetArchive": "helpingdreamerne00wald"
+    }
   },
   {
     "id": "e-0281",
     "type": "book",
     "title": "Our Ferns in Their Haunts",
-    "contributors": [{ "id": "a-willard-n-clute", "name": "Willard N. Clute", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-willard-n-clute",
+        "name": "Willard N. Clute",
+        "role": "author",
+        "wikidata": "Q8003467"
+      }
+    ],
     "publisher": "Frederick A. Stokes",
     "issued": "1901",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "ourfernsintheirh00clut" }
+    "identifiers": { "internetArchive": "ourfernsintheirh00clut", "oclc": "1062665", "lccn": "01012881" }
   },
   {
     "id": "e-0282",
@@ -4877,11 +4915,16 @@
         "role": "editor",
         "wikidata": "Q378629"
       },
-      { "id": "a-henry-bradbury", "name": "Henry Bradbury", "role": "illustrator" }
+      {
+        "id": "a-henry-bradbury",
+        "name": "Henry Bradbury",
+        "role": "illustrator",
+        "wikidata": "Q3132653"
+      }
     ],
     "publisher": "Bradbury and Evans",
     "issued": "1855",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "mobot31753000619954" }
+    "identifiers": { "internetArchive": "mobot31753000619954", "openlibrary": "OL6958238M" }
   }
 ]

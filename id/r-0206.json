@@ -21,14 +21,17 @@
         {
           "id": "a-willard-n-clute",
           "name": "Willard N. Clute",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q8003467"
         }
       ],
       "publisher": "Frederick A. Stokes",
       "issued": "1901",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "ourfernsintheirh00clut"
+        "internetArchive": "ourfernsintheirh00clut",
+        "oclc": "1062665",
+        "lccn": "01012881"
       }
     }
   },

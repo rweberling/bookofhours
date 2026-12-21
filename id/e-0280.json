@@ -7,12 +7,20 @@
     {
       "id": "a-anne-waldman",
       "name": "Anne Waldman",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q2851328"
     }
   ],
   "publisher": "Coffee House Press",
   "issued": "1989",
   "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+  "identifiers": {
+    "isbn": "9780918273505",
+    "oclc": "19848711",
+    "lccn": "89015706",
+    "openlibrary": "OL26368835M",
+    "internetArchive": "helpingdreamerne00wald"
+  },
   "citedBy": [
     "r-0205"
   ],

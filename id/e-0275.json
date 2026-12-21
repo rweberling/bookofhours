@@ -8,7 +8,8 @@
     {
       "id": "a-iers",
       "name": "International Earth Rotation and Reference Systems Service",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q530278"
     },
     {
       "id": "a-christian-bizouard",

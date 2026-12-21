@@ -31,9 +31,15 @@
               "role": "author"
             }
           ],
-          "issued": null,
+          "issued": "1884",
           "original-date": "1884",
-          "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+          "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+          "identifiers": {
+            "hathitrust": "100585556",
+            "oclc": "1403218",
+            "lccn": "09020051"
+          },
+          "publisher": "John Wiley & Sons"
         }
       }
     ],

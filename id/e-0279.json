@@ -10,7 +10,8 @@
     {
       "id": "a-fred-mather",
       "name": "Fred Mather",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q5495879"
     }
   ],
   "issued": "1896-08",
@@ -22,6 +23,9 @@
       "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_49/August_1896/The_Scallop"
     }
   ],
+  "identifiers": {
+    "internetArchive": "popularsciencemo491896newy"
+  },
   "citedBy": [
     "r-0204"
   ],

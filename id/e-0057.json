@@ -25,7 +25,10 @@
   "issued": "2004",
   "rights": "http://rightsstatements.org/vocab/InC/1.0/",
   "rightsNote": "translation in copyright",
-  "identifiers": {},
+  "identifiers": {
+    "isbn": "9780195168372",
+    "openlibrary": "OL7390841M"
+  },
   "citedBy": [
     "r-0057"
   ],

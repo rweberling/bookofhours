@@ -7,17 +7,24 @@
     {
       "id": "a-augustus-a-gould",
       "name": "Augustus A. Gould",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q770126"
     },
     {
       "id": "a-w-g-binney",
       "name": "W. G. Binney",
-      "role": "editor"
+      "role": "editor",
+      "wikidata": "Q8009503"
     }
   ],
   "publisher": "Wright and Potter, State Printers",
   "issued": "1870",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "oclc": "1330047",
+    "lccn": "06023478",
+    "openlibrary": "OL6971624M"
+  },
   "citedBy": [
     "r-0203"
   ],

@@ -5,7 +5,9 @@
   "title": "Atlas international des nuages",
   "publisher": "Gauthier-Villars et Fils",
   "issued": "1896",
-  "identifiers": {},
+  "identifiers": {
+    "openlibrary": "OL13865987M"
+  },
   "citedBy": [
     "i-0045"
   ],

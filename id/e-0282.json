@@ -18,14 +18,16 @@
     {
       "id": "a-henry-bradbury",
       "name": "Henry Bradbury",
-      "role": "illustrator"
+      "role": "illustrator",
+      "wikidata": "Q3132653"
     }
   ],
   "publisher": "Bradbury and Evans",
   "issued": "1855",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
-    "internetArchive": "mobot31753000619954"
+    "internetArchive": "mobot31753000619954",
+    "openlibrary": "OL6958238M"
   },
   "citedBy": [
     "i-0236"
