@@ -979,7 +979,7 @@ function solsticeRubricLine(withDismiss, r = SOLSTICE_RUBRIC) {
 // storage only).
 const CALENDAR_RUBRIC = {
   key: 'eh-rubric-calendar',
-  href: 'https://otherwise.dfos.com/p/daily-calendar-feed',
+  href: '/calendar.html',
   live: true,
   label: 'the year, a day at a time:',
   text: 'each day\u2019s card and each week\u2019s essay, in your own calendar.',
@@ -1260,3 +1260,32 @@ function openLettersPane() {
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', showSubscribe);
 else showSubscribe();
+
+// ── Today, at the head of the Hours and Weather panes ────────────────
+// The site audit (22 December 2026): each Wander pane names today's page,
+// so the rooms lead to the day. Read from today/today.json (built for
+// Boston's date by scripts/build_today.py); left out when it was built
+// for another date, or can't be read.
+function addTodayToPanes() {
+  const heads = ['#wander-pane .wander-subheading', '#weather-pane .wander-subheading']
+    .map(q => document.querySelector(q)).filter(Boolean);
+  if (!heads.length) return;
+  fetch('/today/today.json').then(r => (r.ok ? r.json() : null)).then(t => {
+    if (!t || !t.url || t.kind === 'none') return;
+    const now = new Date();
+    if (t.date !== monthDayKey(now.getMonth() + 1, now.getDate())) return;
+    const name = (t.subject && t.subject.name) || (t.title || '').replace(/^Lectio Terra: /, '');
+    const what = t.kind === 'card' ? name
+      : `The week\u2019s essay${name ? `: ${name}` : ''}`;
+    const path = new URL(t.url, location.origin).pathname;
+    heads.forEach(head => {
+      if (head.parentNode.querySelector('.wander-today')) return;
+      const p = document.createElement('p');
+      p.className = 'wander-today';
+      p.innerHTML = `<span class="wander-today-label">Today</span><a href="${escapeHTML(path)}">${escapeHTML(what)}</a>`;
+      head.after(p);
+    });
+  }).catch(() => {});
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addTodayToPanes);
+else addTodayToPanes();

@@ -49,6 +49,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import FEED_CREDIT, load, save  # noqa: E402
 from copy_lectio import EMPTY_EDGE, SUBSTACK_LINE  # noqa: E402
 from post_render import render_post_body  # noqa: E402
+from weeks import MONTHS, essay_day  # noqa: E402
 from image_ld import image_ld  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -313,6 +314,8 @@ def standard_site_link(entry):
 def post_entry(entry):
     """The details seasons.js still needs on a post page, as JSON."""
     data = {'id': entry['id'], 'readingLabels': entry.get('readingLabels') or []}
+    if entry.get('published'):
+        data['day'] = essay_day(entry)
     text = json.dumps(data, ensure_ascii=False).replace('</', '<\\/')
     return f'<script type="application/json" id="post-entry">{text}</script>\n'
 
@@ -369,7 +372,13 @@ def render(template, season, entry, subject, alone, post_pages, alts, modified=N
     t = replace_once(t, r'<body class="season-reading-page">',
                      f'<body class="season-reading-page" data-season="{season}" data-entry="{entry["id"]}">')
     t = replace_once(t, r'\s*<!-- For readers and crawlers without JavaScript[^\n]*\n\s*<noscript>.*?</noscript>', '', re.S)
-    t = replace_once(t, r'(?<=aria-describedby="season-reading-subtitle-hint">)(?=</button>)', season.capitalize())
+    # The season and the essay's own day, as a day's page has its date
+    # (the site audit, 22 December 2026); the season alone without one.
+    subtitle = season.capitalize()
+    if entry.get('published'):
+        m, d = (int(x) for x in essay_day(entry).split('-'))
+        subtitle += f' ✦ {MONTHS[m - 1]} {d}'
+    t = replace_once(t, r'(?<=aria-describedby="season-reading-subtitle-hint">)(?=</button>)', subtitle)
     t = replace_once(t, r'(?<=<button class="pane-link" id="season-reading-title" type="button" aria-describedby="season-reading-subtitle-hint">)[^<]*', escape(name))
     if latin_name(subject):
         t = replace_once(t, r'(?<=<em id="season-reading-latin">)', escape(latin_name(subject)))
@@ -449,7 +458,7 @@ def contents(data, by_subject):
                      '<div class="turn-the-page visible incipit-onward"><span class="ttp-bracket">[</span>'
                      '<a class="page-action" href="seasons-incipit.html">the incipit</a>'
                      '<span class="ttp-sep" aria-hidden="true">|</span>'
-                     '<a class="page-action" href="seasons.html">the current season</a>'
+                     '<a class="page-action" href="/">today</a>'
                      '<span class="ttp-bracket">]</span></div>', re.S)
     # The menu's Incipit item is the Incipit's own; nothing in it is this page.
     t = replace_once(t, r'<a class="active" href="seasons-incipit.html">', '<a href="seasons-incipit.html">')

@@ -161,9 +161,10 @@ function renderWeatherReadout(message) {
   const temperature = reading && typeof reading.temperature === 'number'
     ? `<span class="sep" aria-hidden="true">·</span>${Math.round(reading.temperature)}°`
     : '';
-  // The season first, then the conditions, set apart by the star.
-  const season = `${SEASON_LABELS[currentSeason()]}<span class="sep season-sep" aria-hidden="true">✦</span>`;
-  el.innerHTML = season + (active.length ? weatherConditionsHTML(active) + temperature : 'the weather is unset');
+  // The season first (its own link, to Wander the Seasons: the site
+  // audit's names as doors, 22 December 2026), then the conditions.
+  document.getElementById('weather-season').textContent = SEASON_LABELS[currentSeason()];
+  el.innerHTML = active.length ? weatherConditionsHTML(active) + temperature : 'the weather is unset';
 }
 
 /* ── Folding the card ─────────────────────────────────────────────
@@ -944,7 +945,7 @@ function keepPageData() {
     quoteEl: document.getElementById('weather-quote-text'),
     attrEl: document.getElementById('weather-quote-attr'),
     captionEl: document.getElementById('weather-caption'),
-    readoutEl: document.getElementById('weather-readout'),
+    readoutEl: document.getElementById('weather-readout-line'),
     position: document.getElementById('weather-card').dataset.position
   };
 }

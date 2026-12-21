@@ -1385,9 +1385,11 @@ body.block-denouement .versicle { background: rgba(180,160,220,0.06); }
 .ext-arrow { font-size: 0.9em; letter-spacing: 0; margin-left: 2px; }
 
 /* ── Responsive ───────────────────────────────────────────────── */
-/* The nav bar needs ~1150px in one row at full spacing. Below that it
-   tightens; below 840px it stacks, as on a phone. */
-@media (max-width: 1150px) {
+/* The nav bar needs ~1360px in one row at full spacing (since Today
+   joined it, 21 December 2026). Below that it tightens; below 840px it
+   stacks, as on a phone. No item ever breaks across two lines. */
+.site-nav a, .nav-hours-trigger { white-space: nowrap; }
+@media (max-width: 1360px) {
   .site-nav { gap: 16px; padding: 0 20px; }
   .site-nav a,
   .nav-hours-trigger,
@@ -2498,6 +2500,36 @@ a.page-action { text-decoration: none; }
   transition: color 0.3s ease;
 }
 .pane-link:hover, .pane-link:focus-visible { color: var(--accent); }
+a.pane-link { text-decoration: none; }
+
+/* Names as doors (the site audit, 22 December 2026): the Hours' date
+   leads to today's page, quietly, as the season's name and the title do. */
+.date-link { color: inherit; text-decoration: none; transition: color 0.3s ease; }
+.date-link:hover, .date-link:focus-visible { color: var(--accent); }
+
+/* The day, named at the head of the Hours and Weather panes
+   (addTodayToPanes() in shared.js). */
+.wander-today {
+  font-family: var(--font-text); font-style: italic;
+  font-size: 15px; letter-spacing: 0.04em; text-align: center;
+  margin: -6px 0 18px; color: var(--ink-faint);
+}
+.wander-today-label {
+  font-style: normal; font-size: 11px; letter-spacing: 0.28em;
+  text-transform: uppercase; color: var(--gold); margin-right: 0.6em;
+}
+.wander-today a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.wander-today a:hover { color: var(--accent); }
+
+/* The three rooms, side by side at the foot of each Incipit. */
+.incipit-rooms {
+  font-family: var(--font-text); font-size: 12px; letter-spacing: 0.28em;
+  text-transform: uppercase; text-align: center; margin: 18px 0 0; color: var(--ink-faint);
+}
+.incipit-rooms a { color: inherit; text-decoration: none; opacity: 0.8; }
+.incipit-rooms a:hover { color: var(--accent); opacity: 1; }
+.incipit-rooms .sep { color: var(--gold); margin: 0 0.9em 0 0.62em; letter-spacing: 0; font-size: 8px; vertical-align: middle; }
+.incipit-rooms [aria-current] { color: var(--accent); }
 
 /* An incipit with no subtitle: keep the subtitle's gap under the title. */
 .page-title + .content-block { margin-top: 22px; }

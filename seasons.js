@@ -187,7 +187,10 @@ function showPostPage() {
   const entry = JSON.parse(document.getElementById('post-entry').textContent);
   currentEntryId = entry.id;
   setSeason(POST_PAGE.key);
-  document.getElementById('season-reading-subtitle').textContent = season.subtitle;
+  // The season and the essay's own day, as on a day's page.
+  const [m, d] = (entry.day || '').split('-').map(Number);
+  document.getElementById('season-reading-subtitle').textContent =
+    m ? `${season.label} \u2726 ${dayWords(m, d)}` : season.subtitle;
   finishPost(document.getElementById('season-reading-body'), entry);
   showPostWeek(entry).catch(error => console.error(error));
 }

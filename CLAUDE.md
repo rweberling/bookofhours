@@ -223,7 +223,21 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   letters are "The Letters". DFOS, Substack, Are.na and Pinterest are
   plumbing: not in the menu or explained on the pages; DFOS stays on the
   Catalogue, Editions and Calendar pages as a way to pay until the offer
-  page replaces them (and The Scriptorium with it).
+  page replaces them (and The Scriptorium with it). The footer's
+  "A project of Otherwise" links to the editions page.
+- Names as doors (the site audit, 22 December 2026; "Site audit:
+  connections, clutter and feel" in Site Project Notes): one rule in all
+  three rooms. A season's name opens Wander the Seasons (on the Seasons
+  pages the subtitle and title; on the Weather card its own link,
+  `#weather-season`, to `seasons.html#wander`); a watch's name opens
+  Wander the Hours; a weather word opens Wander the Weather; a date opens
+  that day's page (the Hours' date line links to `/`); a Latin name opens
+  its record. The Hours and Weather panes name today at their head
+  (`addTodayToPanes()` in `shared.js`, from `today/today.json`). Each
+  Incipit ends with the three rooms side by side (`.incipit-rooms`). An
+  essay's subtitle gives its own day ("Winter ✦ December 6"), as a day's
+  does. The menu never breaks an item across lines (`white-space:
+  nowrap`; it tightens below 1360 px).
 - Weighting lives in `shared.js` (`pickAtmosphereAware`, one lean for
   both pages): weather matches and the current season lean the picks
   (season tags only add weight, ×3). On the Hours page only the first
@@ -397,9 +411,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
 - Each card's page ends with the letters form itself (the site's own,
   `subscribeForm()` in `shared.js`; no DFOS link) and a line on the days
   and the calendar (Ryan, 30 November 2026). Wherever the calendar is
-  offered, its link goes straight to the DFOS product for purchase
-  (https://otherwise.dfos.com/p/daily-calendar-feed), until there is a
-  way to pay on the site itself.
+  offered, its link goes to the site's own page, `calendar.html`, which
+  offers both ways to pay (Stripe, and DFOS for those with a wallet;
+  the site audit, 22 December 2026; before that, straight to DFOS).
 - The cards carry no year, so the pages name the relevant December
   solstice: `postcards.js` updates it in the browser, and the build script
   writes the same line for readers without JavaScript. Both hold a table
