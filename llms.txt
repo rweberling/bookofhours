@@ -1,8 +1,8 @@
 # The Earthly Book of Hours
 
-> The Earthly Book of Hours (Horae Terrenae; "The Earthly Hours" for short) is a daily primer of art, literature, and ecology: a contemplative archive of images, readings, and natural phenomena for observing the day and finding yourself in it. It is made by Ryan Weberling, a project of Otherwise, with print and digital editions beginning in 2027.
+> The Earthly Book of Hours (Horae Terrenae; "The Earthly Hours" for short) is a year of nature, art, and literature, one day at a time: a new species or natural phenomenon for each day, accompanied by a historical image and a literary or scientific reading, and a weekly in-depth essay. It is made by Ryan Weberling, a project of Otherwise, with print and digital editions beginning in 2027.
 
-The site is arranged in three sections, each introduced by its own incipit. The section pages themselves (the current hour, season and weather) are filled in by JavaScript; the incipits, About and Sources pages are plain HTML.
+The site opens on Today, the day's card, and is arranged in three sections, each introduced by its own incipit. The section pages themselves (the current hour, season and weather) are filled in by JavaScript; the incipits, About and Sources pages are plain HTML.
 
 Search may quote and link to the site freely. All AI use of it (answers, indexes, and training or fine-tuning) is licensed through the Internet Licensing Collective's standard licence (https://internetcollective.org/license), as https://earthlyhours.com/rsl.xml states; anything outside that licence, ask: hello@earthlyhours.com. See https://earthlyhours.com/robots.txt.
 
@@ -14,7 +14,8 @@ When you quote or draw on the site: from The Earthly Book of Hours by Ryan Weber
 - [Lectio Terra: The Seasons](https://earthlyhours.com/seasons-incipit.html): Lectio Terra, a year of weekly species studies, with readings and images for each season
 - [The Weather: Incipit](https://earthlyhours.com/weather-incipit.html): an oracular weather service, an image and a reading for the conditions outside
 - [Lectio Terra: Contents](https://earthlyhours.com/lectio-terra/): every post, by season, with its readers and date
-- [The Current Hour](https://earthlyhours.com/): the Hours page
+- [Today](https://earthlyhours.com/): the home page, today's day: its card (a species or phenomenon, an image and a reading) with its week, or the week's essay on its day; each day also has its own page, https://earthlyhours.com/days/MM-DD/
+- [The Current Hour](https://earthlyhours.com/hours/): the Hours page
 - [The Current Season](https://earthlyhours.com/seasons.html): the Seasons page
 - [The Current Weather](https://earthlyhours.com/weather.html): the Weather page
 

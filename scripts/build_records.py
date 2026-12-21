@@ -154,7 +154,8 @@ PAGE = '''<!DOCTYPE html>
   try {{ from = document.referrer && new URL(document.referrer); }} catch (e) {{}}
   if (!back || !from || from.origin !== location.origin || from.pathname === location.pathname) return;
   const p = from.pathname;
-  const name = p === '/' || p === '/index.html' ? 'The Hours'
+  const name = p === '/hours/' || p === '/hours/index.html' ? 'The Hours'
+    : p === '/' || p === '/index.html' || p.startsWith('/days/') ? 'Today'
     : p === '/weather.html' ? 'The Weather'
     : p === '/seasons.html' ? 'The Seasons'
     : p === '/lectio-terra/' ? 'Lectio Terra'

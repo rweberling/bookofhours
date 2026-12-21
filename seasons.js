@@ -1323,8 +1323,15 @@ function keepPageData() {
   const figure = body.querySelector('img[data-master]');
   let path;
   if (POST_PAGE) {
+    // On the home page the canonical address is the site's; the post's own
+    // page is named on <body> (scripts/build_today.py).
     const canonical = document.querySelector('link[rel="canonical"]');
-    path = canonical ? new URL(canonical.href).pathname : window.location.pathname;
+    path = document.body.dataset.home
+      || (canonical ? new URL(canonical.href).pathname : window.location.pathname);
+  } else if (document.body.dataset.home || DAY_PAGE) {
+    // The home page, or a day page without a card (a coming essay's
+    // placeholder): the page's own address.
+    path = document.body.dataset.home || `/days/${DAY_PAGE}/`;
   } else {
     const entry = season && season.entries && season.entries.find(e => e.id === currentEntryId);
     path = entry && entry.page

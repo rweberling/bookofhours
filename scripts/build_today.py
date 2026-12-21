@@ -27,6 +27,16 @@ Two files, whose addresses never change:
                     and today.json's "card.for" names that day, so the
                     address always loads.
 
+And the home page, index.html (since 21 December 2026, Ryan: Today is the
+way in; the Hours moved to hours/): the day's own page as readers see it
+(its card and week, or its essay, or a coming essay's placeholder; with
+none, the latest day's), with the site's own head (partials/home-head.html:
+its description, the emblem's link-preview card, the citation tags) and
+the project's sentence above it. A small script at the top forwards the
+Hours' old addresses (/?r=…&i=…, /?block=…, /#wander) to /hours/, and a
+reader whose own date differs from Boston's to their day
+(seasons.html?day=MM-DD, which goes on to its page).
+
 The title, description and alt text are the ones the day's own page (or
 the essay's) gives its link preview, read from that page, so this runs
 after build_days.py and build_lectio_pages.py. Like year.xml, it is built
@@ -180,6 +190,70 @@ def build(as_of, book=None):
     return json.dumps(out, ensure_ascii=False, indent=2) + '\n', source
 
 
+HOME_PAGE = ROOT / 'index.html'
+HOME_HEAD = ROOT / 'partials' / 'home-head.html'
+SENTENCE = ('The Earthly Book of Hours is a year of nature, art, and literature, one day at a time: '
+            'a new species or natural phenomenon for each day, accompanied by a historical image and '
+            'a literary or scientific reading, and a weekly in-depth essay.')
+# What the day's own page says about itself in its head, which the home
+# page says about the site instead.
+OWN_HEAD = re.compile(
+    r'<meta name="(?:description|robots|application-name|author|citation_[a-z_]+|DC\.type)" content="[^"]*">\n?'
+    r'|<meta (?:property|name)="(?:og|twitter):[^"]+" content="[^"]*">\n?'
+    r'|<link rel="(?:canonical|site\.standard\.document)" href="[^"]*">\n?'
+    r'|<title>[^<]*</title>\n?'
+    r'|<script type="application/ld\+json">.*?</script>\n?', re.S)
+FORWARD = """<script>
+/* The home page (scripts/build_today.py). The Hours' old addresses go on
+   to the Hours; a reader whose date isn't Boston's goes on to their own day. */
+(function () {
+  var q = new URLSearchParams(location.search), h = location.hash;
+  if (q.has('r') || q.has('i') || q.has('block') || h === '#wander') {
+    location.replace('/hours/' + location.search + h);
+    return;
+  }
+  var d = new Date();
+  var key = String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  if (key !== '%s') location.replace('/seasons.html?day=' + key + (q.has('preview') ? '&preview' : '') + h);
+})();
+</script>
+"""
+
+
+def home_source(as_of, book):
+    """(the built page the home page is made from, its own path) for the day."""
+    key = as_of.strftime('%m-%d')
+    essay = book.essay_on(as_of)
+    if key not in book.days and essay:
+        return ROOT / essay['page'] / 'index.html', '/' + essay['page']
+    for back in range(0, 60):
+        k = (as_of - timedelta(days=back)).strftime('%m-%d')
+        page = ROOT / 'days' / k / 'index.html'
+        if page.exists() and 'http-equiv="refresh"' not in page.read_text(encoding='utf-8')[:3000]:
+            return page, f'/days/{k}/'
+    return ROOT / 'seasons.html', '/seasons.html'
+
+
+def home(as_of, book=None):
+    """index.html for the day."""
+    book = book or Book()
+    source, path = home_source(as_of, book)
+    t = source.read_text(encoding='utf-8')
+    t = re.sub(r'<!-- Built by [^>]*-->\n', '', t, count=1)
+    t = t.replace('<head>\n', '<head>\n<!-- Built by scripts/build_today.py from today\'s page, '
+                  + path + ', and partials/home-head.html; edit those, not this. -->\n', 1)
+    if '<base href="/">' not in t:
+        t = t.replace('<head>\n', '<head>\n<base href="/">\n', 1)
+    t = OWN_HEAD.sub('', t)
+    t = t.replace('</head>', HOME_HEAD.read_text(encoding='utf-8')
+                  + FORWARD % as_of.strftime('%m-%d') + '</head>', 1)
+    t = re.sub(r'<body([^>]*)>', lambda m: f'<body{m.group(1)} data-home="{path}">', t, count=1)
+    t = t.replace('<p class="publication-name">The Earthly Book of Hours</p>',
+                  '<p class="publication-name">The Earthly Book of Hours</p>\n'
+                  f'  <p class="home-sentence">{SENTENCE}</p>', 1)
+    return t
+
+
 def card_bytes(source):
     """card.jpg from its source: a day's card as it is; an essay's figure
     (a web copy) as a JPEG, 1200 px wide at most."""
@@ -213,6 +287,8 @@ def stale():
     have = CARD.read_bytes() if CARD.exists() else None
     if want is not None and want != have:
         due.append('today/card.jpg')
+    if not HOME_PAGE.exists() or HOME_PAGE.read_text(encoding='utf-8') != home(day):
+        due.append('index.html')
     return due
 
 
@@ -223,7 +299,7 @@ def main():
     args = ap.parse_args()
     if args.check:
         due = stale()
-        print('today/ is out of date: ' + ', '.join(due) if due else 'today/ is up to date')
+        print('today/ is out of date: ' + ', '.join(due) if due else 'today/ and index.html are up to date')
         return 1 if due else 0
     text, source = build(args.as_of or today())
     OUT.mkdir(exist_ok=True)
@@ -235,6 +311,10 @@ def main():
         if not CARD.exists() or CARD.read_bytes() != data:
             CARD.write_bytes(data)
             print('today/card.jpg written')
+    page = home(args.as_of or today())
+    if not HOME_PAGE.exists() or HOME_PAGE.read_text(encoding='utf-8') != page:
+        HOME_PAGE.write_text(page, encoding='utf-8')
+        print('index.html written')
     return 0
 
 

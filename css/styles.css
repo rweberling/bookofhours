@@ -300,6 +300,20 @@ body::before {
   width: 100%;
 }
 
+/* The home page's sentence, under the masthead (scripts/build_today.py;
+   Ryan, 21 December 2026): what the book is, in one line. */
+.home-sentence {
+  font-family: var(--font-text);
+  font-style: italic;
+  font-size: 15px; line-height: 1.55;
+  color: var(--ink-faint);
+  text-align: center;
+  max-width: 34em;
+  margin: -12px auto 22px;
+  padding: 0 8px;
+  transition: color 3s ease;
+}
+
 /* ── The band under the Hours masthead ───────────────────────────
    drawHoursBand() in hours.js. It stands where the ornament does on
    other pages and opens Wander the Hours. By night the gold is near the

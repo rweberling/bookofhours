@@ -16,7 +16,7 @@
                their records, for the file name ([] for none): a
                person's name (shortened to the surname) or
                { name, whole: true } for a name kept whole
-     path      the page's own address from the site root ("/?r=…&i=…")
+     path      the page's own address from the site root ("/hours/?r=…&i=…")
      print     prints the page (a function), or null
      printPdf  true where the printout can be drawn as a PDF, for an
                iPhone's home-screen app, which can't print (Hours,

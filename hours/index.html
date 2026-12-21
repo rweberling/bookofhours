@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- shared:head, from partials/head.html (run scripts/build_shared.py); edit it there -->
+<!-- Security (steward's review, 18 December 2026; trimmed 20 December at
+     Ryan's word). GitHub Pages can't send headers, so the policy rides
+     here, first in the head. Only the parts that never need upkeep: no
+     plugins, and no <base> pointing off the site. It lists no outside
+     hosts, so a new embed or service needs no change here. -->
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" href="/images/emblemicon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/emblemicon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/emblemicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/emblemicon/favicon-16x16.png">
+<link rel="shortcut icon" href="/images/emblemicon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/emblemicon/apple-touch-icon.png">
+<link rel="manifest" href="/images/emblemicon/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Lectio Terra" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The Year" href="/year.xml">
+<meta name="apple-mobile-web-app-title" content="Earthly Hours">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<!-- Analytics, on earthlyhours.com only: a copy served anywhere else (a
+     local test server, say) counts nothing.
+     Cloudflare Web Analytics: cookieless page counts. Runs alongside the
+     Google tag for now, to compare the two. (If the site is ever proxied
+     through Cloudflare, turn off its automatic setup, or visits count twice.)
+     Google tag (gtag.js); display_mode tells home-screen visits from browser ones. -->
+<script>
+  // The site maker's own visits: opening any page with ?me marks this
+  // browser (?notme unmarks it). Its visits then go to Google Analytics as
+  // internal traffic, which the Internal traffic data filter leaves out,
+  // and Cloudflare's counter, which has no such filter, isn't loaded at
+  // all (Ryan, 8 December 2026). The mark is in localStorage, which Safari
+  // clears after about a week away, as it does the analytics cookie.
+  var earthlyMe = false;
+  try {
+    var query = new URLSearchParams(location.search);
+    if (query.has('me')) localStorage.setItem('earthlyhours-me', '1');
+    if (query.has('notme')) localStorage.removeItem('earthlyhours-me');
+    if (query.has('me') || query.has('notme')) {
+      query.delete('me'); query.delete('notme');
+      history.replaceState(history.state, '', location.pathname + (query.toString() ? '?' + query : '') + location.hash);
+    }
+    earthlyMe = localStorage.getItem('earthlyhours-me') === '1';
+  } catch (e) {}
+  if (/(^|\.)earthlyhours\.com$/.test(location.hostname)) {
+    [earthlyMe ? null : ['https://static.cloudflareinsights.com/beacon.min.js', { cfBeacon: '{"token": "512cda5e961b4191b6f08cbcb80fc315"}' }],
+     ['https://www.googletagmanager.com/gtag/js?id=G-P4407N365M', {}]].filter(Boolean).forEach(function (item) {
+      var script = document.createElement('script');
+      script.async = true; script.src = item[0];
+      Object.keys(item[1]).forEach(function (key) { script.dataset[key] = item[1][key]; });
+      document.head.appendChild(script);
+    });
+  }
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var gaSettings = {
+    display_mode: (window.matchMedia('(display-mode: standalone)').matches
+      || window.navigator.standalone === true) ? 'standalone' : 'browser'
+  };
+  if (earthlyMe) gaSettings.traffic_type = 'internal';
+  gtag('config', 'G-P4407N365M', gaSettings);
+</script>
+<!-- /shared:head -->
+ 
+<meta name="description" content="The Hours: the day in eight watches, each with its own image and reading, from The Earthly Book of Hours, a year of nature, art, and literature, one day at a time.">
+<meta name="application-name" content="The Earthly Book of Hours">
+<meta name="author" content="Ryan Weberling">
+<meta property="og:title" content="The Hours — The Earthly Book of Hours">
+<meta property="og:description" content="The day in eight watches, each with its own image and reading.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Earthly Book of Hours">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://earthlyhours.com/images/emblemicon/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The emblem of The Earthly Book of Hours: an engraved sundial, its band of hours beneath a radiant sun.">
+<meta property="og:url" content="https://earthlyhours.com/hours/">
+<link rel="canonical" href="https://earthlyhours.com/hours/">
+<title>The Hours — The Earthly Book of Hours</title>
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+ 
+<!-- shared:frame, from partials/frame.html (run scripts/build_shared.py); edit it there -->
+<div class="outer-frame"></div>
+<div class="corner corner-tl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-tr">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-bl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-br">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<!-- /shared:frame -->
+
+<div class="transition-veil" id="veil"></div>
+
+<!-- ═══════════════════════════════════════════════
+ LIGHTBOX — must be in the HTML before the script
+════════════════════════════════════════════════ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Expanded image view" aria-modal="true">
+ <img id="lightbox-img" src="" alt="">
+ <p class="lightbox-caption" id="lightbox-caption"></p>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+ MAIN PAGE CONTENT
+════════════════════════════════════════════════ -->
+<main class="page keepsake-frame hours-page">
+ <p class="publication-name">The Earthly Book of Hours</p>
+
+ <!-- The day as a ruled line, midnight to midnight: the watch in gold,
+      ✦ for now, ◆ for noon. Drawn by drawHoursBand() in hours.js; it
+      opens Wander the Hours. -->
+ <button class="hours-band" id="hours-band" type="button"><svg viewBox="0 6 420 30" aria-hidden="true"></svg></button>
+
+ <!-- The watch and its hours, then the time; the time is left out while
+      wandering, when the page shows another watch than now's. -->
+ <p class="block-subtitle hours-subtitle"><span id="block-subtitle"></span><span id="clock-wrap"><span class="hour-sep" aria-hidden="true">✦</span><span class="clock-time" id="clock-time"></span></span></p>
+ <h1 class="block-name hours-title"><button class="pane-link" id="block-name" type="button" aria-describedby="block-name-hint"></button></h1>
+ <span class="visually-hidden" id="block-name-hint">Open Wander the Hours</span>
+ <!-- The 24 named hours (HOUR_NAMES in hours.js) are set aside for now:
+      still written here, not shown. -->
+ <span class="hour-name" id="hour-name" hidden></span>
+ <!-- The date, and the weather beside it when any is set. -->
+ <p class="date-line"><span class="date-long" id="date-long"></span><span class="date-short" id="date-short"></span><span class="weather-line" id="weather-line" hidden></span></p>
+
+ <!-- On wide screens the image and the reading face each other, as an
+      open book's two pages (.hours-spread); on narrower ones they stack. -->
+<!-- For readers and crawlers without JavaScript, which fills in the hour. -->
+ <noscript>
+ <div class="content-block">
+ <p><em>The Earthly Book of Hours</em> (<em>Horae Terrenae</em>) is a daily primer of art, literature, and ecology: a contemplative archive of images, readings, and natural phenomena for observing the day and finding yourself in it.</p>
+ <p>The Hours divide the day into eight three-hour blocks: Void, Hush, Chorus, Transit, Fulcrum, Doldrums, Convivium and Denouement. Each holds a selection of artistic and scientific images, readings drawn from literature, philosophy and other domains, a list of natural phenomena occurring around that time, and a brief poetic statement, or versicle. This page shows the current hour, and needs JavaScript to do so.</p>
+ <p><a href="/hours-incipit.html">The Hours: Incipit</a> ✦ <a href="/seasons-incipit.html">The Seasons</a> ✦ <a href="/weather-incipit.html">The Weather</a> ✦ <a href="/about.html">About</a> ✦ <a href="/sources.html">Sources</a></p>
+ </div>
+ </noscript>
+ <div class="hours-spread">
+ <div class="image-frame-outer">
+ <div class="image-frame">
+ <div class="image-inner" id="image-inner"></div>
+ <p class="image-caption" id="image-caption"></p>
+ </div>
+ </div>
+ 
+<div class="quote-block" aria-live="polite">
+ <span class="quote-mark">&ldquo;</span>
+ <p class="quote-text" id="quote-text"></p>
+ <p class="quote-attribution" id="quote-attr"></p>
+ </div>
+ </div>
+
+<div class="turn-the-page" id="reading-actions">
+ <span class="ttp-bracket">[</span>
+ <button class="page-action" id="turn-the-page" aria-label="Load another reading">turn the page</button>
+ <span class="ttp-sep" aria-hidden="true">|</span>
+ <button class="page-action" id="keep-page" aria-label="Keep this page: save it as an image, copy its link, or print it">keep this page</button>
+ <span class="ttp-bracket">]</span>
+</div>
+
+ <!-- A rule in the hand of the band above (drawRules() in shared.js). -->
+ <svg class="drawn-rule" viewBox="0 0 520 24" aria-hidden="true"></svg>
+
+ <div class="phenomena">
+ <p class="phenomena-list" id="phenomena-list"></p>
+ </div>
+
+ <!-- A pause within the hour's notes: three ✦ set as an asterism. -->
+ <p class="asterism" aria-hidden="true"><span>✦</span><span>✦<span class="asterism-gap"></span>✦</span></p>
+ <div class="versicle" id="versicle"></div>
+
+ <p class="keepsake-stamp print-only">
+ Kept from The Earthly Book of Hours · <span id="print-block-name"></span><br><span id="print-timestamp"></span>
+ </p>
+
+ <footer class="page-footer">
+ <div class="rule-ornament" style="max-width:260px; margin-bottom:0;" aria-hidden="true">
+ <div class="line"></div>
+ <div class="diamond"></div>
+ <div class="line"></div>
+ </div>
+ <div class="diamond"></div>
+ <div class="line"></div>
+ </div>
+ <div class="colophon" id="colophon-wrap">
+ <p id="colophon-almanac"></p>
+ <a class="season-emblem-link" href="/seasons.html#wander" aria-label="Wander the Seasons"><svg class="season-emblem" id="season-emblem" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg></a>
+ </div>
+
+ </footer>
+</main>
+
+<!-- ═══════════════════════════════════════════════
+ FOOTER NAV BAR
+════════════════════════════════════════════════ -->
+<!-- shared:nav, from partials/nav.html (run scripts/build_shared.py); edit it there -->
+<nav class="site-nav" id="site-nav">
+  <a class="nav-today" href="/">Today</a>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-hours-trigger">The Hours</button>
+    <div class="nav-hours-menu" id="nav-hours-menu">
+      <a href="/hours-incipit.html">Incipit</a>
+      <a class="active" href="/hours/">The Current Hour</a>
+      <button class="wander-btn" id="wander-open">Wander the Hours</button>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-weather-trigger">The Weather</button>
+    <div class="nav-hours-menu" id="nav-weather-menu">
+      <a href="/weather-incipit.html">Incipit</a>
+      <a href="/weather.html">The Current Weather</a>
+      <a href="/weather.html#wander">Wander the Weather</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-seasons-trigger">The Seasons</button>
+    <div class="nav-hours-menu" id="nav-seasons-menu">
+      <a href="/seasons-incipit.html">Incipit</a>
+      <a href="/seasons.html#wander">Wander the Seasons</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <a href="/about.html">About</a>
+  <span class="nav-divider">✦</span>
+  <a href="/sources.html">Sources</a>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-projects-trigger">The Scriptorium</button>
+    <div class="nav-hours-menu nav-end-menu" id="nav-projects-menu">
+      <a href="#letters">Letters from Otherwise</a>
+      <a href="/catalogue.html">The Catalogue</a>
+      <a href="/editions.html">Editions &amp; Subscriptions</a>
+      <a href="https://otherwise.dfos.com" target="_blank" rel="noopener">Otherwise on DFOS <span class="ext-arrow" aria-hidden="true">↗</span></a>
+      <button class="install-btn" id="install-btn" type="button">Add to Home Screen</button>
+      <p class="install-tip" id="install-tip"></p>
+    </div>
+  </div>
+</nav>
+<!-- /shared:nav -->
+
+
+ <!-- ═══════════════════════════════════════════════
+ WANDER THE HOURS PANE
+════════════════════════════════════════════════ -->
+<div class="wander-pane" id="wander-pane" role="dialog" aria-label="The Hours" aria-modal="true">
+ <button class="wander-close" id="wander-close" aria-label="Close">✦ &nbsp;Close</button>
+
+ <p class="wander-heading">The Hours</p>
+ <p class="wander-subheading">Each day is divided into eight watches</p>
+
+ <div class="wander-dial-wrap" aria-hidden="true">
+ <svg id="wander-dial" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+ <g class="dial-hand" id="dial-hand">
+ <line x1="120" y1="101" x2="120" y2="34"
+ stroke="currentColor" stroke-width="0.75" opacity="0.6"/>
+ <circle cx="120" cy="36" r="2.5" fill="currentColor" opacity="0.5"/>
+ </g>
+ </svg>
+ </div>
+ <p class="wander-dial-caption" id="wander-dial-caption"></p>
+ <p class="dial-legend" id="wander-dial-legend" aria-hidden="true"></p>
+
+ <div class="wander-grid" id="wander-grid"></div>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- ═══════════════════════════════════════════════
+ SCRIPT
+════════════════════════════════════════════════ -->
+<script type="module" src="dfos-siwd.js"></script>
+<script src="shared.js"></script>
+<script src="atmosphere.js"></script>
+<script src="hours.js"></script>
+<script src="keep.js"></script>
+
+<script src="nav.js"></script>
+ 
+</body>
+</html>

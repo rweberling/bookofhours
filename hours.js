@@ -861,7 +861,7 @@ function keepPageData() {
     kind: 'hours',
     title: currentBlockName || '',
     names: [currentQuote && currentQuote.author, ...(currentImage ? currentImage.credit.keep : [])],
-    path: '/?' + params,
+    path: '/hours/?' + params,
     print: printKeepsake,
     printPdf: true,
     imageMaster: currentImage && currentImage.src,

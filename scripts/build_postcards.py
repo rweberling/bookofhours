@@ -374,7 +374,7 @@ def build(row, rows=()):
     else:
         body = '''  <article class="content-block postcard-note">
     <p>This card is still being prepared. Its image, citation and links will appear here soon.</p>
-    <p><a href="/index.html">Return to the current hour</a></p>
+    <p><a href="/hours/">Return to the current hour</a></p>
   </article>'''
         description = 'A postcard from The Earthly Book of Hours.'
     robots = '' if ready and row['status'] not in ('draft', 'unlisted') else '  <meta name="robots" content="noindex">\n'

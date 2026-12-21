@@ -719,7 +719,7 @@ def compose_hour(c, day, watch, reading, image):
     """The hour's post: the watch's name and the names of the reading and
     picture, the link that reopens the pairing, and the card (drawn
     later, by hour_card.js) with alt text that holds the reading."""
-    path = f'/?r={reading["id"]}&i={image["id"]}'
+    path = f'/hours/?r={reading["id"]}&i={image["id"]}'
     shown_link = 'earthlyhours.com' + path
     author = c.author(reading['id']) or plain(reading['citation'].get('display', '')).split(',')[0]
     creator = creator_names(image)

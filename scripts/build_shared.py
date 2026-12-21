@@ -33,7 +33,7 @@ Write links in partials/ as plain file names (about.html, not
     get links starting with /, so they work from anywhere on the site.
   - In the menu, the dropdown item for the page you're on is highlighted
     (class="active"), e.g. The Current Season on seasons.html.
-  - In the menu, on each section's own page (index.html, seasons.html,
+  - In the menu, on each section's own page (hours/index.html, seasons.html,
     weather.html), its Wander item becomes a button that opens the pane
     in place and reads "Sign in to wander" until the visitor signs in
     with DFOS (see nav.js). Elsewhere it stays a link to that page's
@@ -66,28 +66,38 @@ def block(name):
 
 # Each section's page, its Wander item, and the id its script listens on.
 WANDER = {
-    'index.html': ('Wander the Hours', 'wander-open'),
+    'hours/index.html': ('Wander the Hours', 'wander-open'),
     'seasons.html': ('Wander the Seasons', 'season-wander-open'),
     'weather.html': ('Wander the Weather', 'weather-wander-open'),
 }
+
+# A page's own address in the menu, where it isn't its file name.
+MENU_HREF = {'hours/index.html': 'hours/'}
+
+# index.html, the home page, is built whole each day by
+# scripts/build_today.py from the day's own page, its menu included; it
+# is left alone here.
+BUILT_ELSEWHERE = {'index.html'}
 
 
 def absolute_links(page):
     """Pages that may be served from another address, or that sit in a
     folder, need /-rooted links."""
-    return page == '404.html' or page.startswith(('c/', 'id/'))
+    return page == '404.html' or page.startswith(('c/', 'id/', 'hours/'))
 
 
 def adjust_nav(nav, page):
     # Highlight this page's own item, but only inside the dropdowns:
     # About and Sources sit in the bar itself and stay as they are.
+    href = MENU_HREF.get(page, page)
+
     def mark(menu):
-        return menu.group(0).replace(f'<a href="{page}">', f'<a class="active" href="{page}">')
+        return menu.group(0).replace(f'<a href="{href}">', f'<a class="active" href="{href}">')
     nav = re.sub(r'<div class="nav-hours-menu".*?</div>', mark, nav, flags=re.S)
 
     if page in WANDER:
         label, button_id = WANDER[page]
-        link = f'<a href="{page}#wander">{label}</a>'
+        link = f'<a href="{href}#wander">{label}</a>'
         button = f'<button class="wander-btn" id="{button_id}">{label}</button>'
         assert link in nav, f'partials/nav.html has no {link}'
         nav = nav.replace(link, button)
@@ -106,7 +116,9 @@ def render(name, page=''):
 
 def pages():
     """Every page that carries a shared piece, as paths from the site root."""
-    for path in sorted(ROOT.glob('*.html')) + sorted((ROOT / 'c').glob('**/index.html')):
+    for path in sorted(ROOT.glob('*.html')) + [ROOT / 'hours' / 'index.html'] + sorted((ROOT / 'c').glob('**/index.html')):
+        if path.relative_to(ROOT).as_posix() in BUILT_ELSEWHERE:
+            continue
         text = path.read_text(encoding='utf-8')
         if any(start(name) in text for name in NAMES):
             yield path.relative_to(ROOT).as_posix()

@@ -90,7 +90,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   or essay figure as its 800 px web copy, for widgets) and `today/card.jpg`, the day's
   share card or its essay's first figure, else the latest day's within a
   fortnight (`card.for` says which); built for Boston's date and moved on
-  daily with `year.xml`; never move or rename them), `build_sitemap.py`
+  daily with `year.xml`; never move or rename them; it also builds the
+  home page, `index.html`, for the same day: see "The pages"), `build_sitemap.py`
   (each page with its open-rights pictures, read from the image metadata
   that `scripts/image_ld.py` writes on record, day and essay pages for
   Google Images; essays' dateModified is kept in
@@ -187,8 +188,30 @@ Read `data/README.md` first: it explains every file and field. The essentials:
 
 ## The pages
 
-- The Hours page is `index.html` + `hours.js` (there is no hours.html).
-  `?block=hush` (etc.) forces an hour.
+- The home page, `index.html`, is Today (Ryan, 21 December 2026: the
+  way in, in place of the Hours): today's day page as readers see it (its
+  card and week, the essay on its day, a coming essay's placeholder, or
+  the latest day), under the project's sentence, with the site's own head
+  (`partials/home-head.html`: description, link-preview card, citation
+  tags, site verification). `build_today.py` builds it for Boston's date
+  and the Syndicate workflow moves it on each day; never edit it by hand.
+  Its first script forwards the Hours' old addresses (`/?r=…&i=…`,
+  `/?block=…`, `/#wander`) to `/hours/`, and a reader on another date to
+  their own day. The project's sentence: "The Earthly Book of Hours is a
+  year of nature, art, and literature, one day at a time: a new species
+  or natural phenomenon for each day, accompanied by a historical image
+  and a literary or scientific reading, and a weekly in-depth essay."
+- The Hours page is `hours/index.html` + `hours.js` (since 21 December
+  2026; `<base href="/">`, links root-absolute). `?block=hush` (etc.)
+  forces an hour.
+- The menu (`partials/nav.html`): Today (a plain link to `/`) · The Hours
+  · The Weather · The Seasons (Incipit · Wander the Seasons; Wander lists
+  every essay) · About · Sources · The Scriptorium. Wander is open to
+  everyone: the DFOS gate is off (`DFOS_GATE = false` in `nav.js`, Ryan,
+  21 December 2026); the sign-in, key-holder code, `dfos-siwd.js` and the
+  Worker are kept as they were, so turning it back on is that one word
+  (`?gate=preview` shows it in one browser). The plan this follows is
+  "Front door and offer (plan)" in Site Project Notes.
 - Weighting lives in `shared.js` (`pickAtmosphereAware`, one lean for
   both pages): weather matches and the current season lean the picks
   (season tags only add weight, ×3). On the Hours page only the first
@@ -206,7 +229,7 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   each linking to its page or shop, and `calendar.html` is the
   calendar's own page (earthlyhours.com/calendar, with a link card),
   sold there through the Stripe payment link; DFOS stays offered too.
-  Editions & Subscriptions is unchanged for now. The Seasons menu's middle item is "Today".
+  Editions & Subscriptions is unchanged for now.
 - "keep this page" (`keep.js`) is on the Hours, Weather and Seasons
   pages (and the post pages). It opens a pane, made by `keep.js`, with
   the page drawn as a card on a canvas (wide 1200×630 or tall
@@ -216,8 +239,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   draw: Hours (image 4:3, reading), Weather (the picture filling the
   card, the reading on its card) or Seasons (species, first figure
   whole, the headnote's opening, the readers). Links: Hours
-  `/?r=<reading>&i=<image>` (reopened in its watch, held as if wandered
-  to), Weather `weather.html?r=…&i=…`, Seasons the post's own page, or
+  `/hours/?r=<reading>&i=<image>` (reopened in its watch, held as if
+  wandered to; the old `/?r=…` still forwards there), Weather `weather.html?r=…&i=…`, Seasons the post's own page, or
   the day's (`/days/MM-DD/`; a day keeps as the Hours do, image and
   reading, and the same card is the day page's link preview).
   Print is the page's own printout. The iPhone home-screen app can't
@@ -307,7 +330,7 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   line each: the card's subject, or the essay; Ryan, 23 November 2026), and The
   Essays (each card's writers and figure makers, "words" and "images";
   no images line where no maker is named), with "Sign in to wander"
-  under that heading. The
+  under that heading until 21 December 2026, when the gate went off. The
   cards and essays also go out a day at a time in the year's feed,
   `year.xml`.
 - Three clocks (the working plan, 13 November 2026; to revisit as the

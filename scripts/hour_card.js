@@ -14,7 +14,7 @@
    names them ("Winter ✦ overcast · cold · 38°").
 
    Opens the Hours page (served from this checkout) at
-   /?block=<watch>&r=<reading>&i=<image>, waits for that reading and
+   /hours/?block=<watch>&r=<reading>&i=<image>, waits for that reading and
    image, and draws the wide card (1200×630, at 2×) exactly as "keep
    this page" would, in that watch's colours. scripts/syndicate.py runs
    it for "the hour" stream. Needs Playwright (NODE_PATH) and Chromium. */
@@ -82,7 +82,7 @@ function browserPath() {
         typeof currentWeatherImage !== 'undefined' && currentWeatherImage && currentWeatherImage.id === i &&
         currentWeatherReading && currentWeatherReading.id === r, [reading, image], {timeout: 30000});
     } else {
-      await page.goto(`${base}/?block=${watch}&r=${reading}&i=${image}`, {waitUntil: 'load'});
+      await page.goto(`${base}/hours/?block=${watch}&r=${reading}&i=${image}`, {waitUntil: 'load'});
       await page.waitForFunction(([r, i]) =>
         typeof currentQuote !== 'undefined' && currentQuote && currentQuote.id === r &&
         currentImage && currentImage.id === i, [reading, image], {timeout: 30000});

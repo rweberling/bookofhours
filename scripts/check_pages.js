@@ -153,7 +153,7 @@ const load = name => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${name}
 
   // The section pages: no script errors, and the divider even in its row.
   if (!wanted.length) {
-    for (const url of ['/', '/weather.html', '/seasons.html']) {
+    for (const url of ['/', '/hours/', '/weather.html', '/seasons.html']) {
       for (const width of [1000, 390]) {
         const {page, errors} = await open(url, width);
         await page.waitForTimeout(800);
@@ -170,6 +170,18 @@ const load = name => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${name}
         if (gaps && Math.abs(gaps[0] - gaps[1]) > 1) fail(`${url} at ${width}px`, `divider sits ${gaps[0]} px / ${gaps[1]} px from its words`);
         await page.close();
       }
+    }
+  }
+
+  // The Hours' old addresses (before 21 December 2026 the Hours were the
+  // home page): keep cards, Bluesky posts and the hour links still reach them.
+  if (!wanted.length) {
+    for (const [from, to] of [['/?block=hush', '/hours/?block=hush'], ['/#wander', '/hours/'],
+                              ['/?r=r-0001&i=i-0001', '/hours/?r=r-0001&i=i-0001']]) {
+      const {page} = await open(from);
+      const landed = new URL(page.url());
+      if (landed.pathname + landed.search !== to) fail(from, `went to ${landed.pathname}${landed.search}, not ${to}`);
+      await page.close();
     }
   }
 

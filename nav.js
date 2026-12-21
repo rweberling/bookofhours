@@ -11,8 +11,13 @@ Include on every page after the nav HTML.
    false: everyone can choose.
    That's the only change either way: sign-in itself (dfos-siwd.js)
    stays in place, so turning the gate back on is this one word.
+   Off since 21 December 2026 (Ryan: Wander open to everyone, as the
+   one way to browse the essays); all of the sign-in and key-holder
+   code below, the DFOS client (dfos-siwd.js) and the Worker are kept
+   as they were, for turning it back on. ?gate=preview still shows it
+   in one browser.
 ────────────────────────────────────────────────────────────────── */
-let DFOS_GATE = true;
+let DFOS_GATE = false;
 
 // Preview: ?gate=preview on any page turns the gate on in this browser
 // only, to try sign-in before everyone gets it; ?gate=off turns it back
@@ -179,7 +184,7 @@ syncWanderLock(lock.wanderGrid, lock.dataset.intent);
 });
 
 /* ── Overlay pane close (Wander, Season, Weather panes) ───────────
-   Each pane lives on its own page now — wander-pane on index.html,
+   Each pane lives on its own page now — wander-pane on hours/index.html,
    season-pane on seasons.html, weather-pane on weather.html — and
    whichever one is present gets wired up here.
    Wander-the-Hours' hold duration (how long a picked block stays put
