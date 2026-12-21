@@ -398,7 +398,13 @@ async function init() {
       wanderHour = sharedPick.block.startHour;
     }
     render(blocks, true);
-    openWanderIfHashed();
+    // nav.js (which defines it) loads after this script; the collection
+    // can arrive first, so wait for the page's scripts to have all run.
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', () => openWanderIfHashed(), {once: true});
+    } else {
+      openWanderIfHashed();
+    }
     blocksRef = blocks;
     
     // Shares atmosphere.js's one 60s heartbeat instead of running a second,
