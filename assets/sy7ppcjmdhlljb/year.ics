@@ -1390,7 +1390,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lt-0038@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20271213
+DTSTART;VALUE=DATE:20261213
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Bay Scallop
 DESCRIPTION:Argopecten irradians\n\nFringed with 30 to 40 radiant blue eyes
@@ -1428,20 +1428,6 @@ DESCRIPTION:An annual bird-census\n\n“It is not many years ago that sport
  ds and woods on the…”\n\nWords: Frank M. Chapman\, 1900 · Image: Bird
  -Lore\, 1901\n\nRead the day: https://earthlyhours.com/days/12-15/
 URL:https://earthlyhours.com/days/12-15/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0038-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261215
-SUMMARY:Lectio Terra: Bay Scallop
-DESCRIPTION:Argopecten irradians\n\nFringed with 30 to 40 radiant blue eyes
- \, the bay scallop (Argopecten irradians) is famous among the bivalves for
-  its ability to both see and swim (gifts it shares with its many scallop c
- ousins). Each…\n\nWith Augustus A. Gould and W.G. Binney\, Fred Mather\,
-  Anne Waldman.\n\nRead the essay: https://earthlyhours.com/lectio-terra/at
- lantic-bay-scallop/
-URL:https://earthlyhours.com/lectio-terra/atlantic-bay-scallop/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1517,7 +1503,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lt-0039@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20271221
+DTSTART;VALUE=DATE:20261221
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Snowy Owl
 DESCRIPTION:Bubo scandiacus\n\nLike Orion\, the snowy owl is a winter wande
@@ -1540,19 +1526,6 @@ DESCRIPTION:Dies crescentes\n\n“Likewise\, days may wax Whilst the nights
  omes the…”\n\nWords: Lucretius\, 0054 · Image: NASA EPIC Team\, 2025\
  n\nRead the day: https://earthlyhours.com/days/12-22/
 URL:https://earthlyhours.com/days/12-22/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0039-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261222
-SUMMARY:Lectio Terra: Snowy Owl
-DESCRIPTION:Bubo scandiacus\n\nLike Orion\, the snowy owl is a winter wande
- rer. Coming from the arctic top of our planet\, where the continents conve
- rge into ice\, this fierce\, adorable raptor scours our more temperate lan
- dscape for…\n\nWith Mabel Osgood Wright\, Mary Oliver\, Duane Niatum.\n\
- nRead the essay: https://earthlyhours.com/lectio-terra/snowy-owl/
-URL:https://earthlyhours.com/lectio-terra/snowy-owl/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

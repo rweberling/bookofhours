@@ -16,10 +16,11 @@ Every day of the book's year is an all-day event that repeats each year:
              days/MM-DD/ (Ryan, 28 November 2026: a pointer to
              the page, not the whole card).
   an essay   a Lectio Terra post on the day it was first published, then
-             every year from the next on its fixed day, the same day
-             unless another was pinned (weeks.essay_day; the Seasons page
-             keeps the same rule): its subject's second name, the opening
-             of its headnote, its readers, and its page.
+             every year on the same day; or, where another day was pinned
+             (weeks.essay_day; the Seasons page keeps the same rule), on
+             that day every year from its first (Ryan, 22 December 2026):
+             its subject's second name, the opening of its headnote, its
+             readers, and its page.
   the year's eve, 20 December, outside the weeks, unless a card stands
              on that day (the Solstice Eve card, from 2026).
   an essay ahead  a placeholder on each coming essay's Sunday, from the
@@ -102,6 +103,10 @@ def event(uid, start, summary_text, description, url, repeat=True):
         'END:VEVENT',
     ]
     return lines
+
+
+def month_day(mmdd):
+    return tuple(map(int, mmdd.split('-')))
 
 
 def first_on_or_after(mmdd, start):
@@ -187,12 +192,22 @@ def events(config):
         name = subject_name(entry, by_subject.get(entry.get('subject')))
         first = date.fromisoformat(entry['published'])
         title, notes, url = f'Lectio Terra: {name}', essay_notes(entry, names.get(entry.get('subject'))), f'{SITE}/{entry["page"]}'
+        again = essay_day(entry)
+        if again != entry['published'][5:]:
+            # Pinned to another day (an essay out a day or two late, kept
+            # on the day it was meant for): there from its first year on,
+            # on the pinned date nearest its publication (Ryan, 22
+            # December 2026: Snowy Owl on the 21st, not the 22nd).
+            month, day = map(int, again.split('-'))
+            pinned = min((date(first.year + d, month, day) for d in (-1, 0, 1)),
+                         key=lambda x: abs((x - first).days))
+            out.append((again, event(entry['id'], pinned, title, notes, url)))
+            continue
         # Its first showing, on its publication day, then every year
-        # from the next on its fixed day (weeks.essay_day).
+        # from the next on the same day.
         out.append((entry['published'][5:], event(f'{entry["id"]}-first', first, title, notes, url,
                                                   repeat=False)))
-        again = essay_day(entry)
-        out.append((again, event(entry['id'], date(first.year + 1, *map(int, again.split('-'))),
+        out.append((again, event(entry['id'], date(first.year + 1, month_day(again)[0], month_day(again)[1]),
                                  title, notes, url)))
     published = [date.fromisoformat(e['published']) for _, e in posts(load('lectio-data'))
                  if e.get('page') and e.get('published')]
