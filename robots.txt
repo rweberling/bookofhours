@@ -43,10 +43,11 @@ Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
 # Licence terms for automated use, in RSL 1.0 (https://rslstandard.org/rsl).
 License: https://earthlyhours.com/rsl.xml
 Allow: /
-# The site's build tools and sign-in service, not pages to read.
+# The site's build tools, sign-in service and drafts, not pages to read.
 Disallow: /scripts/
 Disallow: /worker/
 Disallow: /partials/
+Disallow: /drafts/
 
 # Crawlers that gather material for AI training.
 User-agent: Amazonbot

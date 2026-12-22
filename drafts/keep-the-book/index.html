@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- A DRAFT (Ryan, 22 December 2026): Keep the Book arranged by the year, for
+     review; not linked, not indexed, not in the sitemap. The live page is
+     editions.html. Its styles are here, not in css/styles.css, until it is
+     adopted; its menu and head are copied, not kept in step by build_shared.py. -->
+<base href="/">
+<meta name="robots" content="noindex, nofollow">
+<!-- shared:head, from partials/head.html (run scripts/build_shared.py); edit it there -->
+<!-- Security (steward's review, 18 December 2026; trimmed 20 December at
+     Ryan's word). GitHub Pages can't send headers, so the policy rides
+     here, first in the head. Only the parts that never need upkeep: no
+     plugins, and no <base> pointing off the site. It lists no outside
+     hosts, so a new embed or service needs no change here. -->
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" href="/images/emblemicon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/emblemicon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/emblemicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/emblemicon/favicon-16x16.png">
+<link rel="shortcut icon" href="/images/emblemicon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/emblemicon/apple-touch-icon.png">
+<link rel="manifest" href="/images/emblemicon/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Lectio Terra" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The Year" href="/year.xml">
+<meta name="apple-mobile-web-app-title" content="Earthly Hours">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<!-- Analytics, on earthlyhours.com only: a copy served anywhere else (a
+     local test server, say) counts nothing.
+     Cloudflare Web Analytics: cookieless page counts. Runs alongside the
+     Google tag for now, to compare the two. (If the site is ever proxied
+     through Cloudflare, turn off its automatic setup, or visits count twice.)
+     Google tag (gtag.js); display_mode tells home-screen visits from browser ones. -->
+<script>
+  // The site maker's own visits: opening any page with ?me marks this
+  // browser (?notme unmarks it). Its visits then go to Google Analytics as
+  // internal traffic, which the Internal traffic data filter leaves out,
+  // and Cloudflare's counter, which has no such filter, isn't loaded at
+  // all (Ryan, 8 December 2026). The mark is in localStorage, which Safari
+  // clears after about a week away, as it does the analytics cookie.
+  var earthlyMe = false;
+  try {
+    var query = new URLSearchParams(location.search);
+    if (query.has('me')) localStorage.setItem('earthlyhours-me', '1');
+    if (query.has('notme')) localStorage.removeItem('earthlyhours-me');
+    if (query.has('me') || query.has('notme')) {
+      query.delete('me'); query.delete('notme');
+      history.replaceState(history.state, '', location.pathname + (query.toString() ? '?' + query : '') + location.hash);
+    }
+    earthlyMe = localStorage.getItem('earthlyhours-me') === '1';
+  } catch (e) {}
+  if (/(^|\.)earthlyhours\.com$/.test(location.hostname)) {
+    [earthlyMe ? null : ['https://static.cloudflareinsights.com/beacon.min.js', { cfBeacon: '{"token": "512cda5e961b4191b6f08cbcb80fc315"}' }],
+     ['https://www.googletagmanager.com/gtag/js?id=G-P4407N365M', {}]].filter(Boolean).forEach(function (item) {
+      var script = document.createElement('script');
+      script.async = true; script.src = item[0];
+      Object.keys(item[1]).forEach(function (key) { script.dataset[key] = item[1][key]; });
+      document.head.appendChild(script);
+    });
+  }
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var gaSettings = {
+    display_mode: (window.matchMedia('(display-mode: standalone)').matches
+      || window.navigator.standalone === true) ? 'standalone' : 'browser'
+  };
+  if (earthlyMe) gaSettings.traffic_type = 'internal';
+  gtag('config', 'G-P4407N365M', gaSettings);
+</script>
+<!-- /shared:head -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Keep The Earthly Book of Hours: read it free (the letters, the feeds, on your home screen), keep the year in your own calendar, or own a part of it (postcards, and the print and digital editions beginning in 2027).">
+<meta name="application-name" content="The Earthly Book of Hours">
+<meta name="author" content="Ryan Weberling">
+<meta property="og:title" content="Keep the Book — The Earthly Book of Hours">
+<meta property="og:description" content="Read it free, keep the year in your own calendar, or own a part of it: postcards, and the editions beginning in 2027.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Earthly Book of Hours">
+<meta property="og:image" content="https://earthlyhours.com/images/emblemicon/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The emblem of The Earthly Book of Hours: an engraved sundial, its band of hours beneath a radiant sun.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://earthlyhours.com/editions.html">
+<link rel="canonical" href="https://earthlyhours.com/editions.html">
+<title>Draft: Keep the Book — The Earthly Book of Hours</title>
+<link rel="stylesheet" href="/css/styles.css">
+<style>
+main .content-block.year-shop { max-width: 720px; }
+main .content-block.year-shop p.ys-intro { text-align: center; font-style: italic; color: var(--ink-faint); max-width: 32em; margin: 0 auto 36px; }
+main .content-block.year-shop .ys-turning { margin: 0 0 44px; padding-top: 30px; border-top: 0.5px solid var(--rule); }
+main .content-block.year-shop .ys-head { text-align: center; margin-bottom: 8px; }
+main .content-block.year-shop .ys-emblem { width: 34px; height: 34px; color: var(--gold); display: block; margin: 0 auto 8px; }
+main .content-block.year-shop h2.ys-name { font-family: var(--font-title); font-size: 30px; font-weight: 400; color: var(--accent); margin: 0; letter-spacing: 0; text-transform: none; }
+main .content-block.year-shop p.ys-date { font-family: var(--font-label); font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); margin: 4px 0 0; text-align: center; }
+main .content-block.year-shop p.ys-line { text-align: center; font-style: italic; color: var(--ink-faint); font-size: 16px; margin: 6px 0 20px; }
+main .content-block.year-shop a.ys-card { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto; column-gap: 28px; row-gap: 6px; color: inherit; text-decoration: none; border: none; }
+main .content-block.year-shop a.ys-card > img, main .content-block.year-shop a.ys-card > .catalogue-cards { grid-row: 1 / span 4; width: 100%; }
+main .content-block.year-shop a.ys-card > img.ys-img { aspect-ratio: 40 / 21; object-fit: cover; box-shadow: 0 1px 4px rgba(0,0,0,0.14); }
+main .content-block.year-shop .ys-practice { font-family: var(--font-reading); font-size: 17px; line-height: 1.5; color: var(--ink); }
+main .content-block.year-shop .ys-when { font-family: var(--font-label); font-size: 11.5px; letter-spacing: 0.14em; text-transform: lowercase; color: var(--accent); }
+main .content-block.year-shop .ys-facts { font-family: var(--font-text); font-size: 14.5px; line-height: 1.55; color: var(--ink-light); }
+main .content-block.year-shop .ys-buy { display: flex; align-items: baseline; gap: 16px; margin-top: 4px; }
+main .content-block.year-shop .ys-price { font-family: var(--font-title); font-size: 22px; color: var(--ink); }
+main .content-block.year-shop .ys-button { font-family: var(--font-label); font-size: 11.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); border-bottom: 0.5px solid currentColor; padding-bottom: 2px; }
+main .content-block.year-shop a.ys-card:hover .ys-button { color: var(--ink); }
+main .content-block.year-shop p.ys-workshop { text-align: center; font-style: italic; font-size: 15px; color: var(--ink-faint); margin: 18px 0 0; }
+main .content-block.year-shop .ph { font-style: normal; font-family: var(--font-label); font-size: 0.85em; letter-spacing: 0.06em; color: var(--gold); border: 0.5px dashed var(--gold); padding: 0 5px; border-radius: 3px; }
+main .content-block.year-shop .ys-thread h2.ys-name { color: var(--ink); }
+main .content-block.year-shop .ys-free { text-align: center; padding-top: 30px; border-top: 0.5px solid var(--rule); }
+main .content-block.year-shop .ys-free h2.ys-name { font-size: 24px; color: var(--ink); }
+main .content-block.year-shop .ys-free p { text-align: center; font-size: 16px; }
+main .content-block.year-shop .ys-free .sep { color: var(--gold); margin: 0 0.5em; }
+main .content-block.year-shop p.ys-aside { font-size: 14px; color: var(--ink-faint); }
+@media (max-width: 640px) { main .content-block.year-shop a.ys-card { grid-template-columns: 1fr; } main .content-block.year-shop a.ys-card > img, main .content-block.year-shop a.ys-card > .catalogue-cards { grid-row: auto; margin-bottom: 8px; } }
+main p.draft-note { text-align: center; font-family: var(--font-label); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); border: 0.5px dashed var(--accent); padding: 6px 10px; max-width: 34em; margin: 0 auto 18px; }
+</style></head>
+<body>
+
+<!-- shared:frame, from partials/frame.html (run scripts/build_shared.py); edit it there -->
+<div class="outer-frame"></div>
+<div class="corner corner-tl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-tr">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-bl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-br">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<!-- /shared:frame -->
+
+<main class="page paratext catalogue-page">
+
+  <p class="publication-name">The Earthly Book of Hours</p>
+
+  <div class="rule-ornament" aria-hidden="true">
+    <div class="line"></div>
+    <div class="lozenge">✦</div>
+    <div class="diamond"></div>
+    <div class="lozenge">✦</div>
+    <div class="line"></div>
+  </div>
+
+  <p class="draft-note">A draft for review, arranged by the year · not yet the live page</p>
+  <p class="page-kicker">The Earthly Book of Hours</p>
+  <h1 class="page-title">Keep the Book</h1>
+  <p class="page-subtitle">Read it free, keep the year, own a part of it</p>
+
+  <!-- earthlyhours.com/editions: the address printed in the editions, and
+       the one page for every way to take the book with you (Ryan, 28
+       November 2026), since 22 December 2026 "Keep the Book", in the menu
+       by that name, with the Catalogue's gallery at its head (catalogue.html
+       now forwards here). Later: an annual bundle (Ryan, 22 December 2026:
+       moving toward one; it would take the DFOS line's place), verifying an
+       edition (the signing key and DFOS identity), the list of volumes and
+       versions, downloads, and lost keys. -->
+  <article class="content-block year-shop">
+<p class="ys-intro">The book is free to read here, every hour, day, season and weather. These are the things it makes to hold, each at its place in the year.</p>
+<section class="ys-turning ys-thread">
+  <div class="ys-head"><h2 class="ys-name">Every day</h2><p class="ys-date">The thread through the year</p></div>
+  <a class="ys-card" href="/calendar.html">
+  <img class="ys-img" src="/days/12-17/card.jpg" alt="">
+  <span class="ys-practice">The day, arriving each morning in your own calendar: its subject, the opening of its reading, a link to its page.</span>
+  <span class="ys-when">Every day of the year · renews at the year’s eve</span>
+  <span class="ys-facts">All-day events for Apple, Google and Outlook calendars · new days a week or two ahead · each week’s essay on its day</span>
+  <span class="ys-buy"><span class="ys-price">$5 a year</span><span class="ys-button">Keep the year →</span></span>
+</a>
+</section>
+<section class="ys-turning">
+  <div class="ys-head"><svg class="ys-emblem" data-season="winter" viewBox="0 0 24 24" fill="none" aria-hidden="true"></svg>
+  <h2 class="ys-name">The Year’s Eve and the Winter Solstice</h2><p class="ys-date">December 20–21</p></div>
+  <p class="ys-line">The year turns at the solstice and the book’s year begins again.</p>
+  <a class="ys-card" href="https://otherwise.metalabel.com/wintersolstice26?variantId=1" target="_blank" rel="noopener">
+  <span class="offering-cards catalogue-cards">
+  <img src="/c/w26/1/1-thumb.webp" alt=""><img src="/c/w26/2/2-thumb.webp" alt=""><img src="/c/w26/3/3-thumb.webp" alt="">
+  <img src="/c/w26/4/4-thumb.webp" alt=""><img src="/c/w26/5/5-thumb.webp" alt=""></span>
+  <span class="ys-practice">For sending at the year’s turn: five cards, to keep one on a sill for the season and post the rest.</span>
+  <span class="ys-when">Winter solstice · released December 2026</span>
+  <span class="ys-facts">Five postcards · <span class="ph">size</span> · <span class="ph">paper</span> · each with a QR code to its page here · printed and posted by Metalabel</span>
+  <span class="ys-buy"><span class="ys-price"><span class="ph">$ price</span></span><span class="ys-button">Order the set ↗</span></span>
+</a><p class="ys-workshop">In the workshop · a printed calendar for the year, for the year’s eve</p>
+</section>
+<section class="ys-turning">
+  <div class="ys-head"><svg class="ys-emblem" data-season="spring" viewBox="0 0 24 24" fill="none" aria-hidden="true"></svg>
+  <h2 class="ys-name">The Spring Equinox</h2><p class="ys-date">March 20</p></div>
+  <p class="ys-line">Day and night even; the season of returns.</p>
+  <p class="ys-workshop">In the workshop · spring postcards, for the equinox</p>
+</section>
+<section class="ys-turning">
+  <div class="ys-head"><svg class="ys-emblem" data-season="summer" viewBox="0 0 24 24" fill="none" aria-hidden="true"></svg>
+  <h2 class="ys-name">The Summer Solstice</h2><p class="ys-date">June 21</p></div>
+  <p class="ys-line">The longest day.</p>
+  <p class="ys-workshop">In the workshop · the first volumes of the editions, 2027: the Hours, then one for each season, each with a digital edition that works offline</p>
+</section>
+<section class="ys-turning">
+  <div class="ys-head"><svg class="ys-emblem" data-season="autumn" viewBox="0 0 24 24" fill="none" aria-hidden="true"></svg>
+  <h2 class="ys-name">The Autumn Equinox</h2><p class="ys-date">September 22</p></div>
+  <p class="ys-line">Even again, the light going.</p>
+  <p class="ys-workshop">In the workshop · autumn postcards, for the equinox</p>
+</section>
+<section class="ys-free">
+  <h2 class="ys-name">Always free</h2>
+  <p><a href="#letters">The Letters</a>, weekly by email <span class="sep">·</span> <a href="/year.xml">The Year</a> and <a href="/feed.xml">the essays</a>, for feed readers <span class="sep">·</span> the book on your home screen</p>
+  <p class="ys-aside">The project also keeps a workshop on DFOS, in the Otherwise space, where you can become a supporter.</p>
+</section>
+</article>
+
+  <footer class="page-footer">
+    <div class="rule-ornament" style="max-width:260px; margin-bottom:0;" aria-hidden="true">
+      <div class="line"></div>
+      <div class="diamond"></div>
+      <div class="line"></div>
+    </div>
+    <p class="colophon">A project of <a href="/editions.html">Otherwise</a></p>
+  </footer>
+
+</main>
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER NAV BAR
+════════════════════════════════════════════════ -->
+<!-- shared:nav, from partials/nav.html (run scripts/build_shared.py); edit it there -->
+<nav class="site-nav" id="site-nav">
+  <a class="nav-today" href="/">Today</a>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-hours-trigger">The Hours</button>
+    <div class="nav-hours-menu" id="nav-hours-menu">
+      <a href="/hours-incipit.html">Incipit</a>
+      <a href="/hours/">The Current Hour</a>
+      <a href="/hours/#wander">Wander the Hours</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-weather-trigger">The Weather</button>
+    <div class="nav-hours-menu" id="nav-weather-menu">
+      <a href="/weather-incipit.html">Incipit</a>
+      <a href="/weather.html">The Current Weather</a>
+      <a href="/weather.html#wander">Wander the Weather</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-seasons-trigger">The Seasons</button>
+    <div class="nav-hours-menu" id="nav-seasons-menu">
+      <a href="/seasons-incipit.html">Incipit</a>
+      <a href="/seasons/">The Current Season</a>
+      <a href="/seasons.html#wander">Wander the Seasons</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <a href="/about.html">About</a>
+  <span class="nav-divider">✦</span>
+  <a href="/sources.html">Sources</a>
+  <span class="nav-divider">✦</span>
+  <a href="/editions.html">Keep the Book</a>
+</nav>
+<!-- /shared:nav -->
+
+<script src="shared.js"></script>
+<script src="atmosphere.js"></script>
+<script src="nav.js"></script>
+    
+<script>document.querySelectorAll(".ys-emblem").forEach(s => s.innerHTML = SEASON_EMBLEMS[s.dataset.season] || "");</script></body>
+</html>
