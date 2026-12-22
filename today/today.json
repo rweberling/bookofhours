@@ -1,22 +1,31 @@
 {
-  "builtFor": "2026-12-21",
-  "date": "12-21",
+  "builtFor": "2026-12-22",
+  "date": "12-22",
   "week": 1,
   "weekDates": "December 21–27",
   "season": "winter",
-  "kind": "ahead",
-  "title": "Lectio Terra: Snowy Owl",
-  "description": "This week’s essay, on Snowy Owl, comes out today, and will be on its page once it is published.",
-  "subject": null,
-  "words": null,
-  "image": null,
-  "url": "https://earthlyhours.com/days/12-21/",
-  "picture": null,
+  "kind": "card",
+  "title": "December 22: The Days Lengthen",
+  "description": "December 22 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: The Days Lengthen (Dies crescentes), in season in New England, with words by Lucretius and an image by NASA EPIC Team.",
+  "subject": {
+    "id": "ph-0017",
+    "name": "The Days Lengthen",
+    "secondName": "Dies crescentes"
+  },
+  "words": "Lucretius",
+  "image": "NASA EPIC Team",
+  "url": "https://earthlyhours.com/days/12-22/",
+  "picture": {
+    "url": "https://earthlyhours.com/images/web/days_epic_solstice_2025-800.webp",
+    "alt": "The whole Earth as a sunlit globe on black. South America is at the centre, with the white swirl of cloud over the southern ocean and the ice of Antarctica fully lit at the bottom; Africa's western bulge shows at the upper right edge, and the top of the globe, the northern hemisphere, is thinner and darker.",
+    "width": 800,
+    "height": 800
+  },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
-    "for": "12-20",
-    "alt": "December 20: Solstice Eve, the day’s card. A misty black-and-white photograph looking out to sea from a dark bank of sand: low cloud across the sky, a bright band of light on the far water, and long pale lines of surf curling toward the shore. Captioned Sunrise from Cape Cod.",
-    "page": "https://earthlyhours.com/days/12-20/"
+    "for": "12-22",
+    "alt": "December 22: The Days Lengthen, the day’s card. The whole Earth as a sunlit globe on black. South America is at the centre, with the white swirl of cloud over the southern ocean and the ice of Antarctica fully lit at the bottom; Africa's western bulge shows at the upper right edge, and the top of the globe, the northern hemisphere, is thinner and darker.",
+    "page": "https://earthlyhours.com/days/12-22/"
   },
   "credit": {
     "text": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",

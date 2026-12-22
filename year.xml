@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-21 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-22 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -8,7 +8,14 @@
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Mon, 21 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>22 December: The Days Lengthen</title>
+    <link>https://earthlyhours.com/days/12-22/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-22#2026</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_epic_solstice_2025-1600.webp&quot; alt=&quot;The whole Earth as a sunlit globe on black. South America is at the centre, with the white swirl of cloud over the southern ocean and the ice of Antarctica fully lit at the bottom; Africa&amp;#x27;s western bulge shows at the upper right edge, and the top of the globe, the northern hemisphere, is thinner and darker.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;NASA EPIC team, the Earth on the December solstice, 21 December 2025, 15:24 UTC, photographed by NASA’s EPIC camera on NOAA’s DSCOVR spacecraft, a million miles away: Antarctica wholly in the light, the north tipped away from the sun&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Likewise, days may wax&lt;br&gt;Whilst the nights wane, and daylight minished be&lt;br&gt;Whilst nights do take their augmentatiòns,&lt;br&gt;&lt;br&gt;For this it is that nights in winter time&lt;br&gt;Do linger long, ere comes the many-rayed&lt;br&gt;Round Badge of the day.&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Lucretius, translated by William Ellery Leonard, from Of the Nature of Things (1916), book V, pp. 215–216&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-22/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>20 December: Solstice Eve</title>
     <link>https://earthlyhours.com/days/12-20/</link>
@@ -92,13 +99,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-09#2026</guid>
     <pubDate>Wed, 09 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_michaux_bear_oak-1600.webp&quot; alt=&quot;A colour engraving of an oak branch with dark green, three- and five-lobed leaves, some turned to show their pale grey undersides, and a cluster of small brown acorns in scaly cups low on the stem. Beneath, the caption Bear&amp;#x27;s Oak, Quercus banisteri.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Pierre-Joseph Redouté, Bear’s Oak, Quercus banisteri, plate XXI from François André Michaux, The North American Sylva (1819), colour-printed engraving&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;It usually grows in compact masses, which are traversed with difficulty, though no higher than the waist. As the individuals which compose them are of an uniform height, they form so even a surface that at a distance the ground appears to be covered with grass instead of shrubs.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;François André Michaux, “Bear Oak,” from The North American Sylva (1819), vol. 1, p. 83&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-09/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>8 December: White Oak</title>
-    <link>https://earthlyhours.com/days/12-08/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-08#2026</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_michaux_white_oak-1600.webp&quot; alt=&quot;A botanical plate of a white oak twig: large, deeply lobed green leaves with rounded fingers, and at the base two brown acorns sitting in warty grey cups. Engraved below: White Oak, Quercus alba.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Pierre-Joseph Redouté (drawing) and Bessin (engraving), White Oak, plate 1 from François André Michaux, The North American Sylva, vol. 1 (1819), colour-printed stipple engraving&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;In the fall they change to a bright violet colour, and form an agreeable contrast with the surrounding foliage which has not yet suffered by the frost.&lt;/p&gt;&lt;p&gt;This is the only Oak on which a few of the dried leaves persist till the circulation is renewed in the spring. By this peculiarity and by the whiteness of the bark, from which it derives its name, it is easily distinguished in the winter.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;François André Michaux, “White Oak,” from The North American Sylva, vol. 1 (1819), p. 19&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-08/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
