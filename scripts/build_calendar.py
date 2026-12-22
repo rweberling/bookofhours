@@ -89,7 +89,19 @@ def fold(line):
     return '\r\n '.join(part.decode('utf-8') for part in out)
 
 
+# Every link back to the site carries ?utm_source=calendar, so analytics
+# can count, as one total, the visits that come from a subscriber tapping
+# a day in their calendar (Ryan, 22 December 2026: the trend, never who).
+CALENDAR_TAG = 'utm_source=calendar'
+
+
+def tagged(text):
+    return re.sub(re.escape(SITE) + r'/[^\s]*',
+                  lambda m: m.group(0) + ('&' if '?' in m.group(0) else '?') + CALENDAR_TAG, text)
+
+
 def event(uid, start, summary_text, description, url, repeat=True):
+    description, url = tagged(description), tagged(url)
     lines = [
         'BEGIN:VEVENT',
         f'UID:{uid}@earthlyhours.com',
@@ -125,8 +137,17 @@ def snippet(text, limit=200):
 
 
 def year_of(value):
-    m = re.search(r'\d{4}', value or '')
-    return m.group(0) if m else ''
+    """The year as a reader writes it: 1700, but 170 for 0170 and c. 55 BCE
+    for -0054~ (EDTF counts 1 BCE as year 0)."""
+    m = re.match(r'(-?)(\d{4})', value or '')
+    if not m:
+        m = re.search(r'\d{4}', value or '')
+        return m.group(0) if m else ''
+    year = int(m.group(2))
+    if not m.group(1) and year >= 1000:
+        return m.group(2)
+    text = f'{year + 1} BCE' if m.group(1) else str(year)
+    return ('c. ' if (value or '').rstrip().endswith(('~', '%')) else '') + text
 
 
 def second_name(subject):

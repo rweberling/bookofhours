@@ -139,7 +139,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   "The days, everywhere"): every card and essay as an all-day event
   repeating yearly, each day shown as soon as it is added; each event a
   pointer to its page (Ryan, 28 November 2026): the second name, the
-  reading's opening (open rights only), who and when, the link; no
+  reading's opening (open rights only), who and when, the link (tagged
+  `?utm_source=calendar`, so analytics counts the visits that come from
+  the calendar, as one total, never who; Ryan, 22 December 2026); no
   images. Each coming essay's day holds a placeholder ("Lectio Terra:
   Orion", or "this week's essay" with no subject yet) until its post is
   published, when the essay's own event takes its place (Ryan, 1 December
