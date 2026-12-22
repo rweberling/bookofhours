@@ -155,6 +155,17 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   scripts/build_calendar.py` writes it; `--path`, `--out FILE`, `--show`. The old private Worker (`workers/calendar.js`,
   calendar.earthlyhours.com) is retired. When the year is complete, the
   finished file replaces the subscription on DFOS.
+- DFOS (Ryan, 22 December 2026): Ryan's subscribers read the essays as
+  newsletters from his DFOS space. After each import, `python3
+  scripts/dfos_draft.py lt-NNNN --out <scratch>` writes the DFOS copy
+  from the built page (and, from the Substack post, the moon line and
+  the closing "From The Earthly Book of Hours" section); the session
+  uploads its images with the DFOS connector and posts it into the
+  private Drafts topic (`dfos.draftsTopic` in `data/syndication.json`,
+  never straight into Lectio Terra, whose posts notify the members),
+  records the post in `dfos.posts`, and gives Ryan its link. He moves it
+  into Lectio Terra and sends the newsletter himself (the connector
+  can't send one, or set a cover). The script's docstring has the steps.
 - Substack import: `python3 scripts/import_substack.py --fetch --write`
   takes every new post from Substack (no export needed), gives each
   "Week NN:" post its season by month, runs the rest in turn, and ends

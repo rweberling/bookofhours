@@ -855,5 +855,11 @@
       { "date": "2027-01-24", "subject": "" }
     ]
   },
-  "imagesFeed": { "since": "2026-12-04" }
+  "imagesFeed": { "since": "2026-12-04" },
+  "dfos": {
+    "space": "space_8red996vvcvnankvh34tnv",
+    "topic": "topic_e3atrknrnzrc3382483844",
+    "draftsTopic": "topic_9494ffdafa348dfcvn92z6",
+    "posts": { "lt-0039": "post_zkcfhv23dt69399hav2tk4" }
+  }
 }
