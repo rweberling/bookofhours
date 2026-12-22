@@ -1515,14 +1515,17 @@ URL:https://earthlyhours.com/days/12-20/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:essay-ahead-20261221@earthlyhours.com
+UID:lt-0039@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261221
+DTSTART;VALUE=DATE:20271221
+RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Snowy Owl
-DESCRIPTION:This week's Lectio Terra essay: Snowy Owl. It comes out on this
-  day and takes this place in the calendar once it is published.\n\nIts day
- : https://earthlyhours.com/days/12-21/
-URL:https://earthlyhours.com/days/12-21/
+DESCRIPTION:Bubo scandiacus\n\nLike Orion\, the snowy owl is a winter wande
+ rer. Coming from the arctic top of our planet\, where the continents conve
+ rge into ice\, this fierce\, adorable raptor scours our more temperate lan
+ dscape for…\n\nWith Mabel Osgood Wright\, Mary Oliver\, Duane Niatum.\n\
+ nRead the essay: https://earthlyhours.com/lectio-terra/snowy-owl/
+URL:https://earthlyhours.com/lectio-terra/snowy-owl/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1537,6 +1540,19 @@ DESCRIPTION:Dies crescentes\n\n“Likewise\, days may wax Whilst the nights
  he many-rayed…”\n\nWords: Lucretius\, 0054 · Image: NASA EPIC Team\, 
  2025\n\nRead the day: https://earthlyhours.com/days/12-22/
 URL:https://earthlyhours.com/days/12-22/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lt-0039-first@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:Lectio Terra: Snowy Owl
+DESCRIPTION:Bubo scandiacus\n\nLike Orion\, the snowy owl is a winter wande
+ rer. Coming from the arctic top of our planet\, where the continents conve
+ rge into ice\, this fierce\, adorable raptor scours our more temperate lan
+ dscape for…\n\nWith Mabel Osgood Wright\, Mary Oliver\, Duane Niatum.\n\
+ nRead the essay: https://earthlyhours.com/lectio-terra/snowy-owl/
+URL:https://earthlyhours.com/lectio-terra/snowy-owl/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1594,17 +1610,6 @@ DESCRIPTION:Blizzard Warning\n\n“...A DANGEROUS WINTER STORM APPROACHING
  LL COMBINE…”\n\nWords: National Weather Service\, 2010 · Image: 2010\
  n\nRead the day: https://earthlyhours.com/days/12-26/
 URL:https://earthlyhours.com/days/12-26/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:essay-ahead-20261227@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261227
-SUMMARY:Lectio Terra: White Pine
-DESCRIPTION:This week's Lectio Terra essay: White Pine. It comes out on thi
- s day and takes this place in the calendar once it is published.\n\nIts da
- y: https://earthlyhours.com/days/12-27/
-URL:https://earthlyhours.com/days/12-27/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
