@@ -744,7 +744,10 @@ def subject_page(col, sid):
     about = (f'{s["name"]}' + (f' ({latin})' if latin else '') + f' in {BOOK}, a daily primer of art, '
              f'literature and ecology: {has}.')
     ld['description'] = about
-    ld['subjectOf'] = [{'@type': 'Article', 'name': e['title'], 'url': f'{SITE}/{e["page"]}'} for e in posts if e.get('page')]
+    # The essay by reference (its own page holds the whole Article), so
+    # search engines don't read a bare name and link as an incomplete one.
+    ld['subjectOf'] = [{'@id': f'{SITE}/{e["page"]}', 'name': e['title'], 'url': f'{SITE}/{e["page"]}'}
+                       for e in posts if e.get('page')]
     return escape(s['name']), s['name'], '\n\n'.join(b for b in body if b), ld, {'description': about, 'way': way}
 
 

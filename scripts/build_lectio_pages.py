@@ -206,6 +206,7 @@ def json_ld(entry, subject, url, image, description='', modified=None):
     data = {
         '@context': 'https://schema.org',
         '@type': 'Article',
+        '@id': url,
         'headline': f'Lectio Terra: {subject_name(entry, subject)}',
         'name': entry['title'],
         'alternativeHeadline': tagline(entry) or None,
