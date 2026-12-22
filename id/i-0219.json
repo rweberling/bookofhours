@@ -63,7 +63,8 @@
         "@id": "https://earthlyhours.com/id/sp-0050/",
         "id": "sp-0050",
         "name": "American Hop-hornbeam",
-        "scientific": "Ostrya virginiana"
+        "scientific": "Ostrya virginiana",
+        "wikidata": "Q1489573"
       }
     ],
     "edition": {

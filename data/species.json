@@ -495,7 +495,10 @@
     "hashtags": ["americanchestnut", "chestnut", "trees"],
     "gloss": {
       "text": "<em>Castanea</em> is Latin for the chestnut, from Greek <em>kastanea</em>; <em>dentata</em> is “toothed”, for the sharp, hooked teeth along the edges of its long leaves."
-    }
+    },
+    "wikidata": "Q468698",
+    "gbif": "5333230",
+    "inaturalist": "49186"
   },
   {
     "id": "sp-0046",
@@ -509,7 +512,10 @@
         "label": "Isidore of Seville, <em>Etymologies</em> 12.2.21",
         "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Isidore/12*.html"
       }
-    }
+    },
+    "wikidata": "Q81056",
+    "gbif": "2439838",
+    "inaturalist": "43794"
   },
   {
     "id": "sp-0047",
@@ -523,7 +529,10 @@
         "label": "Michaux, <em>The North American Sylva</em> (1819), p. 82",
         "url": "https://archive.org/details/northamericansyl01michin/page/n137/mode/1up"
       }
-    }
+    },
+    "wikidata": "Q1017264",
+    "gbif": "2878190",
+    "inaturalist": "130737"
   },
   {
     "id": "sp-0048",
@@ -537,7 +546,10 @@
         "label": "Eaton, <em>The Ferns of North America</em> (1879), p. 258",
         "url": "https://archive.org/details/fernsofnorthamer01eato/page/n339/mode/1up"
       }
-    }
+    },
+    "wikidata": "Q7226975",
+    "gbif": "2651098",
+    "inaturalist": "54412"
   },
   {
     "id": "sp-0049",
@@ -551,7 +563,10 @@
         "label": "Kalm, <em>Travels into North America</em> (1770), p. 192",
         "url": "https://archive.org/details/bim_eighteenth-century_travels-into-north-ameri_kalm-pehr_1770_1/page/n207/mode/1up"
       }
-    }
+    },
+    "wikidata": "Q3331585",
+    "gbif": "3169001",
+    "inaturalist": "64544"
   },
   {
     "id": "sp-0050",
@@ -565,7 +580,10 @@
         "label": "Hough, <em>The American Woods</em>, Part II (1888), p. 31",
         "url": "https://archive.org/details/americanwoodsexh02hougrich/page/n44/mode/1up"
       }
-    }
+    },
+    "wikidata": "Q1489573",
+    "gbif": "5332289",
+    "inaturalist": "54771"
   },
   {
     "id": "sp-0051",
@@ -579,7 +597,10 @@
         "label": "Beutenmüller, “The Species of <em>Holcaspis</em> and Their Galls” (1909), p. 30",
         "url": "https://archive.org/details/bulletin-american-museum-natural-history-26-029-045/page/n1/mode/1up"
       }
-    }
+    },
+    "wikidata": "Q14497600",
+    "gbif": "1309645",
+    "inaturalist": "447171"
   },
   {
     "id": "sp-0052",
@@ -593,7 +614,10 @@
         "label": "Sowerby and Smith, <em>English Botany</em>, vol. 3 (1794), plate 173",
         "url": "https://archive.org/details/b28775557_0003/page/n123/mode/1up"
       }
-    }
+    },
+    "wikidata": "Q248744",
+    "gbif": "2607708",
+    "inaturalist": "119778"
   },
   {
     "id": "sp-0053",
@@ -607,7 +631,10 @@
         "label": "Forbush, <em>A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts</em> (1912), p. 268",
         "url": "https://archive.org/details/historyofgamebir1912forb/page/n303/mode/1up"
       }
-    }
+    },
+    "wikidata": "Q62359",
+    "gbif": "2481743",
+    "inaturalist": "3856"
   },
   {
     "id": "sp-0054",
@@ -621,7 +648,10 @@
         "label": "Havill, Vieira and Salom, <em>Biology and Control of Hemlock Woolly Adelgid</em> (USDA Forest Service, 2016), p. 6",
         "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/HWA-FHTET-2014-05.pdf"
       }
-    }
+    },
+    "wikidata": "Q5712309",
+    "gbif": "2049739",
+    "inaturalist": "61513"
   },
   {
     "id": "sp-0055",
@@ -635,6 +665,26 @@
         "label": "Clute, <em>Our Ferns in Their Haunts</em> (1901), p. 204",
         "url": "https://archive.org/details/ourfernsintheirh00clut/page/n295/mode/1up"
       }
-    }
+    },
+    "wikidata": "Q3007914",
+    "gbif": "5274950",
+    "inaturalist": "54411"
+  },
+  {
+    "id": "sp-0056",
+    "name": "Snowy Owl",
+    "scientific": "Bubo scandiacus",
+    "rank": "species",
+    "hashtags": ["snowyowl", "owls", "birds"],
+    "gloss": {
+      "text": "<em>Bubo</em>, the Latin name of the eagle-owl; <em>scandiacus</em>, “of Scandinavia”, from Linnaeus’s <em>Strix scandiaca</em>. Wright knew it as <em>Nyctea nyctea</em>, from the Greek <em>nýx</em>, “night”, and by its other name, Arctic Owl: “a winter visitor”, breeding “from Labrador northward”.",
+      "source": {
+        "label": "Wright, <em>Birdcraft</em> (1897), p. 213",
+        "url": "https://archive.org/details/birdcraftfield00wrig/page/213/mode/1up"
+      }
+    },
+    "wikidata": "Q170177",
+    "gbif": "5959143",
+    "inaturalist": "144594"
   }
 ]

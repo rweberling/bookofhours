@@ -52,7 +52,8 @@
         "@id": "https://earthlyhours.com/id/sp-0045/",
         "id": "sp-0045",
         "name": "American Chestnut",
-        "scientific": "Castanea dentata"
+        "scientific": "Castanea dentata",
+        "wikidata": "Q468698"
       }
     ],
     "edition": {

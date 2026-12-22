@@ -63,7 +63,8 @@
         "@id": "https://earthlyhours.com/id/sp-0052/",
         "id": "sp-0052",
         "name": "Reindeer Lichen",
-        "scientific": "Cladonia rangiferina"
+        "scientific": "Cladonia rangiferina",
+        "wikidata": "Q248744"
       }
     ],
     "edition": {

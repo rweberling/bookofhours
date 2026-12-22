@@ -4926,5 +4926,35 @@
     "issued": "1855",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": { "internetArchive": "mobot31753000619954", "openlibrary": "OL6958238M" }
+  },
+  {
+    "id": "e-0283",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "type": "book",
+    "title": "Birdcraft: A Field Book of Two Hundred Song, Game, and Water Birds",
+    "contributors": [{ "id": "a-mabel-osgood-wright", "name": "Mabel Osgood Wright", "role": "author" }],
+    "publisher": "The Macmillan Company",
+    "issued": "1903",
+    "original-date": "1897",
+    "identifiers": { "internetArchive": "birdcraftfield00wrig" }
+  },
+  {
+    "id": "e-0284",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "type": "article",
+    "title": "White Owl Flies Into and Out of the Field",
+    "container": "The New Yorker",
+    "contributors": [{ "id": "a-mary-oliver", "name": "Mary Oliver", "role": "author" }],
+    "issued": "1989-01-02"
+  },
+  {
+    "id": "e-0285",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "type": "book",
+    "title": "Drawings of the Song Animals",
+    "contributors": [{ "id": "a-duane-niatum", "name": "Duane Niatum", "role": "author" }],
+    "publisher": "Holy Cow! Press",
+    "issued": "1996",
+    "original-date": "1985"
   }
 ]

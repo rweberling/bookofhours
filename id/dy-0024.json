@@ -13,7 +13,8 @@
       "@id": "https://earthlyhours.com/id/sp-0046/",
       "id": "sp-0046",
       "name": "American Beaver",
-      "scientific": "Castor canadensis"
+      "scientific": "Castor canadensis",
+      "wikidata": "Q81056"
     },
     "reading": {
       "@id": "https://earthlyhours.com/id/r-0161/",

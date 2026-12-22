@@ -5052,5 +5052,76 @@
         }
       ]
     }
+  },
+  {
+    "id": "r-0207",
+    "shownIn": "seasons",
+    "text": "<p>The Snowy Owl is one of the dramatic figures of the winter landscape, and appears like a personification of Boreas himself, coming to superintend the arranging of his snow-drapery. This Owl usually precedes or follows a severe northeasterly storm, and when the snow has ceased, and you go down the lane to the marsh meadows, breaking your own path, the Buntings and Shore Larks are already about searching for the few spears of seeded grass that are not beaten down.</p><p></p><p>The incoming tide in the creek breaks the thin ice into cakes that lie one over another like transparent shingles on the banks; the flats are hidden by plates of burnished silver, and the Gulls hover over the long bar. […] </p><p></p><p>The oak island is edged with silver birches that stretch marshward like whitened poles for holding some great nets. Low down in one of them sits a motionless white figure. Is it a Barred Owl, frozen and snow covered? No! it swoops rapidly in a circle, and seizes a hapless Bunting, and you expect to see the snow fall in powder from its wings, but it returns to its perch white-flaked as before, and you know that you are face to face with the Snowy Owl, — the bird whose ghostly shape furnishes material for supernatural tales told by the humble onion-growers whose cabins touch the marshes.</p><p></p><p>The Snowy Owl is a great mouser and a skilful fisherman, only devouring birds casually.</p>",
+    "citation": {
+      "display": "Mabel Osgood Wright. From “<a href=\"https://archive.org/details/birdcraftfield00wrig/page/214/mode/2up\" rel=\"noopener\" target=\"_blank\">Snowy Owl: </a><em><a href=\"https://archive.org/details/birdcraftfield00wrig/page/214/mode/2up\" rel=\"noopener\" target=\"_blank\">Nyctea nyctea</a></em>.” 1897. <em>Birdcraft: A Field Book of Two Hundred Song, Game, and Water Birds. </em>New York: The Macmillan Company, 1903. 214-215.",
+      "edition": "e-0283",
+      "title": "Snowy Owl: Nyctea nyctea",
+      "written": "1897",
+      "locator": {
+        "page": "214–215",
+        "url": "https://archive.org/details/birdcraftfield00wrig/page/214/mode/2up",
+        "label": "Internet Archive"
+      },
+      "bibliography": "Wright, Mabel Osgood. \"Snowy Owl: <em>Nyctea nyctea</em>.\" <em>Birdcraft: A Field Book of Two Hundred Song, Game, and Water Birds</em>, The Macmillan Company, 1903, pp. 214–215."
+    },
+    "lectio": { "post": "lt-0039", "place": 1 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0056"]
+    }
+  },
+  {
+    "id": "r-0208",
+    "shownIn": "seasons",
+    "text": "Coming down<br>out of the freezing sky<br>with its depths of light,<br>like an angel,<br>or a buddha with wings,<br>it was beautiful<br>and accurate,<br>striking the snow and whatever was there<br>with a force that left the imprint<br>of the tips of its wings —<br>five feet apart — and the grabbing<br>thrust of its feet,<br>and the indentation of what had been running<br>through the white valleys<br>of the snow —<br><br>and then it rose, gracefully,<br>and flew back to the frozen marshes,<br>to lurk there,<br>like a little lighthouse,<br>in the blue shadows […]",
+    "citation": {
+      "display": "Mary Oliver. From “<a href=\"https://www.newyorker.com/magazine/1989/01/02/white-owl-flies-into-and-out-of-the-field\" rel=\"noopener\" target=\"_blank\">White Owl Flies Into and Out of the Field</a>.” <em>The New Yorker</em> (January 2, 1989). Rpt. <em>House of Light</em>. Boston: Beacon, 1990.",
+      "edition": "e-0284",
+      "title": "White Owl Flies Into and Out of the Field",
+      "locator": {
+        "url": "https://www.newyorker.com/magazine/1989/01/02/white-owl-flies-into-and-out-of-the-field",
+        "label": "The New Yorker"
+      },
+      "bibliography": "Oliver, Mary. \"White Owl Flies Into and Out of the Field.\" <em>The New Yorker</em>, 2 Jan. 1989. Reprinted in <em>House of Light</em>, Beacon, 1990."
+    },
+    "lectio": { "post": "lt-0039", "place": 2 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0056"]
+    },
+    "display": { "verse": true }
+  },
+  {
+    "id": "r-0209",
+    "shownIn": "seasons",
+    "text": "His head a swivel of round glances,<br>his eyes a deeper yellow than the winter sun,<br>he wonders if the spot two hundred feet away<br>is a mouse on the crawl from mud hole<br>to deer-grass patch.<br><br>An hour of wind and sleet whips the air,<br>nothing darts or passes but the river underground.<br>A North Pole creature shows us how to last.<br>The wind ruffles his feathers from crown to claw<br><br>while he gazes into zeroes the salt-slick rain.",
+    "citation": {
+      "display": "Duane Niatum. From “<a href=\"https://www.poetryfoundation.org/poems/53728/snowy-owl-near-ocean-shores\" rel=\"noopener\" target=\"_blank\">Snowy Owl Near Ocean Shores</a>.” The Chariton Review 11.2 (Fall 1985). Rpt. <em>Drawings of the Song Animals. </em>Duluth, Minnesota: Holy Cow! Press, 1996.",
+      "edition": "e-0285",
+      "title": "Snowy Owl Near Ocean Shores",
+      "written": "1985",
+      "locator": {
+        "url": "https://www.poetryfoundation.org/poems/53728/snowy-owl-near-ocean-shores",
+        "label": "Poetry Foundation"
+      },
+      "bibliography": "Niatum, Duane. \"Snowy Owl Near Ocean Shores.\" <em>Drawings of the Song Animals</em>, Holy Cow! Press, 1996. First published in <em>The Chariton Review</em>, vol. 11, no. 2, 1985."
+    },
+    "lectio": { "post": "lt-0039", "place": 3 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0056"]
+    },
+    "display": { "verse": true }
   }
 ]

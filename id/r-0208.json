@@ -1,0 +1,100 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0208/",
+  "id": "r-0208",
+  "shownIn": "seasons",
+  "citation": {
+    "display": "Mary Oliver. From “<a href=\"https://www.newyorker.com/magazine/1989/01/02/white-owl-flies-into-and-out-of-the-field\" rel=\"noopener\" target=\"_blank\">White Owl Flies Into and Out of the Field</a>.” <em>The New Yorker</em> (January 2, 1989). Rpt. <em>House of Light</em>. Boston: Beacon, 1990.",
+    "edition": {
+      "id": "e-0284",
+      "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+      "type": "article",
+      "title": "White Owl Flies Into and Out of the Field",
+      "container": "The New Yorker",
+      "contributors": [
+        {
+          "id": "a-mary-oliver",
+          "name": "Mary Oliver",
+          "role": "author"
+        }
+      ],
+      "issued": "1989-01-02"
+    },
+    "title": "White Owl Flies Into and Out of the Field",
+    "locator": {
+      "url": "https://www.newyorker.com/magazine/1989/01/02/white-owl-flies-into-and-out-of-the-field",
+      "label": "The New Yorker"
+    },
+    "bibliography": "Oliver, Mary. \"White Owl Flies Into and Out of the Field.\" <em>The New Yorker</em>, 2 Jan. 1989. Reprinted in <em>House of Light</em>, Beacon, 1990."
+  },
+  "lectio": {
+    "post": "lt-0039",
+    "place": 2
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0056"
+    ]
+  },
+  "display": {
+    "verse": true
+  },
+  "firstLine": "Coming down …",
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0056/",
+        "id": "sp-0056",
+        "name": "Snowy Owl",
+        "scientific": "Bubo scandiacus",
+        "wikidata": "Q170177"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0284/",
+      "id": "e-0284",
+      "name": "White Owl Flies Into and Out of the Field"
+    },
+    "post": {
+      "id": "lt-0039",
+      "title": "Week 1: Snowy Owl (Mabel Osgood Wright, Mary Oliver, Duane Niatum)",
+      "published": "2026-12-22",
+      "url": "https://earthlyhours.com/lectio-terra/snowy-owl/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0237/",
+        "id": "i-0237",
+        "name": "John James Audubon, Snowy Owl, plate 121"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0238/",
+        "id": "i-0238",
+        "name": "Jeannie Snowball, Ookpik"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0207/",
+        "id": "r-0207",
+        "name": "Mabel Osgood Wright, “Snowy Owl: Nyctea nyctea”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0209/",
+        "id": "r-0209",
+        "name": "Duane Niatum, “Snowy Owl Near Ocean Shores”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0239/",
+        "id": "i-0239",
+        "name": "Edward Lear, Snowy Owl"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

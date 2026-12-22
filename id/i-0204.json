@@ -64,7 +64,8 @@
         "@id": "https://earthlyhours.com/id/sp-0049/",
         "id": "sp-0049",
         "name": "Bayberry",
-        "scientific": "Morella pensylvanica"
+        "scientific": "Morella pensylvanica",
+        "wikidata": "Q3331585"
       }
     ],
     "edition": {

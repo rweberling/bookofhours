@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0285/",
+  "id": "e-0285",
+  "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+  "type": "book",
+  "title": "Drawings of the Song Animals",
+  "contributors": [
+    {
+      "id": "a-duane-niatum",
+      "name": "Duane Niatum",
+      "role": "author"
+    }
+  ],
+  "publisher": "Holy Cow! Press",
+  "issued": "1996",
+  "original-date": "1985",
+  "citedBy": [
+    "r-0209"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0209/",
+        "id": "r-0209",
+        "name": "Duane Niatum, “Snowy Owl Near Ocean Shores”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

@@ -1,0 +1,89 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0237/",
+  "id": "i-0237",
+  "shownIn": "seasons",
+  "file": "images/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-1-ec1dd75f613b.jpeg",
+  "caption": "John James Audubon and Robert Havell. <em>Snowy owl : Strix nyctea, Linn. Male, 1, female, 2. c.1 v.2 plate 121</em>. From John James Audubon and Robert Havell. <em>The Birds of America. </em>London: Published by the author, 1831.",
+  "lectio": {
+    "post": "lt-0039",
+    "place": 1
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0056"
+    ]
+  },
+  "display": {
+    "size": [
+      463,
+      717
+    ]
+  },
+  "alt": "Audubon’s hand-coloured engraving of two snowy owls on a broken, lichened tree against a dark night sky: the nearly pure white male perched above, the larger female below, barred all over in brown, both with round yellow eyes.",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "pin": {
+    "title": "Snowy owls: Audubon’s Birds of America, plate 121, 1831",
+    "about": "A pale male and a barred female snowy owl perched on a dead tree under a stormy night sky, from Audubon and Havell’s Birds of America."
+  },
+  "title": "Snowy Owl, plate 121",
+  "date": "1831",
+  "creator": {
+    "id": "a-john-james-audubon",
+    "name": "John James Audubon",
+    "wikidata": "Q182882"
+  },
+  "bibliography": "Audubon, John James, and Robert Havell. <em>Snowy Owl: Strix nyctea, Linn. Male, 1, Female, 2</em>. Plate 121. <em>The Birds of America</em>, vol. 2, published by the author, 1831.",
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0056/",
+        "id": "sp-0056",
+        "name": "Snowy Owl",
+        "scientific": "Bubo scandiacus",
+        "wikidata": "Q170177"
+      }
+    ],
+    "post": {
+      "id": "lt-0039",
+      "title": "Week 1: Snowy Owl (Mabel Osgood Wright, Mary Oliver, Duane Niatum)",
+      "published": "2026-12-22",
+      "url": "https://earthlyhours.com/lectio-terra/snowy-owl/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0238/",
+        "id": "i-0238",
+        "name": "Jeannie Snowball, Ookpik"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0207/",
+        "id": "r-0207",
+        "name": "Mabel Osgood Wright, “Snowy Owl: Nyctea nyctea”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0208/",
+        "id": "r-0208",
+        "name": "Mary Oliver, “White Owl Flies Into and Out of the Field”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0209/",
+        "id": "r-0209",
+        "name": "Duane Niatum, “Snowy Owl Near Ocean Shores”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0239/",
+        "id": "i-0239",
+        "name": "Edward Lear, Snowy Owl"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

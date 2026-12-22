@@ -5298,6 +5298,90 @@
         }
       ]
     },
+    "images/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-1-ec1dd75f613b.jpeg": {
+      "bytes": 56418,
+      "width": 463,
+      "height": 717,
+      "sha256": "016abdd73ef5a3453c8994c42204ac6816e69f2045f67d40962efa5e65b39c3a",
+      "settings": "89e48fac760f",
+      "credit": "d23e23b49deb",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-1-ec1dd75f613b-800.webp",
+          "width": 463,
+          "height": 717,
+          "bytes": 46342
+        },
+        {
+          "file": "images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-1-ec1dd75f613b-1600.webp",
+          "width": 463,
+          "height": 717,
+          "bytes": 46342
+        },
+        {
+          "file": "images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-1-ec1dd75f613b-2400.webp",
+          "width": 463,
+          "height": 717,
+          "bytes": 46342
+        }
+      ]
+    },
+    "images/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-2-f0887cfb1146.jpeg": {
+      "bytes": 43247,
+      "width": 564,
+      "height": 768,
+      "sha256": "70dfe25ebcb2d59a31826a86414e955051c3e412f9d2f9bd3291bd5319ee7aa5",
+      "settings": "89e48fac760f",
+      "credit": "d23e23b49deb",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-2-f0887cfb1146-800.webp",
+          "width": 564,
+          "height": 768,
+          "bytes": 31214
+        },
+        {
+          "file": "images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-2-f0887cfb1146-1600.webp",
+          "width": 564,
+          "height": 768,
+          "bytes": 31214
+        },
+        {
+          "file": "images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-2-f0887cfb1146-2400.webp",
+          "width": 564,
+          "height": 768,
+          "bytes": 31214
+        }
+      ]
+    },
+    "images/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-3-27fe9758d09f.jpeg": {
+      "bytes": 620178,
+      "width": 1456,
+      "height": 2212,
+      "sha256": "e62c674d22edbedabb3d8cea7ffae1c5e81b058ef5116db46253676a6e8607f1",
+      "settings": "89e48fac760f",
+      "credit": "d23e23b49deb",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-3-27fe9758d09f-800.webp",
+          "width": 800,
+          "height": 1215,
+          "bytes": 151154
+        },
+        {
+          "file": "images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-3-27fe9758d09f-1600.webp",
+          "width": 1456,
+          "height": 2212,
+          "bytes": 615080
+        },
+        {
+          "file": "images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-3-27fe9758d09f-2400.webp",
+          "width": 1456,
+          "height": 2212,
+          "bytes": 615080
+        }
+      ]
+    },
     "images/transit_abbott.jpg": {
       "bytes": 194717,
       "width": 1297,

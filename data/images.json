@@ -7264,5 +7264,93 @@
       "seasons": ["winter"],
       "species": ["sp-0055"]
     }
+  },
+  {
+    "id": "i-0237",
+    "shownIn": "seasons",
+    "file": "images/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-1-ec1dd75f613b.jpeg",
+    "caption": "John James Audubon and Robert Havell. <em>Snowy owl : Strix nyctea, Linn. Male, 1, female, 2. c.1 v.2 plate 121</em>. From John James Audubon and Robert Havell. <em>The Birds of America. </em>London: Published by the author, 1831.",
+    "lectio": { "post": "lt-0039", "place": 1 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0056"]
+    },
+    "display": {
+      "size": [463, 717]
+    },
+    "alt": "Audubon’s hand-coloured engraving of two snowy owls on a broken, lichened tree against a dark night sky: the nearly pure white male perched above, the larger female below, barred all over in brown, both with round yellow eyes.",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "pin": {
+      "title": "Snowy owls: Audubon’s Birds of America, plate 121, 1831",
+      "about": "A pale male and a barred female snowy owl perched on a dead tree under a stormy night sky, from Audubon and Havell’s Birds of America."
+    },
+    "title": "Snowy Owl, plate 121",
+    "date": "1831",
+    "creator": { "id": "a-john-james-audubon", "name": "John James Audubon", "wikidata": "Q182882" },
+    "bibliography": "Audubon, John James, and Robert Havell. <em>Snowy Owl: Strix nyctea, Linn. Male, 1, Female, 2</em>. Plate 121. <em>The Birds of America</em>, vol. 2, published by the author, 1831."
+  },
+  {
+    "id": "i-0238",
+    "shownIn": "seasons",
+    "file": "images/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-2-f0887cfb1146.jpeg",
+    "caption": "<a href=\"https://collections.musee-mccord-stewart.ca/en/objects/details/72286\" rel=\"noopener\" target=\"_blank\">Ookpik</a> (circa 1963-1968). Jeannie Snowball. Ringed seal fur, cotton thread, hide.",
+    "lectio": { "post": "lt-0039", "place": 2 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0056"]
+    },
+    "display": {
+      "size": [564, 768]
+    },
+    "alt": "Ookpik, a small owl figure sewn from pale grey-brown sealskin fur: a big round head with two brown leather eyes and a leather beak, a short body, and fringed leather feet.",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "title": "Ookpik",
+    "date": "1963/1968",
+    "creator": { "id": "a-jeannie-snowball", "name": "Jeannie Snowball" },
+    "bibliography": "Snowball, Jeannie. <em>Ookpik</em>. Circa 1963–1968. Ringed seal fur, cotton thread, hide. McCord Stewart Museum, Montreal.",
+    "links": [
+      {
+        "role": "cited",
+        "label": "McCord Stewart Museum",
+        "url": "https://collections.musee-mccord-stewart.ca/en/objects/details/72286"
+      }
+    ]
+  },
+  {
+    "id": "i-0239",
+    "shownIn": "seasons",
+    "file": "images/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-3-27fe9758d09f.jpeg",
+    "caption": "“<a href=\"https://archive.org/details/birdsEuropeIGoul/page/43/mode/2up\" rel=\"noopener\" target=\"_blank\">Snowy Owl</a>.” From John Gould. <em>The Birds of Europe, Vol. 1: Raptores. </em>London: Published by the author, 1837.",
+    "lectio": { "post": "lt-0039", "place": 3 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0056"]
+    },
+    "display": {
+      "size": [576, 875]
+    },
+    "alt": "A hand-coloured lithograph of two snowy owls on a bare branch, drawn by Edward Lear: a white male facing out with round yellow eyes, and behind him a female heavily barred in black, looking back over her shoulder. Lettered Snowy Owl, Strix Nyctea, Surnia Nyctea.",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "pin": {
+      "title": "Snowy owls: Edward Lear’s lithograph for Gould’s Birds of Europe, 1837",
+      "about": "A white male and a black-barred female snowy owl on a bare branch, drawn by Edward Lear for John Gould’s Birds of Europe."
+    },
+    "title": "Snowy Owl",
+    "date": "1837",
+    "creator": { "id": "a-edward-lear", "name": "Edward Lear" },
+    "bibliography": "Lear, Edward. \"Snowy Owl.\" In John Gould, <em>The Birds of Europe</em>, vol. 1: <em>Raptores</em>, published by the author, 1837.",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/birdsEuropeIGoul/page/43/mode/2up"
+      }
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/import_substack.py",
-  "generatedAt": "2026-12-16T01:24:04+00:00",
+  "generatedAt": "2026-12-22T05:09:57+00:00",
   "seasons": {
     "spring": [
       {
@@ -4032,6 +4032,111 @@
             {
               "from": "r-0204",
               "text": "This is a beautiful sight in an aquarium, where they dance about like castanets played by an invisible hand."
+            }
+          ]
+        }
+      },
+      {
+        "id": "lt-0039",
+        "aliases": [
+          "week-1-snowy-owl-mabel-osgood-wright"
+        ],
+        "postId": "227720726.week-1-snowy-owl-mabel-osgood-wright",
+        "season": "winter",
+        "title": "Week 1: Snowy Owl (Mabel Osgood Wright, Mary Oliver, Duane Niatum)",
+        "subtitle": "Migrating white predator--but adorable!--of the snowy barrens",
+        "published": "2026-12-22",
+        "day": "12-21",
+        "canonicalUrl": "https://laurentia.substack.com/p/week-1-snowy-owl-mabel-osgood-wright",
+        "images": [
+          {
+            "src": "images/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-1-ec1dd75f613b.jpeg",
+            "alt": "Week 1: Snowy Owl (Mabel Osgood Wright, Mary Oliver, Duane Niatum)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!AWsf!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81207cf3-43ec-4de0-8d52-f8544e05e27b_463x717.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-2-f0887cfb1146.jpeg",
+            "alt": "Week 1: Snowy Owl (Mabel Osgood Wright, Mary Oliver, Duane Niatum)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!Wn1E!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb038c1e5-ad66-498f-a8b3-3d9f376dc55f_564x768.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-3-27fe9758d09f.jpeg",
+            "alt": "Week 1: Snowy Owl (Mabel Osgood Wright, Mary Oliver, Duane Niatum)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!So7D!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa0b2ef7c-8bb3-4b60-b957-7432793da847_1840x2796.jpeg"
+          }
+        ],
+        "body": [
+          {
+            "image": "i-0237"
+          },
+          {
+            "heading": "Headnote",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0115",
+            "blocks": [
+              0,
+              3
+            ]
+          },
+          {
+            "image": "i-0238"
+          },
+          {
+            "writing": "w-0115",
+            "blocks": [
+              3,
+              4
+            ]
+          },
+          {
+            "heading": "Readings",
+            "tag": "h2"
+          },
+          {
+            "reading": "r-0207"
+          },
+          {
+            "reading": "r-0208"
+          },
+          {
+            "reading": "r-0209"
+          },
+          {
+            "heading": "Supplementum",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0116",
+            "blocks": [
+              0,
+              1
+            ]
+          },
+          {
+            "image": "i-0239"
+          }
+        ],
+        "page": "lectio-terra/snowy-owl/",
+        "subject": "sp-0056",
+        "syndication": {
+          "hashtags": [
+            "ookpik",
+            "inuitart"
+          ],
+          "excerpts": [
+            {
+              "from": "w-0115",
+              "text": "Unlike most owls, the snowy one (Bubo scandiacus) is often cathemeral, active across both darkness and day."
+            },
+            {
+              "from": "w-0115",
+              "text": "The word “bubo” is likely an ancient onomatopoeia imitating the booming, repetitive call of these large owls."
+            },
+            {
+              "from": "r-0207",
+              "text": "The Snowy Owl is one of the dramatic figures of the winter landscape, and appears like a personification of Boreas himself, coming to superintend the arranging of his snow-drapery."
             }
           ]
         }

@@ -1,0 +1,36 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0283/",
+  "id": "e-0283",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "type": "book",
+  "title": "Birdcraft: A Field Book of Two Hundred Song, Game, and Water Birds",
+  "contributors": [
+    {
+      "id": "a-mabel-osgood-wright",
+      "name": "Mabel Osgood Wright",
+      "role": "author"
+    }
+  ],
+  "publisher": "The Macmillan Company",
+  "issued": "1903",
+  "original-date": "1897",
+  "identifiers": {
+    "internetArchive": "birdcraftfield00wrig"
+  },
+  "citedBy": [
+    "r-0207"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0207/",
+        "id": "r-0207",
+        "name": "Mabel Osgood Wright, “Snowy Owl: Nyctea nyctea”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

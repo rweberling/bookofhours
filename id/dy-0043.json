@@ -13,7 +13,8 @@
       "@id": "https://earthlyhours.com/id/sp-0054/",
       "id": "sp-0054",
       "name": "Hemlock Woolly Adelgid",
-      "scientific": "Adelges tsugae"
+      "scientific": "Adelges tsugae",
+      "wikidata": "Q5712309"
     },
     "reading": {
       "@id": "https://earthlyhours.com/id/r-0202/",

@@ -55,7 +55,8 @@
         "@id": "https://earthlyhours.com/id/sp-0055/",
         "id": "sp-0055",
         "name": "Rock Polypody",
-        "scientific": "Polypodium virginianum"
+        "scientific": "Polypodium virginianum",
+        "wikidata": "Q3007914"
       }
     ],
     "edition": {

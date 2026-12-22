@@ -13,7 +13,8 @@
       "@id": "https://earthlyhours.com/id/sp-0051/",
       "id": "sp-0051",
       "name": "Oak Bullet Gall",
-      "scientific": "Disholcaspis quercusglobulus"
+      "scientific": "Disholcaspis quercusglobulus",
+      "wikidata": "Q14497600"
     },
     "reading": {
       "@id": "https://earthlyhours.com/id/r-0195/",

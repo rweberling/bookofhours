@@ -42,7 +42,8 @@
         "@id": "https://earthlyhours.com/id/sp-0053/",
         "id": "sp-0053",
         "name": "Purple Sandpiper",
-        "scientific": "Calidris maritima"
+        "scientific": "Calidris maritima",
+        "wikidata": "Q62359"
       }
     ],
     "day": {

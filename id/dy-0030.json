@@ -13,7 +13,8 @@
       "@id": "https://earthlyhours.com/id/sp-0048/",
       "id": "sp-0048",
       "name": "Christmas Fern",
-      "scientific": "Polystichum acrostichoides"
+      "scientific": "Polystichum acrostichoides",
+      "wikidata": "Q7226975"
     },
     "reading": {
       "@id": "https://earthlyhours.com/id/r-0168/",
