@@ -1,31 +1,31 @@
 {
-  "builtFor": "2026-12-22",
-  "date": "12-22",
+  "builtFor": "2026-12-23",
+  "date": "12-23",
   "week": 1,
   "weekDates": "December 21–27",
   "season": "winter",
   "kind": "card",
-  "title": "December 22: The Days Lengthen",
-  "description": "December 22 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: The Days Lengthen (Dies crescentes), in season in New England, with words by Lucretius and an image by NASA EPIC Team.",
+  "title": "December 23: Christmas Fern",
+  "description": "December 23 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Christmas Fern (Polystichum acrostichoides), in season in New England, with words by Frances Theodora Parsons and an image by Daniel Cady Eaton.",
   "subject": {
-    "id": "ph-0017",
-    "name": "The Days Lengthen",
-    "secondName": "Dies crescentes"
+    "id": "sp-0048",
+    "name": "Christmas Fern",
+    "secondName": "Polystichum acrostichoides"
   },
-  "words": "Lucretius",
-  "image": "NASA EPIC Team",
-  "url": "https://earthlyhours.com/days/12-22/",
+  "words": "Frances Theodora Parsons",
+  "image": "Daniel Cady Eaton",
+  "url": "https://earthlyhours.com/days/12-23/",
   "picture": {
-    "url": "https://earthlyhours.com/images/web/days_epic_solstice_2025-800.webp",
-    "alt": "The whole Earth as a sunlit globe on black. South America is at the centre, with the white swirl of cloud over the southern ocean and the ice of Antarctica fully lit at the bottom; Africa's western bulge shows at the upper right edge, and the top of the globe, the northern hemisphere, is thinner and darker.",
+    "url": "https://earthlyhours.com/images/web/days_eaton_christmas_fern-800.webp",
+    "alt": "A colour plate of a whole Christmas fern: a crown of long, ladder-like green fronds rising from a scaly brown rootstock with wiry roots, the upper parts of some fronds narrowed and rusty brown with spores. Faint outline sketches of fronds at the left.",
     "width": 800,
-    "height": 800
+    "height": 1101
   },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
-    "for": "12-22",
-    "alt": "December 22: The Days Lengthen, the day’s card. The whole Earth as a sunlit globe on black. South America is at the centre, with the white swirl of cloud over the southern ocean and the ice of Antarctica fully lit at the bottom; Africa's western bulge shows at the upper right edge, and the top of the globe, the northern hemisphere, is thinner and darker.",
-    "page": "https://earthlyhours.com/days/12-22/"
+    "for": "12-23",
+    "alt": "December 23: Christmas Fern, the day’s card. A colour plate of a whole Christmas fern: a crown of long, ladder-like green fronds rising from a scaly brown rootstock with wiry roots, the upper parts of some fronds narrowed and rusty brown with spores. Faint outline sketches of fronds at the left.",
+    "page": "https://earthlyhours.com/days/12-23/"
   },
   "credit": {
     "text": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",

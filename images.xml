@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-22 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-23 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,33 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Tue, 22 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Christmas fern: antique botanical chromolithograph, 1879</title>
+    <link>https://earthlyhours.com/days/12-23/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0203/#2026</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 -0500</pubDate>
+    <description>A whole Christmas fern, its evergreen fronds rising from a scaly rootstock, from Eaton’s Ferns of North America.
+
+December 23 in The Earthly Book of Hours, a day-by-day year of nature, art and words: see the full image and the reading that goes with it.
+
+Aspidium acrostichoides (Christmas-fern), plate XXXIV from Daniel Cady Eaton, The Ferns of North America (1879), vol. 1, chromolithograph</description>
+    <enclosure url="https://earthlyhours.com/images/days_eaton_christmas_fern.jpg" length="1122764" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_eaton_christmas_fern.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Common mullein: vintage wildflower painting, National Geographic, 1915</title>
+    <link>https://earthlyhours.com/lectio-terra/great-mullein/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0059/#2026</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 -0500</pubDate>
+    <description>A tall mullein with its spike of small yellow flowers above soft grey-green leaves, from National Geographic’s Book of Wild Flowers.
+
+From “Lectio Terra: Great Mullein” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+“Common Mullein.” from The Book of Wild Flowers: An Introduction to the Ways of Plant Life (Washington, DC: The National Geographic Society, 1924 [1915]), p. 111.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/190719469.week-17-great-mullein-ashia-ajani-2-a6652040d14a.jpeg" length="465509" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/190719469.week-17-great-mullein-ashia-ajani-2-a6652040d14a.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Earth on the winter solstice from a million miles away: NASA EPIC photograph</title>
     <link>https://earthlyhours.com/days/12-22/</link>
