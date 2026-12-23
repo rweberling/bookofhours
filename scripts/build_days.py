@@ -61,7 +61,7 @@ MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'Augus
 BOOK = 'The Earthly Book of Hours'
 SIZES = '(max-width: 680px) 92vw, 640px'
 # What the share card is drawn with, besides the day's own records.
-CARD_CODE = [ROOT / 'keep.js', ROOT / 'css' / 'styles.css', HERE / 'day_card.js']
+CARD_CODE = [ROOT / 'keep.js', ROOT / 'seasons.js', ROOT / 'css' / 'styles.css', HERE / 'day_card.js']
 
 
 def esc(text):

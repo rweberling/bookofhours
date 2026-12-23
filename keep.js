@@ -24,6 +24,8 @@
                print is left out
    and what each card is drawn from:
      hours, weather: quoteEl, attrEl, captionEl, imageMaster
+                     (hours also dateLine, a Seasons day's place in the
+                     year, "December 23 · Week 1", set under its name)
                      (hours also titleEl, the element whose colour the
                      card's title takes: the watch's name, #block-name,
                      where none is given; a Seasons day gives its own)
@@ -296,6 +298,8 @@ function drawKeepCard(canvas, data, shape, scale = 1) {
     laid.forEach((l, i) => drawLine(l, x, y + i * size * 1.35, '"Cormorant Garamond"', size, false, P.faint));
   }
 
+  // A day's place in the year, under its name, makes room for itself.
+  const dated = !!data.dateLine;
   if (wide) {
     const iy = image(64, 82, 500);                       // 500×375
     caption(314, iy + 30, 500, 16);
@@ -303,14 +307,17 @@ function drawKeepCard(canvas, data, shape, scale = 1) {
     spaced('THE EARTHLY BOOK OF HOURS', x + w / 2, 78, 13, 4.2, P.faint);
     c.font = fontOf('"GL-Morris"', 44, false); c.fillStyle = P.title; c.textAlign = 'center';
     c.fillText(data.title, x + w / 2, 132); c.textAlign = 'left';
-    const end = reading(x, 196, w, 520 - 196 - 40, 23, 33);
+    if (dated) spaced(data.dateLine.toUpperCase(), x + w / 2, 166, 13, 3.4, P.accent);
+    const top = dated ? 222 : 196;
+    const end = reading(x, top, w, 520 - top - 40, 23, 33);
     attribution(x, end + 42, w, 17);
     spaced('EARTHLYHOURS.COM', x + w / 2, 582, 12, 4, P.gold);
   } else {
     spaced('THE EARTHLY BOOK OF HOURS', W / 2, 96, 16, 5.5, P.faint);
     c.font = fontOf('"GL-Morris"', 72, false); c.fillStyle = P.title; c.textAlign = 'center';
     c.fillText(data.title, W / 2, 182); c.textAlign = 'left';
-    const iy = image(150, 236, 780);                     // 780×585
+    if (dated) spaced(data.dateLine.toUpperCase(), W / 2, 230, 17, 4.6, P.accent);
+    const iy = image(150, dated ? 278 : 236, 780);       // 780×585
     const extra = caption(W / 2, iy + 36, 780, 19);
     const top = iy + 112 + extra;
     const end = reading(150, top, 780, H - 190 - top, 30, 43);
@@ -650,7 +657,7 @@ async function keepCardData() {
   }
 
   const common = {
-    kind: src.kind, title: src.title, img,
+    kind: src.kind, title: src.title, img, dateLine: src.dateLine || '',
     verse: !!src.quoteEl.querySelector('.verse-line'),
     lines: keepTextLines(src.quoteEl),
     attr: keepTextLines(src.attrEl),

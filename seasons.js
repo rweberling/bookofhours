@@ -1317,6 +1317,11 @@ function keepPageData() {
     return {
       kind: 'hours',
       title: document.getElementById('season-reading-title').textContent.trim(),
+      // The day's place in the year, under its name: "December 23 · Week 1".
+      dateLine: (() => {
+        const [m, d] = currentDay.date.split('-').map(Number);
+        return `${MONTH_NAMES[m - 1]} ${d} · Week ${weekOf(m, d).week}`;
+      })(),
       names: currentDay.names,
       path: currentDay.draft ? `/seasons.html?day=${currentDay.date}` : `/days/${currentDay.date}/`,
       print: () => window.print(),
