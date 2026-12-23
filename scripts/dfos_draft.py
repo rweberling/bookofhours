@@ -3,6 +3,7 @@
 
     python3 scripts/dfos_draft.py lt-0039            # writes the draft
     python3 scripts/dfos_draft.py lt-0039 --out DIR  # somewhere else
+    python3 scripts/dfos_draft.py lt-0039 --again    # though dfos.posts has it
 
 Ryan's essays go out to his DFOS space as long posts, emailed to its
 subscribers as newsletters (Ryan, 22 December 2026). The connector can
@@ -256,7 +257,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('post')
     parser.add_argument('--out', default=tempfile.gettempdir())
+    parser.add_argument('--again', action='store_true', help='even if the post already has a DFOS copy')
     args = parser.parse_args()
+    config = json.loads((ROOT / 'data' / 'syndication.json').read_text(encoding='utf-8')).get('dfos', {})
+    posted = config.get('posts', {}).get(args.post)
+    if posted and not args.again:
+        sys.exit(f'{args.post} is already on DFOS ({posted}). --again writes it anyway.')
     result = draft(args.post)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
