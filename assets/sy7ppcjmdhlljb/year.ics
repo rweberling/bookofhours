@@ -80,6 +80,21 @@ URL:https://earthlyhours.com/days/01-05/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dy-0044@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270106
+RRULE:FREQ=YEARLY
+SUMMARY:Rock Polypody
+DESCRIPTION:Polypodium virginianum\n\n“Wherever there is a shaded ledge o
+ f rocks in the northeastern States one is almost sure to find the polypody
+  (Polypodium vulgare). There is no question as to choice of location with 
+ this sturdy…”\n\nWords: Willard N. Clute\, 1901 · Image: Henry Bradbu
+ ry\, 1855\n\nRead the day: https://earthlyhours.com/days/01-06/?utm_source
+ =calendar
+URL:https://earthlyhours.com/days/01-06/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:essay-ahead-20270110@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270110
@@ -137,6 +152,17 @@ DESCRIPTION:This week's Lectio Terra essay. It comes out on this day and ta
  kes this place in the calendar once it is published.\n\nIts day: https://e
  arthlyhours.com/days/01-24/?utm_source=calendar
 URL:https://earthlyhours.com/days/01-24/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:essay-ahead-20270131@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:Lectio Terra: this week's essay
+DESCRIPTION:This week's Lectio Terra essay. It comes out on this day and ta
+ kes this place in the calendar once it is published.\n\nIts day: https://e
+ arthlyhours.com/days/01-31/?utm_source=calendar
+URL:https://earthlyhours.com/days/01-31/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
