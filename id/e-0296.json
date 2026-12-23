@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0296/",
+  "id": "e-0296",
+  "type": "article",
+  "title": "When to Expect the Coldest Day of the Year",
+  "container": "NCEI News",
+  "contributors": [
+    {
+      "id": "a-noaa-ncei",
+      "name": "NOAA National Centers for Environmental Information",
+      "role": "author"
+    }
+  ],
+  "issued": "2022-01-21",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {},
+  "citedBy": [
+    "r-0218"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0218/",
+        "id": "r-0218",
+        "name": "NOAA National Centers for Environmental Information, “When to Expect the Coldest Day of the Year”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

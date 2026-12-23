@@ -1,0 +1,70 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0212/",
+  "id": "r-0212",
+  "shownIn": "days",
+  "text": "<p>In Ontario an Act was passed in 1893, intitled the “Yellows and Black Knot Act.” This Act provided that—</p><p>3. “It shall be the duty of every occupant of land, or if the land be unoccupied it shall be the duty of the owner:—</p><p>“(1) To cut out and burn all black knots found on plum or cherry-trees on his land so often each year as it shall appear on such tree;” […]</p><p>Municipal councils have the power to appoint district inspectors whose duty it is to enforce the law. A fine of “not less than $5.00 and not more than $20.00.” may be imposed for every offence or case of non-compliance with the requirements of the Act.</p>",
+  "citation": {
+    "display": "John Craig, “Black Knot Law,” from <a href=\"https://archive.org/details/blackknotplche/page/n9/mode/1up\" target=\"_blank\"><em>Black Knot of the Plum and Cherry</em></a> (1894), p. 10",
+    "bibliography": "Craig, John. <em>Black Knot of the Plum and Cherry</em>. Experimental Farm Notes no. 3, Government Printing Bureau, 1894, p. 10.",
+    "title": "Black Knot of the Plum and Cherry",
+    "written": "1894",
+    "locator": {
+      "page": "10",
+      "url": "https://archive.org/details/blackknotplche/page/n9/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0288",
+      "type": "book",
+      "title": "Black Knot of the Plum and Cherry",
+      "contributors": [
+        {
+          "id": "a-john-craig",
+          "name": "John Craig",
+          "role": "author"
+        }
+      ],
+      "publisher": "Government Printing Bureau",
+      "issued": "1894",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "blackknotplche"
+      },
+      "container": "Central Experimental Farm, Ottawa, Experimental Farm Notes no. 3"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0057",
+        "basis": "grounded",
+        "note": "Ontario's 1893 law: every black knot cut out and burned, each year."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0057/",
+        "id": "sp-0057",
+        "name": "Black Knot",
+        "scientific": "Apiosporina morbosa",
+        "wikidata": "Q5272287"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0288/",
+      "id": "e-0288",
+      "name": "Black Knot of the Plum and Cherry"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

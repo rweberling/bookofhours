@@ -1,0 +1,57 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0247/",
+  "id": "i-0247",
+  "shownIn": "days",
+  "file": "images/days_stevens_isothermal_chart_1859.jpg",
+  "caption": "<a href=\"https://www.loc.gov/item/98688327/\" target=\"_blank\"><em>Isothermal Chart of the Region North of the 36th Parallel … between the Atlantic &amp; Pacific Oceans</em></a> (1859), compiled under the direction of Isaac I. Stevens for the Pacific railroad surveys, lithographed by Sarony, Major &amp; Knapp: red lines of mean summer temperature, blue of mean winter",
+  "alt": "A long pale map of the northern United States and Canada from the Pacific to Newfoundland, crossed by loose wandering lines in red and blue, lines of equal summer and winter temperature, that loop around the western mountains and run in long bands east across the Great Lakes to New England.",
+  "bibliography": "Stevens, Isaac I. (director). <em>Isothermal Chart of the Region North of the 36th Parallel &amp;c. &amp;c. between the Atlantic &amp; Pacific Oceans</em>. Sarony, Major &amp; Knapp, 1859. 36th Congress, 1st session, House Ex. Doc. no. 56. Library of Congress, Geography and Map Division.",
+  "creator": {
+    "id": "a-isaac-i-stevens",
+    "name": "Isaac I. Stevens"
+  },
+  "title": "Isothermal Chart of the Region North of the 36th Parallel between the Atlantic & Pacific Oceans",
+  "date": "1859",
+  "institution": "Library of Congress, Geography and Map Division",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/98688327/"
+    }
+  ],
+  "source": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701c:rr000390/full/pct:50/0/default.jpg",
+    "retrieved": "2026-12-23"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rightsNote": "a U.S. government publication (House Ex. Doc. no. 56, 1859)",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0029"
+    ]
+  },
+  "pin": {
+    "title": "Isothermal chart of North America, 1859: antique temperature map",
+    "about": "Red summer and blue winter lines of equal temperature across the northern United States, from the 1859 Pacific railroad surveys."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0029/",
+        "id": "ph-0029",
+        "name": "The Coldest Day",
+        "scientific": "Climate Normals, 1991–2020"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

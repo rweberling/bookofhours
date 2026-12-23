@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0029/",
+  "id": "ph-0029",
+  "name": "The Coldest Day",
+  "latin": "Climate Normals, 1991–2020",
+  "wikidata": null,
+  "hashtags": [
+    "coldestday",
+    "climate",
+    "winter"
+  ],
+  "gloss": {
+    "text": "The day is an average, not a forecast: NOAA reads it off “the 1991–2020 U.S. Climate Normals —NCEI’s 30-year averages of climatological variables including the average low temperature for every day.” Across much of New England it falls in the last ten days of January.",
+    "source": {
+      "label": "NOAA National Centers for Environmental Information, “When to Expect the Coldest Day of the Year”",
+      "url": "https://www.ncei.noaa.gov/news/when-expect-coldest-day-year"
+    }
+  },
+  "records": [
+    "r-0218",
+    "i-0247"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0218/",
+        "id": "r-0218",
+        "name": "NOAA National Centers for Environmental Information, “When to Expect the Coldest Day of the Year”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0247/",
+        "id": "i-0247",
+        "name": "Isaac I. Stevens, Isothermal Chart of the Region North of the 36th Parallel between the Atlantic & Pacific Oceans"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

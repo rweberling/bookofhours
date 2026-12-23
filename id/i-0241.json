@@ -1,0 +1,79 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0241/",
+  "id": "i-0241",
+  "shownIn": "days",
+  "file": "images/days_craig_black_knot_1894_p5.jpg",
+  "caption": "Fig. 1, a young plum branch swelling with black knot, an engraving furnished by Byron D. Halsted, on p. 5 of John Craig’s <a href=\"https://archive.org/details/blackknotplche/page/n4/mode/1up\" target=\"_blank\"><em>Black Knot of the Plum and Cherry</em></a> (1894)",
+  "alt": "A printed page from an 1894 farm bulletin: down its left side a tall narrow engraving of a plum twig split and swollen along its length with a rough, cracked knot, labelled Fig. 1, and beside it columns of text on the fungus and its spores.",
+  "bibliography": "Halsted, Byron D. (engraving). Fig. 1, in John Craig, <em>Black Knot of the Plum and Cherry</em>, Experimental Farm Notes no. 3, Government Printing Bureau, 1894, p. 5.",
+  "creator": {
+    "id": "a-byron-d-halsted",
+    "name": "Byron D. Halsted"
+  },
+  "title": "Black knot on a young plum branch (Fig. 1)",
+  "date": "1894",
+  "institution": "Internet Archive (scan)",
+  "source": {
+    "url": "https://archive.org/download/blackknotplche/page/n4.jpg",
+    "retrieved": "2026-12-23"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0288",
+    "type": "book",
+    "title": "Black Knot of the Plum and Cherry",
+    "contributors": [
+      {
+        "id": "a-john-craig",
+        "name": "John Craig",
+        "role": "author"
+      }
+    ],
+    "publisher": "Government Printing Bureau",
+    "issued": "1894",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "blackknotplche"
+    },
+    "container": "Central Experimental Farm, Ottawa, Experimental Farm Notes no. 3"
+  },
+  "locator": {
+    "page": "5",
+    "url": "https://archive.org/details/blackknotplche/page/n4/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0057"
+    ]
+  },
+  "pin": {
+    "title": "Black knot on a plum branch: antique engraving from an 1894 farm bulletin",
+    "about": "A plum twig split and swollen by the black knot fungus, engraved for a Canadian Experimental Farm bulletin."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0057/",
+        "id": "sp-0057",
+        "name": "Black Knot",
+        "scientific": "Apiosporina morbosa",
+        "wikidata": "Q5272287"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0288/",
+      "id": "e-0288",
+      "name": "Black Knot of the Plum and Cherry"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

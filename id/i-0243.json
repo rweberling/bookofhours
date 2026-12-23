@@ -1,0 +1,57 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0243/",
+  "id": "i-0243",
+  "shownIn": "days",
+  "file": "images/days_lafarge_snow_field_roxbury.jpg",
+  "caption": "John La Farge, <a href=\"https://www.artic.edu/artworks/62393\" target=\"_blank\"><em>Snow Field, Morning, Roxbury</em></a> (1864), oil on a bevelled mahogany panel",
+  "alt": "A small upright painting of a snowy hillside under a low grey-white sky: the snow in soft bluish and cream tones, a few dark bare saplings and a rail of fence crossing it, and the far edge of the field fading into the overcast.",
+  "bibliography": "La Farge, John. <em>Snow Field, Morning, Roxbury</em>. 1864, oil on bevelled mahogany panel, Art Institute of Chicago, 1981.287.",
+  "creator": {
+    "id": "a-john-la-farge",
+    "name": "John La Farge"
+  },
+  "title": "Snow Field, Morning, Roxbury",
+  "date": "1864",
+  "institution": "Art Institute of Chicago",
+  "shelfmark": "1981.287",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/62393"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/8e5f3773-9396-0fde-8547-490cca07b68b/full/3000,/0/default.jpg",
+    "retrieved": "2026-12-23"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0027"
+    ]
+  },
+  "pin": {
+    "title": "Snow Field, Morning, Roxbury: John La Farge winter painting, 1864",
+    "about": "A snowy New England field under a leaden morning sky, painted by John La Farge on a mahogany panel."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0027/",
+        "id": "ph-0027",
+        "name": "A Snowy Day",
+        "scientific": "Dies nivalis"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

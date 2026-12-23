@@ -23,6 +23,7 @@
     "ph-0015",
     "sp-0053",
     "ph-0023",
+    "sp-0055",
     "ph-0024",
     "sp-0054",
     "sp-0001",
@@ -142,6 +143,13 @@
         "id": "ph-0023",
         "name": "Wassailing the Apple Trees",
         "scientific": "Waes-hael"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0055/",
+        "id": "sp-0055",
+        "name": "Rock Polypody",
+        "scientific": "Polypodium virginianum",
+        "wikidata": "Q3007914"
       },
       {
         "@id": "https://earthlyhours.com/id/ph-0024/",

@@ -1,0 +1,69 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0215/",
+  "id": "r-0215",
+  "shownIn": "days",
+  "text": "<p>In its native forests, the yellow birch is a lofty tree, lifting its head into the sunshine among the tall hemlocks, rock maples and ashes, with which it grows. It is distinguished by its yellowish bark of a soft silken texture, and silvery or pearly lustre. […] On the larger branches in young trunks, the bark begins to assume a metallic lustre, with the horizontal dots long and conspicuous, and the epidermis loose in narrow strips, hanging out like the frayed ends of narrow ribbons.</p>",
+  "citation": {
+    "display": "George B. Emerson, “The Yellow Birch,” from <a href=\"https://archive.org/details/reportontreesshr00emer/page/n229/mode/1up\" target=\"_blank\"><em>A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts</em></a> (1846), p. 206",
+    "bibliography": "Emerson, George B. <em>A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts</em>. Dutton and Wentworth, 1846, p. 206.",
+    "title": "A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts",
+    "written": "1846",
+    "locator": {
+      "page": "206",
+      "url": "https://archive.org/details/reportontreesshr00emer/page/n229/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0291",
+      "type": "book",
+      "title": "A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts",
+      "contributors": [
+        {
+          "id": "a-george-b-emerson",
+          "name": "George B. Emerson",
+          "role": "author"
+        }
+      ],
+      "publisher": "Dutton and Wentworth",
+      "issued": "1846",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "reportontreesshr00emer"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0058",
+        "basis": "grounded",
+        "note": "Emerson on the yellow birch's silvery, ribboned bark, how it is known in winter."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0058/",
+        "id": "sp-0058",
+        "name": "Yellow Birch",
+        "scientific": "Betula alleghaniensis",
+        "wikidata": "Q1499241"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0291/",
+      "id": "e-0291",
+      "name": "A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

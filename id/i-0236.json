@@ -78,7 +78,20 @@
       "@id": "https://earthlyhours.com/id/e-0282/",
       "id": "e-0282",
       "name": "The Ferns of Great Britain and Ireland"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0044/",
+      "id": "dy-0044",
+      "date": "01-06",
+      "url": "https://earthlyhours.com/days/01-06/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0206/",
+        "id": "r-0206",
+        "name": "Willard N. Clute, “Our Ferns in Their Haunts”"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918",

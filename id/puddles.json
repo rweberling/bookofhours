@@ -7,6 +7,7 @@
   "records": [
     "r-0127",
     "r-0171",
+    "r-0211",
     "i-0209",
     "i-0211"
   ],
@@ -21,6 +22,11 @@
         "@id": "https://earthlyhours.com/id/r-0171/",
         "id": "r-0171",
         "name": "Charles Dickens, “In Chancery”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0211/",
+        "id": "r-0211",
+        "name": "Ralph Waldo Emerson, “Nature”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0209/",

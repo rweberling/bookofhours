@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0028/",
+  "id": "ph-0028",
+  "name": "The January Thaw",
+  "latin": "Panta rhei",
+  "wikidata": null,
+  "hashtags": [
+    "januarythaw",
+    "thaw",
+    "heraclitus"
+  ],
+  "gloss": {
+    "text": "Old New England expects a few soft days in the depth of January, about the twentieth, the January thaw: a folk appointment the weather does not always keep. <em>Panta rhei</em>, “everything flows”, is the later one-line summary of Heraclitus’s teaching, not his own words; his own are on the card.",
+    "source": {
+      "label": "Burnet, <em>Early Greek Philosophy</em> (1908), p. 150",
+      "url": "https://archive.org/details/burnetgreek00burnrich/page/n165/mode/1up"
+    }
+  },
+  "records": [
+    "r-0216",
+    "i-0245"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0216/",
+        "id": "r-0216",
+        "name": "Heraclitus, “Early Greek Philosophy”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0245/",
+        "id": "i-0245",
+        "name": "Frits Thaulow, Melting Snow"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

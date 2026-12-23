@@ -4956,5 +4956,172 @@
     "publisher": "Holy Cow! Press",
     "issued": "1996",
     "original-date": "1985"
+  },
+  {
+    "id": "e-0286",
+    "type": "book",
+    "title": "The Diary of John Evelyn, vol. 2",
+    "contributors": [{ "id": "a-john-evelyn", "name": "John Evelyn", "role": "author" }],
+    "publisher": "J. M. Dent; E. P. Dutton",
+    "issued": "1907",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "gri_diaryofjohne02evel" },
+    "original-date": "1684"
+  },
+  {
+    "id": "e-0287",
+    "type": "book",
+    "title": "Nature",
+    "contributors": [
+      {
+        "id": "a-ralph-waldo-emerson",
+        "name": "Ralph Waldo Emerson",
+        "role": "author",
+        "wikidata": "Q48226"
+      }
+    ],
+    "publisher": "James Munroe and Company",
+    "issued": "1836",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "naturemunroe00emerrich" },
+    "note": "published anonymously"
+  },
+  {
+    "id": "e-0288",
+    "type": "book",
+    "title": "Black Knot of the Plum and Cherry",
+    "contributors": [{ "id": "a-john-craig", "name": "John Craig", "role": "author" }],
+    "publisher": "Government Printing Bureau",
+    "issued": "1894",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "blackknotplche" },
+    "container": "Central Experimental Farm, Ottawa, Experimental Farm Notes no. 3"
+  },
+  {
+    "id": "e-0289",
+    "type": "book",
+    "title": "Discourse on the Method of Rightly Conducting the Reason",
+    "contributors": [
+      {
+        "id": "a-rene-descartes",
+        "name": "René Descartes",
+        "role": "author",
+        "wikidata": "Q9191"
+      },
+      { "id": "a-john-veitch", "name": "John Veitch", "role": "translator" }
+    ],
+    "publisher": "Open Court",
+    "issued": "1899",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "discourseonthem00descuoft" },
+    "original-date": "1637"
+  },
+  {
+    "id": "e-0290",
+    "type": "book",
+    "title": "Physical Science in the Time of Nero",
+    "contributors": [
+      { "id": "a-seneca", "name": "Seneca", "role": "author" },
+      {
+        "id": "a-john-clarke-1858",
+        "name": "John Clarke",
+        "role": "translator",
+        "wikidata": "Q114261862"
+      }
+    ],
+    "publisher": "Macmillan",
+    "issued": "1910",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "physicalsciencei00seneiala" },
+    "original-date": "0065~"
+  },
+  {
+    "id": "e-0291",
+    "type": "book",
+    "title": "A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts",
+    "contributors": [{ "id": "a-george-b-emerson", "name": "George B. Emerson", "role": "author" }],
+    "publisher": "Dutton and Wentworth",
+    "issued": "1846",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "reportontreesshr00emer" }
+  },
+  {
+    "id": "e-0292",
+    "type": "book",
+    "title": "The American Woods, Part I",
+    "contributors": [
+      {
+        "id": "a-romeyn-beck-hough",
+        "name": "Romeyn B. Hough",
+        "role": "author",
+        "wikidata": "Q18385149"
+      }
+    ],
+    "publisher": "the author",
+    "issued": "1888",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "americanwoodsexh01hougrich" }
+  },
+  {
+    "id": "e-0293",
+    "type": "book",
+    "title": "Early Greek Philosophy, 2nd edition",
+    "contributors": [
+      { "id": "a-heraclitus", "name": "Heraclitus", "role": "author", "wikidata": "Q41155" },
+      { "id": "a-john-burnet", "name": "John Burnet", "role": "translator" }
+    ],
+    "publisher": "Adam and Charles Black",
+    "issued": "1908",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "burnetgreek00burnrich" }
+  },
+  {
+    "id": "e-0294",
+    "type": "book",
+    "title": "A Treatise on Some of the Insects Injurious to Vegetation, new edition (Orange Judd)",
+    "contributors": [
+      {
+        "id": "a-thaddeus-william-harris",
+        "name": "Thaddeus William Harris",
+        "role": "author",
+        "wikidata": "Q839975"
+      },
+      {
+        "id": "a-charles-l-flint",
+        "name": "Charles L. Flint",
+        "role": "editor",
+        "wikidata": "Q5079939"
+      }
+    ],
+    "publisher": "Orange Judd",
+    "issued": "1862",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "cu31924003084419" }
+  },
+  {
+    "id": "e-0295",
+    "type": "book",
+    "title": "The Moth Book",
+    "contributors": [{ "id": "a-w-j-holland", "name": "W. J. Holland", "role": "author" }],
+    "publisher": "Doubleday, Page",
+    "issued": "1903",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "mothbookpopularg00holl_0" }
+  },
+  {
+    "id": "e-0296",
+    "type": "article",
+    "title": "When to Expect the Coldest Day of the Year",
+    "container": "NCEI News",
+    "contributors": [
+      {
+        "id": "a-noaa-ncei",
+        "name": "NOAA National Centers for Environmental Information",
+        "role": "author"
+      }
+    ],
+    "issued": "2022-01-21",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {}
   }
 ]

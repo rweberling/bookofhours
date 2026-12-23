@@ -1,0 +1,79 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0244/",
+  "id": "i-0244",
+  "shownIn": "days",
+  "file": "images/days_hough_american_woods_yellow_birch.jpg",
+  "caption": "Romeyn B. Hough, <em>Betula lutea</em>, specimen 17 of <a href=\"https://archive.org/details/americanwoodsexh01hougrich/page/n130/mode/1up\" target=\"_blank\"><em>The American Woods, Exhibited by Actual Specimens</em></a>, Part I (1888): three slices of the wood itself, cut across, along the radius and along the grain",
+  "alt": "A black card with gold lettering, 17. Betula lutea, Yellow Birch, Gray Birch, holding three thin slices of real wood in gold frames: the top a warm brown cross-section showing curved growth rings, the two below paler pinkish-tan slices with a silky sheen, labelled transverse, radial and tangential section.",
+  "bibliography": "Hough, Romeyn B. <em>Betula lutea</em>, specimen 17. In <em>The American Woods, Exhibited by Actual Specimens</em>, Part I, the author, 1888.",
+  "creator": {
+    "id": "a-romeyn-beck-hough",
+    "name": "Romeyn B. Hough",
+    "wikidata": "Q18385149"
+  },
+  "title": "Betula lutea, specimen 17",
+  "date": "1888",
+  "institution": "Internet Archive (scan)",
+  "source": {
+    "url": "https://archive.org/download/americanwoodsexh01hougrich/page/n130.jpg",
+    "retrieved": "2026-12-23"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0292",
+    "type": "book",
+    "title": "The American Woods, Part I",
+    "contributors": [
+      {
+        "id": "a-romeyn-beck-hough",
+        "name": "Romeyn B. Hough",
+        "role": "author",
+        "wikidata": "Q18385149"
+      }
+    ],
+    "publisher": "the author",
+    "issued": "1888",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "americanwoodsexh01hougrich"
+    }
+  },
+  "locator": {
+    "url": "https://archive.org/details/americanwoodsexh01hougrich/page/n130/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0058"
+    ]
+  },
+  "pin": {
+    "title": "Yellow birch wood specimens: Hough's American Woods, 1888",
+    "about": "Three thin slices of real yellow birch wood mounted on a black and gold card, from Romeyn Hough's book of actual specimens."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0058/",
+        "id": "sp-0058",
+        "name": "Yellow Birch",
+        "scientific": "Betula alleghaniensis",
+        "wikidata": "Q1499241"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0292/",
+      "id": "e-0292",
+      "name": "The American Woods, Part I"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

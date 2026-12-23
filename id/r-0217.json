@@ -1,0 +1,76 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0217/",
+  "id": "r-0217",
+  "shownIn": "days",
+  "text": "<p>A few brown and curled leaves may frequently be seen hanging upon sassafras-trees during the winter, when all the other leaves have fallen off. If one of these leaves is examined, it will be found to be retained by a quantity of silken thread, which is wound or woolded round the twig to the distance of half an inch or more on each side of the leaf-stalk, and is thence carried downwards around the stalk to an oval cocoon, that is wrapped up by the sides of the leaf. […] So strong is the coating of silk that surrounds the leaf-stalk, and connects the cocoon with the branch, that it cannot be severed without great force; and consequently the chrysalis swings securely within its leaf-covered hammock through all the storms of winter.</p>",
+  "citation": {
+    "display": "Thaddeus William Harris, “The Attacus Promethea,” from <a href=\"https://archive.org/details/cu31924003084419/page/n420/mode/1up\" target=\"_blank\"><em>A Treatise on Some of the Insects Injurious to Vegetation</em></a> (1862), p. 389",
+    "bibliography": "Harris, Thaddeus William. <em>A Treatise on Some of the Insects Injurious to Vegetation</em>. New ed., edited by Charles L. Flint, Orange Judd, 1862, p. 389.",
+    "title": "A Treatise on Some of the Insects Injurious to Vegetation",
+    "written": "1862",
+    "locator": {
+      "page": "389",
+      "url": "https://archive.org/details/cu31924003084419/page/n420/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0294",
+      "type": "book",
+      "title": "A Treatise on Some of the Insects Injurious to Vegetation, new edition (Orange Judd)",
+      "contributors": [
+        {
+          "id": "a-thaddeus-william-harris",
+          "name": "Thaddeus William Harris",
+          "role": "author",
+          "wikidata": "Q839975"
+        },
+        {
+          "id": "a-charles-l-flint",
+          "name": "Charles L. Flint",
+          "role": "editor",
+          "wikidata": "Q5079939"
+        }
+      ],
+      "publisher": "Orange Judd",
+      "issued": "1862",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "cu31924003084419"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0059",
+        "basis": "grounded",
+        "note": "Harris on the promethea's cocoon, hung in a silked leaf through the winter."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0059/",
+        "id": "sp-0059",
+        "name": "Promethea Moth",
+        "scientific": "Callosamia promethea",
+        "wikidata": "Q1797509"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0294/",
+      "id": "e-0294",
+      "name": "A Treatise on Some of the Insects Injurious to Vegetation, new edition (Orange Judd)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

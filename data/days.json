@@ -291,7 +291,62 @@
     "date": "01-06",
     "subject": "sp-0055",
     "reading": "r-0206",
-    "image": "i-0236",
+    "image": "i-0236"
+  },
+  {
+    "id": "dy-0045",
+    "date": "01-08",
+    "subject": "sp-0057",
+    "reading": "r-0212",
+    "image": "i-0241",
+    "draft": true
+  },
+  {
+    "id": "dy-0046",
+    "date": "01-15",
+    "subject": "ph-0026",
+    "reading": "r-0213",
+    "image": "i-0242",
+    "draft": true
+  },
+  {
+    "id": "dy-0047",
+    "date": "01-18",
+    "subject": "ph-0027",
+    "reading": "r-0214",
+    "image": "i-0243",
+    "draft": true
+  },
+  {
+    "id": "dy-0048",
+    "date": "01-19",
+    "subject": "sp-0058",
+    "reading": "r-0215",
+    "image": "i-0244",
+    "draft": true
+  },
+  {
+    "id": "dy-0049",
+    "date": "01-20",
+    "subject": "ph-0028",
+    "reading": "r-0216",
+    "image": "i-0245",
+    "draft": true
+  },
+  {
+    "id": "dy-0050",
+    "date": "01-21",
+    "subject": "sp-0059",
+    "reading": "r-0217",
+    "image": "i-0246",
+    "draft": true
+  },
+  {
+    "id": "dy-0051",
+    "date": "01-23",
+    "subject": "ph-0029",
+    "reading": "r-0218",
+    "image": "i-0247",
     "draft": true
   }
 ]

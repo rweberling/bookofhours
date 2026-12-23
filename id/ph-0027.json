@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0027/",
+  "id": "ph-0027",
+  "name": "A Snowy Day",
+  "latin": "Dies nivalis",
+  "wikidata": null,
+  "hashtags": [
+    "snowyday",
+    "winter",
+    "seneca"
+  ],
+  "gloss": {
+    "text": "A snowy day, for Seneca, is not a day of falling snow but a kind of sky: “We call it a snowy day when the cold is intense and the sky leaden.”",
+    "source": {
+      "label": "Seneca, <em>Physical Science in the Time of Nero</em>, trans. Clarke (1910), p. 180",
+      "url": "https://archive.org/details/physicalsciencei00seneiala"
+    }
+  },
+  "records": [
+    "r-0214",
+    "i-0243"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0214/",
+        "id": "r-0214",
+        "name": "Seneca, “Physical Science in the Time of Nero”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0243/",
+        "id": "i-0243",
+        "name": "John La Farge, Snow Field, Morning, Roxbury"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

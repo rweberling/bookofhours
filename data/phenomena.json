@@ -301,5 +301,61 @@
         "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=WSWBOX&sdate=2010-12-25&edate=2010-12-27&fmt=text"
       }
     }
+  },
+  {
+    "id": "ph-0026",
+    "name": "The Stove-heated Room",
+    "latin": "Le poêle",
+    "wikidata": null,
+    "hashtags": ["descartes", "winter", "philosophy"],
+    "gloss": {
+      "text": "Descartes spent the winter of 1619 shut in a room warmed by a stove, his <em>poêle</em>, and began there to think his way to the <em>Discourse</em>. His translator’s note: “Literally, in a room heated by means of a stove.”",
+      "source": {
+        "label": "Descartes, <em>Discourse on the Method</em>, trans. Veitch (1899), p. 11",
+        "url": "https://archive.org/details/discourseonthem00descuoft/page/n22/mode/1up"
+      }
+    }
+  },
+  {
+    "id": "ph-0027",
+    "name": "A Snowy Day",
+    "latin": "Dies nivalis",
+    "wikidata": null,
+    "hashtags": ["snowyday", "winter", "seneca"],
+    "gloss": {
+      "text": "A snowy day, for Seneca, is not a day of falling snow but a kind of sky: “We call it a snowy day when the cold is intense and the sky leaden.”",
+      "source": {
+        "label": "Seneca, <em>Physical Science in the Time of Nero</em>, trans. Clarke (1910), p. 180",
+        "url": "https://archive.org/details/physicalsciencei00seneiala"
+      }
+    }
+  },
+  {
+    "id": "ph-0028",
+    "name": "The January Thaw",
+    "latin": "Panta rhei",
+    "wikidata": null,
+    "hashtags": ["januarythaw", "thaw", "heraclitus"],
+    "gloss": {
+      "text": "Old New England expects a few soft days in the depth of January, about the twentieth, the January thaw: a folk appointment the weather does not always keep. <em>Panta rhei</em>, “everything flows”, is the later one-line summary of Heraclitus’s teaching, not his own words; his own are on the card.",
+      "source": {
+        "label": "Burnet, <em>Early Greek Philosophy</em> (1908), p. 150",
+        "url": "https://archive.org/details/burnetgreek00burnrich/page/n165/mode/1up"
+      }
+    }
+  },
+  {
+    "id": "ph-0029",
+    "name": "The Coldest Day",
+    "latin": "Climate Normals, 1991–2020",
+    "wikidata": null,
+    "hashtags": ["coldestday", "climate", "winter"],
+    "gloss": {
+      "text": "The day is an average, not a forecast: NOAA reads it off “the 1991–2020 U.S. Climate Normals —NCEI’s 30-year averages of climatological variables including the average low temperature for every day.” Across much of New England it falls in the last ten days of January.",
+      "source": {
+        "label": "NOAA National Centers for Environmental Information, “When to Expect the Coldest Day of the Year”",
+        "url": "https://www.ncei.noaa.gov/news/when-expect-coldest-day-year"
+      }
+    }
   }
 ]

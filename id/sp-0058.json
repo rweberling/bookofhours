@@ -1,0 +1,44 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0058/",
+  "id": "sp-0058",
+  "name": "Yellow Birch",
+  "scientific": "Betula alleghaniensis",
+  "rank": "species",
+  "hashtags": [
+    "yellowbirch",
+    "birch",
+    "trees"
+  ],
+  "gloss": {
+    "text": "<em>alleghaniensis</em>, “of the Alleghenies”. Emerson knew the tree as <em>Betula excelsa</em>, the tall birch, and Hough’s card names it <em>Betula lutea</em>, the yellow.",
+    "source": {
+      "label": "Emerson, <em>Report on the Trees and Shrubs … of Massachusetts</em> (1846), p. 206",
+      "url": "https://archive.org/details/reportontreesshr00emer/page/n229/mode/1up"
+    }
+  },
+  "gbif": "5331779",
+  "inaturalist": "49882",
+  "wikidata": "Q1499241",
+  "records": [
+    "r-0215",
+    "i-0244"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0215/",
+        "id": "r-0215",
+        "name": "George B. Emerson, “A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0244/",
+        "id": "i-0244",
+        "name": "Romeyn B. Hough, Betula lutea, specimen 17"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

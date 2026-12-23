@@ -8,7 +8,8 @@
     "r-0122",
     "r-0191",
     "r-0192",
-    "i-0197"
+    "i-0197",
+    "i-0240"
   ],
   "related": {
     "records": [
@@ -31,6 +32,11 @@
         "@id": "https://earthlyhours.com/id/i-0197/",
         "id": "i-0197",
         "name": "William Birch, Sun Reflecting on the Dew, A Garden Scene"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0240/",
+        "id": "i-0240",
+        "name": "George Inness, A Silver Morning"
       }
     ]
   },

@@ -1,0 +1,36 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0292/",
+  "id": "e-0292",
+  "type": "book",
+  "title": "The American Woods, Part I",
+  "contributors": [
+    {
+      "id": "a-romeyn-beck-hough",
+      "name": "Romeyn B. Hough",
+      "role": "author",
+      "wikidata": "Q18385149"
+    }
+  ],
+  "publisher": "the author",
+  "issued": "1888",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "americanwoodsexh01hougrich"
+  },
+  "citedBy": [
+    "i-0244"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0244/",
+        "id": "i-0244",
+        "name": "Romeyn B. Hough, Betula lutea, specimen 17"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

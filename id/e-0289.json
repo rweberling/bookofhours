@@ -1,0 +1,42 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0289/",
+  "id": "e-0289",
+  "type": "book",
+  "title": "Discourse on the Method of Rightly Conducting the Reason",
+  "contributors": [
+    {
+      "id": "a-rene-descartes",
+      "name": "René Descartes",
+      "role": "author",
+      "wikidata": "Q9191"
+    },
+    {
+      "id": "a-john-veitch",
+      "name": "John Veitch",
+      "role": "translator"
+    }
+  ],
+  "publisher": "Open Court",
+  "issued": "1899",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "discourseonthem00descuoft"
+  },
+  "original-date": "1637",
+  "citedBy": [
+    "r-0213"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0213/",
+        "id": "r-0213",
+        "name": "René Descartes, “Discourse on the Method”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

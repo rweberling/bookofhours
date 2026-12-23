@@ -7,6 +7,7 @@
   "records": [
     "r-0181",
     "r-0182",
+    "r-0211",
     "i-0213",
     "i-0215",
     "i-0221",
@@ -23,6 +24,11 @@
         "@id": "https://earthlyhours.com/id/r-0182/",
         "id": "r-0182",
         "name": "Henry David Thoreau, “Journal, April 15, 1855”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0211/",
+        "id": "r-0211",
+        "name": "Ralph Waldo Emerson, “Nature”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0213/",

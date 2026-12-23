@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" class="record-page">
+<head>
+<!-- shared:head, from partials/head.html (run scripts/build_shared.py); edit it there -->
+<!-- Security (steward's review, 18 December 2026; trimmed 20 December at
+     Ryan's word). GitHub Pages can't send headers, so the policy rides
+     here, first in the head. Only the parts that never need upkeep: no
+     plugins, and no <base> pointing off the site. It lists no outside
+     hosts, so a new embed or service needs no change here. -->
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" href="/images/emblemicon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/emblemicon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/emblemicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/emblemicon/favicon-16x16.png">
+<link rel="shortcut icon" href="/images/emblemicon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/emblemicon/apple-touch-icon.png">
+<link rel="manifest" href="/images/emblemicon/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Lectio Terra" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The Year" href="/year.xml">
+<meta name="apple-mobile-web-app-title" content="Earthly Hours">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<!-- Analytics, on earthlyhours.com only: a copy served anywhere else (a
+     local test server, say) counts nothing.
+     Cloudflare Web Analytics: cookieless page counts. Runs alongside the
+     Google tag for now, to compare the two. (If the site is ever proxied
+     through Cloudflare, turn off its automatic setup, or visits count twice.)
+     Google tag (gtag.js); display_mode tells home-screen visits from browser ones. -->
+<script>
+  // The site maker's own visits: opening any page with ?me marks this
+  // browser (?notme unmarks it). Its visits then go to Google Analytics as
+  // internal traffic, which the Internal traffic data filter leaves out,
+  // and Cloudflare's counter, which has no such filter, isn't loaded at
+  // all (Ryan, 8 December 2026). The mark is in localStorage, which Safari
+  // clears after about a week away, as it does the analytics cookie.
+  var earthlyMe = false;
+  try {
+    var query = new URLSearchParams(location.search);
+    if (query.has('me')) localStorage.setItem('earthlyhours-me', '1');
+    if (query.has('notme')) localStorage.removeItem('earthlyhours-me');
+    if (query.has('me') || query.has('notme')) {
+      query.delete('me'); query.delete('notme');
+      history.replaceState(history.state, '', location.pathname + (query.toString() ? '?' + query : '') + location.hash);
+    }
+    earthlyMe = localStorage.getItem('earthlyhours-me') === '1';
+  } catch (e) {}
+  if (/(^|\.)earthlyhours\.com$/.test(location.hostname)) {
+    [earthlyMe ? null : ['https://static.cloudflareinsights.com/beacon.min.js', { cfBeacon: '{"token": "512cda5e961b4191b6f08cbcb80fc315"}' }],
+     ['https://www.googletagmanager.com/gtag/js?id=G-P4407N365M', {}]].filter(Boolean).forEach(function (item) {
+      var script = document.createElement('script');
+      script.async = true; script.src = item[0];
+      Object.keys(item[1]).forEach(function (key) { script.dataset[key] = item[1][key]; });
+      document.head.appendChild(script);
+    });
+  }
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var gaSettings = {
+    display_mode: (window.matchMedia('(display-mode: standalone)').matches
+      || window.navigator.standalone === true) ? 'standalone' : 'browser'
+  };
+  if (earthlyMe) gaSettings.traffic_type = 'internal';
+  gtag('config', 'G-P4407N365M', gaSettings);
+</script>
+<!-- /shared:head -->
+  <!-- Built by scripts/build_records.py from data/; edit those, not this. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>George B. Emerson, “A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts” — The Earthly Book of Hours</title>
+  <meta name="description" content="George B. Emerson, “A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts”: a reading in The Earthly Book of Hours, with its citation, source and rights.">
+  <meta property="og:title" content="George B. Emerson, “A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts”">
+  <meta property="og:description" content="George B. Emerson, “A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts”: a reading in The Earthly Book of Hours, with its citation, source and rights.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Earthly Book of Hours">
+  <meta property="og:url" content="https://earthlyhours.com/id/r-0215/">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://earthlyhours.com/id/r-0215/">
+  <link rel="alternate" type="application/json" href="https://earthlyhours.com/id/r-0215.json">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quotation",
+  "@id": "https://earthlyhours.com/id/r-0215/",
+  "name": "A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts",
+  "url": "https://earthlyhours.com/id/r-0215/",
+  "description": "George B. Emerson, “A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts”: a reading in The Earthly Book of Hours, with its citation, source and rights.",
+  "text": "In its native forests, the yellow birch is a lofty tree, lifting its head into the sunshine among the tall hemlocks, rock maples and ashes, with which it grows. It is distinguished by its yellowish bark of a soft silken texture, and silvery or pearly lustre. […] On the larger branches in young trunks, the bark begins to assume a metallic lustre, with the horizontal dots long and conspicuous, and the epidermis loose in narrow strips, hanging out like the frayed ends of narrow ribbons.",
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "George B. Emerson"
+    }
+  ],
+  "isBasedOn": "https://earthlyhours.com/id/e-0291/",
+  "about": [
+    {
+      "@id": "https://earthlyhours.com/id/sp-0058/",
+      "name": "Yellow Birch"
+    }
+  ],
+  "license": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "The Earthly Book of Hours",
+    "url": "https://earthlyhours.com/id/"
+  }
+}
+  </script>
+</head>
+<body>
+
+<!-- shared:frame, from partials/frame.html (run scripts/build_shared.py); edit it there -->
+<div class="outer-frame"></div>
+<div class="corner corner-tl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-tr">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-bl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-br">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<!-- /shared:frame -->
+
+<main class="page">
+  <p class="record-back"><a href="/" id="record-back">← Today</a></p>
+  <p class="publication-name"><a href="/id/">The Earthly Book of Hours · Records</a></p>
+
+  <div class="rule-ornament" aria-hidden="true">
+    <div class="line"></div>
+    <div class="lozenge">✦</div>
+    <div class="diamond"></div>
+    <div class="lozenge">✦</div>
+    <div class="line"></div>
+  </div>
+
+  <h1 class="page-title">George B. Emerson, “A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts”</h1>
+  <p class="page-subtitle">Reading · r-0215</p>
+
+  <section class="content-block record-section">
+    <h2 class="content-subhead">The text</h2>
+    <blockquote class="record-text"><p>In its native forests, the yellow birch is a lofty tree, lifting its head into the sunshine among the tall hemlocks, rock maples and ashes, with which it grows. It is distinguished by its yellowish bark of a soft silken texture, and silvery or pearly lustre. […] On the larger branches in young trunks, the bark begins to assume a metallic lustre, with the horizontal dots long and conspicuous, and the epidermis loose in narrow strips, hanging out like the frayed ends of narrow ribbons.</p></blockquote>
+  </section>
+
+  <section class="content-block record-section">
+    <h2 class="content-subhead">The work</h2>
+    <dl class="record-fields">
+      <dt>Title</dt><dd>A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts</dd>
+      <dt>By</dt><dd>George B. Emerson</dd>
+      <dt>Written</dt><dd>1846</dd>
+      <dt>Citation</dt><dd>George B. Emerson, “The Yellow Birch,” from <a href="https://archive.org/details/reportontreesshr00emer/page/n229/mode/1up" target="_blank"><em>A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts</em></a> (1846), p. 206</dd>
+      <dt>Bibliography</dt><dd>Emerson, George B. <em>A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts</em>. Dutton and Wentworth, 1846, p. 206.</dd>
+      <dt>Edition</dt><dd><a href="/id/e-0291/"><em>A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts</em></a></dd>
+      <dt>Drawn from</dt><dd><a href="https://archive.org/details/reportontreesshr00emer/page/n229/mode/1up" target="_blank">p. 206, Internet Archive</a></dd>
+    </dl>
+  </section>
+
+  <section class="content-block record-section">
+    <h2 class="content-subhead">In the collection</h2>
+    <dl class="record-fields">
+      <dt>Seasons</dt><dd><a href="/id/winter/">Winter</a></dd>
+      <dt>About</dt><dd><a href="/id/sp-0058/">Yellow Birch</a></dd>
+    </dl>
+  </section>
+
+  <section class="content-block record-section">
+    <h2 class="content-subhead">Rights</h2>
+    <dl class="record-fields">
+      <dt>Status</dt><dd>In the public domain in the United States</dd>
+    </dl>
+  </section>
+
+  <section class="content-block record-section">
+    <h2 class="content-subhead">Cite this record</h2>
+    <p class="record-cite">George B. Emerson, “A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts.” Record r-0215, <em>The Earthly Book of Hours</em>, ed. Ryan Weberling. <a href="https://earthlyhours.com/id/r-0215/">https://earthlyhours.com/id/r-0215/</a>. Dataset: <a href="https://doi.org/10.5281/zenodo.23603918" target="_blank">https://doi.org/10.5281/zenodo.23603918</a>.</p>
+    <p class="record-data">This record as data: <a href="/id/r-0215.json">r-0215.json</a> · <a href="/id/">All records</a></p>
+  </section>
+
+  <footer class="page-footer">
+    <div class="rule-ornament" style="max-width:260px; margin-bottom:0;" aria-hidden="true">
+      <div class="line"></div>
+      <div class="diamond"></div>
+      <div class="line"></div>
+    </div>
+    <p class="colophon">A project of <a href="/editions.html">Otherwise</a></p>
+  </footer>
+</main>
+
+<!-- shared:nav, from partials/nav.html (run scripts/build_shared.py); edit it there -->
+<nav class="site-nav" id="site-nav">
+  <a class="nav-today" href="/">Today</a>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-hours-trigger">The Hours</button>
+    <div class="nav-hours-menu" id="nav-hours-menu">
+      <a href="/hours-incipit.html">Incipit</a>
+      <a href="/hours/">The Current Hour</a>
+      <a href="/hours/#wander">Wander the Hours</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-weather-trigger">The Weather</button>
+    <div class="nav-hours-menu" id="nav-weather-menu">
+      <a href="/weather-incipit.html">Incipit</a>
+      <a href="/weather.html">The Current Weather</a>
+      <a href="/weather.html#wander">Wander the Weather</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-seasons-trigger">The Seasons</button>
+    <div class="nav-hours-menu" id="nav-seasons-menu">
+      <a href="/seasons-incipit.html">Incipit</a>
+      <a href="/seasons/">The Current Season</a>
+      <a href="/seasons.html#wander">Wander the Seasons</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <a href="/about.html">About</a>
+  <span class="nav-divider">✦</span>
+  <a href="/sources.html">Sources</a>
+  <span class="nav-divider">✦</span>
+  <a href="/editions.html">Keep the Book</a>
+</nav>
+<!-- /shared:nav -->
+
+<script src="/shared.js"></script>
+<script src="/atmosphere.js"></script>
+<script src="/nav.js"></script>
+<script>
+// The line at the top: back to the page the visitor came from on this
+// site (the Hours, the Weather, the Seasons, an essay, Sources, another
+// record), as the
+// browser's own Back would; from anywhere else, the Hours.
+(() => {
+  const back = document.getElementById('record-back');
+  let from = null;
+  try { from = document.referrer && new URL(document.referrer); } catch (e) {}
+  if (!back || !from || from.origin !== location.origin || from.pathname === location.pathname) return;
+  const p = from.pathname;
+  const name = p === '/hours/' || p === '/hours/index.html' ? 'The Hours'
+    : p === '/' || p === '/index.html' || p.startsWith('/days/') ? 'Today'
+    : p === '/weather.html' ? 'The Weather'
+    : p === '/seasons.html' ? 'The Seasons'
+    : p === '/lectio-terra/' ? 'The Essays'
+    : p.startsWith('/lectio-terra/') ? 'the essay'
+    : p === '/sources.html' ? 'Sources'
+    : p === '/id/' ? 'The Records'
+    : p.startsWith('/id/') ? 'the previous record' : '';
+  back.textContent = name ? '← Back to ' + name : '← Back';
+  back.href = from.pathname + from.search;
+  back.addEventListener('click', e => {
+    if (history.length > 1) { e.preventDefault(); history.back(); }
+  });
+})();
+</script>
+</body>
+</html>

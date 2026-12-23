@@ -63,7 +63,20 @@
       "@id": "https://earthlyhours.com/id/e-0281/",
       "id": "e-0281",
       "name": "Our Ferns in Their Haunts"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0044/",
+      "id": "dy-0044",
+      "date": "01-06",
+      "url": "https://earthlyhours.com/days/01-06/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0236/",
+        "id": "i-0236",
+        "name": "Henry Bradbury, Polypodium vulgare (plate I)"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918",

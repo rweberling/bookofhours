@@ -1,0 +1,65 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0218/",
+  "id": "r-0218",
+  "shownIn": "days",
+  "text": "<p>From these values, scientists can identify which day of the year, on average, has the lowest minimum temperature, referred to here as the “coldest day.” […]</p><p>Most prominently, the portion of the United States west of the continental divide (the West) typically reaches its climatological coldest day in December, whereas most of the East reaches its seasonal minimum in January. The West is profoundly influenced by the flow of moderating air masses with clouds and precipitation coming off the Pacific Ocean and aligns more closely to the seasonal solar cycle, while the East is responding to cold air flowing south from Canada that is modified by snow cover reflecting solar radiation away from the surface. […]</p><p>Compared to the 1981-2010 version of this map, there has been a small but noticeable shift of the coldest day to dates 3–6 days later or more at many stations in the U.S. east of the Rocky Mountains.</p>",
+  "citation": {
+    "display": "NOAA National Centers for Environmental Information, <a href=\"https://www.ncei.noaa.gov/news/when-expect-coldest-day-year\" target=\"_blank\">“When to Expect the Coldest Day of the Year”</a> (updated 21 January 2022)",
+    "bibliography": "NOAA National Centers for Environmental Information. “When to Expect the Coldest Day of the Year.” 6 Nov. 2015, updated 21 Jan. 2022.",
+    "title": "When to Expect the Coldest Day of the Year",
+    "written": "2022-01-21",
+    "locator": {
+      "url": "https://www.ncei.noaa.gov/news/when-expect-coldest-day-year",
+      "label": "NOAA NCEI"
+    },
+    "edition": {
+      "id": "e-0296",
+      "type": "article",
+      "title": "When to Expect the Coldest Day of the Year",
+      "container": "NCEI News",
+      "contributors": [
+        {
+          "id": "a-noaa-ncei",
+          "name": "NOAA National Centers for Environmental Information",
+          "role": "author"
+        }
+      ],
+      "issued": "2022-01-21",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {}
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0029",
+        "basis": "grounded",
+        "note": "NOAA on the day of the year's coldest normal low, and its drift later."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0029/",
+        "id": "ph-0029",
+        "name": "The Coldest Day",
+        "scientific": "Climate Normals, 1991–2020"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0296/",
+      "id": "e-0296",
+      "name": "When to Expect the Coldest Day of the Year"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

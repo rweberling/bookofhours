@@ -1,0 +1,44 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0057/",
+  "id": "sp-0057",
+  "name": "Black Knot",
+  "scientific": "Apiosporina morbosa",
+  "rank": "species",
+  "hashtags": [
+    "blackknot",
+    "fungi",
+    "plumtrees"
+  ],
+  "gloss": {
+    "text": "<em>Apiosporina</em> for its spores; <em>morbosa</em>, “diseased”. Craig’s summary: “Black Knot is due to a fungous disease and spreads rapidly by means of spores.”",
+    "source": {
+      "label": "Craig, <em>Black Knot of the Plum and Cherry</em> (1894), p. 10",
+      "url": "https://archive.org/details/blackknotplche/page/n9/mode/1up"
+    }
+  },
+  "gbif": "5262861",
+  "inaturalist": "58700",
+  "wikidata": "Q5272287",
+  "records": [
+    "r-0212",
+    "i-0241"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0212/",
+        "id": "r-0212",
+        "name": "John Craig, “Black Knot of the Plum and Cherry”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0241/",
+        "id": "i-0241",
+        "name": "Byron D. Halsted, Black knot on a young plum branch (Fig. 1)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

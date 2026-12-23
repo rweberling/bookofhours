@@ -1,0 +1,77 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0246/",
+  "id": "i-0246",
+  "shownIn": "days",
+  "file": "images/days_holland_moth_book_plate_xi.jpg",
+  "caption": "W. J. Holland, Plate XI of <a href=\"https://archive.org/details/mothbookpopularg00holl_0/page/n170/mode/1up\" target=\"_blank\"><em>The Moth Book</em></a> (1903), colour photographs of specimens in his collection: the promethea moths are 11, the dark male, and 12, the female",
+  "alt": "A crowded colour plate of twenty pinned moths on a pale ground, wings in browns, pinks, yellows and black-and-white: at the centre a large almost black moth with pale scalloped borders and an eye-spot near each wingtip, and at the right edge the reddish-brown wing of its female, cut off by the page.",
+  "bibliography": "Holland, W. J. Plate XI. In <em>The Moth Book: A Popular Guide to a Knowledge of the Moths of North America</em>, Doubleday, Page, 1903.",
+  "creator": {
+    "id": "a-w-j-holland",
+    "name": "W. J. Holland"
+  },
+  "title": "Plate XI",
+  "date": "1903",
+  "institution": "Internet Archive (scan)",
+  "source": {
+    "url": "https://archive.org/download/mothbookpopularg00holl_0/page/n170.jpg",
+    "retrieved": "2026-12-23"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0295",
+    "type": "book",
+    "title": "The Moth Book",
+    "contributors": [
+      {
+        "id": "a-w-j-holland",
+        "name": "W. J. Holland",
+        "role": "author"
+      }
+    ],
+    "publisher": "Doubleday, Page",
+    "issued": "1903",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "mothbookpopularg00holl_0"
+    }
+  },
+  "locator": {
+    "url": "https://archive.org/details/mothbookpopularg00holl_0/page/n170/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0059"
+    ]
+  },
+  "pin": {
+    "title": "Promethea moth and other silkmoths: antique colour plate, The Moth Book, 1903",
+    "about": "Twenty North American moths photographed in colour, the dark promethea moth at the centre, from W. J. Holland's Moth Book."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0059/",
+        "id": "sp-0059",
+        "name": "Promethea Moth",
+        "scientific": "Callosamia promethea",
+        "wikidata": "Q1797509"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0295/",
+      "id": "e-0295",
+      "name": "The Moth Book"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

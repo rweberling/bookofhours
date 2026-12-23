@@ -1,0 +1,58 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0211/",
+  "id": "r-0211",
+  "shownIn": "weather",
+  "text": "<p>Crossing a bare common, in snow puddles, at twilight, under a clouded sky, without having in my thoughts any occurrence of special good fortune, I have enjoyed a perfect exhilaration. Almost I fear to think how glad I am. In the woods too, a man casts off his years, as the snake his slough, and at what period soever of life, is always a child. In the woods, is perpetual youth. Within these plantations of God, a decorum and sanctity reign, a perennial festival is dressed, and the guest sees not how he should tire of them in a thousand years. In the woods, we return to reason and faith. There I feel that nothing can befal me in life,—no disgrace, no calamity, (leaving me my eyes,) which nature cannot repair. Standing on the bare ground,—my head bathed by the blithe air, and uplifted into infinite space,—all mean egotism vanishes. I become a transparent eye-ball. I am nothing. I see all.</p>",
+  "citation": {
+    "display": "Ralph Waldo Emerson, from <a href=\"https://archive.org/details/naturemunroe00emerrich/page/n17/mode/1up\" target=\"_blank\"><em>Nature</em></a> (1836), pp. 12–13",
+    "bibliography": "[Emerson, Ralph Waldo]. <em>Nature</em>. James Munroe and Company, 1836, pp. 12–13.",
+    "title": "Nature",
+    "written": "1836",
+    "locator": {
+      "page": "12–13",
+      "url": "https://archive.org/details/naturemunroe00emerrich/page/n17/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0287",
+      "type": "book",
+      "title": "Nature",
+      "contributors": [
+        {
+          "id": "a-ralph-waldo-emerson",
+          "name": "Ralph Waldo Emerson",
+          "role": "author",
+          "wikidata": "Q48226"
+        }
+      ],
+      "publisher": "James Munroe and Company",
+      "issued": "1836",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "naturemunroe00emerrich"
+      },
+      "note": "published anonymously"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "puddles",
+      "overcast"
+    ],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0287/",
+      "id": "e-0287",
+      "name": "Nature"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

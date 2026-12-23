@@ -594,6 +594,34 @@
         }
       ]
     },
+    "images/days_craig_black_knot_1894_p5.jpg": {
+      "bytes": 633092,
+      "width": 1477,
+      "height": 2314,
+      "sha256": "850e5b571ae47aa60d1a5a353e50d1a437810bb20c2ab27d0c9a5c93df3af30a",
+      "settings": "89e48fac760f",
+      "credit": "774bf7ae4b7f",
+      "copies": [
+        {
+          "file": "images/web/days_craig_black_knot_1894_p5-800.webp",
+          "width": 800,
+          "height": 1253,
+          "bytes": 122908
+        },
+        {
+          "file": "images/web/days_craig_black_knot_1894_p5-1600.webp",
+          "width": 1477,
+          "height": 2314,
+          "bytes": 260124
+        },
+        {
+          "file": "images/web/days_craig_black_knot_1894_p5-2400.webp",
+          "width": 1477,
+          "height": 2314,
+          "bytes": 260124
+        }
+      ]
+    },
     "images/days_crum_christmas_tree_holder.jpg": {
       "bytes": 610816,
       "width": 2320,
@@ -958,6 +986,34 @@
         }
       ]
     },
+    "images/days_holland_moth_book_plate_xi.jpg": {
+      "bytes": 3336296,
+      "width": 2699,
+      "height": 3700,
+      "sha256": "f91afdd16f6960b5c4a432d3911cdf8e644a101100b59b760a69c42e5ff36cd6",
+      "settings": "89e48fac760f",
+      "credit": "7dbc2d9ede8e",
+      "copies": [
+        {
+          "file": "images/web/days_holland_moth_book_plate_xi-800.webp",
+          "width": 800,
+          "height": 1097,
+          "bytes": 162432
+        },
+        {
+          "file": "images/web/days_holland_moth_book_plate_xi-1600.webp",
+          "width": 1600,
+          "height": 2193,
+          "bytes": 923610
+        },
+        {
+          "file": "images/web/days_holland_moth_book_plate_xi-2400.webp",
+          "width": 2400,
+          "height": 3290,
+          "bytes": 2395930
+        }
+      ]
+    },
     "images/days_homer_jamaica_pond.jpg": {
       "bytes": 2908612,
       "width": 3400,
@@ -983,6 +1039,34 @@
           "width": 2400,
           "height": 1438,
           "bytes": 895138
+        }
+      ]
+    },
+    "images/days_hough_american_woods_yellow_birch.jpg": {
+      "bytes": 1752478,
+      "width": 2800,
+      "height": 4386,
+      "sha256": "d8eb9121d1f361c37719d6cc70557d8a9c1f392900046f2273315cddae6332a0",
+      "settings": "89e48fac760f",
+      "credit": "bf47a2af9d22",
+      "copies": [
+        {
+          "file": "images/web/days_hough_american_woods_yellow_birch-800.webp",
+          "width": 800,
+          "height": 1253,
+          "bytes": 116866
+        },
+        {
+          "file": "images/web/days_hough_american_woods_yellow_birch-1600.webp",
+          "width": 1600,
+          "height": 2506,
+          "bytes": 424164
+        },
+        {
+          "file": "images/web/days_hough_american_woods_yellow_birch-2400.webp",
+          "width": 2400,
+          "height": 3759,
+          "bytes": 775140
         }
       ]
     },
@@ -1039,6 +1123,34 @@
           "width": 2400,
           "height": 1748,
           "bytes": 221214
+        }
+      ]
+    },
+    "images/days_lafarge_snow_field_roxbury.jpg": {
+      "bytes": 1850712,
+      "width": 2381,
+      "height": 3000,
+      "sha256": "90d2c86cac607b35d9291617351c9541cb0253f29581ac6237f21b716d402611",
+      "settings": "89e48fac760f",
+      "credit": "60472d30ec1e",
+      "copies": [
+        {
+          "file": "images/web/days_lafarge_snow_field_roxbury-800.webp",
+          "width": 800,
+          "height": 1008,
+          "bytes": 99578
+        },
+        {
+          "file": "images/web/days_lafarge_snow_field_roxbury-1600.webp",
+          "width": 1600,
+          "height": 2016,
+          "bytes": 406936
+        },
+        {
+          "file": "images/web/days_lafarge_snow_field_roxbury-2400.webp",
+          "width": 2381,
+          "height": 3000,
+          "bytes": 936056
         }
       ]
     },
@@ -1322,6 +1434,34 @@
         }
       ]
     },
+    "images/days_stevens_isothermal_chart_1859.jpg": {
+      "bytes": 1712169,
+      "width": 4197,
+      "height": 2284,
+      "sha256": "7680e9971aa455da9938855d7872c292566f0062b7c88a2cae4adbd7801e2736",
+      "settings": "89e48fac760f",
+      "credit": "c0ef56e64c4a",
+      "copies": [
+        {
+          "file": "images/web/days_stevens_isothermal_chart_1859-800.webp",
+          "width": 800,
+          "height": 435,
+          "bytes": 74194
+        },
+        {
+          "file": "images/web/days_stevens_isothermal_chart_1859-1600.webp",
+          "width": 1600,
+          "height": 871,
+          "bytes": 251340
+        },
+        {
+          "file": "images/web/days_stevens_isothermal_chart_1859-2400.webp",
+          "width": 2400,
+          "height": 1306,
+          "bytes": 473234
+        }
+      ]
+    },
     "images/days_stieglitz_first_snow.jpg": {
       "bytes": 1065959,
       "width": 3000,
@@ -1350,6 +1490,34 @@
         }
       ]
     },
+    "images/days_stove_tile_saint_george.jpg": {
+      "bytes": 509251,
+      "width": 1565,
+      "height": 2250,
+      "sha256": "e945200c79be3c046e9df3df0136ec26701ec61d69e4b061dd257f079784b53a",
+      "settings": "89e48fac760f",
+      "credit": "604f7117d33f",
+      "copies": [
+        {
+          "file": "images/web/days_stove_tile_saint_george-800.webp",
+          "width": 800,
+          "height": 1150,
+          "bytes": 87014
+        },
+        {
+          "file": "images/web/days_stove_tile_saint_george-1600.webp",
+          "width": 1565,
+          "height": 2250,
+          "bytes": 279636
+        },
+        {
+          "file": "images/web/days_stove_tile_saint_george-2400.webp",
+          "width": 1565,
+          "height": 2250,
+          "bytes": 279636
+        }
+      ]
+    },
     "images/days_stubbs_nahant_hotel_plate.jpg": {
       "bytes": 1490101,
       "width": 3236,
@@ -1375,6 +1543,34 @@
           "width": 2400,
           "height": 2967,
           "bytes": 285524
+        }
+      ]
+    },
+    "images/days_thaulow_melting_snow.jpg": {
+      "bytes": 732186,
+      "width": 3000,
+      "height": 1725,
+      "sha256": "335e53ce2fac0ba424e7c5e505f81d69d91664ee7cdae6f645ed3742c3d1900f",
+      "settings": "89e48fac760f",
+      "credit": "0598a850ade9",
+      "copies": [
+        {
+          "file": "images/web/days_thaulow_melting_snow-800.webp",
+          "width": 800,
+          "height": 460,
+          "bytes": 24184
+        },
+        {
+          "file": "images/web/days_thaulow_melting_snow-1600.webp",
+          "width": 1600,
+          "height": 920,
+          "bytes": 91098
+        },
+        {
+          "file": "images/web/days_thaulow_melting_snow-2400.webp",
+          "width": 2400,
+          "height": 1380,
+          "bytes": 221418
         }
       ]
     },
@@ -6097,6 +6293,34 @@
           "width": 1600,
           "height": 1106,
           "bytes": 530920
+        }
+      ]
+    },
+    "images/weather_inness_silver_morning.jpg": {
+      "bytes": 734834,
+      "width": 1752,
+      "height": 2250,
+      "sha256": "af011e084f59969f5409a9d3ecf8aec18b8a31aba0f875b9b21f81ccbfa04e69",
+      "settings": "89e48fac760f",
+      "credit": "10b88bd662d2",
+      "copies": [
+        {
+          "file": "images/web/weather_inness_silver_morning-800.webp",
+          "width": 800,
+          "height": 1027,
+          "bytes": 68752
+        },
+        {
+          "file": "images/web/weather_inness_silver_morning-1600.webp",
+          "width": 1600,
+          "height": 2055,
+          "bytes": 360374
+        },
+        {
+          "file": "images/web/weather_inness_silver_morning-2400.webp",
+          "width": 1752,
+          "height": 2250,
+          "bytes": 462306
         }
       ]
     },

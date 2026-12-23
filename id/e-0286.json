@@ -1,0 +1,36 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0286/",
+  "id": "e-0286",
+  "type": "book",
+  "title": "The Diary of John Evelyn, vol. 2",
+  "contributors": [
+    {
+      "id": "a-john-evelyn",
+      "name": "John Evelyn",
+      "role": "author"
+    }
+  ],
+  "publisher": "J. M. Dent; E. P. Dutton",
+  "issued": "1907",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "gri_diaryofjohne02evel"
+  },
+  "original-date": "1684",
+  "citedBy": [
+    "r-0210"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0210/",
+        "id": "r-0210",
+        "name": "John Evelyn, “The Diary of John Evelyn”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

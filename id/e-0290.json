@@ -1,0 +1,42 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0290/",
+  "id": "e-0290",
+  "type": "book",
+  "title": "Physical Science in the Time of Nero",
+  "contributors": [
+    {
+      "id": "a-seneca",
+      "name": "Seneca",
+      "role": "author"
+    },
+    {
+      "id": "a-john-clarke-1858",
+      "name": "John Clarke",
+      "role": "translator",
+      "wikidata": "Q114261862"
+    }
+  ],
+  "publisher": "Macmillan",
+  "issued": "1910",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "physicalsciencei00seneiala"
+  },
+  "original-date": "0065~",
+  "citedBy": [
+    "r-0214"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0214/",
+        "id": "r-0214",
+        "name": "Seneca, “Physical Science in the Time of Nero”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

@@ -1,0 +1,75 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0213/",
+  "id": "r-0213",
+  "shownIn": "days",
+  "text": "<p>I was then in Germany, attracted thither by the wars in that country, which have not yet been brought to a termination; and as I was returning to the army from the coronation of the Emperor, the setting in of winter arrested me in a locality where, as I found no society to interest me, and was besides fortunately undisturbed by any cares or passions, I remained the whole day in seclusion,* with full opportunity to occupy my attention with my own thoughts.</p><p>* Literally, in a room heated by means of a stove.—Tr.</p>",
+  "citation": {
+    "display": "René Descartes, translated by John Veitch, from <a href=\"https://archive.org/details/discourseonthem00descuoft/page/n22/mode/1up\" target=\"_blank\"><em>Discourse on the Method</em></a>, Part II (1637; this translation 1899), p. 11",
+    "bibliography": "Descartes, René. <em>Discourse on the Method of Rightly Conducting the Reason</em>. Translated by John Veitch, Open Court, 1899, p. 11.",
+    "title": "Discourse on the Method",
+    "written": "1637",
+    "locator": {
+      "page": "11",
+      "url": "https://archive.org/details/discourseonthem00descuoft/page/n22/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0289",
+      "type": "book",
+      "title": "Discourse on the Method of Rightly Conducting the Reason",
+      "contributors": [
+        {
+          "id": "a-rene-descartes",
+          "name": "René Descartes",
+          "role": "author",
+          "wikidata": "Q9191"
+        },
+        {
+          "id": "a-john-veitch",
+          "name": "John Veitch",
+          "role": "translator"
+        }
+      ],
+      "publisher": "Open Court",
+      "issued": "1899",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "discourseonthem00descuoft"
+      },
+      "original-date": "1637"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0026",
+        "basis": "grounded",
+        "note": "The winter that shut Descartes in his stove-heated room."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0026/",
+        "id": "ph-0026",
+        "name": "The Stove-heated Room",
+        "scientific": "Le poêle"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0289/",
+      "id": "e-0289",
+      "name": "Discourse on the Method of Rightly Conducting the Reason"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

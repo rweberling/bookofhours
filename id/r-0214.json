@@ -1,0 +1,75 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0214/",
+  "id": "r-0214",
+  "shownIn": "days",
+  "text": "<p>In winter the atmosphere is stiff, and is therefore not as yet capable of being converted into water, but only into snow, to which the atmosphere is more akin. […] Winter rain is thin and persistent. The fall often occurs in the form of small, fine rain, with an admixture of snow. We call it a snowy day when the cold is intense and the sky leaden. Besides, when the north wind doth blow, producing its characteristic sky, there may be fine rain. With south wind the rain is more persistent, and the drops heavier.</p>",
+  "citation": {
+    "display": "Seneca, translated by John Clarke, from <a href=\"https://archive.org/details/physicalsciencei00seneiala\" target=\"_blank\"><em>Physical Science in the Time of Nero</em></a> (<em>Naturales Quaestiones</em>), book IV b (this translation 1910), pp. 179–180",
+    "bibliography": "Seneca. <em>Physical Science in the Time of Nero, Being a Translation of the Quaestiones Naturales of Seneca</em>. Translated by John Clarke, Macmillan, 1910, pp. 179–180.",
+    "title": "Physical Science in the Time of Nero",
+    "written": "0065~",
+    "locator": {
+      "page": "179–180",
+      "url": "https://archive.org/details/physicalsciencei00seneiala",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0290",
+      "type": "book",
+      "title": "Physical Science in the Time of Nero",
+      "contributors": [
+        {
+          "id": "a-seneca",
+          "name": "Seneca",
+          "role": "author"
+        },
+        {
+          "id": "a-john-clarke-1858",
+          "name": "John Clarke",
+          "role": "translator",
+          "wikidata": "Q114261862"
+        }
+      ],
+      "publisher": "Macmillan",
+      "issued": "1910",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "physicalsciencei00seneiala"
+      },
+      "original-date": "0065~"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0027",
+        "basis": "grounded",
+        "note": "Seneca's definition of a snowy day: intense cold and a leaden sky."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0027/",
+        "id": "ph-0027",
+        "name": "A Snowy Day",
+        "scientific": "Dies nivalis"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0290/",
+      "id": "e-0290",
+      "name": "Physical Science in the Time of Nero"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

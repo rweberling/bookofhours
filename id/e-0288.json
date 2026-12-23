@@ -1,0 +1,42 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0288/",
+  "id": "e-0288",
+  "type": "book",
+  "title": "Black Knot of the Plum and Cherry",
+  "contributors": [
+    {
+      "id": "a-john-craig",
+      "name": "John Craig",
+      "role": "author"
+    }
+  ],
+  "publisher": "Government Printing Bureau",
+  "issued": "1894",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "blackknotplche"
+  },
+  "container": "Central Experimental Farm, Ottawa, Experimental Farm Notes no. 3",
+  "citedBy": [
+    "r-0212",
+    "i-0241"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0212/",
+        "id": "r-0212",
+        "name": "John Craig, “Black Knot of the Plum and Cherry”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0241/",
+        "id": "i-0241",
+        "name": "Byron D. Halsted, Black knot on a young plum branch (Fig. 1)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

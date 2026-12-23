@@ -5123,5 +5123,251 @@
       "species": ["sp-0056"]
     },
     "display": { "verse": true }
+  },
+  {
+    "id": "r-0210",
+    "shownIn": "weather",
+    "text": "<p>The frost continuing more and more severe, the Thames before London was still planted with booths in formal streets, all sorts of trades and shops furnished, and full of commodities, even to a printing-press, where the people and ladies took a fancy to have their names printed, and the day and year set down when printed on the Thames: this humour took so universally, that it was estimated the printer gained £5 a day, for printing a line only, at sixpence a name, besides what he got by ballads, &amp;c. Coaches plied from Westminster to the Temple, and from several other stairs to and fro, as in the streets, sleds, sliding with skates, a bull-baiting, horse and coach-races, puppet-plays and interludes, cooks, tippling, and other lewd places, so that it seemed to be a bacchanalian triumph, or carnival on the water, whilst it was a severe judgment on the land […]</p>",
+    "citation": {
+      "display": "John Evelyn, 24 January 1683/4, from <a href=\"https://archive.org/details/gri_diaryofjohne02evel/page/n207/mode/1up\" target=\"_blank\"><em>The Diary of John Evelyn</em></a>, vol. 2 (1907), pp. 196–197",
+      "bibliography": "Evelyn, John. <em>The Diary of John Evelyn</em>. Vol. 2, J. M. Dent; E. P. Dutton, 1907, pp. 196–197.",
+      "title": "The Diary of John Evelyn",
+      "written": "1684",
+      "locator": {
+        "page": "196–197",
+        "url": "https://archive.org/details/gri_diaryofjohne02evel/page/n207/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0286"
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["ice", "cold"],
+      "seasons": ["winter"]
+    }
+  },
+  {
+    "id": "r-0211",
+    "shownIn": "weather",
+    "text": "<p>Crossing a bare common, in snow puddles, at twilight, under a clouded sky, without having in my thoughts any occurrence of special good fortune, I have enjoyed a perfect exhilaration. Almost I fear to think how glad I am. In the woods too, a man casts off his years, as the snake his slough, and at what period soever of life, is always a child. In the woods, is perpetual youth. Within these plantations of God, a decorum and sanctity reign, a perennial festival is dressed, and the guest sees not how he should tire of them in a thousand years. In the woods, we return to reason and faith. There I feel that nothing can befal me in life,—no disgrace, no calamity, (leaving me my eyes,) which nature cannot repair. Standing on the bare ground,—my head bathed by the blithe air, and uplifted into infinite space,—all mean egotism vanishes. I become a transparent eye-ball. I am nothing. I see all.</p>",
+    "citation": {
+      "display": "Ralph Waldo Emerson, from <a href=\"https://archive.org/details/naturemunroe00emerrich/page/n17/mode/1up\" target=\"_blank\"><em>Nature</em></a> (1836), pp. 12–13",
+      "bibliography": "[Emerson, Ralph Waldo]. <em>Nature</em>. James Munroe and Company, 1836, pp. 12–13.",
+      "title": "Nature",
+      "written": "1836",
+      "locator": {
+        "page": "12–13",
+        "url": "https://archive.org/details/naturemunroe00emerrich/page/n17/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0287"
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["puddles", "overcast"],
+      "seasons": ["winter"]
+    }
+  },
+  {
+    "id": "r-0212",
+    "shownIn": "days",
+    "text": "<p>In Ontario an Act was passed in 1893, intitled the “Yellows and Black Knot Act.” This Act provided that—</p><p>3. “It shall be the duty of every occupant of land, or if the land be unoccupied it shall be the duty of the owner:—</p><p>“(1) To cut out and burn all black knots found on plum or cherry-trees on his land so often each year as it shall appear on such tree;” […]</p><p>Municipal councils have the power to appoint district inspectors whose duty it is to enforce the law. A fine of “not less than $5.00 and not more than $20.00.” may be imposed for every offence or case of non-compliance with the requirements of the Act.</p>",
+    "citation": {
+      "display": "John Craig, “Black Knot Law,” from <a href=\"https://archive.org/details/blackknotplche/page/n9/mode/1up\" target=\"_blank\"><em>Black Knot of the Plum and Cherry</em></a> (1894), p. 10",
+      "bibliography": "Craig, John. <em>Black Knot of the Plum and Cherry</em>. Experimental Farm Notes no. 3, Government Printing Bureau, 1894, p. 10.",
+      "title": "Black Knot of the Plum and Cherry",
+      "written": "1894",
+      "locator": {
+        "page": "10",
+        "url": "https://archive.org/details/blackknotplche/page/n9/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0288"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0057",
+          "basis": "grounded",
+          "note": "Ontario's 1893 law: every black knot cut out and burned, each year."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0213",
+    "shownIn": "days",
+    "text": "<p>I was then in Germany, attracted thither by the wars in that country, which have not yet been brought to a termination; and as I was returning to the army from the coronation of the Emperor, the setting in of winter arrested me in a locality where, as I found no society to interest me, and was besides fortunately undisturbed by any cares or passions, I remained the whole day in seclusion,* with full opportunity to occupy my attention with my own thoughts.</p><p>* Literally, in a room heated by means of a stove.—Tr.</p>",
+    "citation": {
+      "display": "René Descartes, translated by John Veitch, from <a href=\"https://archive.org/details/discourseonthem00descuoft/page/n22/mode/1up\" target=\"_blank\"><em>Discourse on the Method</em></a>, Part II (1637; this translation 1899), p. 11",
+      "bibliography": "Descartes, René. <em>Discourse on the Method of Rightly Conducting the Reason</em>. Translated by John Veitch, Open Court, 1899, p. 11.",
+      "title": "Discourse on the Method",
+      "written": "1637",
+      "locator": {
+        "page": "11",
+        "url": "https://archive.org/details/discourseonthem00descuoft/page/n22/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0289"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0026",
+          "basis": "grounded",
+          "note": "The winter that shut Descartes in his stove-heated room."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0214",
+    "shownIn": "days",
+    "text": "<p>In winter the atmosphere is stiff, and is therefore not as yet capable of being converted into water, but only into snow, to which the atmosphere is more akin. […] Winter rain is thin and persistent. The fall often occurs in the form of small, fine rain, with an admixture of snow. We call it a snowy day when the cold is intense and the sky leaden. Besides, when the north wind doth blow, producing its characteristic sky, there may be fine rain. With south wind the rain is more persistent, and the drops heavier.</p>",
+    "citation": {
+      "display": "Seneca, translated by John Clarke, from <a href=\"https://archive.org/details/physicalsciencei00seneiala\" target=\"_blank\"><em>Physical Science in the Time of Nero</em></a> (<em>Naturales Quaestiones</em>), book IV b (this translation 1910), pp. 179–180",
+      "bibliography": "Seneca. <em>Physical Science in the Time of Nero, Being a Translation of the Quaestiones Naturales of Seneca</em>. Translated by John Clarke, Macmillan, 1910, pp. 179–180.",
+      "title": "Physical Science in the Time of Nero",
+      "written": "0065~",
+      "locator": {
+        "page": "179–180",
+        "url": "https://archive.org/details/physicalsciencei00seneiala",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0290"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0027",
+          "basis": "grounded",
+          "note": "Seneca's definition of a snowy day: intense cold and a leaden sky."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0215",
+    "shownIn": "days",
+    "text": "<p>In its native forests, the yellow birch is a lofty tree, lifting its head into the sunshine among the tall hemlocks, rock maples and ashes, with which it grows. It is distinguished by its yellowish bark of a soft silken texture, and silvery or pearly lustre. […] On the larger branches in young trunks, the bark begins to assume a metallic lustre, with the horizontal dots long and conspicuous, and the epidermis loose in narrow strips, hanging out like the frayed ends of narrow ribbons.</p>",
+    "citation": {
+      "display": "George B. Emerson, “The Yellow Birch,” from <a href=\"https://archive.org/details/reportontreesshr00emer/page/n229/mode/1up\" target=\"_blank\"><em>A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts</em></a> (1846), p. 206",
+      "bibliography": "Emerson, George B. <em>A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts</em>. Dutton and Wentworth, 1846, p. 206.",
+      "title": "A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts",
+      "written": "1846",
+      "locator": {
+        "page": "206",
+        "url": "https://archive.org/details/reportontreesshr00emer/page/n229/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0291"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0058",
+          "basis": "grounded",
+          "note": "Emerson on the yellow birch's silvery, ribboned bark, how it is known in winter."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0216",
+    "shownIn": "days",
+    "text": "<p>(39) Cold things become warm, and what is warm cools; what is wet dries, and the parched is moisted.</p><p>(40) It scatters and it gathers; it advances and retires.</p>",
+    "citation": {
+      "display": "Herakleitos, translated by John Burnet, fragments 39 and 40, from <a href=\"https://archive.org/details/burnetgreek00burnrich/page/n165/mode/1up\" target=\"_blank\"><em>Early Greek Philosophy</em></a> (2nd ed., 1908), p. 150",
+      "bibliography": "Burnet, John. <em>Early Greek Philosophy</em>. 2nd ed., Adam and Charles Black, 1908, p. 150.",
+      "title": "Early Greek Philosophy",
+      "written": "-0500~",
+      "locator": {
+        "page": "150",
+        "url": "https://archive.org/details/burnetgreek00burnrich/page/n165/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0293"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0028",
+          "basis": "grounded",
+          "note": "Heraclitus on the cold turning warm: the thaw as a law of things."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0217",
+    "shownIn": "days",
+    "text": "<p>A few brown and curled leaves may frequently be seen hanging upon sassafras-trees during the winter, when all the other leaves have fallen off. If one of these leaves is examined, it will be found to be retained by a quantity of silken thread, which is wound or woolded round the twig to the distance of half an inch or more on each side of the leaf-stalk, and is thence carried downwards around the stalk to an oval cocoon, that is wrapped up by the sides of the leaf. […] So strong is the coating of silk that surrounds the leaf-stalk, and connects the cocoon with the branch, that it cannot be severed without great force; and consequently the chrysalis swings securely within its leaf-covered hammock through all the storms of winter.</p>",
+    "citation": {
+      "display": "Thaddeus William Harris, “The Attacus Promethea,” from <a href=\"https://archive.org/details/cu31924003084419/page/n420/mode/1up\" target=\"_blank\"><em>A Treatise on Some of the Insects Injurious to Vegetation</em></a> (1862), p. 389",
+      "bibliography": "Harris, Thaddeus William. <em>A Treatise on Some of the Insects Injurious to Vegetation</em>. New ed., edited by Charles L. Flint, Orange Judd, 1862, p. 389.",
+      "title": "A Treatise on Some of the Insects Injurious to Vegetation",
+      "written": "1862",
+      "locator": {
+        "page": "389",
+        "url": "https://archive.org/details/cu31924003084419/page/n420/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0294"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0059",
+          "basis": "grounded",
+          "note": "Harris on the promethea's cocoon, hung in a silked leaf through the winter."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0218",
+    "shownIn": "days",
+    "text": "<p>From these values, scientists can identify which day of the year, on average, has the lowest minimum temperature, referred to here as the “coldest day.” […]</p><p>Most prominently, the portion of the United States west of the continental divide (the West) typically reaches its climatological coldest day in December, whereas most of the East reaches its seasonal minimum in January. The West is profoundly influenced by the flow of moderating air masses with clouds and precipitation coming off the Pacific Ocean and aligns more closely to the seasonal solar cycle, while the East is responding to cold air flowing south from Canada that is modified by snow cover reflecting solar radiation away from the surface. […]</p><p>Compared to the 1981-2010 version of this map, there has been a small but noticeable shift of the coldest day to dates 3–6 days later or more at many stations in the U.S. east of the Rocky Mountains.</p>",
+    "citation": {
+      "display": "NOAA National Centers for Environmental Information, <a href=\"https://www.ncei.noaa.gov/news/when-expect-coldest-day-year\" target=\"_blank\">“When to Expect the Coldest Day of the Year”</a> (updated 21 January 2022)",
+      "bibliography": "NOAA National Centers for Environmental Information. “When to Expect the Coldest Day of the Year.” 6 Nov. 2015, updated 21 Jan. 2022.",
+      "title": "When to Expect the Coldest Day of the Year",
+      "written": "2022-01-21",
+      "locator": {
+        "url": "https://www.ncei.noaa.gov/news/when-expect-coldest-day-year",
+        "label": "NOAA NCEI"
+      },
+      "edition": "e-0296"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0029",
+          "basis": "grounded",
+          "note": "NOAA on the day of the year's coldest normal low, and its drift later."
+        }
+      ]
+    }
   }
 ]

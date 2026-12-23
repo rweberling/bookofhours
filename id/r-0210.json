@@ -1,0 +1,57 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0210/",
+  "id": "r-0210",
+  "shownIn": "weather",
+  "text": "<p>The frost continuing more and more severe, the Thames before London was still planted with booths in formal streets, all sorts of trades and shops furnished, and full of commodities, even to a printing-press, where the people and ladies took a fancy to have their names printed, and the day and year set down when printed on the Thames: this humour took so universally, that it was estimated the printer gained £5 a day, for printing a line only, at sixpence a name, besides what he got by ballads, &amp;c. Coaches plied from Westminster to the Temple, and from several other stairs to and fro, as in the streets, sleds, sliding with skates, a bull-baiting, horse and coach-races, puppet-plays and interludes, cooks, tippling, and other lewd places, so that it seemed to be a bacchanalian triumph, or carnival on the water, whilst it was a severe judgment on the land […]</p>",
+  "citation": {
+    "display": "John Evelyn, 24 January 1683/4, from <a href=\"https://archive.org/details/gri_diaryofjohne02evel/page/n207/mode/1up\" target=\"_blank\"><em>The Diary of John Evelyn</em></a>, vol. 2 (1907), pp. 196–197",
+    "bibliography": "Evelyn, John. <em>The Diary of John Evelyn</em>. Vol. 2, J. M. Dent; E. P. Dutton, 1907, pp. 196–197.",
+    "title": "The Diary of John Evelyn",
+    "written": "1684",
+    "locator": {
+      "page": "196–197",
+      "url": "https://archive.org/details/gri_diaryofjohne02evel/page/n207/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0286",
+      "type": "book",
+      "title": "The Diary of John Evelyn, vol. 2",
+      "contributors": [
+        {
+          "id": "a-john-evelyn",
+          "name": "John Evelyn",
+          "role": "author"
+        }
+      ],
+      "publisher": "J. M. Dent; E. P. Dutton",
+      "issued": "1907",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "gri_diaryofjohne02evel"
+      },
+      "original-date": "1684"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "ice",
+      "cold"
+    ],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0286/",
+      "id": "e-0286",
+      "name": "The Diary of John Evelyn, vol. 2"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

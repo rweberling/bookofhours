@@ -6,6 +6,7 @@
   "vocabulary": "weather",
   "records": [
     "r-0179",
+    "r-0210",
     "i-0157",
     "i-0160",
     "i-0208"
@@ -16,6 +17,11 @@
         "@id": "https://earthlyhours.com/id/r-0179/",
         "id": "r-0179",
         "name": "Robert Frost, “Birches”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0210/",
+        "id": "r-0210",
+        "name": "John Evelyn, “The Diary of John Evelyn”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0157/",

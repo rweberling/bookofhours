@@ -1,0 +1,48 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0240/",
+  "id": "i-0240",
+  "shownIn": "weather",
+  "file": "images/weather_inness_silver_morning.jpg",
+  "caption": "George Inness, <a href=\"https://www.artic.edu/artworks/110561\" target=\"_blank\"><em>A Silver Morning</em></a> (1886), oil on canvas",
+  "alt": "A tall misty landscape at dawn: a pale sun glowing through silver-brown vapour, two thin wind-bent trees against it, a white farmhouse half lost among bushes, and in the soaked meadow below a narrow creek where a small figure sits in a boat among the reeds.",
+  "bibliography": "Inness, George. <em>A Silver Morning</em>. 1886, oil on canvas, Art Institute of Chicago, 1925.38.",
+  "creator": {
+    "id": "a-george-inness",
+    "name": "George Inness",
+    "wikidata": "Q704868"
+  },
+  "title": "A Silver Morning",
+  "date": "1886",
+  "institution": "Art Institute of Chicago",
+  "shelfmark": "1925.38",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/110561"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/faeeb5d7-0366-f3c4-5251-63cd5fdc9148/full/1752,/0/default.jpg",
+    "retrieved": "2026-12-23"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [
+      "dew",
+      "mist"
+    ],
+    "seasons": [
+      "autumn"
+    ]
+  },
+  "pin": {
+    "title": "A Silver Morning: George Inness painting of a misty dawn meadow, 1886",
+    "about": "A pale sun through morning mist over a wet New Jersey meadow and creek, painted by George Inness."
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

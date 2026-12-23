@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0293/",
+  "id": "e-0293",
+  "type": "book",
+  "title": "Early Greek Philosophy, 2nd edition",
+  "contributors": [
+    {
+      "id": "a-heraclitus",
+      "name": "Heraclitus",
+      "role": "author",
+      "wikidata": "Q41155"
+    },
+    {
+      "id": "a-john-burnet",
+      "name": "John Burnet",
+      "role": "translator"
+    }
+  ],
+  "publisher": "Adam and Charles Black",
+  "issued": "1908",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "burnetgreek00burnrich"
+  },
+  "citedBy": [
+    "r-0216"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0216/",
+        "id": "r-0216",
+        "name": "Heraclitus, “Early Greek Philosophy”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

@@ -686,5 +686,56 @@
     "wikidata": "Q170177",
     "gbif": "5959143",
     "inaturalist": "144594"
+  },
+  {
+    "id": "sp-0057",
+    "name": "Black Knot",
+    "scientific": "Apiosporina morbosa",
+    "rank": "species",
+    "hashtags": ["blackknot", "fungi", "plumtrees"],
+    "gloss": {
+      "text": "<em>Apiosporina</em> for its spores; <em>morbosa</em>, “diseased”. Craig’s summary: “Black Knot is due to a fungous disease and spreads rapidly by means of spores.”",
+      "source": {
+        "label": "Craig, <em>Black Knot of the Plum and Cherry</em> (1894), p. 10",
+        "url": "https://archive.org/details/blackknotplche/page/n9/mode/1up"
+      }
+    },
+    "gbif": "5262861",
+    "inaturalist": "58700",
+    "wikidata": "Q5272287"
+  },
+  {
+    "id": "sp-0058",
+    "name": "Yellow Birch",
+    "scientific": "Betula alleghaniensis",
+    "rank": "species",
+    "hashtags": ["yellowbirch", "birch", "trees"],
+    "gloss": {
+      "text": "<em>alleghaniensis</em>, “of the Alleghenies”. Emerson knew the tree as <em>Betula excelsa</em>, the tall birch, and Hough’s card names it <em>Betula lutea</em>, the yellow.",
+      "source": {
+        "label": "Emerson, <em>Report on the Trees and Shrubs … of Massachusetts</em> (1846), p. 206",
+        "url": "https://archive.org/details/reportontreesshr00emer/page/n229/mode/1up"
+      }
+    },
+    "gbif": "5331779",
+    "inaturalist": "49882",
+    "wikidata": "Q1499241"
+  },
+  {
+    "id": "sp-0059",
+    "name": "Promethea Moth",
+    "scientific": "Callosamia promethea",
+    "rank": "species",
+    "hashtags": ["prometheamoth", "silkmoths", "moths"],
+    "gloss": {
+      "text": "Harris: “Drury called this kind of moth Promethea, a mistake probably for Prometheus, the name of one of the Titans”; <em>Callosamia</em>, the beautiful silkmoth of Samia’s kind.",
+      "source": {
+        "label": "Harris, <em>A Treatise on Some of the Insects Injurious to Vegetation</em> (1862), p. 390",
+        "url": "https://archive.org/details/cu31924003084419/page/n421/mode/1up"
+      }
+    },
+    "gbif": "1866341",
+    "inaturalist": "81580",
+    "wikidata": "Q1797509"
   }
 ]

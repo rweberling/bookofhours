@@ -1,0 +1,34 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0044/",
+  "id": "dy-0044",
+  "date": "01-06",
+  "subject": "sp-0055",
+  "reading": "r-0206",
+  "image": "i-0236",
+  "related": {
+    "url": "https://earthlyhours.com/days/01-06/",
+    "week": 3,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/sp-0055/",
+      "id": "sp-0055",
+      "name": "Rock Polypody",
+      "scientific": "Polypodium virginianum",
+      "wikidata": "Q3007914"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0206/",
+      "id": "r-0206",
+      "name": "Willard N. Clute, “Our Ferns in Their Haunts”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0236/",
+      "id": "i-0236",
+      "name": "Henry Bradbury, Polypodium vulgare (plate I)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

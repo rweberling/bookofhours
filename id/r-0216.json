@@ -1,0 +1,74 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0216/",
+  "id": "r-0216",
+  "shownIn": "days",
+  "text": "<p>(39) Cold things become warm, and what is warm cools; what is wet dries, and the parched is moisted.</p><p>(40) It scatters and it gathers; it advances and retires.</p>",
+  "citation": {
+    "display": "Herakleitos, translated by John Burnet, fragments 39 and 40, from <a href=\"https://archive.org/details/burnetgreek00burnrich/page/n165/mode/1up\" target=\"_blank\"><em>Early Greek Philosophy</em></a> (2nd ed., 1908), p. 150",
+    "bibliography": "Burnet, John. <em>Early Greek Philosophy</em>. 2nd ed., Adam and Charles Black, 1908, p. 150.",
+    "title": "Early Greek Philosophy",
+    "written": "-0500~",
+    "locator": {
+      "page": "150",
+      "url": "https://archive.org/details/burnetgreek00burnrich/page/n165/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0293",
+      "type": "book",
+      "title": "Early Greek Philosophy, 2nd edition",
+      "contributors": [
+        {
+          "id": "a-heraclitus",
+          "name": "Heraclitus",
+          "role": "author",
+          "wikidata": "Q41155"
+        },
+        {
+          "id": "a-john-burnet",
+          "name": "John Burnet",
+          "role": "translator"
+        }
+      ],
+      "publisher": "Adam and Charles Black",
+      "issued": "1908",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "burnetgreek00burnrich"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0028",
+        "basis": "grounded",
+        "note": "Heraclitus on the cold turning warm: the thaw as a law of things."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0028/",
+        "id": "ph-0028",
+        "name": "The January Thaw",
+        "scientific": "Panta rhei"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0293/",
+      "id": "e-0293",
+      "name": "Early Greek Philosophy, 2nd edition"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

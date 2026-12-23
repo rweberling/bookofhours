@@ -1,0 +1,42 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0294/",
+  "id": "e-0294",
+  "type": "book",
+  "title": "A Treatise on Some of the Insects Injurious to Vegetation, new edition (Orange Judd)",
+  "contributors": [
+    {
+      "id": "a-thaddeus-william-harris",
+      "name": "Thaddeus William Harris",
+      "role": "author",
+      "wikidata": "Q839975"
+    },
+    {
+      "id": "a-charles-l-flint",
+      "name": "Charles L. Flint",
+      "role": "editor",
+      "wikidata": "Q5079939"
+    }
+  ],
+  "publisher": "Orange Judd",
+  "issued": "1862",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "cu31924003084419"
+  },
+  "citedBy": [
+    "r-0217"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0217/",
+        "id": "r-0217",
+        "name": "Thaddeus William Harris, “A Treatise on Some of the Insects Injurious to Vegetation”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

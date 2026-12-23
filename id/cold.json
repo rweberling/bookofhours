@@ -9,6 +9,7 @@
     "r-0163",
     "r-0188",
     "r-0193",
+    "r-0210",
     "i-0127",
     "i-0157",
     "i-0160",
@@ -37,6 +38,11 @@
         "@id": "https://earthlyhours.com/id/r-0193/",
         "id": "r-0193",
         "name": "Robert Hooke, “Micrographia”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0210/",
+        "id": "r-0210",
+        "name": "John Evelyn, “The Diary of John Evelyn”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0127/",

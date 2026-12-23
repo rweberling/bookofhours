@@ -1,0 +1,35 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0291/",
+  "id": "e-0291",
+  "type": "book",
+  "title": "A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts",
+  "contributors": [
+    {
+      "id": "a-george-b-emerson",
+      "name": "George B. Emerson",
+      "role": "author"
+    }
+  ],
+  "publisher": "Dutton and Wentworth",
+  "issued": "1846",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "reportontreesshr00emer"
+  },
+  "citedBy": [
+    "r-0215"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0215/",
+        "id": "r-0215",
+        "name": "George B. Emerson, “A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

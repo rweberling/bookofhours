@@ -1,0 +1,44 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0059/",
+  "id": "sp-0059",
+  "name": "Promethea Moth",
+  "scientific": "Callosamia promethea",
+  "rank": "species",
+  "hashtags": [
+    "prometheamoth",
+    "silkmoths",
+    "moths"
+  ],
+  "gloss": {
+    "text": "Harris: “Drury called this kind of moth Promethea, a mistake probably for Prometheus, the name of one of the Titans”; <em>Callosamia</em>, the beautiful silkmoth of Samia’s kind.",
+    "source": {
+      "label": "Harris, <em>A Treatise on Some of the Insects Injurious to Vegetation</em> (1862), p. 390",
+      "url": "https://archive.org/details/cu31924003084419/page/n421/mode/1up"
+    }
+  },
+  "gbif": "1866341",
+  "inaturalist": "81580",
+  "wikidata": "Q1797509",
+  "records": [
+    "r-0217",
+    "i-0246"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0217/",
+        "id": "r-0217",
+        "name": "Thaddeus William Harris, “A Treatise on Some of the Insects Injurious to Vegetation”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0246/",
+        "id": "i-0246",
+        "name": "W. J. Holland, Plate XI"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

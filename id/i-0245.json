@@ -1,0 +1,57 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0245/",
+  "id": "i-0245",
+  "shownIn": "days",
+  "file": "images/days_thaulow_melting_snow.jpg",
+  "caption": "Frits Thaulow, <a href=\"https://www.artic.edu/artworks/182202\" target=\"_blank\"><em>Melting Snow</em></a> (1887), pastel on tan wove paper, laid down on canvas",
+  "alt": "A wide pastel of a stream running dark and open between banks of melting snow: the water reflecting a pale sky, the snow grey-blue and slumping at the edges, a few bare bushes and a low line of trees beyond.",
+  "bibliography": "Thaulow, Frits. <em>Melting Snow</em>. 1887, pastel on tan wove paper, laid down on canvas, Art Institute of Chicago, 2004.86.",
+  "creator": {
+    "id": "a-frits-thaulow",
+    "name": "Frits Thaulow"
+  },
+  "title": "Melting Snow",
+  "date": "1887",
+  "institution": "Art Institute of Chicago",
+  "shelfmark": "2004.86",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/182202"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/b8f5625f-1dac-60c3-db05-450c1c89d8c2/full/3000,/0/default.jpg",
+    "retrieved": "2026-12-23"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0028"
+    ]
+  },
+  "pin": {
+    "title": "Melting Snow: Frits Thaulow pastel of a winter thaw, 1887",
+    "about": "A dark stream opening between banks of melting snow, a pastel by the Norwegian painter Frits Thaulow."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0028/",
+        "id": "ph-0028",
+        "name": "The January Thaw",
+        "scientific": "Panta rhei"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

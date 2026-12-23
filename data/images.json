@@ -7352,5 +7352,276 @@
         "url": "https://archive.org/details/birdsEuropeIGoul/page/43/mode/2up"
       }
     ]
+  },
+  {
+    "id": "i-0240",
+    "shownIn": "weather",
+    "file": "images/weather_inness_silver_morning.jpg",
+    "caption": "George Inness, <a href=\"https://www.artic.edu/artworks/110561\" target=\"_blank\"><em>A Silver Morning</em></a> (1886), oil on canvas",
+    "alt": "A tall misty landscape at dawn: a pale sun glowing through silver-brown vapour, two thin wind-bent trees against it, a white farmhouse half lost among bushes, and in the soaked meadow below a narrow creek where a small figure sits in a boat among the reeds.",
+    "bibliography": "Inness, George. <em>A Silver Morning</em>. 1886, oil on canvas, Art Institute of Chicago, 1925.38.",
+    "creator": { "id": "a-george-inness", "name": "George Inness", "wikidata": "Q704868" },
+    "title": "A Silver Morning",
+    "date": "1886",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "1925.38",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/110561"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/faeeb5d7-0366-f3c4-5251-63cd5fdc9148/full/1752,/0/default.jpg",
+      "retrieved": "2026-12-23"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": ["dew", "mist"],
+      "seasons": ["autumn"]
+    },
+    "pin": {
+      "title": "A Silver Morning: George Inness painting of a misty dawn meadow, 1886",
+      "about": "A pale sun through morning mist over a wet New Jersey meadow and creek, painted by George Inness."
+    }
+  },
+  {
+    "id": "i-0241",
+    "shownIn": "days",
+    "file": "images/days_craig_black_knot_1894_p5.jpg",
+    "caption": "Fig. 1, a young plum branch swelling with black knot, an engraving furnished by Byron D. Halsted, on p. 5 of John Craig’s <a href=\"https://archive.org/details/blackknotplche/page/n4/mode/1up\" target=\"_blank\"><em>Black Knot of the Plum and Cherry</em></a> (1894)",
+    "alt": "A printed page from an 1894 farm bulletin: down its left side a tall narrow engraving of a plum twig split and swollen along its length with a rough, cracked knot, labelled Fig. 1, and beside it columns of text on the fungus and its spores.",
+    "bibliography": "Halsted, Byron D. (engraving). Fig. 1, in John Craig, <em>Black Knot of the Plum and Cherry</em>, Experimental Farm Notes no. 3, Government Printing Bureau, 1894, p. 5.",
+    "creator": { "id": "a-byron-d-halsted", "name": "Byron D. Halsted" },
+    "title": "Black knot on a young plum branch (Fig. 1)",
+    "date": "1894",
+    "institution": "Internet Archive (scan)",
+    "source": {
+      "url": "https://archive.org/download/blackknotplche/page/n4.jpg",
+      "retrieved": "2026-12-23"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": "e-0288",
+    "locator": {
+      "page": "5",
+      "url": "https://archive.org/details/blackknotplche/page/n4/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0057"]
+    },
+    "pin": {
+      "title": "Black knot on a plum branch: antique engraving from an 1894 farm bulletin",
+      "about": "A plum twig split and swollen by the black knot fungus, engraved for a Canadian Experimental Farm bulletin."
+    }
+  },
+  {
+    "id": "i-0242",
+    "shownIn": "days",
+    "file": "images/days_stove_tile_saint_george.jpg",
+    "caption": "<a href=\"https://www.artic.edu/artworks/74828\" target=\"_blank\"><em>Stove Tile with Saint George and the Dragon</em></a>, Austria or southern Germany, 1475–1500, lead-glazed earthenware",
+    "alt": "A tall cream-glazed stove tile shaped like a little Gothic shrine, its pointed top crowned with green leaves: inside, Saint George in long curls stands over a green dragon curled at his feet, a fern-like palm beside him, the glaze crazed and chipped to red clay at the edges.",
+    "bibliography": "<em>Stove Tile with Saint George and the Dragon</em>. Austria or southern Germany, 1475–1500, lead-glazed earthenware, Art Institute of Chicago, 1951.58.",
+    "credit": "Austrian or south German maker",
+    "title": "Stove Tile with Saint George and the Dragon",
+    "date": "1475/1500",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "1951.58",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/74828"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/191f5276-97b4-9198-8a3e-dbeef40b3a2a/full/3000,/0/default.jpg",
+      "retrieved": "2026-12-23"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0026"]
+    },
+    "pin": {
+      "title": "Medieval stove tile with Saint George and the dragon, 15th century",
+      "about": "A green and cream glazed tile from a tiled stove, Saint George over the dragon in a Gothic niche, about 1475–1500."
+    }
+  },
+  {
+    "id": "i-0243",
+    "shownIn": "days",
+    "file": "images/days_lafarge_snow_field_roxbury.jpg",
+    "caption": "John La Farge, <a href=\"https://www.artic.edu/artworks/62393\" target=\"_blank\"><em>Snow Field, Morning, Roxbury</em></a> (1864), oil on a bevelled mahogany panel",
+    "alt": "A small upright painting of a snowy hillside under a low grey-white sky: the snow in soft bluish and cream tones, a few dark bare saplings and a rail of fence crossing it, and the far edge of the field fading into the overcast.",
+    "bibliography": "La Farge, John. <em>Snow Field, Morning, Roxbury</em>. 1864, oil on bevelled mahogany panel, Art Institute of Chicago, 1981.287.",
+    "creator": { "id": "a-john-la-farge", "name": "John La Farge" },
+    "title": "Snow Field, Morning, Roxbury",
+    "date": "1864",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "1981.287",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/62393"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/8e5f3773-9396-0fde-8547-490cca07b68b/full/3000,/0/default.jpg",
+      "retrieved": "2026-12-23"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0027"]
+    },
+    "pin": {
+      "title": "Snow Field, Morning, Roxbury: John La Farge winter painting, 1864",
+      "about": "A snowy New England field under a leaden morning sky, painted by John La Farge on a mahogany panel."
+    }
+  },
+  {
+    "id": "i-0244",
+    "shownIn": "days",
+    "file": "images/days_hough_american_woods_yellow_birch.jpg",
+    "caption": "Romeyn B. Hough, <em>Betula lutea</em>, specimen 17 of <a href=\"https://archive.org/details/americanwoodsexh01hougrich/page/n130/mode/1up\" target=\"_blank\"><em>The American Woods, Exhibited by Actual Specimens</em></a>, Part I (1888): three slices of the wood itself, cut across, along the radius and along the grain",
+    "alt": "A black card with gold lettering, 17. Betula lutea, Yellow Birch, Gray Birch, holding three thin slices of real wood in gold frames: the top a warm brown cross-section showing curved growth rings, the two below paler pinkish-tan slices with a silky sheen, labelled transverse, radial and tangential section.",
+    "bibliography": "Hough, Romeyn B. <em>Betula lutea</em>, specimen 17. In <em>The American Woods, Exhibited by Actual Specimens</em>, Part I, the author, 1888.",
+    "creator": { "id": "a-romeyn-beck-hough", "name": "Romeyn B. Hough", "wikidata": "Q18385149" },
+    "title": "Betula lutea, specimen 17",
+    "date": "1888",
+    "institution": "Internet Archive (scan)",
+    "source": {
+      "url": "https://archive.org/download/americanwoodsexh01hougrich/page/n130.jpg",
+      "retrieved": "2026-12-23"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": "e-0292",
+    "locator": {
+      "url": "https://archive.org/details/americanwoodsexh01hougrich/page/n130/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0058"]
+    },
+    "pin": {
+      "title": "Yellow birch wood specimens: Hough's American Woods, 1888",
+      "about": "Three thin slices of real yellow birch wood mounted on a black and gold card, from Romeyn Hough's book of actual specimens."
+    }
+  },
+  {
+    "id": "i-0245",
+    "shownIn": "days",
+    "file": "images/days_thaulow_melting_snow.jpg",
+    "caption": "Frits Thaulow, <a href=\"https://www.artic.edu/artworks/182202\" target=\"_blank\"><em>Melting Snow</em></a> (1887), pastel on tan wove paper, laid down on canvas",
+    "alt": "A wide pastel of a stream running dark and open between banks of melting snow: the water reflecting a pale sky, the snow grey-blue and slumping at the edges, a few bare bushes and a low line of trees beyond.",
+    "bibliography": "Thaulow, Frits. <em>Melting Snow</em>. 1887, pastel on tan wove paper, laid down on canvas, Art Institute of Chicago, 2004.86.",
+    "creator": { "id": "a-frits-thaulow", "name": "Frits Thaulow" },
+    "title": "Melting Snow",
+    "date": "1887",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "2004.86",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/182202"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/b8f5625f-1dac-60c3-db05-450c1c89d8c2/full/3000,/0/default.jpg",
+      "retrieved": "2026-12-23"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0028"]
+    },
+    "pin": {
+      "title": "Melting Snow: Frits Thaulow pastel of a winter thaw, 1887",
+      "about": "A dark stream opening between banks of melting snow, a pastel by the Norwegian painter Frits Thaulow."
+    }
+  },
+  {
+    "id": "i-0246",
+    "shownIn": "days",
+    "file": "images/days_holland_moth_book_plate_xi.jpg",
+    "caption": "W. J. Holland, Plate XI of <a href=\"https://archive.org/details/mothbookpopularg00holl_0/page/n170/mode/1up\" target=\"_blank\"><em>The Moth Book</em></a> (1903), colour photographs of specimens in his collection: the promethea moths are 11, the dark male, and 12, the female",
+    "alt": "A crowded colour plate of twenty pinned moths on a pale ground, wings in browns, pinks, yellows and black-and-white: at the centre a large almost black moth with pale scalloped borders and an eye-spot near each wingtip, and at the right edge the reddish-brown wing of its female, cut off by the page.",
+    "bibliography": "Holland, W. J. Plate XI. In <em>The Moth Book: A Popular Guide to a Knowledge of the Moths of North America</em>, Doubleday, Page, 1903.",
+    "creator": { "id": "a-w-j-holland", "name": "W. J. Holland" },
+    "title": "Plate XI",
+    "date": "1903",
+    "institution": "Internet Archive (scan)",
+    "source": {
+      "url": "https://archive.org/download/mothbookpopularg00holl_0/page/n170.jpg",
+      "retrieved": "2026-12-23"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": "e-0295",
+    "locator": {
+      "url": "https://archive.org/details/mothbookpopularg00holl_0/page/n170/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0059"]
+    },
+    "pin": {
+      "title": "Promethea moth and other silkmoths: antique colour plate, The Moth Book, 1903",
+      "about": "Twenty North American moths photographed in colour, the dark promethea moth at the centre, from W. J. Holland's Moth Book."
+    }
+  },
+  {
+    "id": "i-0247",
+    "shownIn": "days",
+    "file": "images/days_stevens_isothermal_chart_1859.jpg",
+    "caption": "<a href=\"https://www.loc.gov/item/98688327/\" target=\"_blank\"><em>Isothermal Chart of the Region North of the 36th Parallel … between the Atlantic &amp; Pacific Oceans</em></a> (1859), compiled under the direction of Isaac I. Stevens for the Pacific railroad surveys, lithographed by Sarony, Major &amp; Knapp: red lines of mean summer temperature, blue of mean winter",
+    "alt": "A long pale map of the northern United States and Canada from the Pacific to Newfoundland, crossed by loose wandering lines in red and blue, lines of equal summer and winter temperature, that loop around the western mountains and run in long bands east across the Great Lakes to New England.",
+    "bibliography": "Stevens, Isaac I. (director). <em>Isothermal Chart of the Region North of the 36th Parallel &amp;c. &amp;c. between the Atlantic &amp; Pacific Oceans</em>. Sarony, Major &amp; Knapp, 1859. 36th Congress, 1st session, House Ex. Doc. no. 56. Library of Congress, Geography and Map Division.",
+    "creator": { "id": "a-isaac-i-stevens", "name": "Isaac I. Stevens" },
+    "title": "Isothermal Chart of the Region North of the 36th Parallel between the Atlantic & Pacific Oceans",
+    "date": "1859",
+    "institution": "Library of Congress, Geography and Map Division",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/98688327/"
+      }
+    ],
+    "source": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701c:rr000390/full/pct:50/0/default.jpg",
+      "retrieved": "2026-12-23"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "rightsNote": "a U.S. government publication (House Ex. Doc. no. 56, 1859)",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0029"]
+    },
+    "pin": {
+      "title": "Isothermal chart of North America, 1859: antique temperature map",
+      "about": "Red summer and blue winter lines of equal temperature across the northern United States, from the 1859 Pacific railroad surveys."
+    }
   }
 ]

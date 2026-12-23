@@ -1,0 +1,54 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0242/",
+  "id": "i-0242",
+  "shownIn": "days",
+  "file": "images/days_stove_tile_saint_george.jpg",
+  "caption": "<a href=\"https://www.artic.edu/artworks/74828\" target=\"_blank\"><em>Stove Tile with Saint George and the Dragon</em></a>, Austria or southern Germany, 1475–1500, lead-glazed earthenware",
+  "alt": "A tall cream-glazed stove tile shaped like a little Gothic shrine, its pointed top crowned with green leaves: inside, Saint George in long curls stands over a green dragon curled at his feet, a fern-like palm beside him, the glaze crazed and chipped to red clay at the edges.",
+  "bibliography": "<em>Stove Tile with Saint George and the Dragon</em>. Austria or southern Germany, 1475–1500, lead-glazed earthenware, Art Institute of Chicago, 1951.58.",
+  "credit": "Austrian or south German maker",
+  "title": "Stove Tile with Saint George and the Dragon",
+  "date": "1475/1500",
+  "institution": "Art Institute of Chicago",
+  "shelfmark": "1951.58",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/74828"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/191f5276-97b4-9198-8a3e-dbeef40b3a2a/full/3000,/0/default.jpg",
+    "retrieved": "2026-12-23"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0026"
+    ]
+  },
+  "pin": {
+    "title": "Medieval stove tile with Saint George and the dragon, 15th century",
+    "about": "A green and cream glazed tile from a tiled stove, Saint George over the dragon in a Gothic niche, about 1475–1500."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0026/",
+        "id": "ph-0026",
+        "name": "The Stove-heated Room",
+        "scientific": "Le poêle"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}
