@@ -842,7 +842,8 @@
       "i-0234": { "id": 54389557, "channel": "winter", "digest": "e3cb8bd71139d15e" },
       "i-0235": { "id": 54389558, "channel": "winter", "digest": "a87c1e4c8a5bf3ca" },
       "i-0237": { "id": 54718654, "channel": "winter", "digest": "05e7d1dcbbb0bc7d" },
-      "i-0239": { "id": 54718655, "channel": "winter", "digest": "04ec37aa3f7b81b2" }
+      "i-0239": { "id": 54718655, "channel": "winter", "digest": "04ec37aa3f7b81b2" },
+      "i-0240": { "id": 54770988, "channel": "weather", "digest": "65037b6a08785688" }
     }
   },
   "calendar": {
