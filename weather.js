@@ -929,6 +929,16 @@ window.addEventListener('DOMContentLoaded', initWeatherPage);
 
 // What "keep this page" (keep.js) keeps: the picture and the reading on
 // the card. Print is the page as it stands.
+// The card's conditions line, as over the reading: "Winter ✦ overcast ✦
+// cold · 38°"; the season alone when no weather is set.
+function keepReadout() {
+  const active = activeWeather();
+  const reading = window.siteAtmosphere && window.siteAtmosphere.reading;
+  const degrees = active.length && reading && typeof reading.temperature === 'number'
+    ? ` · ${Math.round(reading.temperature)}°` : '';
+  return [SEASON_LABELS[currentSeason()], ...active.map(value => window.weatherLabel(value))].join(' ✦ ') + degrees;
+}
+
 function keepPageData() {
   const params = new URLSearchParams();
   const hasReading = !!(currentWeatherReading && currentWeatherReading.text);
@@ -945,7 +955,7 @@ function keepPageData() {
     quoteEl: document.getElementById('weather-quote-text'),
     attrEl: document.getElementById('weather-quote-attr'),
     captionEl: document.getElementById('weather-caption'),
-    readoutEl: document.getElementById('weather-readout-line'),
+    readout: keepReadout(),
     position: document.getElementById('weather-card').dataset.position
   };
 }

@@ -24,12 +24,14 @@
                print is left out
    and what each card is drawn from:
      hours, weather: quoteEl, attrEl, captionEl, imageMaster
-                     (hours also dateLine, a Seasons day's place in the
-                     year, "December 23 · Week 1", set under its name)
+                     (hours also dateLine, the line set under the name:
+                     a watch's time, "Pre-dawn · 3 am to 6 am", or a
+                     Seasons day's place in the year, "December 23 ·
+                     Week 1")
                      (hours also titleEl, the element whose colour the
                      card's title takes: the watch's name, #block-name,
                      where none is given; a Seasons day gives its own)
-                     (weather also readoutEl, the conditions line, and
+                     (weather also readout, the conditions line, and
                      position, the card's data-position: the image's
                      cardPosition, so the drawn card keeps clear of it too)
      season:         imageMaster (the first figure), headnoteEl (its
@@ -298,7 +300,8 @@ function drawKeepCard(canvas, data, shape, scale = 1) {
     laid.forEach((l, i) => drawLine(l, x, y + i * size * 1.35, '"Cormorant Garamond"', size, false, P.faint));
   }
 
-  // A day's place in the year, under its name, makes room for itself.
+  // The line under the name (a watch's time, a day's date and week)
+  // makes room for itself.
   const dated = !!data.dateLine;
   if (wide) {
     const iy = image(64, 82, 500);                       // 500×375
@@ -378,7 +381,12 @@ function drawWeatherCard(canvas, data, shape, scale = 1) {
   let cx = px + pad;
   for (const ch of 'THE EARTHLY BOOK OF HOURS') { c.fillText(ch, cx, y); cx += c.measureText(ch).width + size * 0.17; }
   y += 28 + size * 0.2;
-  c.font = t.fontOf('"Cormorant Garamond"', size * 0.78, true); c.fillText(data.readout, px + pad, y);
+  // Set smaller where many conditions would run past the card's edge.
+  let line = size * 0.78;
+  c.font = t.fontOf('"Cormorant Garamond"', line, true);
+  const run = c.measureText(data.readout).width;
+  if (run > iw) { line *= iw / run; c.font = t.fontOf('"Cormorant Garamond"', line, true); }
+  c.fillText(data.readout, px + pad, y);
   y += 22;
   quote.forEach((l, i) => {
     if (l.gap) { y += lh * 0.5; return; }
@@ -682,7 +690,7 @@ async function keepCardData() {
     }
     return {
       ...common,
-      readout: src.readoutEl ? src.readoutEl.textContent.trim() : '',
+      readout: src.readout || '',
       position: src.position,
       palette: {
         panel, text: cs(src.quoteEl).color, faint,

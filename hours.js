@@ -857,9 +857,13 @@ function keepPageData() {
   const params = new URLSearchParams();
   if (currentQuote && currentQuote.id) params.set('r', currentQuote.id);
   if (currentImage && currentImage.id) params.set('i', currentImage.id);
+  const watch = (blocks || []).find(b => b.name === currentBlockName);
   return {
     kind: 'hours',
     title: currentBlockName || '',
+    // The watch's part of the day and its hours, as over the reading:
+    // "Pre-dawn · 3 am to 6 am".
+    dateLine: watch ? [watch.subtitle, watchHoursWords(watch)].filter(Boolean).join(' · ') : '',
     names: [currentQuote && currentQuote.author, ...(currentImage ? currentImage.credit.keep : [])],
     path: '/hours/?' + params,
     print: printKeepsake,

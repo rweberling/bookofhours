@@ -307,7 +307,11 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   (the contract is at the top of `keep.js`), which says which card to
   draw: Hours (image 4:3, reading), Weather (the picture filling the
   card, the reading on its card) or Seasons (species, first figure
-  whole, the headnote's opening, the readers). Links: Hours
+  whole, the headnote's opening, the readers). Under the name, a watch's
+  card gives its time ("Pre-dawn · 3 am to 6 am") and a day's its date
+  and week ("December 23 · Week 1"); the Weather's line gives the season,
+  conditions and temperature, the season alone when none is set, and
+  never the reader's place (Ryan, 23 December 2026). Links: Hours
   `/hours/?r=<reading>&i=<image>` (reopened in its watch, held as if
   wandered to; the old `/?r=…` still forwards there), Weather `weather.html?r=…&i=…`, Seasons the post's own page, or
   the day's (`/days/MM-DD/`; a day keeps as the Hours do, image and
