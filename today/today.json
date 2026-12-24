@@ -1,31 +1,31 @@
 {
-  "builtFor": "2026-12-23",
-  "date": "12-23",
+  "builtFor": "2026-12-24",
+  "date": "12-24",
   "week": 1,
   "weekDates": "December 21–27",
   "season": "winter",
   "kind": "card",
-  "title": "December 23: Christmas Fern",
-  "description": "December 23 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Christmas Fern (Polystichum acrostichoides), in season in New England, with words by Frances Theodora Parsons and an image by Daniel Cady Eaton.",
+  "title": "December 24: Bayberry",
+  "description": "December 24 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Bayberry (Morella pensylvanica), in season in New England, with words by Pehr Kalm and an image by Jacob Bigelow.",
   "subject": {
-    "id": "sp-0048",
-    "name": "Christmas Fern",
-    "secondName": "Polystichum acrostichoides"
+    "id": "sp-0049",
+    "name": "Bayberry",
+    "secondName": "Morella pensylvanica"
   },
-  "words": "Frances Theodora Parsons",
-  "image": "Daniel Cady Eaton",
-  "url": "https://earthlyhours.com/days/12-23/",
+  "words": "Pehr Kalm",
+  "image": "Jacob Bigelow",
+  "url": "https://earthlyhours.com/days/12-24/",
   "picture": {
-    "url": "https://earthlyhours.com/images/web/days_eaton_christmas_fern-800.webp",
-    "alt": "A colour plate of a whole Christmas fern: a crown of long, ladder-like green fronds rising from a scaly brown rootstock with wiry roots, the upper parts of some fronds narrowed and rusty brown with spores. Faint outline sketches of fronds at the left.",
+    "url": "https://earthlyhours.com/images/web/days_bigelow_bayberry-800.webp",
+    "alt": "A colour engraving of a bayberry twig: dark green, narrow, glossy leaves fanning out at the top, and a stem crowded with small round grey-green berries; two catkin-bearing side shoots, and small numbered details of flower and fruit along the bottom.",
     "width": 800,
-    "height": 1101
+    "height": 1278
   },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
-    "for": "12-23",
-    "alt": "December 23: Christmas Fern, the day’s card. A colour plate of a whole Christmas fern: a crown of long, ladder-like green fronds rising from a scaly brown rootstock with wiry roots, the upper parts of some fronds narrowed and rusty brown with spores. Faint outline sketches of fronds at the left.",
-    "page": "https://earthlyhours.com/days/12-23/"
+    "for": "12-24",
+    "alt": "December 24: Bayberry, the day’s card. A colour engraving of a bayberry twig: dark green, narrow, glossy leaves fanning out at the top, and a stem crowded with small round grey-green berries; two catkin-bearing side shoots, and small numbered details of flower and fruit along the bottom.",
+    "page": "https://earthlyhours.com/days/12-24/"
   },
   "credit": {
     "text": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",

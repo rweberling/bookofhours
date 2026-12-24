@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-23 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-24 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,33 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Wed, 23 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Bayberry: antique botanical engraving, 1820</title>
+    <link>https://earthlyhours.com/days/12-24/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0204/#2026</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 -0500</pubDate>
+    <description>A bayberry twig crowded with small grey berries, the wax berries New Englanders once boiled down for candles, from Bigelow’s American Medical Botany.
+
+December 24 in The Earthly Book of Hours, a day-by-day year of nature, art and words: see the full image and the reading that goes with it.
+
+Jacob Bigelow, Myrica cerifera (wax myrtle, or bayberry), plate XLIII from American Medical Botany (1820), vol. 3, colour-printed engraving</description>
+    <enclosure url="https://earthlyhours.com/images/days_bigelow_bayberry.jpg" length="605903" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_bigelow_bayberry.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Rabbit among mullein: vintage children’s book illustration, 1916</title>
+    <link>https://earthlyhours.com/lectio-terra/great-mullein/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0060/#2026</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 -0500</pubDate>
+    <description>A rabbit in a blue jacket standing among tall flowering mullein stalks, from Peter Rabbit and His Pa, an American children’s book of 1916.
+
+From “Lectio Terra: Great Mullein” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+Louise A. Field, Peter Rabbit and His Pa, illustr. Virginia Albert (Chicago, Illinois: The Saalfield Publishing Company, 1916), p. 27.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/190719469.week-17-great-mullein-ashia-ajani-3-bfd5392ed171.jpeg" length="938712" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/190719469.week-17-great-mullein-ashia-ajani-3-bfd5392ed171.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Christmas fern: antique botanical chromolithograph, 1879</title>
     <link>https://earthlyhours.com/days/12-23/</link>
