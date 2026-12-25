@@ -1,0 +1,10 @@
+# Dependabot (the steward's security review, 18 December 2026): a weekly
+# look at the GitHub Actions the workflows use (actions/checkout and the
+# like). It opens a pull request when one has a new version; Ryan merges
+# it or not. It changes nothing on its own.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

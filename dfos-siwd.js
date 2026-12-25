@@ -143,7 +143,11 @@ async function handleCallback() {
   }
   writeSession(session);
 
-  const returnTo = (flight && flight.returnTo) || '/';
+  // Only a path on this site: one starting with a single "/" (not "//",
+  // which a browser reads as another host, nor a backslash after it). The steward's
+  // security review, 18 December 2026.
+  const saved = flight && flight.returnTo;
+  const returnTo = typeof saved === 'string' && /^\/(?![\/\\])/.test(saved) ? saved : '/';
   if (returnTo !== location.pathname + location.search) {
     location.replace(returnTo + (flight && flight.intent ? '#wander' : ''));
     return true;
