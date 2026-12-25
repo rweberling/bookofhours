@@ -106,7 +106,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
 - Wayback (`scripts/wayback.py`, run weekly on Wednesdays by
   `.github/workflows/wayback.yml`; Ryan, 25 December 2026): asks the
   Internet Archive to keep a copy of each fragile cited page that has none
-  (at most 30 a run; the cloud container can't reach archive.org). It
+  (a minute apart, at most 20 a run, stopping when the archive refuses;
+  the cloud container can't reach archive.org). It
   changes nothing in the repository; the run's summary says what it saved,
   and the Thursday steward run reads it. `--list`, `--check`.
 - Species registry IDs: `python3 scripts/link_species.py [--write]`.

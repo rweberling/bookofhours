@@ -1,6 +1,6 @@
 # Wayback (Ryan, 25 December 2026): once a week, asks the Internet
 # Archive to keep a copy of each fragile page the collection cites that
-# it has no copy of (scripts/wayback.py; at most 30 a run). The
+# it has no copy of (scripts/wayback.py; at most 20 a run, a minute apart). The
 # steward's container can't reach archive.org, so this runs on GitHub.
 # It changes nothing in the repository and needs no secret; the run's
 # summary says what was saved.
@@ -17,7 +17,7 @@ permissions:
 jobs:
   wayback:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7

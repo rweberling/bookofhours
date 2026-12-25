@@ -11,7 +11,8 @@ reach archive.org; Ryan, 25 December 2026). Fragile means a link outside
 the big, stable institutions, DOIs and shops: personal, faculty and
 project sites, small societies and galleries, blogs, newsletters,
 departmental PDFs. For each one the Internet Archive has no copy of, it
-asks Save Page Now for one, about 15 seconds apart, at most 30 a run, so
+asks Save Page Now for one, a minute apart, at most 20 a run and stopping
+after two refusals in a row, so
 a long backlog clears over a few weeks. It changes nothing in the
 repository; what it did goes to the run's summary (GITHUB_STEP_SUMMARY)
 and standard output.
@@ -32,7 +33,7 @@ from datafile import load  # noqa: E402
 UA = {'User-Agent': 'EarthlyHours-Wayback/1.0 (archiving the pages a public collection cites)'}
 # The big, stable holders: their pages last, or are archived anyway.
 STABLE = r'(archive\.org|handle\.net|hathitrust|wikimedia|wikipedia|wikisource|biodiversitylibrary|gutenberg|metmuseum|artic\.edu|rijksmuseum|nga\.gov|si\.edu|loc\.gov|nypl\.org|wellcome|gallica|harvard\.edu|jstor|doi\.org|bookshop|youtube|google\.|clevelandart|nih\.gov|europeana|purl\.org|nal\.usda|britishmuseum|royalacademy|musee-orsay|gardnermuseum|mfa\.org|theatlantic|researchgate|umich\.edu|oah\.org|bnf\.fr|flickr|springer|sagepub|whp-journals|wmo\.int|uh\.edu|lacma|louvre|rmg\.co\.uk|dia\.org|sciencemuseumgroup|proquest|patents|phillipscollection|fitzmuseum|vassar|emuseum\.com|thedigitalwalters|amherst\.edu|walden\.org|sothebys|space\.com|usgs\.gov|nasa\.gov|cornell\.edu|digitalcommonwealth|manchester\.ac\.uk|brown\.edu|uchicago\.edu|diglib\.hab\.de|centrepompidou)'
-LIMIT, PAUSE = 30, 15
+LIMIT, PAUSE = 20, 60
 
 
 def links():
@@ -103,12 +104,25 @@ def main():
     lines = [f'{len(fragile)} fragile links; {len(fragile) - len(missing) - len(unknown)} have a copy, '
              f'{len(missing)} have none' + (f', {len(unknown)} unanswered' if unknown else '') + '.']
     if '--check' not in sys.argv:
-        for i, url in enumerate(missing[:LIMIT]):
-            if i:
+        # The archive refuses anonymous saves that come too fast (the first
+        # run, 25 December 2026: five saved 15 seconds apart, then fifteen
+        # refused). So one a minute, and after two refusals in a row it
+        # stops: the rest wait for next week.
+        done, refusals = 0, 0
+        for url in missing[:LIMIT]:
+            if done:
                 time.sleep(PAUSE)
-            lines.append(f'- {save(url)}: {url}')
-        if len(missing) > LIMIT:
-            lines.append(f'{len(missing) - LIMIT} more next week.')
+            result = save(url)
+            done += 1
+            lines.append(f'- {result}: {url}')
+            print(lines[-1], flush=True)
+            refusals = 0 if result.startswith('saved') else refusals + 1
+            if refusals >= 2:
+                lines.append('Stopped after two refusals in a row; the archive limits how fast it takes saves.')
+                break
+        left = len(missing) - done
+        if left > 0:
+            lines.append(f'{left} more next week.')
     else:
         lines += [f'- no copy: {u}' for u in missing]
     text = '\n'.join(lines)
