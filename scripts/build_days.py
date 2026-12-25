@@ -268,6 +268,41 @@ def reading_author(reading):
     return ' and '.join(c['name'] for c in edition.get('contributors', []) if c.get('role') == 'author')
 
 
+def keep_names(reading, image):
+    """The names a day's saved keep card is named by: the reading's first
+    author, then the image's makers, as readingAuthor() and imageCredit()
+    in shared.js give them (check_pages.js holds the two together). Written
+    into the page, so the browser needn't load the whole collection for
+    them (the performance review, 25 December 2026)."""
+    names = []
+    edition = ((reading or {}).get('citation') or {}).get('edition') or {}
+    author = next((c.get('name') for c in edition.get('contributors', []) if c.get('role') == 'author'), None)
+    if author:
+        names.append(author)
+    if not image:
+        return names
+
+    def people(group):
+        found = [p.get('name') for p in group if p and p.get('name')]
+        return found[:1 if len(found) > 2 else 2] if found else None
+
+    creator = image.get('creator')
+    made = people(creator if isinstance(creator, list) else [creator])
+    if made:
+        return names + made
+    if image.get('credit'):
+        return names + [{'name': image['credit'], 'whole': True}]
+    ed = image.get('edition') or {}
+    book = (people([c for c in ed.get('contributors', []) if c.get('role') == 'author'])
+            or people([c for c in ed.get('contributors', []) if c.get('role') == 'editor']))
+    if book:
+        return names + book
+    for whole in (ed.get('container'), image.get('institution')):
+        if whole:
+            return names + [{'name': whole, 'whole': True}]
+    return names
+
+
 def describe(day, subject, reading, image):
     """As the day's record page says it (build_records.day_page)."""
     name = subject.get('name') or ''
@@ -383,7 +418,7 @@ def render(template, day, ctx):
     t = replace_once(t, r'<nav class="season-week" id="season-week" aria-label="This week" hidden></nav>',
                      f'<nav class="season-week" id="season-week" aria-label="This week">{week}</nav>')
     t = replace_once(t, r'<div id="season-reading-body"></div>',
-                     f'<div id="season-reading-body">{card_html(reading, image)}</div>')
+                     f'<div id="season-reading-body" data-keep-names="{esc(json.dumps(keep_names(reading, image), ensure_ascii=False))}">{card_html(reading, image)}</div>')
     if not turnable:
         t = replace_once(t, r'<span class="season-turn-part" id="season-turn-part">', '<span class="season-turn-part" id="season-turn-part" hidden>')
     return rootify(t)

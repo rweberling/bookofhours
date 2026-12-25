@@ -18,7 +18,7 @@
        on every post, within a few pixels
      - the same words on the Seasons page, which fetches the post from
        this page, with its footnotes linking within the page
-   each day page (days/MM-DD/) against seasons.js (its card and week),
+   each day page (days/MM-DD/) against seasons.js (its card, week and keep names),
    and the Hours, Weather and Seasons pages for script errors and for the
    "turn the page | keep this page" divider sitting evenly between its words.
    Exits 1 if anything fails, so a session can run it before pushing. */
@@ -228,6 +228,11 @@ const load = name => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${name}
         .replace(/(\ssrcset="[^"]*)/g, m => m.replace(/(^|, )(\s*srcset=")?\/(?!\/)/g, '$1$2'));
       return {
         card: norm(drawn.innerHTML) === norm(asBuilt.innerHTML),
+        // The keep card's names, written into the page (keep_names() in
+        // build_days.py), as readingAuthor() and imageCredit() give them.
+        names: JSON.stringify(JSON.parse(built.getElementById('season-reading-body').dataset.keepNames || 'null'))
+          === JSON.stringify([readingAuthor(col.readings.find(x => x.id === d.reading) || {}),
+            ...imageCredit(col.images.find(x => x.id === d.image)).keep].filter(Boolean)),
         week: norm(built.getElementById('season-week').innerHTML) === norm(document.getElementById('season-week').innerHTML),
         canonical: (document.querySelector('link[rel="canonical"]') || {}).href,
         keep: keepPageData().path,
@@ -236,6 +241,7 @@ const load = name => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${name}
       };
     }, day);
     if (!r.card) fail(where, 'the built card differs from dayCardHTML() in seasons.js');
+    if (!r.names) fail(where, 'the keep names written in the page differ from readingAuthor() and imageCredit() in shared.js');
     if (!r.week) fail(where, 'the built week differs from renderWeek() in seasons.js');
     if (r.canonical !== `https://earthlyhours.com/days/${day.date}/`) fail(where, `canonical is ${r.canonical}`);
     if (r.keep !== `/days/${day.date}/`) fail(where, `keep this page links ${r.keep}`);

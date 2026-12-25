@@ -97,6 +97,12 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   Google Images; essays' dateModified is kept in
   `lectio-terra/modified.json`),
   `build_sources.py` (needs Chrome; see below).
+- Fonts: the site serves Latin subsets of Cormorant Garamond and IM Fell
+  (and GL-Morris as WOFF2), made from the full fonts in `fonts/*/source/` by
+  `python3 scripts/build_fonts.py` (needs fontTools and brotli); `--check`
+  names any character the site's text uses that a served font lacks.
+  Run it when a reading brings a new alphabet. The print editions use the
+  full fonts (the performance review, 25 December 2026).
 - Species registry IDs: `python3 scripts/link_species.py [--write]`.
   Edition identifiers (DOI, HathiTrust, OCLC and the like, read off the
   cited scans, and BHL's DOIs for older books): `python3

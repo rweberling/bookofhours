@@ -54,7 +54,7 @@
    (Kelmscott Press, 1892). Free software; see fonts/gl-morris/LICENSE.txt. */
 @font-face {
   font-family: 'GL-Morris';
-  src: url('../fonts/gl-morris/GL-Morris.otf') format('opentype');
+  src: url('../fonts/gl-morris/GL-Morris.woff2') format('woff2');
   font-display: swap;
   /* GL-Morris's own line metrics put its short letters high in the line,
      so its flourishes crowded the subtitle above. These lower it by about

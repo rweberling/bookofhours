@@ -311,20 +311,25 @@ function dayCardHTML(reading, image) {
 // is only made ready (the week redrawn, for ?preview's drafts, and the
 // turning of its pages); a draft, shown here with ?preview, is drawn whole.
 async function showDay(day, days) {
-  const [collection, subjects] = await Promise.all([loadCollection(), loadSubjects()]);
-  const reading = collection.readings.find(r => r.id === day.reading);
-  const image = collection.images.find(i => i.id === day.image);
+  // A day's own page names its keep card's makers itself (data-keep-names,
+  // from build_days.py), so it needn't load the whole collection: that was
+  // most of what Today and the day pages downloaded (the performance
+  // review, 25 December 2026). A draft, drawn here, still loads it.
+  const body = document.getElementById('season-reading-body');
+  const written = DAY_PAGE && body.dataset.keepNames;
+  const [collection, subjects] = await Promise.all([written ? null : loadCollection(), loadSubjects()]);
+  const reading = collection && collection.readings.find(r => r.id === day.reading);
+  const image = collection && collection.images.find(i => i.id === day.image);
   const subject = subjects.get(day.subject) || {};
   const [month, dayOfMonth] = day.date.split('-').map(Number);
   const week = weekOf(month, dayOfMonth, isLeapYear(new Date().getFullYear()));
 
   currentDay = Object.assign({}, day, {
-    names: [reading ? readingAuthor(reading) : '', ...imageCredit(image).keep]
+    names: written ? JSON.parse(written) : [reading ? readingAuthor(reading) : '', ...imageCredit(image).keep]
   });
   currentEntryId = null;
   setSeason(week.season);
   renderWeek(week, day.date, days, subjects);
-  const body = document.getElementById('season-reading-body');
   if (!DAY_PAGE) {
     const when = dayWords(month, dayOfMonth);
     const name = subject.name || '';

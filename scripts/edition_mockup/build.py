@@ -96,7 +96,9 @@ def fonts(prefix):
 @font-face{{font-family:"Fraunces";font-weight:300;src:url("{prefix}Fraunces9pt-Light.woff2")}}
 @font-face{{font-family:"Star";unicode-range:U+2726;src:url("{prefix}EarthlyStar.woff2")}}
 '''
-FONTFILES=['gl-morris/GL-Morris.otf','im-fell/IMFellEnglish-Roman.woff2','im-fell/IMFellEnglish-Italic.woff2','im-fell/IMFellEnglishSC.woff2','cormorant-garamond/CormorantGaramond-Variable.woff2','cormorant-garamond/CormorantGaramond-Italic-Variable.woff2','fraunces/Fraunces9pt-LightItalic.woff2','fraunces/Fraunces9pt-Light.woff2','earthly-star/EarthlyStar.woff2']
+# The editions use the full fonts (fonts/*/source/), not the site's
+# Latin subsets (scripts/build_fonts.py).
+FONTFILES=['gl-morris/source/GL-Morris.otf','im-fell/source/IMFellEnglish-Roman.woff2','im-fell/source/IMFellEnglish-Italic.woff2','im-fell/source/IMFellEnglishSC.woff2','cormorant-garamond/source/CormorantGaramond-Variable.woff2','cormorant-garamond/source/CormorantGaramond-Italic-Variable.woff2','fraunces/Fraunces9pt-LightItalic.woff2','fraunces/Fraunces9pt-Light.woff2','earthly-star/EarthlyStar.woff2']
 os.makedirs(f'{OUT}/fonts',exist_ok=True)
 for f in FONTFILES: shutil.copy(f'{REPO}/fonts/{f}',f'{OUT}/fonts/')
 
