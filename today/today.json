@@ -1,31 +1,31 @@
 {
-  "builtFor": "2026-12-24",
-  "date": "12-24",
+  "builtFor": "2026-12-25",
+  "date": "12-25",
   "week": 1,
   "weekDates": "December 21–27",
   "season": "winter",
   "kind": "card",
-  "title": "December 24: Bayberry",
-  "description": "December 24 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Bayberry (Morella pensylvanica), in season in New England, with words by Pehr Kalm and an image by Jacob Bigelow.",
+  "title": "December 25: The Christmas Tree",
+  "description": "December 25 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: The Christmas Tree (Tannenbaum), in season in New England, with words by Fred H. Crum and an image by Fred H. Crum.",
   "subject": {
-    "id": "sp-0049",
-    "name": "Bayberry",
-    "secondName": "Morella pensylvanica"
+    "id": "ph-0019",
+    "name": "The Christmas Tree",
+    "secondName": "Tannenbaum"
   },
-  "words": "Pehr Kalm",
-  "image": "Jacob Bigelow",
-  "url": "https://earthlyhours.com/days/12-24/",
+  "words": "Fred H. Crum",
+  "image": "Fred H. Crum",
+  "url": "https://earthlyhours.com/days/12-25/",
   "picture": {
-    "url": "https://earthlyhours.com/images/web/days_bigelow_bayberry-800.webp",
-    "alt": "A colour engraving of a bayberry twig: dark green, narrow, glossy leaves fanning out at the top, and a stem crowded with small round grey-green berries; two catkin-bearing side shoots, and small numbered details of flower and fruit along the bottom.",
+    "url": "https://earthlyhours.com/images/web/days_crum_christmas_tree_holder-800.webp",
+    "alt": "A patent drawing in black line: at top left a small fir tree standing on four curved legs, at top right a round table on the same legs; below, larger views of the stand, two arched wooden pieces notched to cross each other, lettered A, B, a, b, d, e, and a flat plan of it at the foot, with the witnesses’ and inventor’s signatures.",
     "width": 800,
-    "height": 1278
+    "height": 1110
   },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
-    "for": "12-24",
-    "alt": "December 24: Bayberry, the day’s card. A colour engraving of a bayberry twig: dark green, narrow, glossy leaves fanning out at the top, and a stem crowded with small round grey-green berries; two catkin-bearing side shoots, and small numbered details of flower and fruit along the bottom.",
-    "page": "https://earthlyhours.com/days/12-24/"
+    "for": "12-25",
+    "alt": "December 25: The Christmas Tree, the day’s card. A patent drawing in black line: at top left a small fir tree standing on four curved legs, at top right a round table on the same legs; below, larger views of the stand, two arched wooden pieces notched to cross each other, lettered A, B, a, b, d, e, and a flat plan of it at the foot, with the witnesses’ and inventor’s signatures.",
+    "page": "https://earthlyhours.com/days/12-25/"
   },
   "credit": {
     "text": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",

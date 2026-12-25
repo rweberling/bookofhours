@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-24 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-25 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -8,7 +8,14 @@
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Thu, 24 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>25 December: The Christmas Tree</title>
+    <link>https://earthlyhours.com/days/12-25/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-25#2026</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_crum_christmas_tree_holder-1600.webp&quot; alt=&quot;A patent drawing in black line: at top left a small fir tree standing on four curved legs, at top right a round table on the same legs; below, larger views of the stand, two arched wooden pieces notched to cross each other, lettered A, B, a, b, d, e, and a flat plan of it at the foot, with the witnesses’ and inventor’s signatures.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Fred H. Crum, Christmas-Tree Holder, the drawing for U.S. Patent No. 703,554 (1902): the tree on its stand, the stand under a table, and its two notched halves, made to come apart and be put away until next Christmas&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;After the Christmas tree has been used the holder is readily detached by pulling the nails out of the upper ends of the legs and from the center of the bottom of the trunk, so that the two sections can be placed side by side and tied up for repeated use at the following Christmas time.&lt;/p&gt;&lt;p&gt;My improved holder can also be used for supporting the center pillar of tables, hat-stands, or other articles of furniture, as shown in Fig. 2 […]&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Fred H. Crum, of Tannersville, New York, from the specification of “Christmas-Tree Holder”, U.S. Patent No. 703,554 (1 July 1902), p. 1&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-25/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>24 December: Bayberry</title>
     <link>https://earthlyhours.com/days/12-24/</link>
@@ -99,13 +106,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-12#2026</guid>
     <pubDate>Sat, 12 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_stieglitz_first_snow-1600.webp&quot; alt=&quot;A black-and-white photograph of a small white clapboard house with a hipped roof, a brick chimney and one door, deep in fresh snow, its roof thick with it. A tall pole and wires stand before it, snow-laden trees crowd behind, and wooded hills rise into a pale sky.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Alfred Stieglitz, First Snow and the Little House (1923), gelatin silver print&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;The sun that brief December day&lt;br&gt;Rose cheerless over hills of gray,&lt;br&gt;And, darkly circled, gave at noon&lt;br&gt;A sadder light than waning moon.&lt;br&gt;Slow tracing down the thickening sky&lt;br&gt;Its mute and ominous prophecy,&lt;br&gt;A portent seeming less than threat,&lt;br&gt;It sank from sight before it set.&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;John Greenleaf Whittier, from Snow-Bound: A Winter Idyl (1866), p. 9&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-12/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>11 December: Long-tailed Duck</title>
-    <link>https://earthlyhours.com/days/12-11/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-11#2026</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_havell_long_tailed_duck-1600.webp&quot; alt=&quot;A hand-coloured print of three long-tailed ducks: a dark-backed male with long needle tail feathers stands on a brown rock, a second male rests beside him, and a brown female swims below with ducklings, against pale water and a distant shore.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Robert Havell after John James Audubon, Long-tailed Duck, from The Birds of America (1836)&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;When wintry winds lash the dark water into foam and send it roaring upon our rocky coast, when the shore birds have gone and the Geese have flown, the Old-squaws&lt;sup&gt;1&lt;/sup&gt; still ride the waves just outside the breakers. They seem filled with abundant vigor and playfulness. Rising against the wind, they speed away and back again, splashing down into the sea. Their calls and cries are heard particularly at morning and late in the afternoon, when they are often very vociferous.&lt;/p&gt;&lt;p class=&quot;record-footnote&quot;&gt;&lt;small&gt;1. Old-squaw: the bird’s American name until 2000, when the American Ornithologists’ Union changed it to Long-tailed Duck, the name used everywhere else. Fish and Wildlife Service biologists in Alaska had asked for the change, because “squaw” is a slur against Native women.&lt;/small&gt;&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Edward Howe Forbush, from A History of the Game Birds, Wild-Fowl and Shore Birds of Massachusetts and Adjacent States (1912), p. 142&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-11/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
