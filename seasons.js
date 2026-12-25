@@ -1257,8 +1257,22 @@ async function initialiseSeason() {
   }
 
   try {
-    lectioSeasons = (await loadLectioData()).seasons;
     const params0 = new URLSearchParams(window.location.search);
+    // The quick way on (days/forward.json, built by build_days.py): a date
+    // with a page of its own goes there before anything else loads, as
+    // every Wander the Seasons link and old "Today" link pass through
+    // here. Anything else (a draft, ?preview, a day with no page) takes
+    // the long way below.
+    if (!params0.has('season') && !params0.has('entry') && !params0.has('preview')) {
+      const now = new Date();
+      const key = params0.get('day') || monthDayKey(now.getMonth() + 1, now.getDate());
+      const forward = await fetch('/days/forward.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}));
+      if (forward[key]) {
+        window.location.replace(forward[key] + window.location.hash);
+        return;
+      }
+    }
+    lectioSeasons = (await loadLectioData()).seasons;
     const today = await dayToShow();
     if (today && today.go) {
       window.location.replace(today.go);

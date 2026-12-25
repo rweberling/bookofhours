@@ -534,9 +534,9 @@ def pages():
 
 def other_pages():
     """{path: text} for the days that aren't cards: each coming essay's
-    placeholder, each published essay's forwarding page, and
+    placeholder, each published essay's forwarding page,
     days/ahead.json, the coming essays for seasons.js (its week strip and
-    "Today")."""
+    "Today"), and days/forward.json, where seasons.html sends each date."""
     template = TEMPLATE.read_text(encoding='utf-8')
     ctx = context()
     out = {OUT / k / 'index.html': render_ahead(template, k, name, ctx) for k, name in ctx['ahead'].items()}
@@ -556,6 +556,19 @@ def other_pages():
             out[page] = render_onward(key, essay)
     out[OUT / 'ahead.json'] = json.dumps(
         [{'date': k, 'subject': v} for k, v in ctx['ahead'].items()], ensure_ascii=False) + '\n'
+    # days/forward.json, {"MM-DD": address}: where seasons.html sends each
+    # date (a card's page, a coming essay's placeholder, a published
+    # essay's own page), so it can go on before loading anything else
+    # (the performance review, 25 December 2026: every Wander the
+    # Seasons link passes through it). A date not listed takes the long
+    # way, as before.
+    forward = {d['date']: f'/days/{d["date"]}/' for d in ctx['days']}
+    forward.update({k: f'/days/{k}/' for k in ctx['ahead']})
+    for path, html in out.items():
+        m = re.search(r'<link rel="canonical" href="' + re.escape(SITE) + r'(/[^"]*)">', html) if path.name == 'index.html' else None
+        if m and path.parent.name not in forward and 'http-equiv="refresh"' in html:
+            forward[path.parent.name] = m.group(1)
+    out[OUT / 'forward.json'] = json.dumps(dict(sorted(forward.items())), ensure_ascii=False) + '\n'
     return out
 
 
