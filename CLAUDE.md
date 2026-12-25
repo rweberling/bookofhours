@@ -103,6 +103,12 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   names any character the site's text uses that a served font lacks.
   Run it when a reading brings a new alphabet. The print editions use the
   full fonts (the performance review, 25 December 2026).
+- Wayback (`scripts/wayback.py`, run weekly on Wednesdays by
+  `.github/workflows/wayback.yml`; Ryan, 25 December 2026): asks the
+  Internet Archive to keep a copy of each fragile cited page that has none
+  (at most 30 a run; the cloud container can't reach archive.org). It
+  changes nothing in the repository; the run's summary says what it saved,
+  and the Thursday steward run reads it. `--list`, `--check`.
 - Species registry IDs: `python3 scripts/link_species.py [--write]`.
   Edition identifiers (DOI, HathiTrust, OCLC and the like, read off the
   cited scans, and BHL's DOIs for older books): `python3
