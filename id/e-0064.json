@@ -11,10 +11,12 @@
       "wikidata": "Q2706580"
     }
   ],
-  "publisher": "Brentano’s",
+  "publisher": "Brentano’s Ltd",
   "issued": "1924",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-  "identifiers": {},
+  "identifiers": {
+    "openlibrary": "OL21003378M"
+  },
   "citedBy": [
     "r-0064"
   ],
