@@ -6795,7 +6795,7 @@
     "caption": "Kitagawa Utamaro, <a href=\"https://www.artic.edu/artworks/34813\" target=\"_blank\"><em>Women Inside a Mosquito Net During a Thunderstorm</em></a>, from the book <em>Ehon shiki no hana</em> (Picture Book: Flowers of the Four Seasons), vol. 1 (1801), colour woodblock print",
     "alt": "A double-page woodblock print: slanting rain drives in at an open screen while a man hurries to close it and a small child clings to a woman's robe; to the right, women crouch together inside a green mosquito net hung from red cords.",
     "bibliography": "Kitagawa Utamaro. <em>Women Inside a Mosquito Net During a Thunderstorm</em>. Colour woodblock print, from <em>Ehon shiki no hana</em>, vol. 1, 1801, Art Institute of Chicago, 1939.1654.",
-    "creator": { "id": "a-kitagawa-utamaro", "name": "Kitagawa Utamaro" },
+    "creator": { "id": "a-kitagawa-utamaro", "name": "Kitagawa Utamaro", "wikidata": "Q272045" },
     "title": "Women Inside a Mosquito Net During a Thunderstorm",
     "date": "1801",
     "institution": "Art Institute of Chicago",
@@ -7159,7 +7159,7 @@
       "url": "https://archive.org/details/reportuponscallo00mass/page/n230/mode/1up",
       "label": "Internet Archive"
     },
-    "creator": { "id": "a-mary-h-northend", "name": "Mary H. Northend" },
+    "creator": { "id": "a-mary-h-northend", "name": "Mary H. Northend", "wikidata": "Q52155437" },
     "title": "Emptying the contents of the dredge on the ‘culling’ board, where the scallops are operated from the eel grass and other debris",
     "date": "1910",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
@@ -7289,7 +7289,15 @@
     "title": "Snowy Owl, plate 121",
     "date": "1831",
     "creator": { "id": "a-john-james-audubon", "name": "John James Audubon", "wikidata": "Q182882" },
-    "bibliography": "Audubon, John James, and Robert Havell. <em>Snowy Owl: Strix nyctea, Linn. Male, 1, Female, 2</em>. Plate 121. <em>The Birds of America</em>, vol. 2, published by the author, 1831."
+    "bibliography": "Audubon, John James, and Robert Havell. <em>Snowy Owl: Strix nyctea, Linn. Male, 1, Female, 2</em>. Plate 121. <em>The Birds of America</em>, vol. 2, published by the author, 1831.",
+    "institution": "Boston Public Library",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Digital Commonwealth",
+        "url": "https://www.digitalcommonwealth.org/search/commonwealth:9s16d0015"
+      }
+    ]
   },
   {
     "id": "i-0238",

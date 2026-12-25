@@ -38,6 +38,14 @@
     "wikidata": "Q182882"
   },
   "bibliography": "Audubon, John James, and Robert Havell. <em>Snowy Owl: Strix nyctea, Linn. Male, 1, Female, 2</em>. Plate 121. <em>The Birds of America</em>, vol. 2, published by the author, 1831.",
+  "institution": "Boston Public Library",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Digital Commonwealth",
+      "url": "https://www.digitalcommonwealth.org/search/commonwealth:9s16d0015"
+    }
+  ],
   "related": {
     "about": [
       {

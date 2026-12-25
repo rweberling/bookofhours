@@ -4550,7 +4550,14 @@
     "id": "e-0264",
     "type": "book",
     "title": "A Lady's Life in the Rocky Mountains",
-    "contributors": [{ "id": "a-isabella-bird", "name": "Isabella L. Bird", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-isabella-bird",
+        "name": "Isabella L. Bird",
+        "role": "author",
+        "wikidata": "Q288210"
+      }
+    ],
     "publisher": "John Murray",
     "issued": "1879",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
@@ -4913,7 +4920,12 @@
     "type": "book",
     "title": "The Ferns of Great Britain and Ireland",
     "contributors": [
-      { "id": "a-thomas-moore", "name": "Thomas Moore", "role": "author" },
+      {
+        "id": "a-thomas-moore",
+        "name": "Thomas Moore",
+        "role": "author",
+        "wikidata": "Q1366473"
+      },
       {
         "id": "a-john-lindley",
         "name": "John Lindley",

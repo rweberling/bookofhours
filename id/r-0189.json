@@ -21,7 +21,8 @@
         {
           "id": "a-isabella-bird",
           "name": "Isabella L. Bird",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q288210"
         }
       ],
       "publisher": "John Murray",
