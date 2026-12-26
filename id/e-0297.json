@@ -1,0 +1,34 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0297/",
+  "id": "e-0297",
+  "type": "article",
+  "title": "Wind Chill Chart",
+  "container": "National Weather Service, weather.gov (safety pages)",
+  "contributors": [
+    {
+      "id": "a-national-weather-service",
+      "name": "National Weather Service",
+      "role": "author",
+      "wikidata": "Q1066823"
+    }
+  ],
+  "issued": "2001",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {},
+  "citedBy": [
+    "r-0219"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0219/",
+        "id": "r-0219",
+        "name": "National Weather Service, “Wind Chill Chart”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

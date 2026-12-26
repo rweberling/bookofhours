@@ -1,0 +1,54 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0219/",
+  "id": "r-0219",
+  "shownIn": "weather",
+  "text": "<p>The wind chill temperature is how cold people and animals feel when outside. Wind chill is based on the rate of heat loss from exposed skin caused by wind and cold. As the wind increases, it draws heat from the body, driving down skin temperature and eventually the internal body temperature. Therefore, the wind makes it FEEL much colder. If the temperature is 0°F and the wind is blowing at 15 mph, the wind chill is -19°F. At this wind chill temperature, exposed skin can freeze in 30 minutes.</p>",
+  "citation": {
+    "display": "National Weather Service, <a href=\"https://www.weather.gov/safety/cold-wind-chill-chart\" target=\"_blank\">“Wind Chill Chart”</a> (the chart in force since 1 November 2001)",
+    "bibliography": "National Weather Service. “Wind Chill Chart.” NOAA, weather.gov. Accessed 26 Dec. 2026.",
+    "title": "Wind Chill Chart",
+    "written": "2001",
+    "locator": {
+      "url": "https://www.weather.gov/safety/cold-wind-chill-chart",
+      "label": "National Weather Service"
+    },
+    "edition": {
+      "id": "e-0297",
+      "type": "article",
+      "title": "Wind Chill Chart",
+      "container": "National Weather Service, weather.gov (safety pages)",
+      "contributors": [
+        {
+          "id": "a-national-weather-service",
+          "name": "National Weather Service",
+          "role": "author",
+          "wikidata": "Q1066823"
+        }
+      ],
+      "issued": "2001",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {}
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [
+      "cold",
+      "wind"
+    ],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0297/",
+      "id": "e-0297",
+      "name": "Wind Chill Chart"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

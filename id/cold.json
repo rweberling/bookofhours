@@ -10,12 +10,14 @@
     "r-0188",
     "r-0193",
     "r-0210",
+    "r-0219",
     "i-0127",
     "i-0157",
     "i-0160",
     "i-0207",
     "i-0208",
-    "i-0223"
+    "i-0223",
+    "i-0248"
   ],
   "related": {
     "records": [
@@ -43,6 +45,11 @@
         "@id": "https://earthlyhours.com/id/r-0210/",
         "id": "r-0210",
         "name": "John Evelyn, “The Diary of John Evelyn”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0219/",
+        "id": "r-0219",
+        "name": "National Weather Service, “Wind Chill Chart”"
       },
       {
         "@id": "https://earthlyhours.com/id/i-0127/",
@@ -73,6 +80,11 @@
         "@id": "https://earthlyhours.com/id/i-0223/",
         "id": "i-0223",
         "name": "Claude Monet, Stack of Wheat (Snow Effect, Overcast Day)"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0248/",
+        "id": "i-0248",
+        "name": "Francisco de Goya, Winter Scene"
       }
     ]
   },

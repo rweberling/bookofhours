@@ -5140,5 +5140,22 @@
     "issued": "2022-01-21",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": {}
+  },
+  {
+    "id": "e-0297",
+    "type": "article",
+    "title": "Wind Chill Chart",
+    "container": "National Weather Service, weather.gov (safety pages)",
+    "contributors": [
+      {
+        "id": "a-national-weather-service",
+        "name": "National Weather Service",
+        "role": "author",
+        "wikidata": "Q1066823"
+      }
+    ],
+    "issued": "2001",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {}
   }
 ]

@@ -5370,5 +5370,26 @@
         }
       ]
     }
+  },
+  {
+    "id": "r-0219",
+    "shownIn": "weather",
+    "text": "<p>The wind chill temperature is how cold people and animals feel when outside. Wind chill is based on the rate of heat loss from exposed skin caused by wind and cold. As the wind increases, it draws heat from the body, driving down skin temperature and eventually the internal body temperature. Therefore, the wind makes it FEEL much colder. If the temperature is 0°F and the wind is blowing at 15 mph, the wind chill is -19°F. At this wind chill temperature, exposed skin can freeze in 30 minutes.</p>",
+    "citation": {
+      "display": "National Weather Service, <a href=\"https://www.weather.gov/safety/cold-wind-chill-chart\" target=\"_blank\">“Wind Chill Chart”</a> (the chart in force since 1 November 2001)",
+      "bibliography": "National Weather Service. “Wind Chill Chart.” NOAA, weather.gov. Accessed 26 Dec. 2026.",
+      "title": "Wind Chill Chart",
+      "written": "2001",
+      "locator": {
+        "url": "https://www.weather.gov/safety/cold-wind-chill-chart",
+        "label": "National Weather Service"
+      },
+      "edition": "e-0297"
+    },
+    "tags": {
+      "hours": [],
+      "weather": ["cold", "wind"],
+      "seasons": ["winter"]
+    }
   }
 ]

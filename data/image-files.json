@@ -6156,6 +6156,34 @@
         }
       ]
     },
+    "images/weather_goya_winter_scene.jpg": {
+      "bytes": 1171397,
+      "width": 2316,
+      "height": 2250,
+      "sha256": "1e344ab206b964186f7a219c8c916be4907d4e6c85d01acf04ee616ebbdec383",
+      "settings": "89e48fac760f",
+      "credit": "f0cf94d9d148",
+      "copies": [
+        {
+          "file": "images/web/weather_goya_winter_scene-800.webp",
+          "width": 800,
+          "height": 777,
+          "bytes": 54350
+        },
+        {
+          "file": "images/web/weather_goya_winter_scene-1600.webp",
+          "width": 1600,
+          "height": 1554,
+          "bytes": 238838
+        },
+        {
+          "file": "images/web/weather_goya_winter_scene-2400.webp",
+          "width": 2316,
+          "height": 2250,
+          "bytes": 495304
+        }
+      ]
+    },
     "images/weather_heade_hummingbird_passionflowers.jpg": {
       "bytes": 2140004,
       "width": 2053,
