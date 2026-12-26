@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-25 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-26 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,33 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Fri, 25 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Nor’easter snow from space: NASA satellite view of the Northeast</title>
+    <link>https://earthlyhours.com/days/12-26/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0224/#2026</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 -0500</pubDate>
+    <description>The Northeast whitened by the 2010 Boxing Day blizzard, from Virginia to Maine, with Cape Cod curled out into the Atlantic, seen by NASA’s Terra satellite.
+
+December 26 in The Earthly Book of Hours, a day-by-day year of nature, art and words: see the full image and the reading that goes with it.
+
+NASA Earth Observatory, Winter Storm in the Northeastern United States: the snow the Boxing Day blizzard left, seen by the MODIS camera on NASA’s Terra satellite on 28 December 2010</description>
+    <enclosure url="https://earthlyhours.com/images/days_nasa_boxing_day_blizzard_2010.jpg" length="4579539" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_nasa_boxing_day_blizzard_2010.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Feather mosses: vintage botanical pen drawings, 1900</title>
+    <link>https://earthlyhours.com/lectio-terra/sheet-moss/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0062/#2026</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Pen drawings of two feather mosses, their branches, curled leaves and spore capsules, from a hand-lens guide to the mosses of the Northeast.
+
+From “Lectio Terra: Sheet Moss” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+“Mosses,” from A. J. Grout, Mosses With Hand-lens And Microscope: a Non-technical Hand-book of the More Common Mosses of the Northeastern United States, illus. Mary V. Thayer (New York: Self-published, 1900), p. 37.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/194929862.week-19-sheet-moss-hildegard-von-2-5068bd45d325.jpeg" length="327196" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/194929862.week-19-sheet-moss-hildegard-von-2-5068bd45d325.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Christmas tree stand patent drawing, 1902</title>
     <link>https://earthlyhours.com/days/12-25/</link>

@@ -1,31 +1,31 @@
 {
-  "builtFor": "2026-12-25",
-  "date": "12-25",
+  "builtFor": "2026-12-26",
+  "date": "12-26",
   "week": 1,
   "weekDates": "December 21–27",
   "season": "winter",
   "kind": "card",
-  "title": "December 25: The Christmas Tree",
-  "description": "December 25 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: The Christmas Tree (Tannenbaum), in season in New England, with words by Fred H. Crum and an image by Fred H. Crum.",
+  "title": "December 26: The Nor’easter",
+  "description": "December 26 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: The Nor’easter (Blizzard Warning), in season in New England, with words by National Weather Service.",
   "subject": {
-    "id": "ph-0019",
-    "name": "The Christmas Tree",
-    "secondName": "Tannenbaum"
+    "id": "ph-0025",
+    "name": "The Nor’easter",
+    "secondName": "Blizzard Warning"
   },
-  "words": "Fred H. Crum",
-  "image": "Fred H. Crum",
-  "url": "https://earthlyhours.com/days/12-25/",
+  "words": "National Weather Service",
+  "image": null,
+  "url": "https://earthlyhours.com/days/12-26/",
   "picture": {
-    "url": "https://earthlyhours.com/images/web/days_crum_christmas_tree_holder-800.webp",
-    "alt": "A patent drawing in black line: at top left a small fir tree standing on four curved legs, at top right a round table on the same legs; below, larger views of the stand, two arched wooden pieces notched to cross each other, lettered A, B, a, b, d, e, and a flat plan of it at the foot, with the witnesses’ and inventor’s signatures.",
+    "url": "https://earthlyhours.com/images/web/days_nasa_boxing_day_blizzard_2010-800.webp",
+    "alt": "A satellite view of the northeastern United States from above: land from Virginia to Maine whitened with snow, the Appalachian ridges brown and bare, streaks of cloud blowing off the coast in long rows over the dark blue Atlantic, and Cape Cod curled out into the sea.",
     "width": 800,
-    "height": 1110
+    "height": 1028
   },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
-    "for": "12-25",
-    "alt": "December 25: The Christmas Tree, the day’s card. A patent drawing in black line: at top left a small fir tree standing on four curved legs, at top right a round table on the same legs; below, larger views of the stand, two arched wooden pieces notched to cross each other, lettered A, B, a, b, d, e, and a flat plan of it at the foot, with the witnesses’ and inventor’s signatures.",
-    "page": "https://earthlyhours.com/days/12-25/"
+    "for": "12-26",
+    "alt": "December 26: The Nor’easter, the day’s card. A satellite view of the northeastern United States from above: land from Virginia to Maine whitened with snow, the Appalachian ridges brown and bare, streaks of cloud blowing off the coast in long rows over the dark blue Atlantic, and Cape Cod curled out into the sea.",
+    "page": "https://earthlyhours.com/days/12-26/"
   },
   "credit": {
     "text": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",

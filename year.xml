@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-25 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-26 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -8,7 +8,14 @@
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Fri, 25 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>26 December: The Nor’easter</title>
+    <link>https://earthlyhours.com/days/12-26/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-26#2026</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_nasa_boxing_day_blizzard_2010-1600.webp&quot; alt=&quot;A satellite view of the northeastern United States from above: land from Virginia to Maine whitened with snow, the Appalachian ridges brown and bare, streaks of cloud blowing off the coast in long rows over the dark blue Atlantic, and Cape Cod curled out into the sea.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;NASA Earth Observatory, Winter Storm in the Northeastern United States: the snow the Boxing Day blizzard left, seen by the MODIS camera on NASA’s Terra satellite on 28 December 2010&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;...A DANGEROUS WINTER STORM APPROACHING SOUTHERN NEW ENGLAND TONIGHT THROUGH MONDAY MORNING...&lt;/p&gt;&lt;p&gt;* IMPACTS...EXTREMELY DANGEROUS TRAVEL CONDITIONS THIS EVENING AND OVERNIGHT. STRONG WINDS WILL COMBINE WITH THE SNOW TO CREATE BLINDING CONDITIONS WITH NEAR ZERO VISIBILITY AT TIMES TONIGHT. WIDESPREAD POWER OUTAGES ARE EXPECTED DURING THE HEIGHT OF THE STORM TONIGHT FROM BOTH THE STRONG WINDS KNOCKING DOWN POWER LINES AND THE WEIGHT OF THE HEAVY SNOW. SHOVELING SHOULD NOT BE DONE BY ANYONE WITH HEART CONDITIONS.&lt;/p&gt;&lt;p&gt;A BLIZZARD WARNING IS ISSUED WHEN SUSTAINED WINDS OR FREQUENT GUSTS OVER 35 MPH ARE EXPECTED WITH CONSIDERABLE FALLING AND/OR BLOWING AND DRIFTING SNOW. VISIBILITIES WILL BECOME POOR WITH WHITEOUT CONDITIONS AT TIMES. THOSE VENTURING OUTDOORS MAY BECOME LOST OR DISORIENTED...SO PERSONS IN THE WARNING AREA ARE ADVISED TO STAY INDOORS.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;National Weather Service, Taunton, Mass., blizzard warning for eastern Massachusetts and Rhode Island, 5:32 pm, 26 December 2010 (archived by the Iowa Environmental Mesonet)&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-26/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>25 December: The Christmas Tree</title>
     <link>https://earthlyhours.com/days/12-25/</link>
@@ -99,13 +106,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/lectio-terra/atlantic-bay-scallop/#2026</guid>
     <pubDate>Sun, 13 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-1-13e762c5e717-1600.webp&quot; alt=&quot;A photograph of a man in a cap and oilskin coat lifting a rope-net dredge over a boat’s wooden culling board, where scallops, eelgrass and weed spill from the net.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Augustus A. Gould and W.G. Binney, Fred Mather, Anne Waldman&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Fringed with 30 to 40 radiant blue eyes, the bay scallop (Argopecten irradians) is famous among the bivalves for its ability to both see and swim (gifts it shares with its many scallop cousins). Each blue eye works like a reflecting telescope, widening or narrowing in response to changing light, with a mirror at the back to focus the image. And the animal’s unusually large adductor muscle can…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/lectio-terra/atlantic-bay-scallop/&quot;&gt;Read the post&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>12 December: The First Snowstorm</title>
-    <link>https://earthlyhours.com/days/12-12/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-12#2026</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_stieglitz_first_snow-1600.webp&quot; alt=&quot;A black-and-white photograph of a small white clapboard house with a hipped roof, a brick chimney and one door, deep in fresh snow, its roof thick with it. A tall pole and wires stand before it, snow-laden trees crowd behind, and wooded hills rise into a pale sky.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Alfred Stieglitz, First Snow and the Little House (1923), gelatin silver print&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;The sun that brief December day&lt;br&gt;Rose cheerless over hills of gray,&lt;br&gt;And, darkly circled, gave at noon&lt;br&gt;A sadder light than waning moon.&lt;br&gt;Slow tracing down the thickening sky&lt;br&gt;Its mute and ominous prophecy,&lt;br&gt;A portent seeming less than threat,&lt;br&gt;It sank from sight before it set.&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;John Greenleaf Whittier, from Snow-Bound: A Winter Idyl (1866), p. 9&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-12/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
