@@ -366,7 +366,14 @@ async function showDayPage() {
   const [days] = await Promise.all([loadDays(), loadAhead()]);
   await loadSeasons();
   const day = days.find(d => d.date === DAY_PAGE);
-  if (day) await showDay(day, days);
+  if (day) { await showDay(day, days); return; }
+  // A coming essay's placeholder: its week, so "turn the page" goes
+  // round the week's pages as on a day.
+  if (aheadDays.has(DAY_PAGE)) {
+    const [month, dayOfMonth] = DAY_PAGE.split('-').map(Number);
+    const week = weekOf(month, dayOfMonth, isLeapYear(new Date().getFullYear()));
+    renderWeek(week, DAY_PAGE, days, await loadSubjects());
+  }
 }
 
 // A card's footnotes, set as a post's are (footnotes_html() in

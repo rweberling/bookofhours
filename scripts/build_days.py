@@ -465,9 +465,11 @@ def render_ahead(template, key, name, ctx):
     t = replace_once(t, r'<nav class="season-week" id="season-week" aria-label="This week" hidden></nav>',
                      f'<nav class="season-week" id="season-week" aria-label="This week">{week}</nav>')
     t = replace_once(t, r'<div id="season-reading-body"></div>', f'<div id="season-reading-body">{body}</div>')
-    # Nothing to keep or turn to yet: no "turn the page | keep this page".
-    # (hidden, not removed: seasons.js wires the buttons as the page opens).
-    t = replace_once(t, r'<div class="turn-the-page visible season-turn">', '<div class="turn-the-page visible season-turn" style="display: none">')
+    # Nothing to keep yet, but the page turns round the week as a day's
+    # does (Ryan, 26 December 2026): "turn the page" alone. Keep is
+    # hidden, not removed: seasons.js wires the buttons as the page opens.
+    t = replace_once(t, r'<span class="ttp-sep" aria-hidden="true">\|</span>', '<span class="ttp-sep" aria-hidden="true" style="display: none">|</span>')
+    t = replace_once(t, r'<button class="page-action" id="keep-page"', '<button class="page-action" id="keep-page" style="display: none"')
     return rootify(t)
 
 
