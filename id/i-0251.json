@@ -1,0 +1,57 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0251/",
+  "id": "i-0251",
+  "shownIn": "days",
+  "file": "images/days_fletcher_casteels_january.jpg",
+  "caption": "Henry Fletcher, after Pieter Casteels III, <a href=\"https://www.artic.edu/artworks/55721\" target=\"_blank\"><em>January</em></a>, from Robert Furber’s <em>Twelve Months of Flowers</em> (1730), hand-coloured engraving",
+  "alt": "A hand-coloured engraving of a stone urn on a ledge, crowded with numbered winter flowers: red and yellow aloe spikes, striped and broad green leaves, white hyacinths, yellow aconites and dark auriculas, with a key to the plants below and the word January held by two green cherubs.",
+  "bibliography": "Fletcher, Henry, after Pieter Casteels III. <em>January</em>, from <em>Twelve Months of Flowers</em>. 1730, hand-coloured engraving, Art Institute of Chicago, 1946.398.",
+  "creator": {
+    "id": "a-henry-fletcher",
+    "name": "Henry Fletcher"
+  },
+  "title": "January, from Twelve Months of Flowers",
+  "date": "1730",
+  "institution": "Art Institute of Chicago",
+  "shelfmark": "1946.398",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/55721"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/13770302-6dc5-bed3-bccf-9119156033f4/full/3000,/0/default.jpg",
+    "retrieved": "2026-12-27"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0031"
+    ]
+  },
+  "pin": {
+    "title": "January, from Twelve Months of Flowers: antique botanical engraving, 1730",
+    "about": "An urn of numbered January flowers, engraved by Henry Fletcher after Pieter Casteels for the gardener Robert Furber."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0031/",
+        "id": "ph-0031",
+        "name": "Janiveer",
+        "scientific": "As the day lengthens, so the cold strengthens"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

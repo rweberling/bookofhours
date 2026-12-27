@@ -7665,5 +7665,141 @@
       "title": "Winter Scene: Goya painting of travellers in a snowstorm, about 1786",
       "about": "Men huddled under one blanket against a driving snowy wind, with a dog and a mule, painted by Francisco de Goya."
     }
+  },
+  {
+    "id": "i-0249",
+    "shownIn": "days",
+    "file": "images/days_hovey_flower_seeds_1885.jpg",
+    "caption": "Hovey &amp; Co., “Novelties in Flower Seeds. 1885,” the first page of <a href=\"https://archive.org/details/hoveysillustrate1885hove/page/n2/mode/1up\" target=\"_blank\"><em>Hoveys’ Illustrated Guide and Seed Catalogue</em></a> (1885), with a librarian’s pencil notes",
+    "alt": "The pinkish first page of a seed catalogue, headed Novelties in Flower Seeds, 1885, in heavy slab letters: engravings of a bushy clump of open flowers and of double poppies on thin stems, then a priced list of asters and bellflowers, with a librarian's blue and grey pencil notes across the top.",
+    "bibliography": "Hovey &amp; Co. “Novelties in Flower Seeds. 1885.” <em>Hoveys’ Illustrated Guide and Seed Catalogue</em>, Hovey &amp; Co., 1885, p. i.",
+    "creator": { "id": "a-hovey-and-co", "name": "Hovey & Co." },
+    "title": "Novelties in Flower Seeds. 1885",
+    "date": "1885",
+    "institution": "U.S. Department of Agriculture, National Agricultural Library",
+    "source": {
+      "url": "https://archive.org/download/hoveysillustrate1885hove/page/n2.jpg",
+      "retrieved": "2026-12-27"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": "e-0298",
+    "locator": {
+      "page": "i",
+      "url": "https://archive.org/details/hoveysillustrate1885hove/page/n2/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0030"]
+    },
+    "pin": {
+      "title": "Antique seed catalogue page, 1885: Novelties in Flower Seeds, Hovey & Co., Boston",
+      "about": "Engraved poppies and a priced list of new flower seeds, from the Boston seedsmen Hovey & Co.'s catalogue for 1885."
+    }
+  },
+  {
+    "id": "i-0250",
+    "shownIn": "days",
+    "file": "images/days_blery_juniper_tree.jpg",
+    "caption": "Eugène Bléry, <a href=\"https://www.metmuseum.org/art/collection/search/339001\" target=\"_blank\"><em>The Juniper Tree, Fontainebleau</em></a> (1840), etching",
+    "alt": "An etching of a huge old juniper leaning over a sandy, rocky bank: its split trunk nearly hidden by heavy drooping sprays of foliage, light on one side and dark on the other, with ferns and small bushes at its foot and an empty sky behind.",
+    "bibliography": "Bléry, Eugène. <em>The Juniper Tree, Fontainebleau</em>. 1840, etching, Metropolitan Museum of Art, 49.50.360.",
+    "creator": { "id": "a-eugene-blery", "name": "Eugène Bléry" },
+    "title": "The Juniper Tree, Fontainebleau",
+    "date": "1840",
+    "institution": "Metropolitan Museum of Art",
+    "shelfmark": "49.50.360",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/339001"
+      }
+    ],
+    "source": {
+      "url": "https://images.metmuseum.org/CRDImages/dp/original/DP874291.jpg",
+      "retrieved": "2026-12-27"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0060"]
+    },
+    "pin": {
+      "title": "The Juniper Tree, Fontainebleau: Eugène Bléry etching, 1840",
+      "about": "An old juniper grown into a great drooping tree among the rocks of Fontainebleau, etched by Eugène Bléry."
+    }
+  },
+  {
+    "id": "i-0251",
+    "shownIn": "days",
+    "file": "images/days_fletcher_casteels_january.jpg",
+    "caption": "Henry Fletcher, after Pieter Casteels III, <a href=\"https://www.artic.edu/artworks/55721\" target=\"_blank\"><em>January</em></a>, from Robert Furber’s <em>Twelve Months of Flowers</em> (1730), hand-coloured engraving",
+    "alt": "A hand-coloured engraving of a stone urn on a ledge, crowded with numbered winter flowers: red and yellow aloe spikes, striped and broad green leaves, white hyacinths, yellow aconites and dark auriculas, with a key to the plants below and the word January held by two green cherubs.",
+    "bibliography": "Fletcher, Henry, after Pieter Casteels III. <em>January</em>, from <em>Twelve Months of Flowers</em>. 1730, hand-coloured engraving, Art Institute of Chicago, 1946.398.",
+    "creator": { "id": "a-henry-fletcher", "name": "Henry Fletcher" },
+    "title": "January, from Twelve Months of Flowers",
+    "date": "1730",
+    "institution": "Art Institute of Chicago",
+    "shelfmark": "1946.398",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/55721"
+      }
+    ],
+    "source": {
+      "url": "https://www.artic.edu/iiif/2/13770302-6dc5-bed3-bccf-9119156033f4/full/3000,/0/default.jpg",
+      "retrieved": "2026-12-27"
+    },
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0031"]
+    },
+    "pin": {
+      "title": "January, from Twelve Months of Flowers: antique botanical engraving, 1730",
+      "about": "An urn of numbered January flowers, engraved by Henry Fletcher after Pieter Casteels for the gardener Robert Furber."
+    }
+  },
+  {
+    "id": "i-0252",
+    "shownIn": "days",
+    "file": "images/days_mcilvaine_tremella_mesenterica.jpg",
+    "caption": "<em>Tremella mesenterica</em>, natural size, Plate CXLIV of Charles McIlvaine’s <a href=\"https://archive.org/details/b28130194/page/n699/mode/1up\" target=\"_blank\"><em>Toadstools, Mushrooms, Fungi, Edible and Poisonous</em></a> (1900), p. 530",
+    "alt": "A black line drawing on yellowed paper of a jelly fungus on a splintered stick: a puckered, brain-like mass of folds and hollows with a smaller lump below it, a thin wavy outline of it in section to the left, and the label Tremella mesenterica, natural size.",
+    "bibliography": "McIlvaine, Charles. <em>Tremella mesenterica</em>, Plate CXLIV. In <em>Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi</em>, Bowen-Merrill, 1900, p. 530.",
+    "creator": { "id": "a-charles-mcilvaine", "name": "Charles McIlvaine", "wikidata": "Q5080838" },
+    "title": "Tremella mesenterica (Plate CXLIV)",
+    "date": "1900",
+    "institution": "Wellcome Library",
+    "source": {
+      "url": "https://archive.org/download/b28130194/page/n699.jpg",
+      "retrieved": "2026-12-27"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": "e-0300",
+    "locator": {
+      "page": "530",
+      "url": "https://archive.org/details/b28130194/page/n699/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0061"]
+    },
+    "pin": {
+      "title": "Witches' butter jelly fungus: antique line drawing, 1900",
+      "about": "Tremella mesenterica at natural size on a broken stick, from Charles McIlvaine's One Thousand American Fungi."
+    }
   }
 ]

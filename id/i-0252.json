@@ -1,0 +1,84 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0252/",
+  "id": "i-0252",
+  "shownIn": "days",
+  "file": "images/days_mcilvaine_tremella_mesenterica.jpg",
+  "caption": "<em>Tremella mesenterica</em>, natural size, Plate CXLIV of Charles McIlvaine’s <a href=\"https://archive.org/details/b28130194/page/n699/mode/1up\" target=\"_blank\"><em>Toadstools, Mushrooms, Fungi, Edible and Poisonous</em></a> (1900), p. 530",
+  "alt": "A black line drawing on yellowed paper of a jelly fungus on a splintered stick: a puckered, brain-like mass of folds and hollows with a smaller lump below it, a thin wavy outline of it in section to the left, and the label Tremella mesenterica, natural size.",
+  "bibliography": "McIlvaine, Charles. <em>Tremella mesenterica</em>, Plate CXLIV. In <em>Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi</em>, Bowen-Merrill, 1900, p. 530.",
+  "creator": {
+    "id": "a-charles-mcilvaine",
+    "name": "Charles McIlvaine",
+    "wikidata": "Q5080838"
+  },
+  "title": "Tremella mesenterica (Plate CXLIV)",
+  "date": "1900",
+  "institution": "Wellcome Library",
+  "source": {
+    "url": "https://archive.org/download/b28130194/page/n699.jpg",
+    "retrieved": "2026-12-27"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0300",
+    "type": "book",
+    "title": "Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi (1900)",
+    "contributors": [
+      {
+        "id": "a-charles-mcilvaine",
+        "name": "Charles McIlvaine",
+        "role": "author",
+        "wikidata": "Q5080838"
+      },
+      {
+        "id": "a-robert-k-macadam",
+        "name": "Robert K. Macadam",
+        "role": "author"
+      }
+    ],
+    "publisher": "Bowen-Merrill",
+    "issued": "1900",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "b28130194"
+    }
+  },
+  "locator": {
+    "page": "530",
+    "url": "https://archive.org/details/b28130194/page/n699/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0061"
+    ]
+  },
+  "pin": {
+    "title": "Witches' butter jelly fungus: antique line drawing, 1900",
+    "about": "Tremella mesenterica at natural size on a broken stick, from Charles McIlvaine's One Thousand American Fungi."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0061/",
+        "id": "sp-0061",
+        "name": "Witches’ Butter",
+        "scientific": "Tremella mesenterica"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0300/",
+      "id": "e-0300",
+      "name": "Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi (1900)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

@@ -1,0 +1,57 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0250/",
+  "id": "i-0250",
+  "shownIn": "days",
+  "file": "images/days_blery_juniper_tree.jpg",
+  "caption": "Eugène Bléry, <a href=\"https://www.metmuseum.org/art/collection/search/339001\" target=\"_blank\"><em>The Juniper Tree, Fontainebleau</em></a> (1840), etching",
+  "alt": "An etching of a huge old juniper leaning over a sandy, rocky bank: its split trunk nearly hidden by heavy drooping sprays of foliage, light on one side and dark on the other, with ferns and small bushes at its foot and an empty sky behind.",
+  "bibliography": "Bléry, Eugène. <em>The Juniper Tree, Fontainebleau</em>. 1840, etching, Metropolitan Museum of Art, 49.50.360.",
+  "creator": {
+    "id": "a-eugene-blery",
+    "name": "Eugène Bléry"
+  },
+  "title": "The Juniper Tree, Fontainebleau",
+  "date": "1840",
+  "institution": "Metropolitan Museum of Art",
+  "shelfmark": "49.50.360",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/339001"
+    }
+  ],
+  "source": {
+    "url": "https://images.metmuseum.org/CRDImages/dp/original/DP874291.jpg",
+    "retrieved": "2026-12-27"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0060"
+    ]
+  },
+  "pin": {
+    "title": "The Juniper Tree, Fontainebleau: Eugène Bléry etching, 1840",
+    "about": "An old juniper grown into a great drooping tree among the rocks of Fontainebleau, etched by Eugène Bléry."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0060/",
+        "id": "sp-0060",
+        "name": "Common Juniper",
+        "scientific": "Juniperus communis"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

@@ -1,0 +1,42 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0061/",
+  "id": "sp-0061",
+  "name": "Witches’ Butter",
+  "scientific": "Tremella mesenterica",
+  "rank": "species",
+  "hashtags": [
+    "witchesbutter",
+    "jellyfungi",
+    "fungi"
+  ],
+  "gloss": {
+    "text": "<em>Tremella</em>, the trembling one; <em>mesenterica</em>, from the Greek for the middle intestine, for its folds. It dries to a thin film within days and can revive with the next rain. McIlvaine ate his way through the fungi; the card is not a recommendation.",
+    "source": {
+      "label": "Wikipedia, “Tremella mesenterica”",
+      "url": "https://en.wikipedia.org/wiki/Tremella_mesenterica"
+    }
+  },
+  "gbif": "11945016",
+  "records": [
+    "r-0223",
+    "i-0252"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0223/",
+        "id": "r-0223",
+        "name": "Charles McIlvaine, Robert K. Macadam, “Toadstools, Mushrooms, Fungi, Edible and Poisonous”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0252/",
+        "id": "i-0252",
+        "name": "Charles McIlvaine, Tremella mesenterica (Plate CXLIV)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

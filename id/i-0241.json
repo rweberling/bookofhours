@@ -70,7 +70,20 @@
       "@id": "https://earthlyhours.com/id/e-0288/",
       "id": "e-0288",
       "name": "Black Knot of the Plum and Cherry"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0045/",
+      "id": "dy-0045",
+      "date": "01-08",
+      "url": "https://earthlyhours.com/days/01-08/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0212/",
+        "id": "r-0212",
+        "name": "John Craig, “Black Knot of the Plum and Cherry”"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918",

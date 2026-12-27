@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0030/",
+  "id": "ph-0030",
+  "name": "The Seed Catalogue",
+  "latin": "Novelties in Flower Seeds",
+  "wikidata": null,
+  "hashtags": [
+    "seedcatalogue",
+    "gardening",
+    "seeds"
+  ],
+  "gloss": {
+    "text": "The heading of Hovey &amp; Co.’s catalogue for 1885. The Boston seedsmen, established in 1835, dated its letter to their customers January, when the gardener’s year begins on paper.",
+    "source": {
+      "label": "<em>Hoveys’ Illustrated Guide and Seed Catalogue</em> (1885)",
+      "url": "https://archive.org/details/hoveysillustrate1885hove/page/n23/mode/1up"
+    }
+  },
+  "records": [
+    "r-0220",
+    "i-0249"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0220/",
+        "id": "r-0220",
+        "name": "Hovey & Co., “Hoveys’ Illustrated Guide and Seed Catalogue”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0249/",
+        "id": "i-0249",
+        "name": "Hovey & Co., Novelties in Flower Seeds. 1885"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

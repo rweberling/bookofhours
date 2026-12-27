@@ -482,6 +482,34 @@
         }
       ]
     },
+    "images/days_blery_juniper_tree.jpg": {
+      "bytes": 504245,
+      "width": 855,
+      "height": 1148,
+      "sha256": "8ba99cd72e6c9f890a0087d21b437e7e163da236f701a7d71585ed8e4eb2cc2b",
+      "settings": "89e48fac760f",
+      "credit": "73ffaf16a0df",
+      "copies": [
+        {
+          "file": "images/web/days_blery_juniper_tree-800.webp",
+          "width": 800,
+          "height": 1074,
+          "bytes": 186398
+        },
+        {
+          "file": "images/web/days_blery_juniper_tree-1600.webp",
+          "width": 855,
+          "height": 1148,
+          "bytes": 224530
+        },
+        {
+          "file": "images/web/days_blery_juniper_tree-2400.webp",
+          "width": 855,
+          "height": 1148,
+          "bytes": 224530
+        }
+      ]
+    },
     "images/days_bradbury_nature_print_polypody.jpg": {
       "bytes": 2832795,
       "width": 3210,
@@ -818,6 +846,34 @@
         }
       ]
     },
+    "images/days_fletcher_casteels_january.jpg": {
+      "bytes": 195331,
+      "width": 522,
+      "height": 698,
+      "sha256": "a32a77a04117d7c90a448b9b830a763624dab6cb75af4337beb394e31b77eec7",
+      "settings": "89e48fac760f",
+      "credit": "2a02207ee61e",
+      "copies": [
+        {
+          "file": "images/web/days_fletcher_casteels_january-800.webp",
+          "width": 522,
+          "height": 698,
+          "bytes": 79708
+        },
+        {
+          "file": "images/web/days_fletcher_casteels_january-1600.webp",
+          "width": 522,
+          "height": 698,
+          "bytes": 79708
+        },
+        {
+          "file": "images/web/days_fletcher_casteels_january-2400.webp",
+          "width": 522,
+          "height": 698,
+          "bytes": 79708
+        }
+      ]
+    },
     "images/days_gregory_squash_house.jpg": {
       "bytes": 563857,
       "width": 1395,
@@ -1098,6 +1154,34 @@
         }
       ]
     },
+    "images/days_hovey_flower_seeds_1885.jpg": {
+      "bytes": 533817,
+      "width": 944,
+      "height": 1590,
+      "sha256": "ab79e0b00e1f58bd5e218c82fe41466e9946439d99f1f61c070e6f913081df4e",
+      "settings": "89e48fac760f",
+      "credit": "6e7e8220ea3a",
+      "copies": [
+        {
+          "file": "images/web/days_hovey_flower_seeds_1885-800.webp",
+          "width": 800,
+          "height": 1347,
+          "bytes": 149566
+        },
+        {
+          "file": "images/web/days_hovey_flower_seeds_1885-1600.webp",
+          "width": 944,
+          "height": 1590,
+          "bytes": 191170
+        },
+        {
+          "file": "images/web/days_hovey_flower_seeds_1885-2400.webp",
+          "width": 944,
+          "height": 1590,
+          "bytes": 191170
+        }
+      ]
+    },
     "images/days_inness_winter_sky.jpg": {
       "bytes": 1716837,
       "width": 3400,
@@ -1151,6 +1235,34 @@
           "width": 2381,
           "height": 3000,
           "bytes": 936056
+        }
+      ]
+    },
+    "images/days_mcilvaine_tremella_mesenterica.jpg": {
+      "bytes": 252675,
+      "width": 700,
+      "height": 910,
+      "sha256": "c59f3b55cc99566f6df95927f6da9604882e701b8d1e52098750c8846868b4af",
+      "settings": "89e48fac760f",
+      "credit": "8d234d2e24bb",
+      "copies": [
+        {
+          "file": "images/web/days_mcilvaine_tremella_mesenterica-800.webp",
+          "width": 700,
+          "height": 910,
+          "bytes": 95806
+        },
+        {
+          "file": "images/web/days_mcilvaine_tremella_mesenterica-1600.webp",
+          "width": 700,
+          "height": 910,
+          "bytes": 95806
+        },
+        {
+          "file": "images/web/days_mcilvaine_tremella_mesenterica-2400.webp",
+          "width": 700,
+          "height": 910,
+          "bytes": 95806
         }
       ]
     },

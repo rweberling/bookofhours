@@ -737,5 +737,35 @@
     "gbif": "1866341",
     "inaturalist": "81580",
     "wikidata": "Q1797509"
+  },
+  {
+    "id": "sp-0060",
+    "name": "Common Juniper",
+    "scientific": "Juniperus communis",
+    "rank": "species",
+    "hashtags": ["juniper", "conifers", "shrubs"],
+    "gloss": {
+      "text": "<em>Juniperus</em>, the Romans’ own name for the shrub; <em>communis</em>, “common”. In New England it is usually a low, spreading shrub of abandoned pastures and rocky slopes, though elsewhere it can grow into a small tree.",
+      "source": {
+        "label": "Native Plant Trust, Go Botany",
+        "url": "https://gobotany.nativeplanttrust.org/species/juniperus/communis"
+      }
+    },
+    "gbif": "2684709"
+  },
+  {
+    "id": "sp-0061",
+    "name": "Witches’ Butter",
+    "scientific": "Tremella mesenterica",
+    "rank": "species",
+    "hashtags": ["witchesbutter", "jellyfungi", "fungi"],
+    "gloss": {
+      "text": "<em>Tremella</em>, the trembling one; <em>mesenterica</em>, from the Greek for the middle intestine, for its folds. It dries to a thin film within days and can revive with the next rain. McIlvaine ate his way through the fungi; the card is not a recommendation.",
+      "source": {
+        "label": "Wikipedia, “Tremella mesenterica”",
+        "url": "https://en.wikipedia.org/wiki/Tremella_mesenterica"
+      }
+    },
+    "gbif": "11945016"
   }
 ]

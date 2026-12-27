@@ -1,0 +1,77 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0249/",
+  "id": "i-0249",
+  "shownIn": "days",
+  "file": "images/days_hovey_flower_seeds_1885.jpg",
+  "caption": "Hovey &amp; Co., “Novelties in Flower Seeds. 1885,” the first page of <a href=\"https://archive.org/details/hoveysillustrate1885hove/page/n2/mode/1up\" target=\"_blank\"><em>Hoveys’ Illustrated Guide and Seed Catalogue</em></a> (1885), with a librarian’s pencil notes",
+  "alt": "The pinkish first page of a seed catalogue, headed Novelties in Flower Seeds, 1885, in heavy slab letters: engravings of a bushy clump of open flowers and of double poppies on thin stems, then a priced list of asters and bellflowers, with a librarian's blue and grey pencil notes across the top.",
+  "bibliography": "Hovey &amp; Co. “Novelties in Flower Seeds. 1885.” <em>Hoveys’ Illustrated Guide and Seed Catalogue</em>, Hovey &amp; Co., 1885, p. i.",
+  "creator": {
+    "id": "a-hovey-and-co",
+    "name": "Hovey & Co."
+  },
+  "title": "Novelties in Flower Seeds. 1885",
+  "date": "1885",
+  "institution": "U.S. Department of Agriculture, National Agricultural Library",
+  "source": {
+    "url": "https://archive.org/download/hoveysillustrate1885hove/page/n2.jpg",
+    "retrieved": "2026-12-27"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0298",
+    "type": "book",
+    "title": "Hoveys’ Illustrated Guide and Seed Catalogue",
+    "contributors": [
+      {
+        "id": "a-hovey-and-co",
+        "name": "Hovey & Co.",
+        "role": "author"
+      }
+    ],
+    "publisher": "Hovey & Co.",
+    "issued": "1885",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "hoveysillustrate1885hove"
+    }
+  },
+  "locator": {
+    "page": "i",
+    "url": "https://archive.org/details/hoveysillustrate1885hove/page/n2/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      "ph-0030"
+    ]
+  },
+  "pin": {
+    "title": "Antique seed catalogue page, 1885: Novelties in Flower Seeds, Hovey & Co., Boston",
+    "about": "Engraved poppies and a priced list of new flower seeds, from the Boston seedsmen Hovey & Co.'s catalogue for 1885."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0030/",
+        "id": "ph-0030",
+        "name": "The Seed Catalogue",
+        "scientific": "Novelties in Flower Seeds"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0298/",
+      "id": "e-0298",
+      "name": "Hoveys’ Illustrated Guide and Seed Catalogue"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

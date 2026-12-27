@@ -7,6 +7,7 @@
   <url><loc>https://earthlyhours.com/days/01-04/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/days_stubbs_nahant_hotel_plate-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/days/01-05/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/days_daubigny_apple_trees_auvers-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/days/01-06/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/days_bradbury_nature_print_polypody-1600.webp</image:loc></image:image></url>
+  <url><loc>https://earthlyhours.com/days/01-08/</loc><image:image><image:loc>https://earthlyhours.com/images/web/days_craig_black_knot_1894_p5-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/days/01-11/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/days_chambers_plough_monday-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/days/01-12/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/days_havill_hemlock_woolly_adelgid-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/days/11-23/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/days_walcott_american_chestnut-1600.webp</image:loc></image:image></url>
@@ -51,7 +52,7 @@
   <url><loc>https://earthlyhours.com/id/changing/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/chorus/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/clear/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/cold/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/cold/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://earthlyhours.com/id/convivium/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/dappled/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/denouement/</loc><lastmod>2026-12-21</lastmod></url>
@@ -344,7 +345,10 @@
   <url><loc>https://earthlyhours.com/id/e-0294/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://earthlyhours.com/id/e-0295/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://earthlyhours.com/id/e-0296/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/e-0297/</loc></url>
+  <url><loc>https://earthlyhours.com/id/e-0297/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/e-0298/</loc></url>
+  <url><loc>https://earthlyhours.com/id/e-0299/</loc></url>
+  <url><loc>https://earthlyhours.com/id/e-0300/</loc></url>
   <url><loc>https://earthlyhours.com/id/fog/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/frost/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/fulcrum/</loc><lastmod>2026-12-21</lastmod></url>
@@ -584,9 +588,10 @@
   <url><loc>https://earthlyhours.com/id/i-0238/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://earthlyhours.com/id/i-0239/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-3-27fe9758d09f-800.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/id/i-0240/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/weather_inness_silver_morning-800.webp</image:loc></image:image></url>
-  <url><loc>https://earthlyhours.com/id/i-0248/</loc><image:image><image:loc>https://earthlyhours.com/images/web/weather_goya_winter_scene-800.webp</image:loc></image:image></url>
+  <url><loc>https://earthlyhours.com/id/i-0241/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/days_craig_black_knot_1894_p5-800.webp</image:loc></image:image></url>
+  <url><loc>https://earthlyhours.com/id/i-0248/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/weather_goya_winter_scene-800.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/id/ice/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://earthlyhours.com/id/mist/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://earthlyhours.com/id/overcast/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://earthlyhours.com/id/parched/</loc><lastmod>2026-12-21</lastmod></url>
@@ -619,6 +624,8 @@
   <url><loc>https://earthlyhours.com/id/ph-0027/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://earthlyhours.com/id/ph-0028/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://earthlyhours.com/id/ph-0029/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/ph-0030/</loc></url>
+  <url><loc>https://earthlyhours.com/id/ph-0031/</loc></url>
   <url><loc>https://earthlyhours.com/id/puddles/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0001/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0002/</loc><lastmod>2026-12-21</lastmod></url>
@@ -829,9 +836,10 @@
   <url><loc>https://earthlyhours.com/id/r-0209/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0210/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://earthlyhours.com/id/r-0211/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/r-0219/</loc></url>
+  <url><loc>https://earthlyhours.com/id/r-0212/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/r-0219/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://earthlyhours.com/id/rain/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/snow/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/snow/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://earthlyhours.com/id/snowpack/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/sp-0001/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://earthlyhours.com/id/sp-0002/</loc><lastmod>2026-12-22</lastmod></url>
@@ -892,14 +900,16 @@
   <url><loc>https://earthlyhours.com/id/sp-0057/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://earthlyhours.com/id/sp-0058/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://earthlyhours.com/id/sp-0059/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/sp-0060/</loc></url>
+  <url><loc>https://earthlyhours.com/id/sp-0061/</loc></url>
   <url><loc>https://earthlyhours.com/id/spring/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/summer/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/thunder/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/transit/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/id/void/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://earthlyhours.com/id/wind/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://earthlyhours.com/id/wind/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://earthlyhours.com/id/winter/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://earthlyhours.com/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://earthlyhours.com/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://earthlyhours.com/lectio-terra/american-robin/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/189887776.week-11-american-robin-emily-dickinson-2-3dbe507824f0-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/189887776.week-11-american-robin-emily-dickinson-3-0ecd09119a8c-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/lectio-terra/atlantic-bay-scallop/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-1-13e762c5e717-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-2-9e80a8d901b8-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/227720338.week-52-atlantic-bay-scallop-augustus-3-bc43e0c86541-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/lectio-terra/butterfly-weed/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/208569512.week-31-butterfly-weed-paul-muldoon-1-a64cad04972b-1600.webp</image:loc></image:image></url>
@@ -932,7 +942,7 @@
   <url><loc>https://earthlyhours.com/lectio-terra/serviceberry/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/202724114.week-27-serviceberry-robin-wall-kimmerer-1-62e48dfa4063-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/202724114.week-27-serviceberry-robin-wall-kimmerer-2-f4d49ea44be6-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/202724114.week-27-serviceberry-robin-wall-kimmerer-3-4e1073d0fee4-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/lectio-terra/shagbark-hickory/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/216669290.week-38-shagbark-hickory-carl-sandburg-1-ba367b435c4e-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/216669290.week-38-shagbark-hickory-carl-sandburg-2-fcfa5da7839c-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/216669290.week-38-shagbark-hickory-carl-sandburg-3-96701b4632e9-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/lectio-terra/sheet-moss/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/194929862.week-19-sheet-moss-hildegard-von-1-a3fb7c28fc19-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/194929862.week-19-sheet-moss-hildegard-von-2-5068bd45d325-1600.webp</image:loc></image:image></url>
-  <url><loc>https://earthlyhours.com/lectio-terra/snowy-owl/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-1-ec1dd75f613b-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-3-27fe9758d09f-1600.webp</image:loc></image:image></url>
+  <url><loc>https://earthlyhours.com/lectio-terra/snowy-owl/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-1-ec1dd75f613b-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/227720726.week-1-snowy-owl-mabel-osgood-wright-3-27fe9758d09f-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/lectio-terra/staghorn-sumac/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/217936797.week-40-staghorn-sumac-cole-swanson-1-53fb0af3b5f3-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/217936797.week-40-staghorn-sumac-cole-swanson-2-1c7f6c8e26a3-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/217936797.week-40-staghorn-sumac-cole-swanson-4-e3a744fa75a1-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/lectio-terra/sugar-maple/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/188643843.week-12-sugar-maple-annika-hansteen-1-2363b3621c32-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/188643843.week-12-sugar-maple-annika-hansteen-2-8c89efe60931-1600.webp</image:loc></image:image></url>
   <url><loc>https://earthlyhours.com/lectio-terra/sunspots/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/195490523.week-26-maculae-solares-galileo-galilei-1-0273491a2acc-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/195490523.week-26-maculae-solares-galileo-galilei-2-d9b47253f1e3-1600.webp</image:loc></image:image><image:image><image:loc>https://earthlyhours.com/images/web/lectio-terra/195490523.week-26-maculae-solares-galileo-galilei-3-04e0704813ca-1600.webp</image:loc></image:image></url>
@@ -946,7 +956,7 @@
   <url><loc>https://earthlyhours.com/seasons/winter/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://earthlyhours.com/seasons-incipit.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/seasons.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://earthlyhours.com/sources.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://earthlyhours.com/sources.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://earthlyhours.com/weather-incipit.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://earthlyhours.com/weather.html</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>

@@ -5157,5 +5157,44 @@
     "issued": "2001",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": {}
+  },
+  {
+    "id": "e-0298",
+    "type": "book",
+    "title": "Hoveys’ Illustrated Guide and Seed Catalogue",
+    "contributors": [{ "id": "a-hovey-and-co", "name": "Hovey & Co.", "role": "author" }],
+    "publisher": "Hovey & Co.",
+    "issued": "1885",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "hoveysillustrate1885hove" }
+  },
+  {
+    "id": "e-0299",
+    "type": "book",
+    "title": "The Complete Herbal",
+    "contributors": [{ "id": "a-nicholas-culpeper", "name": "Nicholas Culpeper", "role": "author" }],
+    "publisher": "Thomas Kelly",
+    "issued": "1835",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "completeherbalto00culprich" },
+    "original-date": "1653"
+  },
+  {
+    "id": "e-0300",
+    "type": "book",
+    "title": "Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi (1900)",
+    "contributors": [
+      {
+        "id": "a-charles-mcilvaine",
+        "name": "Charles McIlvaine",
+        "role": "author",
+        "wikidata": "Q5080838"
+      },
+      { "id": "a-robert-k-macadam", "name": "Robert K. Macadam", "role": "author" }
+    ],
+    "publisher": "Bowen-Merrill",
+    "issued": "1900",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "b28130194" }
   }
 ]
