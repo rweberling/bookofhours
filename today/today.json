@@ -1,26 +1,17 @@
 {
-  "builtFor": "2026-12-26",
-  "date": "12-26",
+  "builtFor": "2026-12-27",
+  "date": "12-27",
   "week": 1,
   "weekDates": "December 21–27",
   "season": "winter",
-  "kind": "card",
-  "title": "December 26: The Nor’easter",
-  "description": "December 26 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: The Nor’easter (Blizzard Warning), in season in New England, with words by National Weather Service.",
-  "subject": {
-    "id": "ph-0025",
-    "name": "The Nor’easter",
-    "secondName": "Blizzard Warning"
-  },
-  "words": "National Weather Service",
+  "kind": "ahead",
+  "title": "Lectio Terra: White Pine",
+  "description": "This week’s essay, on White Pine, comes out today, and will be on its page once it is published.",
+  "subject": null,
+  "words": null,
   "image": null,
-  "url": "https://earthlyhours.com/days/12-26/",
-  "picture": {
-    "url": "https://earthlyhours.com/images/web/days_nasa_boxing_day_blizzard_2010-800.webp",
-    "alt": "A satellite view of the northeastern United States from above: land from Virginia to Maine whitened with snow, the Appalachian ridges brown and bare, streaks of cloud blowing off the coast in long rows over the dark blue Atlantic, and Cape Cod curled out into the sea.",
-    "width": 800,
-    "height": 1028
-  },
+  "url": "https://earthlyhours.com/days/12-27/",
+  "picture": null,
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
     "for": "12-26",

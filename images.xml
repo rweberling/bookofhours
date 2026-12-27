@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-26 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-27 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,20 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Sat, 26 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Bedrock under Cambridge, Massachusetts: photograph in the Porter Square tunnel</title>
+    <link>https://earthlyhours.com/lectio-terra/cambridge-argillite/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0063/#2026</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 -0500</pubDate>
+    <description>The fractured dark rock under Cambridge, lit by a lamp in the pilot tunnel dug for the Porter Square subway station.
+
+From “Lectio Terra: Cambridge Argillite” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+“Structure discontinuities, Porter Square pilot tunnel,” from D.E. Thompson et al., Field Evaluation of Advanced Methods of Geotechnical Instrumentation for Transit Tunneling: Final Report (Washington, D.C.: Urban Mass Transportation Administration, 1983).</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/196307082.week-20-cambridge-argillite-ludwig-1-8d49b51fb432.jpeg" length="409704" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/196307082.week-20-cambridge-argillite-ludwig-1-8d49b51fb432.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Nor’easter snow from space: NASA satellite view of the Northeast</title>
     <link>https://earthlyhours.com/days/12-26/</link>
