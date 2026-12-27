@@ -1322,7 +1322,7 @@ def main():
         return
     records = [] if only_hour else due_records(c)
     found = announcements(c) if records else {}
-    password = os.environ.get('BLUESKY_APP_PASSWORD')
+    password = (os.environ.get('BLUESKY_APP_PASSWORD') or '').strip()  # a pasted space or line break
     dry = args.dry_run or not password
     if dry:
         out.write('## Syndication: dry run, nothing sent\n\n')
