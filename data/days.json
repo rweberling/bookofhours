@@ -353,31 +353,27 @@
     "date": "01-07",
     "subject": "ph-0030",
     "reading": "r-0220",
-    "image": "i-0249",
-    "draft": true
+    "image": "i-0249"
   },
   {
     "id": "dy-0053",
     "date": "01-09",
     "subject": "sp-0060",
     "reading": "r-0221",
-    "image": "i-0250",
-    "draft": true
+    "image": "i-0250"
   },
   {
     "id": "dy-0054",
     "date": "01-13",
     "subject": "ph-0031",
     "reading": "r-0222",
-    "image": "i-0251",
-    "draft": true
+    "image": "i-0251"
   },
   {
     "id": "dy-0055",
     "date": "01-14",
     "subject": "sp-0061",
     "reading": "r-0223",
-    "image": "i-0252",
-    "draft": true
+    "image": "i-0252"
   }
 ]

@@ -24,9 +24,13 @@
     "sp-0053",
     "ph-0023",
     "sp-0055",
+    "ph-0030",
     "sp-0057",
+    "sp-0060",
     "ph-0024",
     "sp-0054",
+    "ph-0031",
+    "sp-0061",
     "sp-0001",
     "sp-0038",
     "sp-0046",
@@ -153,11 +157,23 @@
         "wikidata": "Q3007914"
       },
       {
+        "@id": "https://earthlyhours.com/id/ph-0030/",
+        "id": "ph-0030",
+        "name": "The Seed Catalogue",
+        "scientific": "Novelties in Flower Seeds"
+      },
+      {
         "@id": "https://earthlyhours.com/id/sp-0057/",
         "id": "sp-0057",
         "name": "Black Knot",
         "scientific": "Apiosporina morbosa",
         "wikidata": "Q5272287"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0060/",
+        "id": "sp-0060",
+        "name": "Common Juniper",
+        "scientific": "Juniperus communis"
       },
       {
         "@id": "https://earthlyhours.com/id/ph-0024/",
@@ -171,6 +187,18 @@
         "name": "Hemlock Woolly Adelgid",
         "scientific": "Adelges tsugae",
         "wikidata": "Q5712309"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0031/",
+        "id": "ph-0031",
+        "name": "Janiveer",
+        "scientific": "As the day lengthens, so the cold strengthens"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0061/",
+        "id": "sp-0061",
+        "name": "Witches’ Butter",
+        "scientific": "Tremella mesenterica"
       },
       {
         "@id": "https://earthlyhours.com/id/sp-0001/",

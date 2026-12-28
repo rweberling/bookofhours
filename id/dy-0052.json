@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0052/",
+  "id": "dy-0052",
+  "date": "01-07",
+  "subject": "ph-0030",
+  "reading": "r-0220",
+  "image": "i-0249",
+  "related": {
+    "url": "https://earthlyhours.com/days/01-07/",
+    "week": 3,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0030/",
+      "id": "ph-0030",
+      "name": "The Seed Catalogue",
+      "scientific": "Novelties in Flower Seeds"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0220/",
+      "id": "r-0220",
+      "name": "Hovey & Co., “Hoveys’ Illustrated Guide and Seed Catalogue”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0249/",
+      "id": "i-0249",
+      "name": "Hovey & Co., Novelties in Flower Seeds. 1885"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

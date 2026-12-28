@@ -3,13 +3,12 @@
   "id": "i-0252",
   "shownIn": "days",
   "file": "images/days_mcilvaine_tremella_mesenterica.jpg",
-  "caption": "<em>Tremella mesenterica</em>, natural size, Plate CXLIV of Charles McIlvaine’s <a href=\"https://archive.org/details/b28130194/page/n699/mode/1up\" target=\"_blank\"><em>Toadstools, Mushrooms, Fungi, Edible and Poisonous</em></a> (1900), p. 530",
+  "caption": "Val. W. Starnes, <em>Tremella mesenterica</em>, natural size, Plate CXLIV of Charles McIlvaine’s <a href=\"https://archive.org/details/b28130194/page/n699/mode/1up\" target=\"_blank\"><em>Toadstools, Mushrooms, Fungi, Edible and Poisonous</em></a> (1900), p. 530",
   "alt": "A black line drawing on yellowed paper of a jelly fungus on a splintered stick: a puckered, brain-like mass of folds and hollows with a smaller lump below it, a thin wavy outline of it in section to the left, and the label Tremella mesenterica, natural size.",
-  "bibliography": "McIlvaine, Charles. <em>Tremella mesenterica</em>, Plate CXLIV. In <em>Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi</em>, Bowen-Merrill, 1900, p. 530.",
+  "bibliography": "Starnes, Val. W. <em>Tremella mesenterica</em>, Plate CXLIV. In Charles McIlvaine, <em>Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi</em>, Bowen-Merrill, 1900, p. 530.",
   "creator": {
-    "id": "a-charles-mcilvaine",
-    "name": "Charles McIlvaine",
-    "wikidata": "Q5080838"
+    "id": "a-val-w-starnes",
+    "name": "Val. W. Starnes"
   },
   "title": "Tremella mesenterica (Plate CXLIV)",
   "date": "1900",
@@ -60,7 +59,7 @@
   },
   "pin": {
     "title": "Witches' butter jelly fungus: antique line drawing, 1900",
-    "about": "Tremella mesenterica at natural size on a broken stick, from Charles McIlvaine's One Thousand American Fungi."
+    "about": "Tremella mesenterica at natural size on a broken stick, drawn by Val. W. Starnes for Charles McIlvaine's One Thousand American Fungi."
   },
   "related": {
     "about": [
@@ -75,7 +74,20 @@
       "@id": "https://earthlyhours.com/id/e-0300/",
       "id": "e-0300",
       "name": "Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi (1900)"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0055/",
+      "id": "dy-0055",
+      "date": "01-14",
+      "url": "https://earthlyhours.com/days/01-14/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0223/",
+        "id": "r-0223",
+        "name": "Charles McIlvaine, Robert K. Macadam, “Toadstools, Mushrooms, Fungi, Edible and Poisonous”"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918",

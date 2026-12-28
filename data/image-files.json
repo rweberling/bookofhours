@@ -1244,25 +1244,25 @@
       "height": 910,
       "sha256": "d92c19579d4968066704ae67bb8ee89f3e0a78d5a3976aca37bfe0f785d3dca3",
       "settings": "89e48fac760f",
-      "credit": "8d234d2e24bb",
+      "credit": "70558bf3ebfb",
       "copies": [
         {
           "file": "images/web/days_mcilvaine_tremella_mesenterica-800.webp",
           "width": 700,
           "height": 910,
-          "bytes": 94250
+          "bytes": 94264
         },
         {
           "file": "images/web/days_mcilvaine_tremella_mesenterica-1600.webp",
           "width": 700,
           "height": 910,
-          "bytes": 94250
+          "bytes": 94264
         },
         {
           "file": "images/web/days_mcilvaine_tremella_mesenterica-2400.webp",
           "width": 700,
           "height": 910,
-          "bytes": 94250
+          "bytes": 94264
         }
       ]
     },
