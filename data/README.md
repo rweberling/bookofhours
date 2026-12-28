@@ -339,7 +339,8 @@ Weather image in The Weather.
 
 The calendar (`scripts/build_calendar.py`) is set under `calendar`:
 `start` (the first day a card can fall on), `description` (the
-calendar's own line), `host`, and the Cloudflare `account`, KV
+calendar's own line), `daysAhead` (how many days before its first date a
+released card comes into the calendar; one already in it stays), `host`, and the Cloudflare `account`, KV
 `namespace` and `key` it is uploaded to. Its private address is not kept
 here.
 

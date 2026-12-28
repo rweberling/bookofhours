@@ -150,7 +150,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
 - The calendar (`scripts/build_calendar.py`, sold on DFOS as a
   subscription to the year, $5 (Ryan, 29 November 2026); the plan's
   "The days, everywhere"): every card and essay as an all-day event
-  repeating yearly, each day shown as soon as it is added; each event a
+  repeating yearly, each released card shown from 14 days ahead
+  (`calendar.daysAhead`; Ryan, 27 December 2026), one already in the file
+  staying in it; each event a
   pointer to its page (Ryan, 28 November 2026): the second name, the
   reading's opening (open rights only), who and when, the link (tagged
   `?utm_source=calendar`, so analytics counts the visits that come from
@@ -166,7 +168,7 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   move it (subscribers' links would break). Not secret (the repo is
   public): an honor system, the cards and essays being free on the site.
   `.github/workflows/calendar.yml` rebuilds and commits it when the data
-  changes (no secret, the workflow's own token). `python3
+  changes and each morning (no secret, the workflow's own token). `python3
   scripts/build_calendar.py` writes it; `--path`, `--out FILE`, `--show`. The old private Worker (`workers/calendar.js`,
   calendar.earthlyhours.com) is retired. When the year is complete, the
   finished file replaces the subscription on DFOS.
@@ -652,7 +654,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   <date>` and clears `review` so the day comes back to him. Releasing is
   the push: the Calendar workflow rebuilds and commits the calendar on it and the
   Syndicate run adds the day to `year.xml` on its date. Subscribers see a
-  released card at once, even ahead of its date, so release only what he
+  released card from 14 days before its date (at once, if it is nearer), so
+  cards can be released as early as they are ready; release only what he
   has passed, a few days ahead at least.
 - The essays ahead (`kind: "essay"`, ids `essay-<publication date>`,
   fields `week`, `published`, `subject`, `planned`, `note`, `chosenAt`,
