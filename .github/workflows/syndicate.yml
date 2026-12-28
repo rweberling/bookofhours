@@ -100,7 +100,7 @@ jobs:
 
       - name: Keep the hour's card with the run
         if: steps.plan.outputs.hour == 'yes'
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: hour-card
           path: ${{ runner.temp }}/hour-card/*.png
