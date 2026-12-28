@@ -9,7 +9,7 @@
    loadLectioData) and nav.js (syncWanderLock, openOverlayPane).
 ══════════════════════════════════════════════════════════════ */
 
-// SEASON_LABELS, SEASON_KEYS and SEASON_MONTH_RANGES come from shared.js.
+// SEASON_LABELS, SEASON_KEYS and SEASON_RANGES come from shared.js.
 
 let lectioSeasons = null;   // data/lectio-data.json's { spring: [...], ... }, once loaded
 let season = null;          // the season whose readings are showing
@@ -190,7 +190,7 @@ function showPostPage() {
   // The season and the essay's own day, as on a day's page.
   const [m, d] = (entry.day || '').split('-').map(Number);
   document.getElementById('season-reading-subtitle').textContent =
-    m ? `${season.label} \u2726 ${dayWords(m, d)}` : season.subtitle;
+    m ? `${seasonName(weekOf(m, d).week)} \u2726 ${dayWords(m, d)}` : season.subtitle;
   finishPost(document.getElementById('season-reading-body'), entry);
   showPostWeek(entry).catch(error => console.error(error));
 }
@@ -335,7 +335,7 @@ async function showDay(day, days) {
     const name = subject.name || '';
     document.title = `${name ? `${when}: ${name}` : when} — The Earthly Book of Hours`;
     document.getElementById('season-reading-subtitle').textContent =
-      `${season.label} ✦ ${when}`;
+      `${seasonName(week.week)} ✦ ${when}`;
     document.getElementById('season-reading-title').textContent = name;
     setLatinLine(subject, day.subject);
     document.getElementById('season-reading-dek').textContent =
@@ -732,7 +732,7 @@ function setSeason(key) {
   season = {
     key,
     label: SEASON_LABELS[key],
-    subtitle: `${SEASON_LABELS[key]} ✦ ${SEASON_MONTH_RANGES[key]}`,
+    subtitle: `${SEASON_LABELS[key]} ✦ ${SEASON_RANGES[key]}`,
     entries
   };
   // Only one post assigned to this season so far — a "turn the page" that
@@ -777,9 +777,9 @@ const SEASON_R_LABEL = 122;
 // Ticks start just clear of the band's outer edge (95, or 96.5 when the
 // arc is active and widens to 17); the four season ticks run longer.
 const SEASON_R_TICK_INNER = 98, SEASON_R_TICK = 101, SEASON_R_TICK_SEASON = 104;
-// The quadrant axes stop short of the band's inner edge rather than
-// cutting across it; the season ticks carry them on outside.
-const SEASON_R_AXIS = R_ARC - 10;
+// The quadrant axes stop short of the solstice and equinox names, which
+// sit on them; the season ticks carry them on outside the band.
+const SEASON_R_AXIS = 56;
 // Solstice/equinox/cross-quarter marks sit inside the ring with room to
 // spare off the active arc, each name curving along the ring inside it.
 const SEASON_R_MARK = 74;
@@ -798,8 +798,8 @@ const SEASON_QUADRANTS = [
 
 /* ── The year's turning points ────────────────────────────────────
    Solstices and equinoxes named by season — spring equinox, summer
-   solstice, and so on, matching the site's northern-hemisphere seasons
-   (spring is March–May) — and the four cross-quarter days at the true
+   solstice, and so on, matching the site's northern-hemisphere seasons,
+   which open on them or within two days — and the four cross-quarter days at the true
    midpoints between them. No feast or festival names, on purpose, so
    the dial belongs to no one tradition. Dates come from Meeus's mean-equinox polynomials
    (Astronomical Algorithms, ch. 27, valid 2000–3000), which land within
@@ -819,16 +819,27 @@ function solsticeDate(key, year) {
   return new Date((jde - 2440587.5) * 86400000);
 }
 
-// The dial's year runs from 1 March (top of the wheel, the start of
-// meteorological spring) to the next 1 March.
+// The dial's year runs from the first day of spring (top of the wheel, 22
+// March, the start of Week 14) to the next.
+const DIAL_STARTS = SEASON_QUADRANTS.map(q =>
+  weekNumbered(SEASONS.find(s => s.key === q.key).weeks[0]).days[0]);
+
 function dialYearOf(date) {
-  return date.getMonth() >= 2 ? date.getFullYear() : date.getFullYear() - 1;
+  const spring = new Date(date.getFullYear(), DIAL_STARTS[0].month - 1, DIAL_STARTS[0].day);
+  return date >= spring ? date.getFullYear() : date.getFullYear() - 1;
 }
 
-// Each season fills exactly its quadrant (they run 90–92 days), so
-// 1 Jun/Sep/Dec land on the quadrant lines rather than a degree or so off.
+// The day each season of a dial year opens, and the next year's spring.
+function dialStarts(dialYear) {
+  return [...DIAL_STARTS.map(d => new Date(dialYear, d.month - 1, d.day)),
+    new Date(dialYear + 1, DIAL_STARTS[0].month - 1, DIAL_STARTS[0].day)];
+}
+
+// Each season fills exactly its quadrant (they run 91 or 92 days). The
+// spring equinox, a day or two before the dial's year, falls just before
+// its top.
 function dialDeg(date, dialYear) {
-  const starts = [0, 1, 2, 3, 4].map(i => new Date(dialYear, 2 + 3 * i, 1));
+  const starts = dialStarts(dialYear);
   let q = 3;
   while (q > 0 && date < starts[q]) q--;
   return -90 + 90 * (q + (date - starts[q]) / (starts[q + 1] - starts[q]));
@@ -925,13 +936,16 @@ function buildSeasonDial() {
     svg.appendChild(text);
   });
 
-  // Month ticks, like the Hours dial's hour ticks; the four that start a
-  // season (1 Mar/Jun/Sep/Dec) carry the quadrant lines on past the band.
+  // Month ticks, like the Hours dial's hour ticks; the four longer ones, on
+  // the days the seasons open, carry the quadrant lines on past the band.
   const now = new Date();
   const year = dialYearOf(now);
-  for (let m = 0; m < 12; m++) {
-    const deg = dialDeg(new Date(year, 2 + m, 1), year);
-    const isSeason = m % 3 === 0;
+  const ticks = [
+    ...Array.from({ length: 12 }, (_, m) => ({ date: new Date(year, 3 + m, 1), isSeason: false })),
+    ...dialStarts(year).slice(0, 4).map(date => ({ date, isSeason: true }))
+  ];
+  for (const { date, isSeason } of ticks) {
+    const deg = dialDeg(date, year);
     const p1 = polarToXY(deg, SEASON_R_TICK_INNER);
     const p2 = polarToXY(deg, isSeason ? SEASON_R_TICK_SEASON : SEASON_R_TICK);
     const tick = document.createElementNS(svgNS, 'line');

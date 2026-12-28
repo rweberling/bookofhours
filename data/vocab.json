@@ -61,21 +61,25 @@
     {
       "id": "spring",
       "label": "Spring",
+      "weeks": [14, 26],
       "months": [3, 4, 5]
     },
     {
       "id": "summer",
       "label": "Summer",
+      "weeks": [27, 39],
       "months": [6, 7, 8]
     },
     {
       "id": "autumn",
       "label": "Autumn",
+      "weeks": [40, 52],
       "months": [9, 10, 11]
     },
     {
       "id": "winter",
       "label": "Winter",
+      "weeks": [1, 13],
       "months": [12, 1, 2]
     }
   ],

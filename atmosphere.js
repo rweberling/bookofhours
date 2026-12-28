@@ -66,7 +66,7 @@
  return TIME_BLOCKS.slice().reverse().find(block => hour >= block.start).key;
  }
 
- // The season's months are defined once, in shared.js, which every page
+ // The seasons are defined once, in shared.js, which every page
  // loads before this file (scripts/check_data.py checks the order).
  function seasonKey(date) {
  return currentSeason(date);

@@ -25,34 +25,40 @@ const HOURS = [
 ];
 
 // --- Seasons and months -----------------------------------------------------
-// The site's meteorological seasons. Everything about a season's months
-// comes from this table: which season it is now (currentSeason), the
-// "March through May" wording, and the labels. data/vocab.json repeats the
-// months for reuse outside the site; scripts/check_data.py checks that the
-// two agree.
+// The site's seasons follow the sun: thirteen weeks each, counted from the
+// winter solstice (`weeks`; "The weeks and the days", below). `months` are
+// the calendar months nearest each season: they only lean which readings
+// and images come up (leanSeason), so an early December snow still brings
+// winter pieces. data/vocab.json repeats both for reuse outside the site;
+// scripts/check_data.py checks that the two agree.
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June',
   'July', 'August', 'September', 'October', 'November', 'December'];
 const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
 const SEASONS = [
-  { key: 'spring', label: 'Spring', months: [3, 4, 5] },
-  { key: 'summer', label: 'Summer', months: [6, 7, 8] },
-  { key: 'autumn', label: 'Autumn', months: [9, 10, 11] },
-  { key: 'winter', label: 'Winter', months: [12, 1, 2] }
+  { key: 'spring', label: 'Spring', weeks: [14, 26], months: [3, 4, 5] },
+  { key: 'summer', label: 'Summer', weeks: [27, 39], months: [6, 7, 8] },
+  { key: 'autumn', label: 'Autumn', weeks: [40, 52], months: [9, 10, 11] },
+  { key: 'winter', label: 'Winter', weeks: [1, 13], months: [12, 1, 2] }
 ];
 
 const SEASON_KEYS = SEASONS.map(season => season.key);
 const SEASON_LABELS = Object.fromEntries(SEASONS.map(season => [season.key, season.label]));
 
-// e.g. "March through May", for the reading page's header and the Sources page.
-const SEASON_MONTH_RANGES = Object.fromEntries(SEASONS.map(season => [
-  season.key,
-  `${MONTH_NAMES[season.months[0] - 1]} through ${MONTH_NAMES[season.months[season.months.length - 1] - 1]}`
-]));
-
-// date defaults to "now", but takes an explicit Date too. atmosphere.js's
-// seasonKey() uses this, so the month thresholds exist only here.
+// The season a date is in, by its week. date defaults to "now", but takes
+// an explicit Date too (atmosphere.js's seasonKey() does).
 function currentSeason(date = new Date()) {
+  return weekOf(date.getMonth() + 1, date.getDate()).season;
+}
+
+// The season as readers see it named on a date: "Winter", or "Late Winter"
+// in its last three weeks (seasonName, below).
+function currentSeasonName(date = new Date()) {
+  return seasonName(weekOf(date.getMonth() + 1, date.getDate()).week);
+}
+
+// The season that leans the picks, by calendar month (see SEASONS).
+function leanSeason(date = new Date()) {
   const month = date.getMonth() + 1;
   return SEASONS.find(season => season.months.includes(month)).key;
 }
@@ -63,9 +69,9 @@ function currentSeason(date = new Date()) {
 // Week 1 begins on 21 December, every year, so every date sits in the
 // same week each year and the daily cards recur unchanged. 52 weeks make
 // 364 days: 20 December stands outside them, the year's eve, and in leap
-// years 29 February joins Week 10. A week belongs to the season its
-// middle (fourth) day falls in, which gives each season 13 weeks:
-// Winter 50–52 and 1–10, Spring 11–23, Summer 24–36, Autumn 37–49.
+// years 29 February joins Week 10. Each season is 13 weeks of the count:
+// Winter 1–13, Spring 14–26, Summer 27–39, Autumn 40–52, so each opens on
+// its solstice or within two days of its equinox.
 // scripts/weeks.py keeps the same rule for the build scripts.
 const WEEK_ONE = { month: 12, day: 21 };
 const DAYS_IN_MONTH = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];   // a common year
@@ -108,9 +114,24 @@ function weekNumbered(week, leap = false) {
     // 20 December, the year's eve, is Week 52's eighth day (Ryan, 20 December 2026).
     if (week === 52 && month === 12 && day === 19) days.push({ month: 12, day: 20, key: '12-20' });
   }
-  const middle = monthDayOf(start + 3);
-  return { week, season: SEASONS.find(s => s.months.includes(middle.month)).key, days };
+  return { week, season: SEASONS.find(s => week >= s.weeks[0] && week <= s.weeks[1]).key, days };
 }
+
+// A week's season as readers see it named: its last three weeks, when the
+// next season is already showing, are "Late Winter", "Late Spring" and so
+// on. season_name() in scripts/weeks.py keeps the same rule.
+function seasonName(week) {
+  const season = SEASONS.find(s => week >= s.weeks[0] && week <= s.weeks[1]);
+  return week > season.weeks[1] - 3 ? `Late ${season.label}` : season.label;
+}
+
+// A season's dates, e.g. "December 21 – March 21", for the reading page's
+// header and the Sources page.
+const SEASON_RANGES = Object.fromEntries(SEASONS.map(season => {
+  const first = weekNumbered(season.weeks[0]).days[0];
+  const last = weekNumbered(season.weeks[1]).days.slice(-1)[0];
+  return [season.key, `${MONTH_NAMES[first.month - 1]} ${first.day} – ${MONTH_NAMES[last.month - 1]} ${last.day}`];
+}));
 
 // The day ("MM-DD") an essay is kept on, every year: its fixed `day`,
 // its first publication day unless another was pinned.
@@ -600,7 +621,7 @@ function atmosphereWeight(item, weather, season) {
 // page of a visit (hours.js), and every Weather page view (weather.js).
 function pickAtmosphereAware(items, excludeFn) {
   const weather = (window.siteAtmosphere && window.siteAtmosphere.weather) || [];
-  const season = currentSeason();
+  const season = leanSeason();
   return pickWeightedExcluding(items, item => atmosphereWeight(item, weather, season), excludeFn);
 }
 

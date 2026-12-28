@@ -23,9 +23,9 @@
   "related": {
     "seasons": [
       {
-        "@id": "https://earthlyhours.com/id/winter/",
-        "id": "winter",
-        "name": "Winter"
+        "@id": "https://earthlyhours.com/id/autumn/",
+        "id": "autumn",
+        "name": "Autumn"
       }
     ],
     "days": [

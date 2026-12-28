@@ -83,7 +83,7 @@ function pickForVisit(items, shown, keyOf, lastKey, firstPage) {
 }
 
 function getSeason() {
-  // The actual month-range logic lives in one place now: currentSeason()
+  // The seasons' rule lives in one place: currentSeason()
   // in shared.js (loaded before this script). This wrapper exists
   // so every existing getSeason() call site in this file — and the
   // getSeason(now) call below, which, like the original, ignores its
@@ -157,7 +157,7 @@ function renderNow(now = new Date()) {
   document.getElementById('date-long').textContent  = formatDate(now);
   document.getElementById('date-short').textContent = formatDateShort(now);
   document.getElementById('colophon-almanac').textContent =
-    `${SEASON_LABELS[getSeason()]} ✦ ${moonPhase(now).name}`;
+    `${currentSeasonName()} ✦ ${moonPhase(now).name}`;
 }
 
 /* ── The band under the masthead ──────────────────────────────────

@@ -2,6 +2,10 @@
   "@id": "https://earthlyhours.com/id/summer/",
   "id": "summer",
   "label": "Summer",
+  "weeks": [
+    27,
+    39
+  ],
   "months": [
     6,
     7,
@@ -9,10 +13,6 @@
   ],
   "vocabulary": "seasons",
   "subjects": [
-    "sp-0012",
-    "sp-0013",
-    "sp-0014",
-    "ph-0003",
     "sp-0015",
     "sp-0016",
     "sp-0017",
@@ -26,34 +26,6 @@
   ],
   "related": {
     "subjects": [
-      {
-        "@id": "https://earthlyhours.com/id/sp-0012/",
-        "id": "sp-0012",
-        "name": "Common Reed",
-        "scientific": "Phragmites australis",
-        "wikidata": "Q28557"
-      },
-      {
-        "@id": "https://earthlyhours.com/id/sp-0013/",
-        "id": "sp-0013",
-        "name": "Wool Sower Wasp",
-        "scientific": "Callirhytis seminator",
-        "wikidata": "Q104177631"
-      },
-      {
-        "@id": "https://earthlyhours.com/id/sp-0014/",
-        "id": "sp-0014",
-        "name": "Pink Lady’s Slipper",
-        "scientific": "Cypripedium acaule",
-        "wikidata": "Q744706"
-      },
-      {
-        "@id": "https://earthlyhours.com/id/ph-0003/",
-        "id": "ph-0003",
-        "name": "Sunspots",
-        "scientific": "Maculae solares",
-        "wikidata": "Q6582994"
-      },
       {
         "@id": "https://earthlyhours.com/id/sp-0015/",
         "id": "sp-0015",

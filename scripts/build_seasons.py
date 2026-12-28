@@ -42,7 +42,9 @@ LABEL = {k: k.capitalize() for k in ORDER}
 
 # The turning points, by their usual dates in Boston (the sun moves them a
 # day either way over the years; the winter solstice keeps December 21
-# through at least 2035). Each season names its own and the next.
+# through at least 2035). Each season names its own and the next; each is
+# noted on its day, on whichever season's page that falls (the spring
+# equinox closes winter's last week, two days before Week 14).
 TURNINGS = {
     'winter': [('12-21', 'Solstice', 'The winter solstice'), ('02-03', 'Cross-quarter', 'Cross-quarter day, midway to the equinox'),
                ('03-20', 'Equinox', None)],
@@ -56,9 +58,8 @@ TURNINGS = {
 
 
 def weeks_of(season):
-    """The season's weeks in the order of the year (winter's 50–52 first)."""
-    weeks = [n for n in range(1, 53) if season_of_week(n) == season]
-    return sorted(weeks, key=lambda n: n - 60 if n >= 50 else n)
+    """The season's thirteen weeks."""
+    return [n for n in range(1, 53) if season_of_week(n) == season]
 
 
 def key(m, d):
@@ -100,7 +101,7 @@ def body(season, ctx):
     essays = {}
     for e in ctx['essays']:
         essays.setdefault(essay_day(e), e)
-    notes = {k: text for k, _, text in TURNINGS[season] if text}
+    notes = {k: text for k, _, text in sum(TURNINGS.values(), []) if text}
     weeks, month, first, last = [], None, None, None
     for n in weeks_of(season):
         keys = [key(m, d) for m, d in week_days(n)]
@@ -185,11 +186,12 @@ FORWARD = """<!DOCTYPE html>
 <meta name="robots" content="noindex">
 <title>The Current Season — The Earthly Book of Hours</title>
 <script>
-/* The season it is now, by the reader's own date (the site's seasons are
-   by month: winter December to February, and so on). */
+/* The season it is now, by the reader's own date: thirteen weeks each from
+   the winter solstice (scripts/weeks.py), so they open on December 21,
+   March 22, June 21 and September 20. */
 (function () {
-  var m = new Date().getMonth() + 1;
-  var s = m === 12 || m <= 2 ? 'winter' : m <= 5 ? 'spring' : m <= 8 ? 'summer' : 'autumn';
+  var n = new Date(), k = (n.getMonth() + 1) * 100 + n.getDate();
+  var s = k >= 1221 || k < 322 ? 'winter' : k < 621 ? 'spring' : k < 920 ? 'summer' : 'autumn';
   location.replace('/seasons/' + s + '/' + location.hash);
 })();
 </script>

@@ -4,302 +4,6 @@
   "seasons": {
     "spring": [
       {
-        "id": "lt-0003",
-        "aliases": [
-          "week-12-sugar-maple-annika-hansteen"
-        ],
-        "postId": "188643843.week-12-sugar-maple-annika-hansteen",
-        "season": "spring",
-        "title": "Week 12: Sugar Maple, Annika Hansteen-Izora, Walter H. Crockett",
-        "subtitle": "7 Days to Vernal Equinox",
-        "published": "2026-03-12",
-        "day": "03-12",
-        "canonicalUrl": "https://laurentia.substack.com/p/week-12-sugar-maple-annika-hansteen",
-        "images": [
-          {
-            "src": "images/lectio-terra/188643843.week-12-sugar-maple-annika-hansteen-1-2363b3621c32.jpeg",
-            "alt": "Week 12: Sugar Maple, Annika Hansteen-Izora, Walter H. Crockett",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/6473ab84-a682-4dfc-b2c2-f8bb4d836969_1416x2151.jpeg"
-          },
-          {
-            "src": "images/lectio-terra/188643843.week-12-sugar-maple-annika-hansteen-2-8c89efe60931.jpeg",
-            "alt": "Week 12: Sugar Maple, Annika Hansteen-Izora, Walter H. Crockett",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/8792b78f-b668-4bdc-a0c2-987770a3bc6e_1552x1469.jpeg"
-          }
-        ],
-        "readings": [
-          "Annika Hansteen-Izora",
-          "Walter H. Crockett",
-          "E. Jones"
-        ],
-        "subject": "sp-0003",
-        "body": [
-          {
-            "heading": "Headnote",
-            "tag": "h3"
-          },
-          {
-            "writing": "w-0038",
-            "blocks": [
-              0,
-              3
-            ]
-          },
-          {
-            "image": "i-0040"
-          },
-          {
-            "heading": "Readings",
-            "tag": "h3"
-          },
-          {
-            "reading": "r-0041"
-          },
-          {
-            "reading": "r-0042"
-          },
-          {
-            "reading": "r-0043"
-          },
-          {
-            "heading": "Supplementum",
-            "tag": "h3"
-          },
-          {
-            "writing": "w-0039",
-            "blocks": [
-              0,
-              1
-            ]
-          },
-          {
-            "image": "i-0041"
-          }
-        ],
-        "page": "lectio-terra/sugar-maple/",
-        "syndication": {
-          "hashtags": [
-            "maplesyrup",
-            "kairos"
-          ],
-          "excerpts": [
-            {
-              "from": "w-0038",
-              "text": "Welcome to maple time, if you live in my corner of North America."
-            },
-            {
-              "from": "w-0038",
-              "text": "Which is all to say that maple season is a time of contingency and kairos—that is, of indeterminate chances aligning to produce the fullness of time, the ripe moment."
-            },
-            {
-              "from": "w-0038",
-              "text": "And seize the moment this spring, as the motivational content might say, but also realize that the moment may seize you back."
-            }
-          ]
-        }
-      },
-      {
-        "id": "lt-0002",
-        "aliases": [
-          "week-11-american-robin-emily-dickinson"
-        ],
-        "postId": "189887776.week-11-american-robin-emily-dickinson",
-        "season": "spring",
-        "title": "Week 11: American Robin, Emily Dickinson, Robert Ridgway",
-        "subtitle": "14 Days to Vernal Equinox",
-        "published": "2026-03-06",
-        "day": "03-06",
-        "canonicalUrl": "https://laurentia.substack.com/p/week-11-american-robin-emily-dickinson",
-        "images": [
-          {
-            "src": "images/lectio-terra/189887776.week-11-american-robin-emily-dickinson-1-a4ff95cb4686.png",
-            "alt": "Week 11: American Robin, Emily Dickinson, Robert Ridgway",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/0b0bc2f7-4470-44f2-88e9-d0d806f1c910_1906x921.png"
-          },
-          {
-            "src": "images/lectio-terra/189887776.week-11-american-robin-emily-dickinson-2-3dbe507824f0.jpeg",
-            "alt": "Week 11: American Robin, Emily Dickinson, Robert Ridgway",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/4d6b230a-ca1d-43ff-8f02-34a5878bea02_1200x1898.jpeg"
-          },
-          {
-            "src": "images/lectio-terra/189887776.week-11-american-robin-emily-dickinson-3-0ecd09119a8c.png",
-            "alt": "Week 11: American Robin, Emily Dickinson, Robert Ridgway",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/38019d87-389a-4e2a-944b-9837709cfe96_370x441.png"
-          }
-        ],
-        "readings": [
-          "Emily Dickinson",
-          "Robert Ridgway"
-        ],
-        "subject": "sp-0002",
-        "body": [
-          {
-            "heading": "Headnote",
-            "tag": "h3"
-          },
-          {
-            "writing": "w-0036",
-            "blocks": [
-              0,
-              2
-            ]
-          },
-          {
-            "image": "i-0037"
-          },
-          {
-            "heading": "Readings",
-            "tag": "h3"
-          },
-          {
-            "reading": "r-0039"
-          },
-          {
-            "image": "i-0038"
-          },
-          {
-            "reading": "r-0040"
-          },
-          {
-            "image": "i-0039"
-          },
-          {
-            "heading": "Supplementum",
-            "tag": "h3"
-          },
-          {
-            "writing": "w-0037",
-            "blocks": [
-              0,
-              3
-            ]
-          },
-          {
-            "image": "i-0123"
-          }
-        ],
-        "page": "lectio-terra/american-robin/",
-        "syndication": {
-          "hashtags": [
-            "emilydickinson",
-            "migration"
-          ],
-          "excerpts": [
-            {
-              "from": "w-0036",
-              "text": "Last week were the first morning bird songs that I have noticed, riding quietly in the car with my partner after dropping our kids at school."
-            },
-            {
-              "from": "w-0036",
-              "text": "I didn’t know it at the time, but that bright morning lay roughly equidistant between the final blizzard of the winter (a nor’easter, as they call it) and a season finale of delicate snow turned into freezing rain."
-            },
-            {
-              "from": "w-0036",
-              "text": "Thrushes are passerine, or perching, birds within the order Passeriformes, a highly diverse clade comprising approximately half of the world’s bird species."
-            }
-          ]
-        }
-      },
-      {
-        "id": "lt-0004",
-        "aliases": [
-          "week-13-paper-birch-robert-frost"
-        ],
-        "postId": "190031542.week-13-paper-birch-robert-frost",
-        "season": "spring",
-        "title": "Week 13: Paper Birch, Robert Frost, Gifford Pinchot",
-        "subtitle": "Vernal Equinox",
-        "published": "2026-03-20",
-        "day": "03-20",
-        "canonicalUrl": "https://laurentia.substack.com/p/week-13-paper-birch-robert-frost",
-        "images": [
-          {
-            "src": "images/lectio-terra/190031542.week-13-paper-birch-robert-frost-1-9644353e30e2.jpeg",
-            "alt": "Week 13: Paper Birch, Robert Frost, Gifford Pinchot",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/587cd436-29a2-4a58-b7a3-15fe2637e361_721x600.jpeg"
-          },
-          {
-            "src": "images/lectio-terra/190031542.week-13-paper-birch-robert-frost-2-635054073ded.jpg",
-            "alt": "Week 13: Paper Birch, Robert Frost, Gifford Pinchot",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/9fcd15ab-eda8-4f5e-aa81-82fce819bec0_1440x1501.heic"
-          },
-          {
-            "src": "images/lectio-terra/190031542.week-13-paper-birch-robert-frost-3-bc4f66ab5190.jpeg",
-            "alt": "Week 13: Paper Birch, Robert Frost, Gifford Pinchot",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/9fc63fbc-c9c2-464e-a849-e69e47958040_3809x2922.jpeg"
-          }
-        ],
-        "readings": [
-          "Robert Frost",
-          "Gifford Pinchot"
-        ],
-        "subject": "sp-0004",
-        "body": [
-          {
-            "image": "i-0042"
-          },
-          {
-            "heading": "Headnote",
-            "tag": "h3"
-          },
-          {
-            "writing": "w-0040",
-            "blocks": [
-              0,
-              3
-            ]
-          },
-          {
-            "image": "i-0043"
-          },
-          {
-            "heading": "Readings",
-            "tag": "h3"
-          },
-          {
-            "reading": "r-0044"
-          },
-          {
-            "reading": "r-0045"
-          },
-          {
-            "heading": "Supplementum",
-            "tag": "h3"
-          },
-          {
-            "writing": "w-0041",
-            "blocks": [
-              0,
-              1
-            ],
-            "figures": [
-              "i-0044"
-            ]
-          }
-        ],
-        "page": "lectio-terra/paper-birch/",
-        "syndication": {
-          "hashtags": [
-            "robertfrost",
-            "succession"
-          ],
-          "excerpts": [
-            {
-              "from": "w-0040",
-              "text": "Betulin’s protective qualities make the paper birch a sort of superhero tree, allowing it to serve as a ruderal, or early successional species."
-            },
-            {
-              "from": "w-0040",
-              "text": "It arrives first in disturbed and vulnerable landscapes, growing quickly to create a habitat for other trees."
-            },
-            {
-              "from": "r-0044",
-              "text": "After fires and clearings, paper birch, with aspen, is often the first species to occupy the ground."
-            }
-          ]
-        }
-      },
-      {
         "id": "lt-0009",
         "aliases": [
           "week-17-great-mullein-ashia-ajani"
@@ -1228,16 +932,14 @@
             }
           ]
         }
-      }
-    ],
-    "summer": [
+      },
       {
         "id": "lt-0016",
         "aliases": [
           "week-25-pink-ladys-slipper-grace"
         ],
         "postId": "192759341.week-25-pink-ladys-slipper-grace",
-        "season": "summer",
+        "season": "spring",
         "title": "Week 25: Pink Lady's Slipper, Grace Greylock Niles, C.S. Young",
         "subtitle": "Waning Crescent Moon; 9 Days to Summer Solstice",
         "published": "2026-06-12",
@@ -1339,7 +1041,7 @@
           "week-26-maculae-solares-galileo-galilei"
         ],
         "postId": "195490523.week-26-maculae-solares-galileo-galilei",
-        "season": "summer",
+        "season": "spring",
         "title": "Week 26: Maculae Solares, Galileo Galilei feat. The Roman Inquisition, Simon Barraclough",
         "subtitle": "Waxing Crescent Moon; 2 Days to Summer Solstice",
         "published": "2026-06-19",
@@ -1433,6 +1135,206 @@
           ]
         }
       },
+      {
+        "id": "lt-0014",
+        "aliases": [
+          "week-23-common-reed-rumi-ar-harwood"
+        ],
+        "postId": "199196456.week-23-common-reed-rumi-ar-harwood",
+        "season": "spring",
+        "title": "Week 23: Common Reed, Rumi, A.R. Horwood",
+        "subtitle": "Waxing Gibbous Moon; 23 Days to Summer Solstice",
+        "published": "2026-05-29",
+        "day": "05-29",
+        "canonicalUrl": "https://laurentia.substack.com/p/week-23-common-reed-rumi-ar-harwood",
+        "images": [
+          {
+            "src": "images/lectio-terra/199196456.week-23-common-reed-rumi-ar-harwood-1-1d144754afb2.jpeg",
+            "alt": "Week 23: Common Reed, Rumi, A.R. Horwood",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/adf9e53a-be46-484e-bb9a-37b84d6da78d_2228x1597.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/199196456.week-23-common-reed-rumi-ar-harwood-2-a3e4848cd3d1.jpeg",
+            "alt": "Week 23: Common Reed, Rumi, A.R. Horwood",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/82697f83-837e-4aae-a719-3df0b056aeeb_1452x1013.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/199196456.week-23-common-reed-rumi-ar-harwood-3-2ebd8614c020.jpeg",
+            "alt": "Week 23: Common Reed, Rumi, A.R. Horwood",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/ee9bbc95-3940-46ee-810c-bc9df9cdcdce_804x1200.jpeg"
+          }
+        ],
+        "readings": [
+          "Rumi",
+          "A.R. Horwood"
+        ],
+        "subject": "sp-0012",
+        "body": [
+          {
+            "image": "i-0073"
+          },
+          {
+            "heading": "Headnote",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0062",
+            "blocks": [
+              0,
+              4
+            ]
+          },
+          {
+            "image": "i-0074"
+          },
+          {
+            "heading": "Readings",
+            "tag": "h2"
+          },
+          {
+            "reading": "r-0068"
+          },
+          {
+            "reading": "r-0069"
+          },
+          {
+            "heading": "Supplementum",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0063",
+            "blocks": [
+              0,
+              1
+            ]
+          },
+          {
+            "image": "i-0075"
+          }
+        ],
+        "page": "lectio-terra/common-reed/",
+        "syndication": {
+          "hashtags": [
+            "rumi",
+            "poetry"
+          ],
+          "excerpts": [
+            {
+              "from": "r-0068",
+              "text": "Listen to the reed how it tells a tale, complaining of separations—"
+            },
+            {
+              "from": "w-0062",
+              "text": "When he also compares the reed to wine, I can’t help but think that he is imagining its maroon-burgundy tassel, or panicle—one of my favorite sights in the blowing summer wind."
+            },
+            {
+              "from": "r-0069",
+              "text": "In a wind the leaf turns partly round like a flag."
+            }
+          ]
+        }
+      },
+      {
+        "id": "lt-0015",
+        "aliases": [
+          "week-24-wool-sower-wasp-ep-felt-francesco"
+        ],
+        "postId": "199327746.week-24-wool-sower-wasp-ep-felt-francesco",
+        "season": "spring",
+        "title": "Week 24: Wool Sower Wasp, E.P. Felt, Francesco Redi of Arezzo",
+        "subtitle": "Waning Gibbous Moon; 16 Days to Summer Solstice",
+        "published": "2026-06-06",
+        "day": "06-06",
+        "canonicalUrl": "https://laurentia.substack.com/p/week-24-wool-sower-wasp-ep-felt-francesco",
+        "images": [
+          {
+            "src": "images/lectio-terra/199327746.week-24-wool-sower-wasp-ep-felt-francesco-1-6cb71e4bb4b7.jpeg",
+            "alt": "Week 24: Wool Sower Wasp, E.P. Felt, Francesco Redi of Arezzo",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/65a14b94-3490-4057-b325-e16e3cf4f011_2171x2954.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/199327746.week-24-wool-sower-wasp-ep-felt-francesco-2-d6e5c6227dad.jpeg",
+            "alt": "Week 24: Wool Sower Wasp, E.P. Felt, Francesco Redi of Arezzo",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/e2985e27-1eb7-49c9-a959-43c0ca30b1f7_2343x2340.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/199327746.week-24-wool-sower-wasp-ep-felt-francesco-3-966babe61d36.jpeg",
+            "alt": "Week 24: Wool Sower Wasp, E.P. Felt, Francesco Redi of Arezzo",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/81c85b01-23bb-400b-a92e-5db8289d5ee2_1404x820.jpeg"
+          }
+        ],
+        "readings": [
+          "E.P. Felt",
+          "Francesco Redi of Arezzo"
+        ],
+        "subject": "sp-0013",
+        "body": [
+          {
+            "image": "i-0076"
+          },
+          {
+            "heading": "Headnote",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0064",
+            "blocks": [
+              0,
+              8
+            ]
+          },
+          {
+            "image": "i-0077"
+          },
+          {
+            "heading": "Readings",
+            "tag": "h2"
+          },
+          {
+            "reading": "r-0070"
+          },
+          {
+            "reading": "r-0071"
+          },
+          {
+            "heading": "Supplementum",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0065",
+            "blocks": [
+              0,
+              1
+            ]
+          },
+          {
+            "image": "i-0078"
+          }
+        ],
+        "page": "lectio-terra/wool-sower-wasp/",
+        "syndication": {
+          "hashtags": [
+            "oaks",
+            "parasites"
+          ],
+          "excerpts": [
+            {
+              "from": "w-0064",
+              "text": "The cecidiologists who dedicate themselves to the study of plant galls are like kids in an alien candy shop filled with strange slimes, jellies, hunks, orbs, and pellets."
+            },
+            {
+              "from": "w-0064",
+              "text": "And the gall wasps themselves are as surprising as their genetically pirated abodes."
+            },
+            {
+              "from": "w-0064",
+              "text": "Now, instead of growing branches, buds, and leaves, the tree instead creates a novel structure specifically tailored to feed and protect the larva."
+            }
+          ]
+        }
+      }
+    ],
+    "summer": [
       {
         "id": "lt-0025",
         "aliases": [
@@ -1543,204 +1445,6 @@
             {
               "from": "r-0092",
               "text": "Courgettes are a type of squash: their flowers can be male or female, but both wear skirts of yellow taffeta."
-            }
-          ]
-        }
-      },
-      {
-        "id": "lt-0014",
-        "aliases": [
-          "week-23-common-reed-rumi-ar-harwood"
-        ],
-        "postId": "199196456.week-23-common-reed-rumi-ar-harwood",
-        "season": "summer",
-        "title": "Week 23: Common Reed, Rumi, A.R. Horwood",
-        "subtitle": "Waxing Gibbous Moon; 23 Days to Summer Solstice",
-        "published": "2026-05-29",
-        "day": "05-29",
-        "canonicalUrl": "https://laurentia.substack.com/p/week-23-common-reed-rumi-ar-harwood",
-        "images": [
-          {
-            "src": "images/lectio-terra/199196456.week-23-common-reed-rumi-ar-harwood-1-1d144754afb2.jpeg",
-            "alt": "Week 23: Common Reed, Rumi, A.R. Horwood",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/adf9e53a-be46-484e-bb9a-37b84d6da78d_2228x1597.jpeg"
-          },
-          {
-            "src": "images/lectio-terra/199196456.week-23-common-reed-rumi-ar-harwood-2-a3e4848cd3d1.jpeg",
-            "alt": "Week 23: Common Reed, Rumi, A.R. Horwood",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/82697f83-837e-4aae-a719-3df0b056aeeb_1452x1013.jpeg"
-          },
-          {
-            "src": "images/lectio-terra/199196456.week-23-common-reed-rumi-ar-harwood-3-2ebd8614c020.jpeg",
-            "alt": "Week 23: Common Reed, Rumi, A.R. Horwood",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/ee9bbc95-3940-46ee-810c-bc9df9cdcdce_804x1200.jpeg"
-          }
-        ],
-        "readings": [
-          "Rumi",
-          "A.R. Horwood"
-        ],
-        "subject": "sp-0012",
-        "body": [
-          {
-            "image": "i-0073"
-          },
-          {
-            "heading": "Headnote",
-            "tag": "h2"
-          },
-          {
-            "writing": "w-0062",
-            "blocks": [
-              0,
-              4
-            ]
-          },
-          {
-            "image": "i-0074"
-          },
-          {
-            "heading": "Readings",
-            "tag": "h2"
-          },
-          {
-            "reading": "r-0068"
-          },
-          {
-            "reading": "r-0069"
-          },
-          {
-            "heading": "Supplementum",
-            "tag": "h2"
-          },
-          {
-            "writing": "w-0063",
-            "blocks": [
-              0,
-              1
-            ]
-          },
-          {
-            "image": "i-0075"
-          }
-        ],
-        "page": "lectio-terra/common-reed/",
-        "syndication": {
-          "hashtags": [
-            "rumi",
-            "poetry"
-          ],
-          "excerpts": [
-            {
-              "from": "r-0068",
-              "text": "Listen to the reed how it tells a tale, complaining of separations—"
-            },
-            {
-              "from": "w-0062",
-              "text": "When he also compares the reed to wine, I can’t help but think that he is imagining its maroon-burgundy tassel, or panicle—one of my favorite sights in the blowing summer wind."
-            },
-            {
-              "from": "r-0069",
-              "text": "In a wind the leaf turns partly round like a flag."
-            }
-          ]
-        }
-      },
-      {
-        "id": "lt-0015",
-        "aliases": [
-          "week-24-wool-sower-wasp-ep-felt-francesco"
-        ],
-        "postId": "199327746.week-24-wool-sower-wasp-ep-felt-francesco",
-        "season": "summer",
-        "title": "Week 24: Wool Sower Wasp, E.P. Felt, Francesco Redi of Arezzo",
-        "subtitle": "Waning Gibbous Moon; 16 Days to Summer Solstice",
-        "published": "2026-06-06",
-        "day": "06-06",
-        "canonicalUrl": "https://laurentia.substack.com/p/week-24-wool-sower-wasp-ep-felt-francesco",
-        "images": [
-          {
-            "src": "images/lectio-terra/199327746.week-24-wool-sower-wasp-ep-felt-francesco-1-6cb71e4bb4b7.jpeg",
-            "alt": "Week 24: Wool Sower Wasp, E.P. Felt, Francesco Redi of Arezzo",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/65a14b94-3490-4057-b325-e16e3cf4f011_2171x2954.jpeg"
-          },
-          {
-            "src": "images/lectio-terra/199327746.week-24-wool-sower-wasp-ep-felt-francesco-2-d6e5c6227dad.jpeg",
-            "alt": "Week 24: Wool Sower Wasp, E.P. Felt, Francesco Redi of Arezzo",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/e2985e27-1eb7-49c9-a959-43c0ca30b1f7_2343x2340.jpeg"
-          },
-          {
-            "src": "images/lectio-terra/199327746.week-24-wool-sower-wasp-ep-felt-francesco-3-966babe61d36.jpeg",
-            "alt": "Week 24: Wool Sower Wasp, E.P. Felt, Francesco Redi of Arezzo",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/81c85b01-23bb-400b-a92e-5db8289d5ee2_1404x820.jpeg"
-          }
-        ],
-        "readings": [
-          "E.P. Felt",
-          "Francesco Redi of Arezzo"
-        ],
-        "subject": "sp-0013",
-        "body": [
-          {
-            "image": "i-0076"
-          },
-          {
-            "heading": "Headnote",
-            "tag": "h2"
-          },
-          {
-            "writing": "w-0064",
-            "blocks": [
-              0,
-              8
-            ]
-          },
-          {
-            "image": "i-0077"
-          },
-          {
-            "heading": "Readings",
-            "tag": "h2"
-          },
-          {
-            "reading": "r-0070"
-          },
-          {
-            "reading": "r-0071"
-          },
-          {
-            "heading": "Supplementum",
-            "tag": "h2"
-          },
-          {
-            "writing": "w-0065",
-            "blocks": [
-              0,
-              1
-            ]
-          },
-          {
-            "image": "i-0078"
-          }
-        ],
-        "page": "lectio-terra/wool-sower-wasp/",
-        "syndication": {
-          "hashtags": [
-            "oaks",
-            "parasites"
-          ],
-          "excerpts": [
-            {
-              "from": "w-0064",
-              "text": "The cecidiologists who dedicate themselves to the study of plant galls are like kids in an alien candy shop filled with strange slimes, jellies, hunks, orbs, and pellets."
-            },
-            {
-              "from": "w-0064",
-              "text": "And the gall wasps themselves are as surprising as their genetically pirated abodes."
-            },
-            {
-              "from": "w-0064",
-              "text": "Now, instead of growing branches, buds, and leaves, the tree instead creates a novel structure specifically tailored to feed and protect the larva."
             }
           ]
         }
@@ -3725,106 +3429,6 @@
             }
           ]
         }
-      }
-    ],
-    "winter": [
-      {
-        "id": "lt-0001",
-        "aliases": [
-          "week-10-witch-hazel-friedrich-nietzsche"
-        ],
-        "postId": "189159604.week-10-witch-hazel-friedrich-nietzsche",
-        "season": "winter",
-        "title": "Week 10: Witch Hazel, Friedrich Nietzsche, William Hamilton Gibson",
-        "subtitle": "21 Days to Vernal Equinox",
-        "published": "2026-02-27",
-        "day": "02-27",
-        "canonicalUrl": "https://laurentia.substack.com/p/week-10-witch-hazel-friedrich-nietzsche",
-        "images": [
-          {
-            "src": "images/lectio-terra/189159604.week-10-witch-hazel-friedrich-nietzsche-1-c165fe52c430.jpeg",
-            "alt": "Week 10: Witch Hazel, Friedrich Nietzsche, William Hamilton Gibson",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/0146dd0b-df4c-4861-8c22-37c560bcf2c4_881x1445.jpeg"
-          },
-          {
-            "src": "images/lectio-terra/189159604.week-10-witch-hazel-friedrich-nietzsche-2-ddea7a1983e0.png",
-            "alt": "Week 10: Witch Hazel, Friedrich Nietzsche, William Hamilton Gibson",
-            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/c34aca4c-7bc8-4ea6-9103-21be6f326f30_601x999.png"
-          }
-        ],
-        "readings": [
-          "Friedrich Nietzsche",
-          "William Hamilton Gibson"
-        ],
-        "subject": "sp-0001",
-        "body": [
-          {
-            "writing": "w-0033",
-            "blocks": [
-              0,
-              2
-            ]
-          },
-          {
-            "heading": "Headnote",
-            "tag": "h3"
-          },
-          {
-            "writing": "w-0034",
-            "blocks": [
-              0,
-              2
-            ]
-          },
-          {
-            "image": "i-0035"
-          },
-          {
-            "heading": "Readings",
-            "tag": "h3"
-          },
-          {
-            "reading": "r-0037"
-          },
-          {
-            "reading": "r-0038"
-          },
-          {
-            "heading": "Supplementum",
-            "tag": "h3"
-          },
-          {
-            "writing": "w-0035",
-            "blocks": [
-              0,
-              1
-            ]
-          },
-          {
-            "image": "i-0036"
-          }
-        ],
-        "page": "lectio-terra/witch-hazel/",
-        "syndication": {
-          "hashtags": [
-            "nietzsche",
-            "winterbloom"
-          ],
-          "excerpts": [
-            {
-              "from": "w-0034",
-              "text": "The plant’s strange time-keeping can remind us to look again at dormant life and feel something different in the cold air."
-            },
-            {
-              "from": "w-0034",
-              "text": "In that spirit, may witch hazel be an “encouragement,” as Nietzsche writes, “to live after our own rule and measure.”"
-            },
-            {
-              "from": "r-0037",
-              "text": "October 20th - One by one the lingering wild flowers have succumbed to the frosts; a few of the hardy asters being the only reminders of the regal glory of the October copses."
-            }
-          ]
-        }
       },
       {
         "id": "lt-0037",
@@ -3832,7 +3436,7 @@
           "week-51-orion-william-hazlitt-walter"
         ],
         "postId": "222224700.week-51-orion-william-hazlitt-walter",
-        "season": "winter",
+        "season": "autumn",
         "title": "Week 51: Orion (William Hazlitt, Walter de la Mare, Adrienne Rich)",
         "subtitle": "A tragic but fertile winter constellation in search of sun and vision",
         "published": "2026-12-06",
@@ -3937,7 +3541,7 @@
           "week-52-atlantic-bay-scallop-augustus"
         ],
         "postId": "227720338.week-52-atlantic-bay-scallop-augustus",
-        "season": "winter",
+        "season": "autumn",
         "title": "Week 52: Atlantic Bay Scallop (Augustus A. Gould and W.G. Binney, Fred Mather, Anne Waldman)",
         "subtitle": "The neighborhood bivalve with dozens of diamonds for eyes",
         "published": "2026-12-15",
@@ -4032,6 +3636,402 @@
             {
               "from": "r-0204",
               "text": "This is a beautiful sight in an aquarium, where they dance about like castanets played by an invisible hand."
+            }
+          ]
+        }
+      }
+    ],
+    "winter": [
+      {
+        "id": "lt-0003",
+        "aliases": [
+          "week-12-sugar-maple-annika-hansteen"
+        ],
+        "postId": "188643843.week-12-sugar-maple-annika-hansteen",
+        "season": "winter",
+        "title": "Week 12: Sugar Maple, Annika Hansteen-Izora, Walter H. Crockett",
+        "subtitle": "7 Days to Vernal Equinox",
+        "published": "2026-03-12",
+        "day": "03-12",
+        "canonicalUrl": "https://laurentia.substack.com/p/week-12-sugar-maple-annika-hansteen",
+        "images": [
+          {
+            "src": "images/lectio-terra/188643843.week-12-sugar-maple-annika-hansteen-1-2363b3621c32.jpeg",
+            "alt": "Week 12: Sugar Maple, Annika Hansteen-Izora, Walter H. Crockett",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/6473ab84-a682-4dfc-b2c2-f8bb4d836969_1416x2151.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/188643843.week-12-sugar-maple-annika-hansteen-2-8c89efe60931.jpeg",
+            "alt": "Week 12: Sugar Maple, Annika Hansteen-Izora, Walter H. Crockett",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/8792b78f-b668-4bdc-a0c2-987770a3bc6e_1552x1469.jpeg"
+          }
+        ],
+        "readings": [
+          "Annika Hansteen-Izora",
+          "Walter H. Crockett",
+          "E. Jones"
+        ],
+        "subject": "sp-0003",
+        "body": [
+          {
+            "heading": "Headnote",
+            "tag": "h3"
+          },
+          {
+            "writing": "w-0038",
+            "blocks": [
+              0,
+              3
+            ]
+          },
+          {
+            "image": "i-0040"
+          },
+          {
+            "heading": "Readings",
+            "tag": "h3"
+          },
+          {
+            "reading": "r-0041"
+          },
+          {
+            "reading": "r-0042"
+          },
+          {
+            "reading": "r-0043"
+          },
+          {
+            "heading": "Supplementum",
+            "tag": "h3"
+          },
+          {
+            "writing": "w-0039",
+            "blocks": [
+              0,
+              1
+            ]
+          },
+          {
+            "image": "i-0041"
+          }
+        ],
+        "page": "lectio-terra/sugar-maple/",
+        "syndication": {
+          "hashtags": [
+            "maplesyrup",
+            "kairos"
+          ],
+          "excerpts": [
+            {
+              "from": "w-0038",
+              "text": "Welcome to maple time, if you live in my corner of North America."
+            },
+            {
+              "from": "w-0038",
+              "text": "Which is all to say that maple season is a time of contingency and kairos—that is, of indeterminate chances aligning to produce the fullness of time, the ripe moment."
+            },
+            {
+              "from": "w-0038",
+              "text": "And seize the moment this spring, as the motivational content might say, but also realize that the moment may seize you back."
+            }
+          ]
+        }
+      },
+      {
+        "id": "lt-0002",
+        "aliases": [
+          "week-11-american-robin-emily-dickinson"
+        ],
+        "postId": "189887776.week-11-american-robin-emily-dickinson",
+        "season": "winter",
+        "title": "Week 11: American Robin, Emily Dickinson, Robert Ridgway",
+        "subtitle": "14 Days to Vernal Equinox",
+        "published": "2026-03-06",
+        "day": "03-06",
+        "canonicalUrl": "https://laurentia.substack.com/p/week-11-american-robin-emily-dickinson",
+        "images": [
+          {
+            "src": "images/lectio-terra/189887776.week-11-american-robin-emily-dickinson-1-a4ff95cb4686.png",
+            "alt": "Week 11: American Robin, Emily Dickinson, Robert Ridgway",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/0b0bc2f7-4470-44f2-88e9-d0d806f1c910_1906x921.png"
+          },
+          {
+            "src": "images/lectio-terra/189887776.week-11-american-robin-emily-dickinson-2-3dbe507824f0.jpeg",
+            "alt": "Week 11: American Robin, Emily Dickinson, Robert Ridgway",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/4d6b230a-ca1d-43ff-8f02-34a5878bea02_1200x1898.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/189887776.week-11-american-robin-emily-dickinson-3-0ecd09119a8c.png",
+            "alt": "Week 11: American Robin, Emily Dickinson, Robert Ridgway",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/38019d87-389a-4e2a-944b-9837709cfe96_370x441.png"
+          }
+        ],
+        "readings": [
+          "Emily Dickinson",
+          "Robert Ridgway"
+        ],
+        "subject": "sp-0002",
+        "body": [
+          {
+            "heading": "Headnote",
+            "tag": "h3"
+          },
+          {
+            "writing": "w-0036",
+            "blocks": [
+              0,
+              2
+            ]
+          },
+          {
+            "image": "i-0037"
+          },
+          {
+            "heading": "Readings",
+            "tag": "h3"
+          },
+          {
+            "reading": "r-0039"
+          },
+          {
+            "image": "i-0038"
+          },
+          {
+            "reading": "r-0040"
+          },
+          {
+            "image": "i-0039"
+          },
+          {
+            "heading": "Supplementum",
+            "tag": "h3"
+          },
+          {
+            "writing": "w-0037",
+            "blocks": [
+              0,
+              3
+            ]
+          },
+          {
+            "image": "i-0123"
+          }
+        ],
+        "page": "lectio-terra/american-robin/",
+        "syndication": {
+          "hashtags": [
+            "emilydickinson",
+            "migration"
+          ],
+          "excerpts": [
+            {
+              "from": "w-0036",
+              "text": "Last week were the first morning bird songs that I have noticed, riding quietly in the car with my partner after dropping our kids at school."
+            },
+            {
+              "from": "w-0036",
+              "text": "I didn’t know it at the time, but that bright morning lay roughly equidistant between the final blizzard of the winter (a nor’easter, as they call it) and a season finale of delicate snow turned into freezing rain."
+            },
+            {
+              "from": "w-0036",
+              "text": "Thrushes are passerine, or perching, birds within the order Passeriformes, a highly diverse clade comprising approximately half of the world’s bird species."
+            }
+          ]
+        }
+      },
+      {
+        "id": "lt-0004",
+        "aliases": [
+          "week-13-paper-birch-robert-frost"
+        ],
+        "postId": "190031542.week-13-paper-birch-robert-frost",
+        "season": "winter",
+        "title": "Week 13: Paper Birch, Robert Frost, Gifford Pinchot",
+        "subtitle": "Vernal Equinox",
+        "published": "2026-03-20",
+        "day": "03-20",
+        "canonicalUrl": "https://laurentia.substack.com/p/week-13-paper-birch-robert-frost",
+        "images": [
+          {
+            "src": "images/lectio-terra/190031542.week-13-paper-birch-robert-frost-1-9644353e30e2.jpeg",
+            "alt": "Week 13: Paper Birch, Robert Frost, Gifford Pinchot",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/587cd436-29a2-4a58-b7a3-15fe2637e361_721x600.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/190031542.week-13-paper-birch-robert-frost-2-635054073ded.jpg",
+            "alt": "Week 13: Paper Birch, Robert Frost, Gifford Pinchot",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/9fcd15ab-eda8-4f5e-aa81-82fce819bec0_1440x1501.heic"
+          },
+          {
+            "src": "images/lectio-terra/190031542.week-13-paper-birch-robert-frost-3-bc4f66ab5190.jpeg",
+            "alt": "Week 13: Paper Birch, Robert Frost, Gifford Pinchot",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/9fc63fbc-c9c2-464e-a849-e69e47958040_3809x2922.jpeg"
+          }
+        ],
+        "readings": [
+          "Robert Frost",
+          "Gifford Pinchot"
+        ],
+        "subject": "sp-0004",
+        "body": [
+          {
+            "image": "i-0042"
+          },
+          {
+            "heading": "Headnote",
+            "tag": "h3"
+          },
+          {
+            "writing": "w-0040",
+            "blocks": [
+              0,
+              3
+            ]
+          },
+          {
+            "image": "i-0043"
+          },
+          {
+            "heading": "Readings",
+            "tag": "h3"
+          },
+          {
+            "reading": "r-0044"
+          },
+          {
+            "reading": "r-0045"
+          },
+          {
+            "heading": "Supplementum",
+            "tag": "h3"
+          },
+          {
+            "writing": "w-0041",
+            "blocks": [
+              0,
+              1
+            ],
+            "figures": [
+              "i-0044"
+            ]
+          }
+        ],
+        "page": "lectio-terra/paper-birch/",
+        "syndication": {
+          "hashtags": [
+            "robertfrost",
+            "succession"
+          ],
+          "excerpts": [
+            {
+              "from": "w-0040",
+              "text": "Betulin’s protective qualities make the paper birch a sort of superhero tree, allowing it to serve as a ruderal, or early successional species."
+            },
+            {
+              "from": "w-0040",
+              "text": "It arrives first in disturbed and vulnerable landscapes, growing quickly to create a habitat for other trees."
+            },
+            {
+              "from": "r-0044",
+              "text": "After fires and clearings, paper birch, with aspen, is often the first species to occupy the ground."
+            }
+          ]
+        }
+      },
+      {
+        "id": "lt-0001",
+        "aliases": [
+          "week-10-witch-hazel-friedrich-nietzsche"
+        ],
+        "postId": "189159604.week-10-witch-hazel-friedrich-nietzsche",
+        "season": "winter",
+        "title": "Week 10: Witch Hazel, Friedrich Nietzsche, William Hamilton Gibson",
+        "subtitle": "21 Days to Vernal Equinox",
+        "published": "2026-02-27",
+        "day": "02-27",
+        "canonicalUrl": "https://laurentia.substack.com/p/week-10-witch-hazel-friedrich-nietzsche",
+        "images": [
+          {
+            "src": "images/lectio-terra/189159604.week-10-witch-hazel-friedrich-nietzsche-1-c165fe52c430.jpeg",
+            "alt": "Week 10: Witch Hazel, Friedrich Nietzsche, William Hamilton Gibson",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/0146dd0b-df4c-4861-8c22-37c560bcf2c4_881x1445.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/189159604.week-10-witch-hazel-friedrich-nietzsche-2-ddea7a1983e0.png",
+            "alt": "Week 10: Witch Hazel, Friedrich Nietzsche, William Hamilton Gibson",
+            "remoteSrc": "https://substack-post-media.s3.amazonaws.com/public/images/c34aca4c-7bc8-4ea6-9103-21be6f326f30_601x999.png"
+          }
+        ],
+        "readings": [
+          "Friedrich Nietzsche",
+          "William Hamilton Gibson"
+        ],
+        "subject": "sp-0001",
+        "body": [
+          {
+            "writing": "w-0033",
+            "blocks": [
+              0,
+              2
+            ]
+          },
+          {
+            "heading": "Headnote",
+            "tag": "h3"
+          },
+          {
+            "writing": "w-0034",
+            "blocks": [
+              0,
+              2
+            ]
+          },
+          {
+            "image": "i-0035"
+          },
+          {
+            "heading": "Readings",
+            "tag": "h3"
+          },
+          {
+            "reading": "r-0037"
+          },
+          {
+            "reading": "r-0038"
+          },
+          {
+            "heading": "Supplementum",
+            "tag": "h3"
+          },
+          {
+            "writing": "w-0035",
+            "blocks": [
+              0,
+              1
+            ]
+          },
+          {
+            "image": "i-0036"
+          }
+        ],
+        "page": "lectio-terra/witch-hazel/",
+        "syndication": {
+          "hashtags": [
+            "nietzsche",
+            "winterbloom"
+          ],
+          "excerpts": [
+            {
+              "from": "w-0034",
+              "text": "The plant’s strange time-keeping can remind us to look again at dormant life and feel something different in the cold air."
+            },
+            {
+              "from": "w-0034",
+              "text": "In that spirit, may witch hazel be an “encouragement,” as Nietzsche writes, “to live after our own rule and measure.”"
+            },
+            {
+              "from": "r-0037",
+              "text": "October 20th - One by one the lingering wild flowers have succumbed to the frosts; a few of the hardy asters being the only reminders of the regal glory of the October copses."
             }
           ]
         }

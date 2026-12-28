@@ -65,7 +65,9 @@ Every record has an `id`, and most share a few fields:
   Fuji). Green trees under a clear sky, especially in a Mediterranean
   landscape, could be most of the year: leave those untagged, which keeps
   them at their ordinary weight all year. When unsure, leave it untagged.
-  The seasons are the northern hemisphere's, by month (`vocab.json`).
+  The tags lean by calendar month, the `months` in `vocab.json` (winter is
+  December to February), so an early December snow still leans winter,
+  though the season readers see named follows the sun (its `weeks`).
 - **`lectio`**: for a piece copied from a Lectio Terra post, the post's ID
   and its place there (`{"post": "lt-0004", "place": 2}`: the post's second
   passage, or second figure).
@@ -257,7 +259,7 @@ Then each kind has its own:
 
 The vocabularies in `vocab.json`: each watch of the Hours with its
 `label`, `startHour` and `endHour` (on the clock) and `subtitle`; each
-season with its `months`; each weather condition with the `group` it sits
+season with its `weeks` and the `months` its tags lean by; each weather condition with the `group` it sits
 in on the Weather page (The Sky, What Falls, The Air, The Ground).
 
 Dates follow [EDTF](https://www.loc.gov/standards/datetime/) (`1872~/1878~`
@@ -411,8 +413,10 @@ a published dataset carries the metadata and only public-domain texts.
   the calendar; `seasons.html?day=MM-DD&preview` shows it for review.
 
 The weeks are fixed by date and counted from the winter solstice: Week 1
-begins on 21 December, 20 December stands outside the weeks, 29 February
-joins Week 10, and a week belongs to the season of its middle day
+begins on 21 December, 20 December is Week 52's eighth day, 29 February
+joins Week 10, and each season is 13 weeks: Winter 1–13, Spring 14–26,
+Summer 27–39, Autumn 40–52, the last three of each named "Late Winter"
+and so on
 (`scripts/weeks.py`, and the same rule in `shared.js`). On a day with a
 card, the Seasons page opens on it, with the week around it: the week's
 Lectio Terra essay (the one published within the week) and its other days.

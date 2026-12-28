@@ -7,11 +7,12 @@
 <meta name="robots" content="noindex">
 <title>The Current Season — The Earthly Book of Hours</title>
 <script>
-/* The season it is now, by the reader's own date (the site's seasons are
-   by month: winter December to February, and so on). */
+/* The season it is now, by the reader's own date: thirteen weeks each from
+   the winter solstice (scripts/weeks.py), so they open on December 21,
+   March 22, June 21 and September 20. */
 (function () {
-  var m = new Date().getMonth() + 1;
-  var s = m === 12 || m <= 2 ? 'winter' : m <= 5 ? 'spring' : m <= 8 ? 'summer' : 'autumn';
+  var n = new Date(), k = (n.getMonth() + 1) * 100 + n.getDate();
+  var s = k >= 1221 || k < 322 ? 'winter' : k < 621 ? 'spring' : k < 920 ? 'summer' : 'autumn';
   location.replace('/seasons/' + s + '/' + location.hash);
 })();
 </script>

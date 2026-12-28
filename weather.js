@@ -83,7 +83,7 @@ const READING_REPEAT_FACTOR = 0.25;
 function readingWeight(image) {
   const active = activeWeather();
   const imageTags = (image && image.weather) || [];
-  const season = currentSeason();
+  const season = leanSeason();
   return reading => (WEATHER_BASE_WEIGHT
     + weatherMatchCount(reading, active) ** 2
     + READING_IMAGE_PULL * weatherMatchCount(reading, imageTags) ** 2)
@@ -163,7 +163,7 @@ function renderWeatherReadout(message) {
     : '';
   // The season first (its own link, to Wander the Seasons: the site
   // audit's names as doors, 22 December 2026), then the conditions.
-  document.getElementById('weather-season').textContent = SEASON_LABELS[currentSeason()];
+  document.getElementById('weather-season').textContent = currentSeasonName();
   el.innerHTML = active.length ? weatherConditionsHTML(active) + temperature : 'the weather is unset';
 }
 
@@ -936,7 +936,7 @@ function keepReadout() {
   const reading = window.siteAtmosphere && window.siteAtmosphere.reading;
   const degrees = active.length && reading && typeof reading.temperature === 'number'
     ? ` · ${Math.round(reading.temperature)}°` : '';
-  return [SEASON_LABELS[currentSeason()], ...active.map(value => window.weatherLabel(value))].join(' ✦ ') + degrees;
+  return [currentSeasonName(), ...active.map(value => window.weatherLabel(value))].join(' ✦ ') + degrees;
 }
 
 function keepPageData() {

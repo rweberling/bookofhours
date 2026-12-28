@@ -295,7 +295,7 @@ class Collection:
         for day in self.days:
             m, d = (int(x) for x in day['date'].split('-'))
             week = week_of(m, d)
-            season = season_of_week(week) if week else 'winter'
+            season = season_of_week(week) if week else 'autumn'
             if day.get('subject'):
                 placed.setdefault((season, day['subject']), weeks_offset(m, d))
         self.season_subjects = {}
@@ -849,12 +849,14 @@ def clock(hour):
 
 
 def term_fields(kind, t):
-    """What a term is, in words: its watch, its months or its group."""
+    """What a term is, in words: its watch, its weeks or its group."""
     if kind == 'hours':
         return [('Watch', f'{escape(t["subtitle"])}, {clock(t["startHour"])} to {clock(t["endHour"])}')]
     if kind == 'seasons':
-        return [('Months', ', '.join(MONTH_NAMES[m - 1] for m in t['months'])
-                 + ' (in the northern hemisphere)')]
+        first, last = t['weeks']
+        (m1, d1), (m2, d2) = week_days(first)[0], week_days(last)[-1]
+        return [('Weeks', f'{first} to {last}, {MONTH_NAMES[m1 - 1]} {d1} – {MONTH_NAMES[m2 - 1]} {d2} '
+                 '(in the northern hemisphere)')]
     return [('Group', escape(t.get('group') or ''))]
 
 

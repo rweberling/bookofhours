@@ -51,7 +51,7 @@ from datafile import creator_names, load  # noqa: E402
 from build_lectio_pages import (latin_name, posts, replace_once, rootify, subject_name,  # noqa: E402
                                 web_version, WEB_WIDTHS)
 from image_ld import image_ld  # noqa: E402
-from weeks import essay_day, season_of_week, week_days, week_of  # noqa: E402
+from weeks import essay_day, season_name, season_of_week, week_days, week_of  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
 TEMPLATE = ROOT / 'seasons.html'
@@ -156,7 +156,7 @@ def week_keys(key):
     m, d = (int(x) for x in key.split('-'))
     number = week_of(m, d)
     if number is None:
-        return [key], None, 'winter'
+        return [key], None, 'autumn'
     return [f'{mm:02d}-{dd:02d}' for mm, dd in week_days(number)], number, season_of_week(number)
 
 
@@ -380,7 +380,7 @@ def render(template, day, ctx):
     card = f'{url}card.jpg?v={card_digest(day, subject, reading, image)}'
     card_alt = f'{title}, the day’s card' + (f'. {image["alt"]}' if image and image.get('alt') else '')
     week, pages = week_html(key, ctx['by_date'], ctx['essays'], ctx['names'], ctx['subjects'], ctx['ahead'])
-    _, _, season = week_keys(key)
+    _, number, season = week_keys(key)
     turnable = pages > 1 or len(ctx['lectio']['seasons'].get(season) or []) > 1
 
     t = template
@@ -410,7 +410,7 @@ def render(template, day, ctx):
     t = replace_once(t, r'<body class="season-reading-page">', f'<body class="season-reading-page" data-day="{key}">')
     t = replace_once(t, r'\s*<!-- For readers and crawlers without JavaScript[^\n]*\n\s*<noscript>.*?</noscript>', '', re.S)
     t = replace_once(t, r'(?<=aria-describedby="season-reading-subtitle-hint">)(?=</button>)',
-                     f'{season.capitalize()} ✦ {when}')
+                     f'{season_name(number)} ✦ {when}')
     t = replace_once(t, r'(?<=<button class="pane-link" id="season-reading-title" type="button" aria-describedby="season-reading-subtitle-hint">)[^<]*', esc(name))
     if latin_name(subject):
         t = replace_once(t, r'(?<=<em id="season-reading-latin">)',
@@ -437,7 +437,7 @@ def render_ahead(template, key, name, ctx):
     description = (f'{when} in The Earthly Book of Hours: this week’s essay'
                    + (f', on {name},' if name else '') + ' comes out today and will be here once it is published.')
     week, _ = week_html(key, ctx['by_date'], ctx['essays'], ctx['names'], ctx['subjects'], ctx['ahead'])
-    _, _, season = week_keys(key)
+    _, number, season = week_keys(key)
     note = re.sub(r'<(?!/?(em|i)\b)[^>]+>', '', ((subject.get('gloss') or {}).get('text')) or '')
     body = (f'<p>This week’s essay{", on " + esc(name) + "," if name else ""} '
             f'comes out on {when}, and will be here once it is published.</p>'
@@ -457,7 +457,7 @@ def render_ahead(template, key, name, ctx):
     t = replace_once(t, r'<body class="season-reading-page">', f'<body class="season-reading-page" data-day="{key}">')
     t = replace_once(t, r'\s*<!-- For readers and crawlers without JavaScript[^\n]*\n\s*<noscript>.*?</noscript>', '', re.S)
     t = replace_once(t, r'(?<=aria-describedby="season-reading-subtitle-hint">)(?=</button>)',
-                     f'{season.capitalize()} ✦ {when}')
+                     f'{season_name(number)} ✦ {when}')
     t = replace_once(t, r'(?<=<button class="pane-link" id="season-reading-title" type="button" aria-describedby="season-reading-subtitle-hint">)[^<]*', esc(named))
     if latin_name(subject):
         t = replace_once(t, r'(?<=<em id="season-reading-latin">)',

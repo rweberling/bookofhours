@@ -51,8 +51,8 @@ What it posts (the streams in data/syndication.json; the plan is in the
           conditions, reading and image.
 
   season  Back in season (off since 4 December 2026): on the stream's "days" (Tuesday and Saturday),
-          one earlier essay whose season is the current one (data/
-          vocab.json's months, Boston's date), not out in any stream
+          one earlier essay whose season is the current one
+          (scripts/weeks.py, Boston's date), not out in any stream
           within "minWeeks" (8), the one away longest first: a link
           card to its page, led by its next unused excerpt, with the
           next shareable figure after the one last used for it as the
@@ -141,6 +141,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import creator_names, load, save  # noqa: E402
+from weeks import season_of_day  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://earthlyhours.com'
@@ -552,7 +553,9 @@ DAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun']
 
 
 def season_of(day):
-    """The site's season on a date, from data/vocab.json (shared.js's months)."""
+    """The season that leans the picks on a date, by calendar month, from
+    data/vocab.json (leanSeason() in shared.js). An essay's own season is
+    its week's (season_of_day() in weeks.py)."""
     for s in load('vocab')['seasons']:
         if day.month in s['months']:
             return s['id']
@@ -572,7 +575,7 @@ def season_choice(c, day, log=None):
     longest goes first, the earliest published among equals."""
     stream = c.config['streams'].get('season') or {}
     log = (c.config.get('log') or []) if log is None else log
-    season = season_of(day)
+    season = season_of_day(f'{day:%m-%d}')
     last = {}
     for e in log:
         if e.get('post') and e.get('date', '') <= day.isoformat():

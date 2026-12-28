@@ -32,6 +32,9 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from weeks import essay_day, season_of_day  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
 
@@ -265,6 +268,12 @@ def main():
         if (season, target) not in post_place:
             errors.append(f'{owner}: links to Seasons entry {target} in {season}, which is not there')
 
+    # Each post is filed under the season of its own day (scripts/weeks.py).
+    for season, items in lectio.get('seasons', {}).items():
+        for e in items:
+            if e.get('published') and season_of_day(essay_day(e)) != season:
+                errors.append(f'{e["id"]}: filed under {season}, but {essay_day(e)} is in {season_of_day(essay_day(e))}')
+
     # Each post's subject is a species or phenomenon record, whose names
     # the Seasons page shows; the post doesn't keep a copy of them.
     subjects = {r['id'] for r in species + phenomena}
@@ -472,9 +481,10 @@ def main():
         errors.append(f'weather rows differ between WEATHER_GROUPS in weather.js {rows_js} and vocab.json {rows_vocab}')
 
     shared_js = (ROOT / 'shared.js').read_text()
-    seasons_js = [(k, l, [int(n) for n in re.findall(r'\d+', months)])
-                  for k, l, months in re.findall(r"\{ key: '([a-z]+)', label: '([^']+)', months: \[([^\]]*)\] \}", shared_js)]
-    seasons_vocab = [(c['id'], c.get('label'), c.get('months')) for c in vocab.get('seasons', [])]
+    seasons_js = [(k, l, [int(n) for n in re.findall(r'\d+', weeks)], [int(n) for n in re.findall(r'\d+', months)])
+                  for k, l, weeks, months in re.findall(
+                      r"\{ key: '([a-z]+)', label: '([^']+)', weeks: \[([^\]]*)\], months: \[([^\]]*)\] \}", shared_js)]
+    seasons_vocab = [(c['id'], c.get('label'), c.get('weeks'), c.get('months')) for c in vocab.get('seasons', [])]
     if seasons_js != seasons_vocab:
         errors.append(f'seasons differ between SEASONS in shared.js {seasons_js} and vocab.json {seasons_vocab}')
 

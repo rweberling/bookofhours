@@ -17,9 +17,9 @@ readings.
 --fetch is the weekly way in: no export is needed. It reads the
 publication's archive (SUBSTACK below), takes every post not yet imported,
 writes them in the export's layout to a folder of its own, and gives each
-"Week NN: ..." post its season by the month it was published (spring
-March to May, summer June to August, autumn September to November,
-winter December to February) in season-assignments.json, unless it has
+"Week NN: ..." post its season by the week it was published in
+(winter Weeks 1-13, spring 14-26, summer 27-39, autumn 40-52:
+scripts/weeks.py) in season-assignments.json, unless it has
 one already. Other posts (Works in Progress and the like) stay unassigned,
 as before. With --write, images a new post downloaded but doesn't show
 (those in the Hours section that is dropped) are deleted before the web
@@ -46,6 +46,7 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import load_posts, save_posts  # noqa: E402
+from weeks import season_of_day  # noqa: E402
 
 SEASONS = ('spring', 'summer', 'autumn', 'winter')
 ALLOWED_TAGS = {
@@ -393,8 +394,6 @@ def link_internally(grouped):
 
 SUBSTACK = 'https://laurentia.substack.com'
 WEEK_POST = re.compile(r'^Week \d+:')
-SEASON_OF_MONTH = {12: 'winter', 1: 'winter', 2: 'winter', 3: 'spring', 4: 'spring', 5: 'spring',
-                   6: 'summer', 7: 'summer', 8: 'summer', 9: 'autumn', 10: 'autumn', 11: 'autumn'}
 
 
 def substack_json(path):
@@ -443,18 +442,18 @@ def fetch_export(export_dir, known_slugs, since=''):
 
 
 def assign_seasons(rows, assignments, path):
-    """A season for each fetched "Week NN:" post that has none, by the month
-    it was published; saved to the assignments file."""
+    """A season for each fetched "Week NN:" post that has none, by the week
+    it was published in (scripts/weeks.py); saved to the assignments file."""
     added = []
     for row in rows:
         slug = row['post_id'].split('.', 1)[1]
         if slug in assignments or not WEEK_POST.match(row['title']):
             continue
-        assignments[slug] = SEASON_OF_MONTH[int(row['post_date'][5:7])]
+        assignments[slug] = season_of_day(row['post_date'][5:10])
         added.append(f'{slug} [{assignments[slug]}]')
     if added:
         path.write_text(json.dumps(assignments, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-        print('Seasons assigned by publication month: ' + ', '.join(added))
+        print('Seasons assigned by publication date: ' + ', '.join(added))
     return added
 
 

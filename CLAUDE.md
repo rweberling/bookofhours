@@ -185,7 +185,7 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   can't send one, or set a cover). The script's docstring has the steps.
 - Substack import: `python3 scripts/import_substack.py --fetch --write`
   takes every new post from Substack (no export needed), gives each
-  "Week NN:" post its season by month, runs the rest in turn, and ends
+  "Week NN:" post its season by week, runs the rest in turn, and ends
   with what needs a person (a subject record, possible poems). The site
   links into itself, never back out to Ryan's Substack (Ryan, 28 November
   2026: a one-way journey toward the site): no subscribe or comment
@@ -344,8 +344,11 @@ Read `data/README.md` first: it explains every file and field. The essentials:
 - The Seasons' year runs in 52 fixed weeks counted from the winter
   solstice: Week 1 begins 21 December; 20 December, the year's eve, is
   Week 52's eighth day (13–20 December; Ryan, 20 December 2026, in place
-  of a one-day "week" outside the weeks); 29 February joins Week 10; a week's season is its middle day's
-  (13 weeks each). `scripts/weeks.py [MM-DD]` says which week a date is
+  of a one-day "week" outside the weeks); 29 February joins Week 10; each season is 13 weeks
+  following the sun: Winter 1–13, Spring 14–26, Summer 27–39, Autumn
+  40–52, the last three of each shown as "Late Winter" and so on
+  (`season_name()`); the Hours' and Weather's picks still lean by calendar
+  month (`leanSeason()` in `shared.js`). `scripts/weeks.py [MM-DD]` says which week a date is
   in; `weekOf()` in `shared.js` keeps the same rule.
 - Lectio Terra post titles ("Week NN:") carry the week the study was meant
   for, matching the site's weeks, not the publish date (Ryan, 3 December

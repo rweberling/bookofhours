@@ -8,9 +8,11 @@ begins on 21 December every year, so every date sits in the same week
 each year. 52 weeks of seven make 364 days, so two weeks can have an
 eighth: 20 December, the year's eve, closes Week 52 (13-20 December;
 Ryan, 20 December 2026, in place of a day standing outside the weeks),
-and 29 February, when there is one, joins Week 10. A week belongs to the season
-its middle (fourth) day falls in: 13 weeks each, Winter 50-52 and 1-10,
-Spring 11-23, Summer 24-36, Autumn 37-49.
+and 29 February, when there is one, joins Week 10. The seasons follow the
+sun, 13 weeks each: Winter 1-13, Spring 14-26, Summer 27-39, Autumn
+40-52, each opening on its solstice or within two days of its equinox.
+The last three weeks of each are named "Late Winter", "Late Spring" and
+so on.
 
 Usage:
   python3 scripts/weeks.py              # every week, its dates and season
@@ -22,8 +24,7 @@ from datetime import date, timedelta
 
 COMMON = 2025            # a common year, for counting
 WEEK_ONE = (12, 21)
-SEASONS = {12: 'winter', 1: 'winter', 2: 'winter', 3: 'spring', 4: 'spring', 5: 'spring',
-           6: 'summer', 7: 'summer', 8: 'summer', 9: 'autumn', 10: 'autumn', 11: 'autumn'}
+SEASONS = ['winter', 'spring', 'summer', 'autumn']     # 13 weeks each, from Week 1
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
           'September', 'October', 'November', 'December']
 
@@ -59,7 +60,19 @@ def essay_day(entry):
 
 
 def season_of_week(week):
-    return SEASONS[week_days(week)[3][0]]
+    return SEASONS[(week - 1) // 13]
+
+
+def season_name(week):
+    """A week's season as readers see it named: "Winter", or "Late Winter"
+    in its last three weeks (seasonName() in shared.js is the same)."""
+    label = season_of_week(week).capitalize()
+    return f'Late {label}' if (week - 1) % 13 >= 10 else label
+
+
+def season_of_day(key):
+    """The season of a day ("MM-DD")."""
+    return season_of_week(week_of(*parse(key)))
 
 
 def parse(key):

@@ -27,7 +27,7 @@
    of the next save).
 
    Expects shared.js (loadCollection, loadLectioData,
-   escapeHTML, SEASON_KEYS, SEASON_LABELS, SEASON_MONTH_RANGES,
+   escapeHTML, SEASON_KEYS, SEASON_LABELS, SEASON_RANGES,
    MONTH_NAMES) loaded before this file.
 ══════════════════════════════════════════════════════════════ */
 
@@ -222,8 +222,7 @@ function buildSources(collection, lectio, days = [], subjects = new Map()) {
     daysByWeek.get(n).push(day);
   });
   daysByWeek.forEach(list => list.sort((a, b) => a.date.localeCompare(b.date)));
-  // Within a season, winter's weeks 50–52 come before 1–10.
-  const place = n => (n === 'eve' ? -1 : n >= 50 ? n - 60 : n);
+  const place = n => (n === 'eve' ? 53 : n);
   const subjectName = id => (subjects.get(id) || {}).name || '';
   const dayGroup = list => list.length
     ? `<p class="category-label">The days</p>${list.map(day => {
@@ -245,7 +244,7 @@ function buildSources(collection, lectio, days = [], subjects = new Map()) {
     // A week with days but no essay of its own (in this season) gets a fold.
     const withEssay = new Set(folds.map(f => f.n));
     daysByWeek.forEach((list, n) => {
-      const season = n === 'eve' ? 'winter' : weekNumbered(n).season;
+      const season = n === 'eve' ? 'autumn' : weekNumbered(n).season;
       if (season === key && !withEssay.has(n)) folds.push({ post: null, n, order: place(n), published: '' });
     });
     folds.sort((a, b) => a.order - b.order || a.published.localeCompare(b.published));
@@ -284,7 +283,7 @@ function buildSources(collection, lectio, days = [], subjects = new Map()) {
     }).join('') : '<p class="empty-note">No sources yet.</p>';
     html += `
   <section class="block-section" id="seasons-${key}">
-    <div class="block-header"><h3>${SEASON_LABELS[key]}</h3><span class="block-hours">${SEASON_MONTH_RANGES[key]}</span></div>
+    <div class="block-header"><h3>${SEASON_LABELS[key]}</h3><span class="block-hours">${SEASON_RANGES[key]}</span></div>
     ${body}
   </section>`;
   });

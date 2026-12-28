@@ -22,9 +22,9 @@
   "related": {
     "seasons": [
       {
-        "@id": "https://earthlyhours.com/id/spring/",
-        "id": "spring",
-        "name": "Spring"
+        "@id": "https://earthlyhours.com/id/winter/",
+        "id": "winter",
+        "name": "Winter"
       }
     ],
     "posts": [
