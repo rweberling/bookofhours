@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-27 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-28 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -8,7 +8,14 @@
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Sun, 27 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>28 December: American Hop-hornbeam</title>
+    <link>https://earthlyhours.com/days/12-28/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-28#2026</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_hough_hop_hornbeam-1600.webp&quot; alt=&quot;A black card printed in gold: “41. Ostrya virginica, Willd. Hop-Hornbeam, Iron-wood, Lever-wood”. Three rectangular windows hold thin slices of real wood, labelled transverse, radial and tangential section: a warm brown with wavy growth rings, a pale silvery strip with fine lines, and a pinkish-tan slice with arching grain. German, French and Spanish names below.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Romeyn B. Hough, Ostrya virginica, specimen 41 from The American Woods, Part II (1888): three paper-thin slices of the wood itself, cut across, along the radius and along the tangent, mounted in the book’s card&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;A rather small tree with fine spray, developing a full, round top when growing alone, and often with twisted trunks. Its hop-like fruit, which develops early and remains on until late, characterizes it during the summer, and at all seasons it may be recognized by its peculiar brownish-gray bark checked into long, narrow scales or strips loosely adhering to the trunk. […]&lt;/p&gt;&lt;p&gt;Physical Properties.—Wood heavy, hard, durable, very strong and tough (as its name implies), of a dull brownish color with whitish sapwood. &lt;em&gt;Specific Gravity,&lt;/em&gt; 0.8284; &lt;em&gt;Percentage of Ash,&lt;/em&gt; 0.50; &lt;em&gt;Relative Approximate Fuel Value,&lt;/em&gt; 0.8243; &lt;em&gt;Coefficient of Elasticity,&lt;/em&gt; 137276; &lt;em&gt;Modulus of Rupture,&lt;/em&gt; 1134; &lt;em&gt;Resistance to Longitudinal Pressure,&lt;/em&gt; 542; &lt;em&gt;Resistance to Indentation,&lt;/em&gt; 231; &lt;em&gt;Weight of a Cubic Foot in Pounds,&lt;/em&gt; 51.63.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Romeyn B. Hough, “Hop-Hornbeam,” from The American Woods, Part II (1888), pp. 31–32&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-28/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>26 December: The Nor’easter</title>
     <link>https://earthlyhours.com/days/12-26/</link>
@@ -92,13 +99,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-15#2026</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_birdlore_christmas_census-1600.webp&quot; alt=&quot;A printed magazine page headed The Christmas Bird Census, listing counts by place in small type: Scotch Lake, New Brunswick; Toronto; Keene, N.H.; Belmont and Cambridge, Mass.; Boston, Mass. (Arnold Arboretum). Each entry gives the hours, the weather, the wind and the temperature, then each bird and its number, a total, and the observer&amp;#x27;s name.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;“The Christmas Bird Census,” the first returns, from Bird-Lore 3 (January–February 1901), p. 29: New Brunswick, Toronto, Keene, Belmont and Cambridge, and the Arnold Arboretum&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;It is not many years ago that sportsmen were accustomed to meet on Christmas Day, ‘choose sides,’ and then, as representatives of the two bands resulting, hie them to the fields and woods on the cheerful mission of killing practically everything in fur or feathers that crossed their path—if they could.&lt;/p&gt;&lt;p&gt;. . . Now Bird-Lore proposes a new kind of Christmas side hunt, in the form of a Christmas bird-census, and we hope that all our readers who have the opportunity will aid us in making it a success by spending a portion of Christmas Day with the birds and sending a report of their ‘hunt’ to Bird-Lore before they retire that night.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Frank M. Chapman, “A Christmas Bird-Census”, Bird-Lore 2 (December 1900), p. 192&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-15/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>14 December: Geminids</title>
-    <link>https://earthlyhours.com/days/12-14/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-14#2026</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_serviss_gemini-1600.webp&quot; alt=&quot;A star map printed white on black: the constellations Gemini, Cancer, Canis Minor and parts of Auriga, Hydra and Orion, divided by dotted boundaries, with stars drawn as small white stars labelled by Greek letters and a fuzzy cluster marked 35 M. Below: Map 3.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Garrett P. Serviss, Map 3 (Gemini, Cancer and Canis Minor), from Astronomy with an Opera-Glass (1888), p. 18&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;One can spend a profitable and pleasurable half-hour in exploring the wonders of Gemini. The whole constellation, from head to foot, is gemmed with stars which escape the naked eye, but it sparkles like a bead-spangled garment when viewed with the glass.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Garrett P. Serviss, “The Stars of Spring,” from Astronomy with an Opera-Glass (1888), p. 17&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-14/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
