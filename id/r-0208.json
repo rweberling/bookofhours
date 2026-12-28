@@ -14,10 +14,12 @@
         {
           "id": "a-mary-oliver",
           "name": "Mary Oliver",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q454836"
         }
       ],
-      "issued": "1989-01-02"
+      "issued": "1989-01-02",
+      "identifiers": {}
     },
     "title": "White Owl Flies Into and Out of the Field",
     "locator": {

@@ -1,0 +1,37 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0301/",
+  "id": "e-0301",
+  "title": "The Birds of Europe, vol. 1: Raptores",
+  "issued": "1837",
+  "identifiers": {
+    "internetArchive": "birdsEuropeIGoul",
+    "openlibrary": "OL6974598M",
+    "lccn": "06032843"
+  },
+  "type": "book",
+  "contributors": [
+    {
+      "id": "a-john-gould",
+      "name": "John Gould",
+      "role": "author",
+      "wikidata": "Q313787"
+    }
+  ],
+  "publisher": "the author",
+  "citedBy": [
+    "i-0239"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0239/",
+        "id": "i-0239",
+        "name": "Edward Lear, Snowy Owl"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

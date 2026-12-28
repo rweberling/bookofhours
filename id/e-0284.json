@@ -9,10 +9,12 @@
     {
       "id": "a-mary-oliver",
       "name": "Mary Oliver",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q454836"
     }
   ],
   "issued": "1989-01-02",
+  "identifiers": {},
   "citedBy": [
     "r-0208"
   ],

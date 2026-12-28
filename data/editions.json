@@ -3503,7 +3503,12 @@
         "role": "author",
         "wikidata": "Q313492"
       },
-      { "id": "a-milo-m-quaife", "name": "Milo M. Quaife", "role": "editor" }
+      {
+        "id": "a-milo-m-quaife",
+        "name": "Milo M. Quaife",
+        "role": "editor",
+        "wikidata": "Q6860348"
+      }
     ],
     "publisher": "State Historical Society of Wisconsin",
     "issued": "1916",
@@ -4561,7 +4566,7 @@
     "publisher": "John Murray",
     "issued": "1879",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "lifeinrockyladys00birdrich" }
+    "identifiers": { "internetArchive": "lifeinrockyladys00birdrich", "wikidata": "Q24063319" }
   },
   {
     "id": "e-0265",
@@ -4942,14 +4947,25 @@
     "publisher": "Bradbury and Evans",
     "issued": "1855",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "mobot31753000619954", "openlibrary": "OL6958238M" }
+    "identifiers": {
+      "internetArchive": "mobot31753000619954",
+      "openlibrary": "OL6958238M",
+      "wikidata": "Q4348880"
+    }
   },
   {
     "id": "e-0283",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "type": "book",
     "title": "Birdcraft: A Field Book of Two Hundred Song, Game, and Water Birds",
-    "contributors": [{ "id": "a-mabel-osgood-wright", "name": "Mabel Osgood Wright", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-mabel-osgood-wright",
+        "name": "Mabel Osgood Wright",
+        "role": "author",
+        "wikidata": "Q6721495"
+      }
+    ],
     "publisher": "The Macmillan Company",
     "issued": "1903",
     "original-date": "1897",
@@ -4961,8 +4977,11 @@
     "type": "article",
     "title": "White Owl Flies Into and Out of the Field",
     "container": "The New Yorker",
-    "contributors": [{ "id": "a-mary-oliver", "name": "Mary Oliver", "role": "author" }],
-    "issued": "1989-01-02"
+    "contributors": [
+      { "id": "a-mary-oliver", "name": "Mary Oliver", "role": "author", "wikidata": "Q454836" }
+    ],
+    "issued": "1989-01-02",
+    "identifiers": {}
   },
   {
     "id": "e-0285",
@@ -4972,17 +4991,20 @@
     "contributors": [{ "id": "a-duane-niatum", "name": "Duane Niatum", "role": "author" }],
     "publisher": "Holy Cow! Press",
     "issued": "1996",
-    "original-date": "1985"
+    "original-date": "1985",
+    "identifiers": {}
   },
   {
     "id": "e-0286",
     "type": "book",
     "title": "The Diary of John Evelyn, vol. 2",
-    "contributors": [{ "id": "a-john-evelyn", "name": "John Evelyn", "role": "author" }],
+    "contributors": [
+      { "id": "a-john-evelyn", "name": "John Evelyn", "role": "author", "wikidata": "Q342712" }
+    ],
     "publisher": "J. M. Dent; E. P. Dutton",
     "issued": "1907",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "gri_diaryofjohne02evel" },
+    "identifiers": { "internetArchive": "gri_diaryofjohne02evel", "oclc": "885204771", "lccn": "a10000024" },
     "original-date": "1684"
   },
   {
@@ -5000,7 +5022,12 @@
     "publisher": "James Munroe and Company",
     "issued": "1836",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "naturemunroe00emerrich" },
+    "identifiers": {
+      "internetArchive": "naturemunroe00emerrich",
+      "openlibrary": "OL7052962M",
+      "lccn": "34025488",
+      "wikidata": "Q3337102"
+    },
     "note": "published anonymously"
   },
   {
@@ -5025,12 +5052,17 @@
         "role": "author",
         "wikidata": "Q9191"
       },
-      { "id": "a-john-veitch", "name": "John Veitch", "role": "translator" }
+      {
+        "id": "a-john-veitch",
+        "name": "John Veitch",
+        "role": "translator",
+        "wikidata": "Q6261901"
+      }
     ],
     "publisher": "Open Court",
     "issued": "1899",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "discourseonthem00descuoft" },
+    "identifiers": { "internetArchive": "discourseonthem00descuoft", "openlibrary": "OL7175569M" },
     "original-date": "1637"
   },
   {
@@ -5038,7 +5070,7 @@
     "type": "book",
     "title": "Physical Science in the Time of Nero",
     "contributors": [
-      { "id": "a-seneca", "name": "Seneca", "role": "author" },
+      { "id": "a-seneca", "name": "Seneca", "role": "author", "wikidata": "Q2054" },
       {
         "id": "a-john-clarke-1858",
         "name": "John Clarke",
@@ -5049,18 +5081,35 @@
     "publisher": "Macmillan",
     "issued": "1910",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "physicalsciencei00seneiala" },
+    "identifiers": {
+      "internetArchive": "physicalsciencei00seneiala",
+      "oclc": "5803611",
+      "openlibrary": "OL7039491M",
+      "lccn": "10016119",
+      "doi": "10.5962/bhl.title.24634"
+    },
     "original-date": "0065~"
   },
   {
     "id": "e-0291",
     "type": "book",
     "title": "A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts",
-    "contributors": [{ "id": "a-george-b-emerson", "name": "George B. Emerson", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-george-b-emerson",
+        "name": "George B. Emerson",
+        "role": "author",
+        "wikidata": "Q5536743"
+      }
+    ],
     "publisher": "Dutton and Wentworth",
     "issued": "1846",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "reportontreesshr00emer" }
+    "identifiers": {
+      "internetArchive": "reportontreesshr00emer",
+      "openlibrary": "OL7071060M",
+      "lccn": "03016137"
+    }
   },
   {
     "id": "e-0292",
@@ -5077,7 +5126,11 @@
     "publisher": "the author",
     "issued": "1888",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "americanwoodsexh01hougrich" }
+    "identifiers": {
+      "internetArchive": "americanwoodsexh01hougrich",
+      "openlibrary": "OL7044619M",
+      "lccn": "01030999"
+    }
   },
   {
     "id": "e-0293",
@@ -5085,12 +5138,21 @@
     "title": "Early Greek Philosophy, 2nd edition",
     "contributors": [
       { "id": "a-heraclitus", "name": "Heraclitus", "role": "author", "wikidata": "Q41155" },
-      { "id": "a-john-burnet", "name": "John Burnet", "role": "translator" }
+      {
+        "id": "a-john-burnet",
+        "name": "John Burnet",
+        "role": "translator",
+        "wikidata": "Q725050"
+      }
     ],
     "publisher": "Adam and Charles Black",
     "issued": "1908",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "burnetgreek00burnrich" }
+    "identifiers": {
+      "internetArchive": "burnetgreek00burnrich",
+      "openlibrary": "OL7230613M",
+      "lccn": "08034721"
+    }
   },
   {
     "id": "e-0294",
@@ -5113,17 +5175,28 @@
     "publisher": "Orange Judd",
     "issued": "1862",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "cu31924003084419" }
+    "identifiers": { "internetArchive": "cu31924003084419", "oclc": "293746", "openlibrary": "OL24169036M" }
   },
   {
     "id": "e-0295",
     "type": "book",
     "title": "The Moth Book",
-    "contributors": [{ "id": "a-w-j-holland", "name": "W. J. Holland", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-w-j-holland",
+        "name": "W. J. Holland",
+        "role": "author",
+        "wikidata": "Q1502788"
+      }
+    ],
     "publisher": "Doubleday, Page",
     "issued": "1903",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "mothbookpopularg00holl_0" }
+    "identifiers": {
+      "internetArchive": "mothbookpopularg00holl_0",
+      "oclc": "1030650",
+      "doi": "10.5962/bhl.title.9393"
+    }
   },
   {
     "id": "e-0296",
@@ -5134,7 +5207,8 @@
       {
         "id": "a-noaa-ncei",
         "name": "NOAA National Centers for Environmental Information",
-        "role": "author"
+        "role": "author",
+        "wikidata": "Q21015842"
       }
     ],
     "issued": "2022-01-21",
@@ -5166,17 +5240,33 @@
     "publisher": "Hovey & Co.",
     "issued": "1885",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "hoveysillustrate1885hove" }
+    "identifiers": {
+      "internetArchive": "hoveysillustrate1885hove",
+      "oclc": "877967334",
+      "openlibrary": "OL25610762M",
+      "doi": "10.5962/bhl.title.85096"
+    }
   },
   {
     "id": "e-0299",
     "type": "book",
     "title": "The Complete Herbal",
-    "contributors": [{ "id": "a-nicholas-culpeper", "name": "Nicholas Culpeper", "role": "author" }],
+    "contributors": [
+      {
+        "id": "a-nicholas-culpeper",
+        "name": "Nicholas Culpeper",
+        "role": "author",
+        "wikidata": "Q1334667"
+      }
+    ],
     "publisher": "Thomas Kelly",
     "issued": "1835",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "completeherbalto00culprich" },
+    "identifiers": {
+      "internetArchive": "completeherbalto00culprich",
+      "openlibrary": "OL7026027M",
+      "doi": "10.5962/bhl.title.30667"
+    },
     "original-date": "1653"
   },
   {
@@ -5195,6 +5285,20 @@
     "publisher": "Bowen-Merrill",
     "issued": "1900",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
-    "identifiers": { "internetArchive": "b28130194" }
+    "identifiers": {
+      "internetArchive": "b28130194",
+      "oclc": "2062467",
+      "openlibrary": "OL6774916M",
+      "lccn": "00003905"
+    }
+  },
+  {
+    "id": "e-0301",
+    "title": "The Birds of Europe, vol. 1: Raptores",
+    "issued": "1837",
+    "identifiers": { "internetArchive": "birdsEuropeIGoul", "openlibrary": "OL6974598M", "lccn": "06032843" },
+    "type": "book",
+    "contributors": [{ "id": "a-john-gould", "name": "John Gould", "role": "author", "wikidata": "Q313787" }],
+    "publisher": "the author"
   }
 ]

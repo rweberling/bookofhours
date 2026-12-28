@@ -27,14 +27,17 @@
         {
           "id": "a-john-burnet",
           "name": "John Burnet",
-          "role": "translator"
+          "role": "translator",
+          "wikidata": "Q725050"
         }
       ],
       "publisher": "Adam and Charles Black",
       "issued": "1908",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "burnetgreek00burnrich"
+        "internetArchive": "burnetgreek00burnrich",
+        "openlibrary": "OL7230613M",
+        "lccn": "08034721"
       }
     }
   },

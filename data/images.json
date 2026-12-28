@@ -7351,15 +7351,13 @@
     },
     "title": "Snowy Owl",
     "date": "1837",
-    "creator": { "id": "a-edward-lear", "name": "Edward Lear" },
+    "creator": { "id": "a-edward-lear", "name": "Edward Lear", "wikidata": "Q309759" },
     "bibliography": "Lear, Edward. \"Snowy Owl.\" In John Gould, <em>The Birds of Europe</em>, vol. 1: <em>Raptores</em>, published by the author, 1837.",
-    "links": [
-      {
-        "role": "cited",
-        "label": "Internet Archive",
-        "url": "https://archive.org/details/birdsEuropeIGoul/page/43/mode/2up"
-      }
-    ]
+    "edition": "e-0301",
+    "locator": {
+      "url": "https://archive.org/details/birdsEuropeIGoul/page/43/mode/2up",
+      "label": "Internet Archive"
+    }
   },
   {
     "id": "i-0240",
@@ -7402,7 +7400,7 @@
     "caption": "Fig. 1, a young plum branch swelling with black knot, an engraving furnished by Byron D. Halsted, on p. 5 of John Craig’s <a href=\"https://archive.org/details/blackknotplche/page/n4/mode/1up\" target=\"_blank\"><em>Black Knot of the Plum and Cherry</em></a> (1894)",
     "alt": "A printed page from an 1894 farm bulletin: down its left side a tall narrow engraving of a plum twig split and swollen along its length with a rough, cracked knot, labelled Fig. 1, and beside it columns of text on the fungus and its spores.",
     "bibliography": "Halsted, Byron D. (engraving). Fig. 1, in John Craig, <em>Black Knot of the Plum and Cherry</em>, Experimental Farm Notes no. 3, Government Printing Bureau, 1894, p. 5.",
-    "creator": { "id": "a-byron-d-halsted", "name": "Byron D. Halsted" },
+    "creator": { "id": "a-byron-d-halsted", "name": "Byron D. Halsted", "wikidata": "Q5004372" },
     "title": "Black knot on a young plum branch (Fig. 1)",
     "date": "1894",
     "institution": "Internet Archive (scan)",
@@ -7470,7 +7468,7 @@
     "caption": "John La Farge, <a href=\"https://www.artic.edu/artworks/62393\" target=\"_blank\"><em>Snow Field, Morning, Roxbury</em></a> (1864), oil on a bevelled mahogany panel",
     "alt": "A small upright painting of a snowy hillside under a low grey-white sky: the snow in soft bluish and cream tones, a few dark bare saplings and a rail of fence crossing it, and the far edge of the field fading into the overcast.",
     "bibliography": "La Farge, John. <em>Snow Field, Morning, Roxbury</em>. 1864, oil on bevelled mahogany panel, Art Institute of Chicago, 1981.287.",
-    "creator": { "id": "a-john-la-farge", "name": "John La Farge" },
+    "creator": { "id": "a-john-la-farge", "name": "John La Farge", "wikidata": "Q3120087" },
     "title": "Snow Field, Morning, Roxbury",
     "date": "1864",
     "institution": "Art Institute of Chicago",
@@ -7537,7 +7535,7 @@
     "caption": "Frits Thaulow, <a href=\"https://www.artic.edu/artworks/182202\" target=\"_blank\"><em>Melting Snow</em></a> (1887), pastel on tan wove paper, laid down on canvas",
     "alt": "A wide pastel of a stream running dark and open between banks of melting snow: the water reflecting a pale sky, the snow grey-blue and slumping at the edges, a few bare bushes and a low line of trees beyond.",
     "bibliography": "Thaulow, Frits. <em>Melting Snow</em>. 1887, pastel on tan wove paper, laid down on canvas, Art Institute of Chicago, 2004.86.",
-    "creator": { "id": "a-frits-thaulow", "name": "Frits Thaulow" },
+    "creator": { "id": "a-frits-thaulow", "name": "Frits Thaulow", "wikidata": "Q445891" },
     "title": "Melting Snow",
     "date": "1887",
     "institution": "Art Institute of Chicago",
@@ -7572,7 +7570,7 @@
     "caption": "W. J. Holland, Plate XI of <a href=\"https://archive.org/details/mothbookpopularg00holl_0/page/n170/mode/1up\" target=\"_blank\"><em>The Moth Book</em></a> (1903), colour photographs of specimens in his collection: the promethea moths are 11, the dark male, and 12, the female",
     "alt": "A crowded colour plate of twenty pinned moths on a pale ground, wings in browns, pinks, yellows and black-and-white: at the centre a large almost black moth with pale scalloped borders and an eye-spot near each wingtip, and at the right edge the reddish-brown wing of its female, cut off by the page.",
     "bibliography": "Holland, W. J. Plate XI. In <em>The Moth Book: A Popular Guide to a Knowledge of the Moths of North America</em>, Doubleday, Page, 1903.",
-    "creator": { "id": "a-w-j-holland", "name": "W. J. Holland" },
+    "creator": { "id": "a-w-j-holland", "name": "W. J. Holland", "wikidata": "Q1502788" },
     "title": "Plate XI",
     "date": "1903",
     "institution": "Internet Archive (scan)",
@@ -7604,7 +7602,7 @@
     "caption": "<a href=\"https://www.loc.gov/item/98688327/\" target=\"_blank\"><em>Isothermal Chart of the Region North of the 36th Parallel … between the Atlantic &amp; Pacific Oceans</em></a> (1859), compiled under the direction of Isaac I. Stevens for the Pacific railroad surveys, lithographed by Sarony, Major &amp; Knapp: red lines of mean summer temperature, blue of mean winter",
     "alt": "A long pale map of the northern United States and Canada from the Pacific to Newfoundland, crossed by loose wandering lines in red and blue, lines of equal summer and winter temperature, that loop around the western mountains and run in long bands east across the Great Lakes to New England.",
     "bibliography": "Stevens, Isaac I. (director). <em>Isothermal Chart of the Region North of the 36th Parallel &amp;c. &amp;c. between the Atlantic &amp; Pacific Oceans</em>. Sarony, Major &amp; Knapp, 1859. 36th Congress, 1st session, House Ex. Doc. no. 56. Library of Congress, Geography and Map Division.",
-    "creator": { "id": "a-isaac-i-stevens", "name": "Isaac I. Stevens" },
+    "creator": { "id": "a-isaac-i-stevens", "name": "Isaac I. Stevens", "wikidata": "Q888719" },
     "title": "Isothermal Chart of the Region North of the 36th Parallel between the Atlantic & Pacific Oceans",
     "date": "1859",
     "institution": "Library of Congress, Geography and Map Division",
@@ -7639,7 +7637,7 @@
     "caption": "Francisco de Goya, <a href=\"https://www.artic.edu/artworks/93450\" target=\"_blank\"><em>Winter Scene</em></a> (about 1786), oil on canvas",
     "alt": "Snow driving slantwise across a grey sky and a white hillside: three men huddled together under one blanket, bent against the wind, a fourth hunched in his cloak beside a bare tree, a small spotted dog at their feet, and behind them a mule carrying a slaughtered pig through the snow.",
     "bibliography": "Goya y Lucientes, Francisco José de. <em>Winter Scene</em>. About 1786, oil on canvas, Art Institute of Chicago, 1990.558.",
-    "creator": { "id": "a-francisco-goya", "name": "Francisco de Goya" },
+    "creator": { "id": "a-francisco-goya", "name": "Francisco de Goya", "wikidata": "Q5432" },
     "title": "Winter Scene",
     "date": "1786~",
     "institution": "Art Institute of Chicago",
@@ -7706,7 +7704,7 @@
     "caption": "Eugène Bléry, <a href=\"https://www.metmuseum.org/art/collection/search/339001\" target=\"_blank\"><em>The Juniper Tree, Fontainebleau</em></a> (1840), etching",
     "alt": "An etching of a huge old juniper leaning over a sandy, rocky bank: its split trunk nearly hidden by heavy drooping sprays of foliage, light on one side and dark on the other, with ferns and small bushes at its foot and an empty sky behind.",
     "bibliography": "Bléry, Eugène. <em>The Juniper Tree, Fontainebleau</em>. 1840, etching, Metropolitan Museum of Art, 49.50.360.",
-    "creator": { "id": "a-eugene-blery", "name": "Eugène Bléry" },
+    "creator": { "id": "a-eugene-blery", "name": "Eugène Bléry", "wikidata": "Q5579015" },
     "title": "The Juniper Tree, Fontainebleau",
     "date": "1840",
     "institution": "Metropolitan Museum of Art",

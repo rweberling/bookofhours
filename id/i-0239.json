@@ -34,16 +34,34 @@
   "date": "1837",
   "creator": {
     "id": "a-edward-lear",
-    "name": "Edward Lear"
+    "name": "Edward Lear",
+    "wikidata": "Q309759"
   },
   "bibliography": "Lear, Edward. \"Snowy Owl.\" In John Gould, <em>The Birds of Europe</em>, vol. 1: <em>Raptores</em>, published by the author, 1837.",
-  "links": [
-    {
-      "role": "cited",
-      "label": "Internet Archive",
-      "url": "https://archive.org/details/birdsEuropeIGoul/page/43/mode/2up"
-    }
-  ],
+  "edition": {
+    "id": "e-0301",
+    "title": "The Birds of Europe, vol. 1: Raptores",
+    "issued": "1837",
+    "identifiers": {
+      "internetArchive": "birdsEuropeIGoul",
+      "openlibrary": "OL6974598M",
+      "lccn": "06032843"
+    },
+    "type": "book",
+    "contributors": [
+      {
+        "id": "a-john-gould",
+        "name": "John Gould",
+        "role": "author",
+        "wikidata": "Q313787"
+      }
+    ],
+    "publisher": "the author"
+  },
+  "locator": {
+    "url": "https://archive.org/details/birdsEuropeIGoul/page/43/mode/2up",
+    "label": "Internet Archive"
+  },
   "related": {
     "about": [
       {
@@ -54,6 +72,11 @@
         "wikidata": "Q170177"
       }
     ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0301/",
+      "id": "e-0301",
+      "name": "The Birds of Europe, vol. 1: Raptores"
+    },
     "post": {
       "id": "lt-0039",
       "title": "Week 1: Snowy Owl (Mabel Osgood Wright, Mary Oliver, Duane Niatum)",

@@ -21,14 +21,17 @@
         {
           "id": "a-nicholas-culpeper",
           "name": "Nicholas Culpeper",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q1334667"
         }
       ],
       "publisher": "Thomas Kelly",
       "issued": "1835",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "completeherbalto00culprich"
+        "internetArchive": "completeherbalto00culprich",
+        "openlibrary": "OL7026027M",
+        "doi": "10.5962/bhl.title.30667"
       },
       "original-date": "1653"
     }

@@ -21,7 +21,8 @@
         {
           "id": "a-noaa-ncei",
           "name": "NOAA National Centers for Environmental Information",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q21015842"
         }
       ],
       "issued": "2022-01-21",

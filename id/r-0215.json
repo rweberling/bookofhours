@@ -21,14 +21,17 @@
         {
           "id": "a-george-b-emerson",
           "name": "George B. Emerson",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q5536743"
         }
       ],
       "publisher": "Dutton and Wentworth",
       "issued": "1846",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "reportontreesshr00emer"
+        "internetArchive": "reportontreesshr00emer",
+        "openlibrary": "OL7071060M",
+        "lccn": "03016137"
       }
     }
   },

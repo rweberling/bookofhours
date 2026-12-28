@@ -21,14 +21,17 @@
         {
           "id": "a-john-evelyn",
           "name": "John Evelyn",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q342712"
         }
       ],
       "publisher": "J. M. Dent; E. P. Dutton",
       "issued": "1907",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "gri_diaryofjohne02evel"
+        "internetArchive": "gri_diaryofjohne02evel",
+        "oclc": "885204771",
+        "lccn": "a10000024"
       },
       "original-date": "1684"
     }

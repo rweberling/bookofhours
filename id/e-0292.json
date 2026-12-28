@@ -15,7 +15,9 @@
   "issued": "1888",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
-    "internetArchive": "americanwoodsexh01hougrich"
+    "internetArchive": "americanwoodsexh01hougrich",
+    "openlibrary": "OL7044619M",
+    "lccn": "01030999"
   },
   "citedBy": [
     "i-0244"

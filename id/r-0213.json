@@ -27,14 +27,16 @@
         {
           "id": "a-john-veitch",
           "name": "John Veitch",
-          "role": "translator"
+          "role": "translator",
+          "wikidata": "Q6261901"
         }
       ],
       "publisher": "Open Court",
       "issued": "1899",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "discourseonthem00descuoft"
+        "internetArchive": "discourseonthem00descuoft",
+        "openlibrary": "OL7175569M"
       },
       "original-date": "1637"
     }

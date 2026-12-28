@@ -7,14 +7,17 @@
     {
       "id": "a-w-j-holland",
       "name": "W. J. Holland",
-      "role": "author"
+      "role": "author",
+      "wikidata": "Q1502788"
     }
   ],
   "publisher": "Doubleday, Page",
   "issued": "1903",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
-    "internetArchive": "mothbookpopularg00holl_0"
+    "internetArchive": "mothbookpopularg00holl_0",
+    "oclc": "1030650",
+    "doi": "10.5962/bhl.title.9393"
   },
   "citedBy": [
     "i-0246"

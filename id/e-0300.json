@@ -20,7 +20,10 @@
   "issued": "1900",
   "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
   "identifiers": {
-    "internetArchive": "b28130194"
+    "internetArchive": "b28130194",
+    "oclc": "2062467",
+    "openlibrary": "OL6774916M",
+    "lccn": "00003905"
   },
   "citedBy": [
     "r-0223",

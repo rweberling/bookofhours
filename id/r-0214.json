@@ -21,7 +21,8 @@
         {
           "id": "a-seneca",
           "name": "Seneca",
-          "role": "author"
+          "role": "author",
+          "wikidata": "Q2054"
         },
         {
           "id": "a-john-clarke-1858",
@@ -34,7 +35,11 @@
       "issued": "1910",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "physicalsciencei00seneiala"
+        "internetArchive": "physicalsciencei00seneiala",
+        "oclc": "5803611",
+        "openlibrary": "OL7039491M",
+        "lccn": "10016119",
+        "doi": "10.5962/bhl.title.24634"
       },
       "original-date": "0065~"
     }

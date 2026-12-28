@@ -28,7 +28,10 @@
       "issued": "1885",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "hoveysillustrate1885hove"
+        "internetArchive": "hoveysillustrate1885hove",
+        "oclc": "877967334",
+        "openlibrary": "OL25610762M",
+        "doi": "10.5962/bhl.title.85096"
       }
     }
   },

@@ -29,7 +29,10 @@
       "issued": "1836",
       "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "identifiers": {
-        "internetArchive": "naturemunroe00emerrich"
+        "internetArchive": "naturemunroe00emerrich",
+        "openlibrary": "OL7052962M",
+        "lccn": "34025488",
+        "wikidata": "Q3337102"
       },
       "note": "published anonymously"
     }
