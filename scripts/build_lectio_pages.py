@@ -49,7 +49,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import FEED_CREDIT, load, save  # noqa: E402
 from copy_lectio import EMPTY_EDGE, SUBSTACK_LINE  # noqa: E402
 from post_render import render_post_body  # noqa: E402
-from weeks import MONTHS, essay_day, season_name, week_of  # noqa: E402
+from weeks import MONTHS, _offset, essay_day, parse, season_name, week_of  # noqa: E402
 from image_ld import image_ld  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -428,7 +428,8 @@ def contents(data, by_subject):
     sections = []
     for season, items in data['seasons'].items():
         rows = []
-        for entry in sorted(items, key=lambda e: e.get('published') or ''):
+        # In the order of the book's year, from the season's first week.
+        for entry in sorted(items, key=lambda e: _offset(*parse(essay_day(e))) if e.get('published') else 999):
             if not entry.get('page'):
                 continue
             subject = by_subject.get(entry.get('subject'))

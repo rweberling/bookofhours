@@ -1096,7 +1096,12 @@ async function buildSpeciesGrid() {
 
     const entryGrid = document.createElement('div');
     entryGrid.className = 'species-season-grid';
-    const entries = importedSeasons[key] || [];
+    // In the order of the book's year, from the season's first week.
+    const place = e => {
+      const [m, d] = (e.published ? essayDayKey(e) : '12-20').split('-').map(Number);
+      return (dayOfYear(m, d) - dayOfYear(WEEK_ONE.month, WEEK_ONE.day) + 365) % 365;
+    };
+    const entries = (importedSeasons[key] || []).slice().sort((a, b) => place(a) - place(b));
     entries.forEach(entry => {
       const card = document.createElement('a');
       card.className = 'species-card';

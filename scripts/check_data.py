@@ -481,10 +481,10 @@ def main():
         errors.append(f'weather rows differ between WEATHER_GROUPS in weather.js {rows_js} and vocab.json {rows_vocab}')
 
     shared_js = (ROOT / 'shared.js').read_text()
-    seasons_js = [(k, l, [int(n) for n in re.findall(r'\d+', weeks)], [int(n) for n in re.findall(r'\d+', months)])
-                  for k, l, weeks, months in re.findall(
-                      r"\{ key: '([a-z]+)', label: '([^']+)', weeks: \[([^\]]*)\], months: \[([^\]]*)\] \}", shared_js)]
-    seasons_vocab = [(c['id'], c.get('label'), c.get('weeks'), c.get('months')) for c in vocab.get('seasons', [])]
+    seasons_js = [(k, l, [int(n) for n in re.findall(r'\d+', weeks)])
+                  for k, l, weeks in re.findall(
+                      r"\{ key: '([a-z]+)', label: '([^']+)', weeks: \[([^\]]*)\] \}", shared_js)]
+    seasons_vocab = [(c['id'], c.get('label'), c.get('weeks')) for c in vocab.get('seasons', [])]
     if seasons_js != seasons_vocab:
         errors.append(f'seasons differ between SEASONS in shared.js {seasons_js} and vocab.json {seasons_vocab}')
 

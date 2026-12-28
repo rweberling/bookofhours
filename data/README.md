@@ -65,9 +65,9 @@ Every record has an `id`, and most share a few fields:
   Fuji). Green trees under a clear sky, especially in a Mediterranean
   landscape, could be most of the year: leave those untagged, which keeps
   them at their ordinary weight all year. When unsure, leave it untagged.
-  The tags lean by calendar month, the `months` in `vocab.json` (winter is
-  December to February), so an early December snow still leans winter,
-  though the season readers see named follows the sun (its `weeks`).
+  The seasons are the northern hemisphere's, by the solar weeks
+  (`vocab.json`); in a season's last three weeks ("Late Autumn") the picks
+  lean toward the next season's pieces too.
 - **`lectio`**: for a piece copied from a Lectio Terra post, the post's ID
   and its place there (`{"post": "lt-0004", "place": 2}`: the post's second
   passage, or second figure).
@@ -259,7 +259,7 @@ Then each kind has its own:
 
 The vocabularies in `vocab.json`: each watch of the Hours with its
 `label`, `startHour` and `endHour` (on the clock) and `subtitle`; each
-season with its `weeks` and the `months` its tags lean by; each weather condition with the `group` it sits
+season with its `weeks` (first and last); each weather condition with the `group` it sits
 in on the Weather page (The Sky, What Falls, The Air, The Ground).
 
 Dates follow [EDTF](https://www.loc.gov/standards/datetime/) (`1872~/1878~`

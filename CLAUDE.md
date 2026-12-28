@@ -246,7 +246,7 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   name, linked to its page; the essays, published or coming, in red; the
   months in red blackletter where they turn; days not yet written left
   empty), today marked in the browser with a gold star and band.
-  `seasons/` goes on to the season it is now (by the reader's month), and
+  `seasons/` goes on to the season it is now (by the reader's date), and
   is the menu's link; each day's line is `#d-MM-DD`, where
   `seasons.html?day=` sends a day with no card. Not Wander: Wander
   browses all four seasons' essays; this is where the year stands, every
@@ -303,17 +303,22 @@ Read `data/README.md` first: it explains every file and field. The essentials:
 - The Hours frame crops every image to 4:3; the lightbox shows it whole.
 - `editions.html`, "Keep the Book" (Ryan, 22 December 2026; the address
   printed in the editions), is the one page for every way to take the
-  book away or support it, in three ways: Keep the year (the $5
-  calendar, `#calendar`; Ryan: the calendar is the paid tier for now),
-  Own a part of it (postcards, `#postcards`; the editions, `#editions`)
-  and Read free (the letters, the feeds, `#letters-and-feeds`, and Add to
-  Home Screen, `#install-btn`, which nav.js words for the device). The
-  Catalogue's gallery is its head; `catalogue.html` forwards there. The
-  DFOS supporter line stays at the foot (`#support`) until the annual
-  bundle Ryan is moving toward takes its place. New offerings go there,
-  not in new menu items. `calendar.html` is the calendar's own page
-  (earthlyhours.com/calendar, with a link card), sold there through the
-  Stripe payment link; DFOS stays offered too.
+  book away or support it, arranged by the year since 27 December 2026:
+  Every day (the $5 calendar, `#calendar`, paid once, so never "a year"
+  or "renews"; Ryan: the calendar is the paid tier for now), then the
+  turnings, each offering at its own (the winter solstice postcards,
+  `#postcards`; a turning with nothing yet stands in one row by name,
+  date and line alone, with nothing promised), the editions
+  (`#editions`), and Always free (the letters, the feeds,
+  `#letters-and-feeds`, and Add to Home Screen, `#install-btn`, which
+  nav.js words for the device). A later year's postcard set takes its
+  turning's card, the earlier ones a line each under it.
+  `catalogue.html` forwards there. The DFOS supporter line stays at the
+  foot (`#support`) until the annual bundle Ryan is moving toward takes
+  its place. New offerings go there, not in new menu items.
+  `calendar.html` is the calendar's own page (earthlyhours.com/calendar,
+  with a link card), sold there through the Stripe payment link; DFOS
+  stays offered too.
 - "keep this page" (`keep.js`) is on the Hours, Weather and Seasons
   pages (and the post pages). It opens a pane, made by `keep.js`, with
   the page drawn as a card on a canvas (wide 1200×630 or tall
@@ -347,8 +352,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   of a one-day "week" outside the weeks); 29 February joins Week 10; each season is 13 weeks
   following the sun: Winter 1–13, Spring 14–26, Summer 27–39, Autumn
   40–52, the last three of each shown as "Late Winter" and so on
-  (`season_name()`); the Hours' and Weather's picks still lean by calendar
-  month (`leanSeason()` in `shared.js`). `scripts/weeks.py [MM-DD]` says which week a date is
+  (`season_name()`); the Hours' and Weather's picks lean by the same
+  weeks, toward both seasons in the late ones (`leanSeasons()` in
+  `shared.js`; Ryan, 27 December 2026). `scripts/weeks.py [MM-DD]` says which week a date is
   in; `weekOf()` in `shared.js` keeps the same rule.
 - Lectio Terra post titles ("Week NN:") carry the week the study was meant
   for, matching the site's weeks, not the publish date (Ryan, 3 December

@@ -83,11 +83,11 @@ const READING_REPEAT_FACTOR = 0.25;
 function readingWeight(image) {
   const active = activeWeather();
   const imageTags = (image && image.weather) || [];
-  const season = leanSeason();
+  const seasons = leanSeasons();
   return reading => (WEATHER_BASE_WEIGHT
     + weatherMatchCount(reading, active) ** 2
     + READING_IMAGE_PULL * weatherMatchCount(reading, imageTags) ** 2)
-    * seasonFactor(reading, season)
+    * seasonFactor(reading, seasons)
     * (reading.text === lastWeatherReadingText ? READING_REPEAT_FACTOR : 1);
 }
 

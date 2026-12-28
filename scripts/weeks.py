@@ -70,6 +70,14 @@ def season_name(week):
     return f'Late {label}' if (week - 1) % 13 >= 10 else label
 
 
+def lean_seasons(key):
+    """The seasons that lean the picks on a day ("MM-DD"): its own, and in
+    a season's last three weeks the next one too (leanSeasons() in
+    shared.js is the same)."""
+    week = week_of(*parse(key))
+    return list(dict.fromkeys([season_of_week(week), season_of_week((week + 2) % 52 + 1)]))
+
+
 def season_of_day(key):
     """The season of a day ("MM-DD")."""
     return season_of_week(week_of(*parse(key)))

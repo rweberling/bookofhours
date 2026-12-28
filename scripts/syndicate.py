@@ -141,7 +141,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import creator_names, load, save  # noqa: E402
-from weeks import season_of_day  # noqa: E402
+from weeks import lean_seasons, season_of_day  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://earthlyhours.com'
@@ -552,15 +552,6 @@ def due_records(c):
 DAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun']
 
 
-def season_of(day):
-    """The season that leans the picks on a date, by calendar month, from
-    data/vocab.json (leanSeason() in shared.js). An essay's own season is
-    its week's (season_of_day() in weeks.py)."""
-    for s in load('vocab')['seasons']:
-        if day.month in s['months']:
-            return s['id']
-
-
 def posted_on(c, day):
     """How many posts went out on a day, across the streams (a card and
     its reply count once)."""
@@ -700,7 +691,7 @@ def hour_choice(c, day, log=None):
     readings, images = hour_pool(c, watch)
     if not readings or not images:
         return None
-    season = season_of(day)
+    seasons = lean_seasons(f'{day:%m-%d}')
 
     def pick(items, key):
         last = {}
@@ -711,7 +702,7 @@ def hour_choice(c, day, log=None):
                 or date.fromisoformat(last[it['id']]) + gap <= day]
         order = {it['id']: n for n, it in enumerate(items)}
         return min(free, key=lambda it: (last.get(it['id'], ''),
-                                         season not in ((it.get('tags') or {}).get('seasons') or []),
+                                         not set(seasons) & set((it.get('tags') or {}).get('seasons') or []),
                                          order[it['id']])) if free else None
     gap = timedelta(days=(c.config['streams'].get('hour') or {}).get('minDays', 60))
     reading, image = pick(readings, 'reading'), pick(images, 'image')
@@ -1045,7 +1036,7 @@ def weather_choice(c, day, conditions, log=None):
     reading, image), or None."""
     log = (c.config.get('log') or []) if log is None else log
     gap = timedelta(days=(c.config['streams'].get('weather') or {}).get('minDays', 28))
-    season = season_of(day)
+    seasons = lean_seasons(f'{day:%m-%d}')
 
     def shown(rec, cond):
         return (rec.get('shownIn') == 'weather' and not rec.get('draft')
@@ -1060,7 +1051,7 @@ def weather_choice(c, day, conditions, log=None):
         return min(items, key=lambda it: (
             it['id'] in last and date.fromisoformat(last[it['id']]) + gap > day,
             last.get(it['id'], ''),
-            season not in ((it.get('tags') or {}).get('seasons') or []),
+            not set(seasons) & set((it.get('tags') or {}).get('seasons') or []),
             order[it['id']])) if items else None
     for cond in conditions:
         readings = [r for r in c.readings.values() if shown(r, cond) and reading_rights(r).startswith(OPEN_RIGHTS)]

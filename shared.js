@@ -26,20 +26,19 @@ const HOURS = [
 
 // --- Seasons and months -----------------------------------------------------
 // The site's seasons follow the sun: thirteen weeks each, counted from the
-// winter solstice (`weeks`; "The weeks and the days", below). `months` are
-// the calendar months nearest each season: they only lean which readings
-// and images come up (leanSeason), so an early December snow still brings
-// winter pieces. data/vocab.json repeats both for reuse outside the site;
+// winter solstice (`weeks`; "The weeks and the days", below). The season
+// also leans which readings and images come up (leanSeasons).
+// data/vocab.json repeats the weeks for reuse outside the site;
 // scripts/check_data.py checks that the two agree.
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June',
   'July', 'August', 'September', 'October', 'November', 'December'];
 const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
 const SEASONS = [
-  { key: 'spring', label: 'Spring', weeks: [14, 26], months: [3, 4, 5] },
-  { key: 'summer', label: 'Summer', weeks: [27, 39], months: [6, 7, 8] },
-  { key: 'autumn', label: 'Autumn', weeks: [40, 52], months: [9, 10, 11] },
-  { key: 'winter', label: 'Winter', weeks: [1, 13], months: [12, 1, 2] }
+  { key: 'spring', label: 'Spring', weeks: [14, 26] },
+  { key: 'summer', label: 'Summer', weeks: [27, 39] },
+  { key: 'autumn', label: 'Autumn', weeks: [40, 52] },
+  { key: 'winter', label: 'Winter', weeks: [1, 13] }
 ];
 
 const SEASON_KEYS = SEASONS.map(season => season.key);
@@ -57,10 +56,14 @@ function currentSeasonName(date = new Date()) {
   return seasonName(weekOf(date.getMonth() + 1, date.getDate()).week);
 }
 
-// The season that leans the picks, by calendar month (see SEASONS).
-function leanSeason(date = new Date()) {
-  const month = date.getMonth() + 1;
-  return SEASONS.find(season => season.months.includes(month)).key;
+// The seasons that lean the picks on a date: its own, and in a season's
+// last three weeks ("Late Autumn") the next one too, so an early December
+// snow still brings winter pieces beside autumn's. lean_seasons() in
+// scripts/weeks.py keeps the same rule.
+function leanSeasons(date = new Date()) {
+  const { week, season } = weekOf(date.getMonth() + 1, date.getDate());
+  const ahead = weekNumbered((week + 2) % 52 + 1).season;   // three weeks on
+  return ahead === season ? [season] : [season, ahead];
 }
 
 // --- The weeks and the days --------------------------------------------------
@@ -598,7 +601,8 @@ function weatherMatchWeight(item, weather) {
 }
 
 // The season leans the picks the same gentle way, on the Hours and the
-// Weather alike: a piece tagged with the season it is now is three times
+// Weather alike: a piece tagged with the season it is now (or, in a
+// season's last three weeks, the next one: leanSeasons) is three times
 // as likely; any other piece, untagged or tagged for other seasons, keeps
 // the ordinary weight. Season tags only ever add weight, never take it
 // away, so a piece is never pushed out of sight for most of the year
@@ -607,22 +611,22 @@ function weatherMatchWeight(item, weather) {
 // already chosen which pieces can appear (weather.js); the season only
 // re-ranks those.
 const SEASON_MATCH_FACTOR = 3;
-function seasonFactor(item, season) {
-  return Array.isArray(item.seasons) && item.seasons.includes(season) ? SEASON_MATCH_FACTOR : 1;
+function seasonFactor(item, seasons) {
+  return Array.isArray(item.seasons) && item.seasons.some(s => seasons.includes(s)) ? SEASON_MATCH_FACTOR : 1;
 }
 
 // The one lean both pages use: the weather outside (more matching
 // conditions, much likelier) times the season.
-function atmosphereWeight(item, weather, season) {
-  return weatherMatchWeight(item, weather) * seasonFactor(item, season);
+function atmosphereWeight(item, weather, seasons) {
+  return weatherMatchWeight(item, weather) * seasonFactor(item, seasons);
 }
 
 // A pick leaning on the weather and the season: the Hours page's first
 // page of a visit (hours.js), and every Weather page view (weather.js).
 function pickAtmosphereAware(items, excludeFn) {
   const weather = (window.siteAtmosphere && window.siteAtmosphere.weather) || [];
-  const season = leanSeason();
-  return pickWeightedExcluding(items, item => atmosphereWeight(item, weather, season), excludeFn);
+  const seasons = leanSeasons();
+  return pickWeightedExcluding(items, item => atmosphereWeight(item, weather, seasons), excludeFn);
 }
 
 // --- Species cards and reading pages ----------------------------------------
