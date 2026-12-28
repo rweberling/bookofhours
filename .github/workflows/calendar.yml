@@ -1,9 +1,9 @@
 # The calendar (scripts/build_calendar.py): the site's .ics, at the
 # unlisted path in data/syndication.json (calendar.file), served by Pages.
 # Rebuilt whenever the days, the posts or the records they name change,
-# and committed if it changed (the same data gives the same file, so an
-# unchanged calendar makes no commit). Also weekly, and by hand ("Run
-# workflow"). No secrets: it uses the workflow's own token.
+# and each morning, when the next released card comes within the calendar's
+# window (calendar.daysAhead, 14 days); committed only if it changed. Also
+# by hand ("Run workflow"). No secrets: it uses the workflow's own token.
 name: Calendar
 
 on:
@@ -20,7 +20,7 @@ on:
       - 'data/syndication.json'
       - 'scripts/build_calendar.py'
   schedule:
-    - cron: '41 9 * * 1'
+    - cron: '41 9 * * *'   # early morning in Boston: the next day comes into the window
   workflow_dispatch:
 
 concurrency:

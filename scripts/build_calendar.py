@@ -6,6 +6,7 @@ Usage:
   python3 scripts/build_calendar.py --path         print that path
   python3 scripts/build_calendar.py --out FILE     write the calendar to FILE instead
   python3 scripts/build_calendar.py --show         print the events as plain text
+  python3 scripts/build_calendar.py --date YYYY-MM-DD   as it would be built on that date (with --show or --out)
 
 Every day of the book's year is an all-day event that repeats each year:
 
@@ -34,17 +35,20 @@ Every day of the book's year is an all-day event that repeats each year:
 
 A card starts on its first date on or after the calendar's "start"
 (data/syndication.json, "calendar"), so the first cards are in late
-November 2026. Unlike the pages and feeds, the calendar shows each day as
-soon as it is added, about ten days ahead: calendars are for looking
-ahead. It has no images (calendar apps don't show them).
+November 2026. Calendars are for looking ahead, so each released card is
+shown from "daysAhead" days before its first date, in Boston (14; Ryan, 27
+December 2026: a steady two weeks, however early the cards are built).
+A card already in the file stays in it, so nothing vanishes from a
+subscriber's calendar. It has no images (calendar apps don't show them).
 
 The file is part of the site, at an unlisted address (data/syndication.json,
 "calendar"/"file"; Ryan, 28 November 2026): only buyers get the link, with
 their DFOS purchase, and no page, feed or sitemap names it. It isn't secret
 (the repository is public), an honor system: the cards and essays are free
 on the site anyway. .github/workflows/calendar.yml rebuilds and commits it
-when the data changes, and GitHub Pages serves it. The output is the same
-for the same data, so an unchanged calendar makes no commit. Don't move it:
+when the data changes, and each morning, to let in the next day; GitHub
+Pages serves it. The output is the same for the same data, date and file,
+so an unchanged calendar makes no commit. Don't move it:
 every subscriber's link would break.
 """
 
@@ -52,8 +56,9 @@ import argparse
 import json
 import re
 import sys
-from datetime import date
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -64,6 +69,7 @@ from weeks import essay_day, week_of  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
 NAME = 'The Earthly Book of Hours'
+HOME = ZoneInfo('America/New_York')
 STAMP = '20261112T000000Z'     # DTSTAMP: fixed, so the same data gives the same file
 YEARS_EVE = (
     "The year's eve: the eighth and last day of Week 52 in "
@@ -191,7 +197,17 @@ def essay_notes(entry, subject=None):
     return '\n\n'.join(parts)
 
 
-def events(config):
+def already_shown(config):
+    """The cards in the served file, which subscribers can already see."""
+    served = HERE.parent / config['file']
+    if not served.exists():
+        return set()
+    return set(re.findall(r'^UID:(dy-\d+)@', served.read_text(encoding='utf-8'), re.M))
+
+
+def events(config, today):
+    last = today + timedelta(days=config['daysAhead'])
+    shown = already_shown(config)
     start = date.fromisoformat(config.get('start', '2026-11-26'))
     by_subject = subjects()
     names = {r['id']: r for r in load('species') + load('phenomena')}
@@ -201,9 +217,12 @@ def events(config):
     for card in sorted(load('days'), key=lambda d: d['date']):
         if card.get('draft') or card['date'] == '02-29':
             continue
+        first = first_on_or_after(card['date'], start)
+        if first > last and card['id'] not in shown:
+            continue  # released early: it comes in daysAhead days before
         subject = names.get(card['subject']) or {}
         out.append((card['date'], event(
-            card['id'], first_on_or_after(card['date'], start),
+            card['id'], first,
             subject.get('name') or card['subject'],
             card_notes(card, readings.get(card['reading']) or {}, images.get(card['image']) or {}, subject),
             f'{SITE}/days/{card["date"]}/')))
@@ -251,7 +270,7 @@ def events(config):
     return [e for _, e in out]
 
 
-def build(config):
+def build(config, today):
     lines = [
         'BEGIN:VCALENDAR',
         'VERSION:2.0',
@@ -264,7 +283,7 @@ def build(config):
         'REFRESH-INTERVAL;VALUE=DURATION:P1D',
         'X-PUBLISHED-TTL:P1D',
     ]
-    for e in events(config):
+    for e in events(config, today):
         lines += e
     lines.append('END:VCALENDAR')
     return '\r\n'.join(fold(line) for line in lines) + '\r\n'
@@ -275,12 +294,13 @@ def main():
     ap.add_argument('--out')
     ap.add_argument('--path', action='store_true')
     ap.add_argument('--show', action='store_true')
+    ap.add_argument('--date', type=date.fromisoformat, default=datetime.now(HOME).date())
     args = ap.parse_args()
     config = load('syndication').get('calendar') or {}
     if args.path:
         print(config['file'])
         return
-    text = build(config)
+    text = build(config, args.date)
     if not args.show:
         out = Path(args.out) if args.out else HERE.parent / config['file']
         out.parent.mkdir(parents=True, exist_ok=True)
