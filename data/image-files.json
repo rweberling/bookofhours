@@ -483,30 +483,30 @@
       ]
     },
     "images/days_blery_juniper_tree.jpg": {
-      "bytes": 504245,
-      "width": 855,
-      "height": 1148,
-      "sha256": "8ba99cd72e6c9f890a0087d21b437e7e163da236f701a7d71585ed8e4eb2cc2b",
+      "bytes": 3701877,
+      "width": 1978,
+      "height": 2664,
+      "sha256": "f79acbce7a250374acb8e67ecca0e325f66ed0773fd186e1c1f42b168bd52283",
       "settings": "89e48fac760f",
       "credit": "73ffaf16a0df",
       "copies": [
         {
           "file": "images/web/days_blery_juniper_tree-800.webp",
           "width": 800,
-          "height": 1074,
-          "bytes": 186398
+          "height": 1077,
+          "bytes": 205342
         },
         {
           "file": "images/web/days_blery_juniper_tree-1600.webp",
-          "width": 855,
-          "height": 1148,
-          "bytes": 224530
+          "width": 1600,
+          "height": 2155,
+          "bytes": 1011514
         },
         {
           "file": "images/web/days_blery_juniper_tree-2400.webp",
-          "width": 855,
-          "height": 1148,
-          "bytes": 224530
+          "width": 1978,
+          "height": 2664,
+          "bytes": 1588640
         }
       ]
     },
@@ -847,30 +847,30 @@
       ]
     },
     "images/days_fletcher_casteels_january.jpg": {
-      "bytes": 195331,
-      "width": 522,
-      "height": 698,
-      "sha256": "a32a77a04117d7c90a448b9b830a763624dab6cb75af4337beb394e31b77eec7",
+      "bytes": 1618130,
+      "width": 1500,
+      "height": 2007,
+      "sha256": "b9acca3315be5e2f67c133103d510eff58b68aa9e8deafe76f85447cd6a7185f",
       "settings": "89e48fac760f",
       "credit": "2a02207ee61e",
       "copies": [
         {
           "file": "images/web/days_fletcher_casteels_january-800.webp",
-          "width": 522,
-          "height": 698,
-          "bytes": 79708
+          "width": 800,
+          "height": 1070,
+          "bytes": 181472
         },
         {
           "file": "images/web/days_fletcher_casteels_january-1600.webp",
-          "width": 522,
-          "height": 698,
-          "bytes": 79708
+          "width": 1500,
+          "height": 2007,
+          "bytes": 499960
         },
         {
           "file": "images/web/days_fletcher_casteels_january-2400.webp",
-          "width": 522,
-          "height": 698,
-          "bytes": 79708
+          "width": 1500,
+          "height": 2007,
+          "bytes": 499960
         }
       ]
     },
@@ -1155,30 +1155,30 @@
       ]
     },
     "images/days_hovey_flower_seeds_1885.jpg": {
-      "bytes": 533817,
-      "width": 944,
-      "height": 1590,
-      "sha256": "ab79e0b00e1f58bd5e218c82fe41466e9946439d99f1f61c070e6f913081df4e",
+      "bytes": 1737992,
+      "width": 1930,
+      "height": 3255,
+      "sha256": "2595057aafd4803640d25aa77a411f8e66008ebab63af3d5f8f20bbc685a0bce",
       "settings": "89e48fac760f",
       "credit": "6e7e8220ea3a",
       "copies": [
         {
           "file": "images/web/days_hovey_flower_seeds_1885-800.webp",
           "width": 800,
-          "height": 1347,
-          "bytes": 149566
+          "height": 1349,
+          "bytes": 152430
         },
         {
           "file": "images/web/days_hovey_flower_seeds_1885-1600.webp",
-          "width": 944,
-          "height": 1590,
-          "bytes": 191170
+          "width": 1600,
+          "height": 2698,
+          "bytes": 368168
         },
         {
           "file": "images/web/days_hovey_flower_seeds_1885-2400.webp",
-          "width": 944,
-          "height": 1590,
-          "bytes": 191170
+          "width": 1930,
+          "height": 3255,
+          "bytes": 470818
         }
       ]
     },
@@ -1239,10 +1239,10 @@
       ]
     },
     "images/days_mcilvaine_tremella_mesenterica.jpg": {
-      "bytes": 252675,
+      "bytes": 279887,
       "width": 700,
       "height": 910,
-      "sha256": "c59f3b55cc99566f6df95927f6da9604882e701b8d1e52098750c8846868b4af",
+      "sha256": "d92c19579d4968066704ae67bb8ee89f3e0a78d5a3976aca37bfe0f785d3dca3",
       "settings": "89e48fac760f",
       "credit": "8d234d2e24bb",
       "copies": [
@@ -1250,19 +1250,19 @@
           "file": "images/web/days_mcilvaine_tremella_mesenterica-800.webp",
           "width": 700,
           "height": 910,
-          "bytes": 95806
+          "bytes": 94250
         },
         {
           "file": "images/web/days_mcilvaine_tremella_mesenterica-1600.webp",
           "width": 700,
           "height": 910,
-          "bytes": 95806
+          "bytes": 94250
         },
         {
           "file": "images/web/days_mcilvaine_tremella_mesenterica-2400.webp",
           "width": 700,
           "height": 910,
-          "bytes": 95806
+          "bytes": 94250
         }
       ]
     },
