@@ -95,6 +95,21 @@ URL:https://earthlyhours.com/days/01-06/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dy-0052@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270107
+RRULE:FREQ=YEARLY
+SUMMARY:The Seed Catalogue
+DESCRIPTION:Novelties in Flower Seeds\n\n“On the return of another season
+ \, we have the pleasure to present our friends and customers with our Annu
+ al Catalogue and Price List of Seeds and Garden Requisites for 1885. Thank
+ ful for past favors…”\n\nWords: Hovey & Co.\, 1885 · Image: Hovey & C
+ o.\, 1885\n\nRead the day: https://earthlyhours.com/days/01-07/?utm_source
+ =calendar
+URL:https://earthlyhours.com/days/01-07/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dy-0045@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -107,6 +122,21 @@ DESCRIPTION:Apiosporina morbosa\n\n“In Ontario an Act was passed in 1893\
  . Halsted\, 1894\n\nRead the day: https://earthlyhours.com/days/01-08/?utm
  _source=calendar
 URL:https://earthlyhours.com/days/01-08/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0053@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270109
+RRULE:FREQ=YEARLY
+SUMMARY:Common Juniper
+DESCRIPTION:Juniperus communis\n\n“For to give a description of a bush so
+  commonly known is needless. […] The berries are not ripe the first year
+ \, but continue green two Summers and one Winter before they are ripe\; at
+  which time they…”\n\nWords: Nicholas Culpeper\, 1653 · Image: Eugèn
+ e Bléry\, 1840\n\nRead the day: https://earthlyhours.com/days/01-09/?utm_
+ source=calendar
+URL:https://earthlyhours.com/days/01-09/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -145,6 +175,36 @@ DESCRIPTION:Adelges tsugae\n\nWords: Nathan P. Havill and Ligia C. Vieira a
  nd Scott M. Salom\, 2016 · Image: Nathan P. Havill\, 2016\n\nRead the day
  : https://earthlyhours.com/days/01-12/?utm_source=calendar
 URL:https://earthlyhours.com/days/01-12/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0054@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270113
+RRULE:FREQ=YEARLY
+SUMMARY:Janiveer
+DESCRIPTION:As the day lengthens\, so the cold strengthens\n\n“January fl
+ owers do not swell the granary.—Spanish. January blossoms fill no man’
+ s cellar.—Portuguese. […] As the day lengthens\, So the cold strengthe
+ ns. A kindly\, good Janiveer Freezeth the pot by…”\n\nWords: Richard I
+ nwards\, 1893 · Image: Henry Fletcher\, 1730\n\nRead the day: https://ear
+ thlyhours.com/days/01-13/?utm_source=calendar
+URL:https://earthlyhours.com/days/01-13/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0055@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270114
+RRULE:FREQ=YEARLY
+SUMMARY:Witches’ Butter
+DESCRIPTION:Tremella mesenterica\n\n“Old tradition\, in many countries\, 
+ attests that the Tremellas are Fairy bread\, and T. albida the choicest ba
+ king. Pretty\, indeed\, must have been the feasts when piles of such purit
+ y filled the board…”\n\nWords: Charles McIlvaine and Robert K. Macadam
+ \, 1900 · Image: Val. W. Starnes\, 1900\n\nRead the day: https://earthlyh
+ ours.com/days/01-14/?utm_source=calendar
+URL:https://earthlyhours.com/days/01-14/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
