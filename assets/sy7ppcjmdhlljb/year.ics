@@ -95,6 +95,21 @@ URL:https://earthlyhours.com/days/01-06/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dy-0045@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270108
+RRULE:FREQ=YEARLY
+SUMMARY:Black Knot
+DESCRIPTION:Apiosporina morbosa\n\n“In Ontario an Act was passed in 1893\
+ , intitled the “Yellows and Black Knot Act.” This Act provided that—
+  3. “It shall be the duty of every occupant of land\, or if the land be 
+ unoccupied it shall be…”\n\nWords: John Craig\, 1894 · Image: Byron D
+ . Halsted\, 1894\n\nRead the day: https://earthlyhours.com/days/01-08/?utm
+ _source=calendar
+URL:https://earthlyhours.com/days/01-08/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:essay-ahead-20270110@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270110

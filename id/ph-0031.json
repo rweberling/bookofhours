@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0031/",
+  "id": "ph-0031",
+  "name": "Janiveer",
+  "latin": "As the day lengthens, so the cold strengthens",
+  "wikidata": null,
+  "hashtags": [
+    "january",
+    "weatherlore",
+    "proverbs"
+  ],
+  "gloss": {
+    "text": "<em>Janiveer</em> is an old form of January, kept in the sayings: “The blackest month in all the year / Is the month of Janiveer.” The second name is another of them: after the solstice the light returns before the warmth does.",
+    "source": {
+      "label": "Inwards, <em>Weather Lore</em> (1893), pp. 10–11",
+      "url": "https://archive.org/details/cu31924002969099/page/n27/mode/1up"
+    }
+  },
+  "records": [
+    "r-0222",
+    "i-0251"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0222/",
+        "id": "r-0222",
+        "name": "“Weather Lore”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0251/",
+        "id": "i-0251",
+        "name": "Henry Fletcher, January, from Twelve Months of Flowers"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

@@ -1,0 +1,74 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0223/",
+  "id": "r-0223",
+  "shownIn": "days",
+  "text": "<p>Old tradition, in many countries, attests that the Tremellas are Fairy bread, and T. albida the choicest baking. Pretty, indeed, must have been the feasts when piles of such purity filled the board, and the brilliant Pezizae were wassail cups.</p><p>They are better suited to Fairy appetites than to those of mortals; being watery their nutritive value is small. Nevertheless they have dainty flavor. […] Very common as an apparent exudation from sticks, branches and rails. It can usually be collected in quantity from June until far into the winter. It can be found in every month in the year.</p>",
+  "citation": {
+    "display": "Charles McIlvaine, from <a href=\"https://archive.org/details/b28130194/page/n698/mode/1up\" target=\"_blank\"><em>Toadstools, Mushrooms, Fungi, Edible and Poisonous</em></a> (1900), pp. 529, 531",
+    "bibliography": "McIlvaine, Charles, and Robert K. Macadam. <em>Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi</em>. Bowen-Merrill, 1900, pp. 529, 531.",
+    "title": "Toadstools, Mushrooms, Fungi, Edible and Poisonous",
+    "written": "1900",
+    "locator": {
+      "page": "529, 531",
+      "url": "https://archive.org/details/b28130194/page/n698/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0300",
+      "type": "book",
+      "title": "Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi (1900)",
+      "contributors": [
+        {
+          "id": "a-charles-mcilvaine",
+          "name": "Charles McIlvaine",
+          "role": "author",
+          "wikidata": "Q5080838"
+        },
+        {
+          "id": "a-robert-k-macadam",
+          "name": "Robert K. Macadam",
+          "role": "author"
+        }
+      ],
+      "publisher": "Bowen-Merrill",
+      "issued": "1900",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "b28130194"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0061",
+        "basis": "grounded",
+        "note": "McIlvaine on the tremellas, fairy bread, found in every month of the year."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0061/",
+        "id": "sp-0061",
+        "name": "Witches’ Butter",
+        "scientific": "Tremella mesenterica"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0300/",
+      "id": "e-0300",
+      "name": "Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi (1900)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

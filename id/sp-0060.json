@@ -1,0 +1,42 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0060/",
+  "id": "sp-0060",
+  "name": "Common Juniper",
+  "scientific": "Juniperus communis",
+  "rank": "species",
+  "hashtags": [
+    "juniper",
+    "conifers",
+    "shrubs"
+  ],
+  "gloss": {
+    "text": "<em>Juniperus</em>, the Romans’ own name for the shrub; <em>communis</em>, “common”. In New England it is usually a low, spreading shrub of abandoned pastures and rocky slopes, though elsewhere it can grow into a small tree.",
+    "source": {
+      "label": "Native Plant Trust, Go Botany",
+      "url": "https://gobotany.nativeplanttrust.org/species/juniperus/communis"
+    }
+  },
+  "gbif": "2684709",
+  "records": [
+    "r-0221",
+    "i-0250"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0221/",
+        "id": "r-0221",
+        "name": "Nicholas Culpeper, “The Complete Herbal”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0250/",
+        "id": "i-0250",
+        "name": "Eugène Bléry, The Juniper Tree, Fontainebleau"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

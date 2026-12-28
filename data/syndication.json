@@ -246,6 +246,14 @@
       "stream": "essay",
       "post": "lt-0039",
       "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n5nqaesdix2s"
+    },
+    {
+      "date": "2026-12-27",
+      "stream": "weather",
+      "conditions": ["overcast"],
+      "reading": "r-0211",
+      "image": "i-0213",
+      "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n5okuxys5e2h"
     }
   ],
   "essays": {

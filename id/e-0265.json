@@ -20,13 +20,19 @@
     "openlibrary": "OL24168724M"
   },
   "citedBy": [
-    "r-0190"
+    "r-0190",
+    "r-0222"
   ],
   "related": {
     "citedBy": [
       {
         "@id": "https://earthlyhours.com/id/r-0190/",
         "id": "r-0190",
+        "name": "“Weather Lore”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0222/",
+        "id": "r-0222",
         "name": "“Weather Lore”"
       }
     ]

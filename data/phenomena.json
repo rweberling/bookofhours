@@ -357,5 +357,33 @@
         "url": "https://www.ncei.noaa.gov/news/when-expect-coldest-day-year"
       }
     }
+  },
+  {
+    "id": "ph-0030",
+    "name": "The Seed Catalogue",
+    "latin": "Novelties in Flower Seeds",
+    "wikidata": null,
+    "hashtags": ["seedcatalogue", "gardening", "seeds"],
+    "gloss": {
+      "text": "The heading of Hovey &amp; Co.’s catalogue for 1885. The Boston seedsmen, established in 1835, dated its letter to their customers January, when the gardener’s year begins on paper.",
+      "source": {
+        "label": "<em>Hoveys’ Illustrated Guide and Seed Catalogue</em> (1885)",
+        "url": "https://archive.org/details/hoveysillustrate1885hove/page/n23/mode/1up"
+      }
+    }
+  },
+  {
+    "id": "ph-0031",
+    "name": "Janiveer",
+    "latin": "As the day lengthens, so the cold strengthens",
+    "wikidata": null,
+    "hashtags": ["january", "weatherlore", "proverbs"],
+    "gloss": {
+      "text": "<em>Janiveer</em> is an old form of January, kept in the sayings: “The blackest month in all the year / Is the month of Janiveer.” The second name is another of them: after the solstice the light returns before the warmth does.",
+      "source": {
+        "label": "Inwards, <em>Weather Lore</em> (1893), pp. 10–11",
+        "url": "https://archive.org/details/cu31924002969099/page/n27/mode/1up"
+      }
+    }
   }
 ]

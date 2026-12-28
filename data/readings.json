@@ -5391,5 +5391,122 @@
       "weather": ["cold", "wind"],
       "seasons": ["winter"]
     }
+  },
+  {
+    "id": "r-0220",
+    "shownIn": "days",
+    "text": "<p>On the return of another season, we have the pleasure to present our friends and customers with our Annual Catalogue and Price List of Seeds and Garden Requisites for 1885. Thankful for past favors and an increasing patronage, we shall endeavor to maintain the confidence of our customers and the public, in the reliable character of the seeds we sell, and trust to be favored with a continuance of their kind orders. […] Of Novelties, we pride ourselves upon being the first to possess everything new, rare, or choice, and only refer to our list as evidence of this.</p>",
+    "citation": {
+      "display": "Hovey &amp; Co., “To Purchasers of Seeds,” January 1885, from <a href=\"https://archive.org/details/hoveysillustrate1885hove/page/n22/mode/1up\" target=\"_blank\"><em>Hoveys’ Illustrated Guide and Seed Catalogue</em></a> (1885), p. 1",
+      "bibliography": "Hovey &amp; Co. “To Purchasers of Seeds.” <em>Hoveys’ Illustrated Guide and Seed Catalogue</em>, Hovey &amp; Co., 1885, p. 1.",
+      "title": "Hoveys’ Illustrated Guide and Seed Catalogue",
+      "written": "1885",
+      "locator": {
+        "page": "1",
+        "url": "https://archive.org/details/hoveysillustrate1885hove/page/n22/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0298"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0030",
+          "basis": "grounded",
+          "note": "Hovey's of Boston open the 1885 seed list, dated January."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0221",
+    "shownIn": "days",
+    "text": "<p>For to give a description of a bush so commonly known is needless. […] The berries are not ripe the first year, but continue green two Summers and one Winter before they are ripe; at which time they are all of a black colour, and therefore you shall always find upon the bush green berries; the berries are ripe about the fall of the leaf.</p><p>This admirable solar shrub is scarce to be paralleled for its virtues.</p>",
+    "citation": {
+      "display": "Nicholas Culpeper, “Juniper Bush,” from <a href=\"https://archive.org/details/completeherbalto00culprich/page/n131/mode/1up\" target=\"_blank\"><em>The Complete Herbal</em></a> (1653; this edition 1835), p. 100",
+      "bibliography": "Culpeper, Nicholas. “Juniper Bush.” <em>The Complete Herbal</em>, Thomas Kelly, 1835, p. 100.",
+      "title": "The Complete Herbal",
+      "written": "1653",
+      "locator": {
+        "page": "100",
+        "url": "https://archive.org/details/completeherbalto00culprich/page/n131/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0299"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0060",
+          "basis": "grounded",
+          "note": "Culpeper on the juniper's berries, green through two summers and a winter."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0222",
+    "shownIn": "days",
+    "text": "January flowers do not swell the granary.—<em>Spanish</em>.<br><br>January blossoms fill no man’s cellar.—<em>Portuguese</em>.<br><br>[…]<br><br>As the day lengthens,<br>So the cold strengthens.<br><br>A kindly, good Janiveer<br>Freezeth the pot by the fire.—<em>Tusser</em>.<br><br>Jack Frost in Janiveer<br>Nips the nose of the nascent year.",
+    "citation": {
+      "display": "Richard Inwards, compiler, “Times and Seasons,” from <a href=\"https://archive.org/details/cu31924002969099/page/n27/mode/1up\" target=\"_blank\"><em>Weather Lore</em></a> (1893), pp. 10–11",
+      "bibliography": "Inwards, Richard, compiler. <em>Weather Lore: A Collection of Proverbs, Sayings, and Rules Concerning the Weather</em>. Elliot Stock, 1893, pp. 10–11.",
+      "title": "Weather Lore",
+      "written": "1893",
+      "locator": {
+        "page": "10–11",
+        "url": "https://archive.org/details/cu31924002969099/page/n27/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0265"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": [
+        {
+          "id": "ph-0031",
+          "basis": "grounded",
+          "note": "The old sayings for January, the cold strengthening as the days lengthen."
+        }
+      ]
+    },
+    "display": { "verse": true }
+  },
+  {
+    "id": "r-0223",
+    "shownIn": "days",
+    "text": "<p>Old tradition, in many countries, attests that the Tremellas are Fairy bread, and T. albida the choicest baking. Pretty, indeed, must have been the feasts when piles of such purity filled the board, and the brilliant Pezizae were wassail cups.</p><p>They are better suited to Fairy appetites than to those of mortals; being watery their nutritive value is small. Nevertheless they have dainty flavor. […] Very common as an apparent exudation from sticks, branches and rails. It can usually be collected in quantity from June until far into the winter. It can be found in every month in the year.</p>",
+    "citation": {
+      "display": "Charles McIlvaine, from <a href=\"https://archive.org/details/b28130194/page/n698/mode/1up\" target=\"_blank\"><em>Toadstools, Mushrooms, Fungi, Edible and Poisonous</em></a> (1900), pp. 529, 531",
+      "bibliography": "McIlvaine, Charles, and Robert K. Macadam. <em>Toadstools, Mushrooms, Fungi, Edible and Poisonous: One Thousand American Fungi</em>. Bowen-Merrill, 1900, pp. 529, 531.",
+      "title": "Toadstools, Mushrooms, Fungi, Edible and Poisonous",
+      "written": "1900",
+      "locator": {
+        "page": "529, 531",
+        "url": "https://archive.org/details/b28130194/page/n698/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0300"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0061",
+          "basis": "grounded",
+          "note": "McIlvaine on the tremellas, fairy bread, found in every month of the year."
+        }
+      ]
+    }
   }
 ]

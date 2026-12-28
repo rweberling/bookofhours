@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0298/",
+  "id": "e-0298",
+  "type": "book",
+  "title": "Hoveys’ Illustrated Guide and Seed Catalogue",
+  "contributors": [
+    {
+      "id": "a-hovey-and-co",
+      "name": "Hovey & Co.",
+      "role": "author"
+    }
+  ],
+  "publisher": "Hovey & Co.",
+  "issued": "1885",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "hoveysillustrate1885hove"
+  },
+  "citedBy": [
+    "r-0220",
+    "i-0249"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0220/",
+        "id": "r-0220",
+        "name": "Hovey & Co., “Hoveys’ Illustrated Guide and Seed Catalogue”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0249/",
+        "id": "i-0249",
+        "name": "Hovey & Co., Novelties in Flower Seeds. 1885"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

@@ -1,0 +1,74 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0222/",
+  "id": "r-0222",
+  "shownIn": "days",
+  "text": "January flowers do not swell the granary.—<em>Spanish</em>.<br><br>January blossoms fill no man’s cellar.—<em>Portuguese</em>.<br><br>[…]<br><br>As the day lengthens,<br>So the cold strengthens.<br><br>A kindly, good Janiveer<br>Freezeth the pot by the fire.—<em>Tusser</em>.<br><br>Jack Frost in Janiveer<br>Nips the nose of the nascent year.",
+  "citation": {
+    "display": "Richard Inwards, compiler, “Times and Seasons,” from <a href=\"https://archive.org/details/cu31924002969099/page/n27/mode/1up\" target=\"_blank\"><em>Weather Lore</em></a> (1893), pp. 10–11",
+    "bibliography": "Inwards, Richard, compiler. <em>Weather Lore: A Collection of Proverbs, Sayings, and Rules Concerning the Weather</em>. Elliot Stock, 1893, pp. 10–11.",
+    "title": "Weather Lore",
+    "written": "1893",
+    "locator": {
+      "page": "10–11",
+      "url": "https://archive.org/details/cu31924002969099/page/n27/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0265",
+      "type": "book",
+      "title": "Weather Lore",
+      "contributors": [
+        {
+          "id": "a-richard-inwards",
+          "name": "Richard Inwards",
+          "role": "compiler",
+          "wikidata": "Q20643776"
+        }
+      ],
+      "publisher": "Elliot Stock",
+      "issued": "1893",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "cu31924002969099",
+        "oclc": "1137037",
+        "openlibrary": "OL24168724M"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0031",
+        "basis": "grounded",
+        "note": "The old sayings for January, the cold strengthening as the days lengthen."
+      }
+    ]
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0031/",
+        "id": "ph-0031",
+        "name": "Janiveer",
+        "scientific": "As the day lengthens, so the cold strengthens"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0265/",
+      "id": "e-0265",
+      "name": "Weather Lore"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

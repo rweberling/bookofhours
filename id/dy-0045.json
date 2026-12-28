@@ -1,0 +1,34 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0045/",
+  "id": "dy-0045",
+  "date": "01-08",
+  "subject": "sp-0057",
+  "reading": "r-0212",
+  "image": "i-0241",
+  "related": {
+    "url": "https://earthlyhours.com/days/01-08/",
+    "week": 3,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/sp-0057/",
+      "id": "sp-0057",
+      "name": "Black Knot",
+      "scientific": "Apiosporina morbosa",
+      "wikidata": "Q5272287"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0212/",
+      "id": "r-0212",
+      "name": "John Craig, “Black Knot of the Plum and Cherry”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0241/",
+      "id": "i-0241",
+      "name": "Byron D. Halsted, Black knot on a young plum branch (Fig. 1)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

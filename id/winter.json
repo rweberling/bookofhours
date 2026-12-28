@@ -24,6 +24,7 @@
     "sp-0053",
     "ph-0023",
     "sp-0055",
+    "sp-0057",
     "ph-0024",
     "sp-0054",
     "sp-0001",
@@ -150,6 +151,13 @@
         "name": "Rock Polypody",
         "scientific": "Polypodium virginianum",
         "wikidata": "Q3007914"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0057/",
+        "id": "sp-0057",
+        "name": "Black Knot",
+        "scientific": "Apiosporina morbosa",
+        "wikidata": "Q5272287"
       },
       {
         "@id": "https://earthlyhours.com/id/ph-0024/",

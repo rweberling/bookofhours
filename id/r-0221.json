@@ -1,0 +1,69 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0221/",
+  "id": "r-0221",
+  "shownIn": "days",
+  "text": "<p>For to give a description of a bush so commonly known is needless. […] The berries are not ripe the first year, but continue green two Summers and one Winter before they are ripe; at which time they are all of a black colour, and therefore you shall always find upon the bush green berries; the berries are ripe about the fall of the leaf.</p><p>This admirable solar shrub is scarce to be paralleled for its virtues.</p>",
+  "citation": {
+    "display": "Nicholas Culpeper, “Juniper Bush,” from <a href=\"https://archive.org/details/completeherbalto00culprich/page/n131/mode/1up\" target=\"_blank\"><em>The Complete Herbal</em></a> (1653; this edition 1835), p. 100",
+    "bibliography": "Culpeper, Nicholas. “Juniper Bush.” <em>The Complete Herbal</em>, Thomas Kelly, 1835, p. 100.",
+    "title": "The Complete Herbal",
+    "written": "1653",
+    "locator": {
+      "page": "100",
+      "url": "https://archive.org/details/completeherbalto00culprich/page/n131/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0299",
+      "type": "book",
+      "title": "The Complete Herbal",
+      "contributors": [
+        {
+          "id": "a-nicholas-culpeper",
+          "name": "Nicholas Culpeper",
+          "role": "author"
+        }
+      ],
+      "publisher": "Thomas Kelly",
+      "issued": "1835",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "completeherbalto00culprich"
+      },
+      "original-date": "1653"
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0060",
+        "basis": "grounded",
+        "note": "Culpeper on the juniper's berries, green through two summers and a winter."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0060/",
+        "id": "sp-0060",
+        "name": "Common Juniper",
+        "scientific": "Juniperus communis"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0299/",
+      "id": "e-0299",
+      "name": "The Complete Herbal"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}
