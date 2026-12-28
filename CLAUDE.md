@@ -301,17 +301,22 @@ Read `data/README.md` first: it explains every file and field. The essentials:
 - The Hours frame crops every image to 4:3; the lightbox shows it whole.
 - `editions.html`, "Keep the Book" (Ryan, 22 December 2026; the address
   printed in the editions), is the one page for every way to take the
-  book away or support it, in three ways: Keep the year (the $5
-  calendar, `#calendar`; Ryan: the calendar is the paid tier for now),
-  Own a part of it (postcards, `#postcards`; the editions, `#editions`)
-  and Read free (the letters, the feeds, `#letters-and-feeds`, and Add to
-  Home Screen, `#install-btn`, which nav.js words for the device). The
-  Catalogue's gallery is its head; `catalogue.html` forwards there. The
-  DFOS supporter line stays at the foot (`#support`) until the annual
-  bundle Ryan is moving toward takes its place. New offerings go there,
-  not in new menu items. `calendar.html` is the calendar's own page
-  (earthlyhours.com/calendar, with a link card), sold there through the
-  Stripe payment link; DFOS stays offered too.
+  book away or support it, arranged by the year since 27 December 2026:
+  Every day (the $5 calendar, `#calendar`, paid once, so never "a year"
+  or "renews"; Ryan: the calendar is the paid tier for now), then the
+  turnings, each offering at its own (the winter solstice postcards,
+  `#postcards`; a turning with nothing yet stands in one row by name,
+  date and line alone, with nothing promised), the editions
+  (`#editions`), and Always free (the letters, the feeds,
+  `#letters-and-feeds`, and Add to Home Screen, `#install-btn`, which
+  nav.js words for the device). A later year's postcard set takes its
+  turning's card, the earlier ones a line each under it.
+  `catalogue.html` forwards there. The DFOS supporter line stays at the
+  foot (`#support`) until the annual bundle Ryan is moving toward takes
+  its place. New offerings go there, not in new menu items.
+  `calendar.html` is the calendar's own page (earthlyhours.com/calendar,
+  with a link card), sold there through the Stripe payment link; DFOS
+  stays offered too.
 - "keep this page" (`keep.js`) is on the Hours, Weather and Seasons
   pages (and the post pages). It opens a pane, made by `keep.js`, with
   the page drawn as a card on a canvas (wide 1200×630 or tall
