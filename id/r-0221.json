@@ -60,7 +60,20 @@
       "@id": "https://earthlyhours.com/id/e-0299/",
       "id": "e-0299",
       "name": "The Complete Herbal"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0053/",
+      "id": "dy-0053",
+      "date": "01-09",
+      "url": "https://earthlyhours.com/days/01-09/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0250/",
+        "id": "i-0250",
+        "name": "Eugène Bléry, The Juniper Tree, Fontainebleau"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918",

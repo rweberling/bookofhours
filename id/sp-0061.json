@@ -22,6 +22,21 @@
     "i-0252"
   ],
   "related": {
+    "seasons": [
+      {
+        "@id": "https://earthlyhours.com/id/winter/",
+        "id": "winter",
+        "name": "Winter"
+      }
+    ],
+    "days": [
+      {
+        "@id": "https://earthlyhours.com/id/dy-0055/",
+        "id": "dy-0055",
+        "date": "01-14",
+        "url": "https://earthlyhours.com/days/01-14/"
+      }
+    ],
     "records": [
       {
         "@id": "https://earthlyhours.com/id/r-0223/",
@@ -31,7 +46,7 @@
       {
         "@id": "https://earthlyhours.com/id/i-0252/",
         "id": "i-0252",
-        "name": "Charles McIlvaine, Tremella mesenterica (Plate CXLIV)"
+        "name": "Val. W. Starnes, Tremella mesenterica (Plate CXLIV)"
       }
     ]
   },
