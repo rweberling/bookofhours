@@ -250,6 +250,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   week opens with its essay, on its first day (Ryan, 29 December 2026).
   The four seasons' names stand under the title, this one marked, and
   again at the foot (Ryan, 29 December 2026).
+  "The Current Season" shows under the title only on the season it is, by
+  the reader's date; the others give their dates alone.
   `seasons/` goes on to the season it is now (by the reader's date), and
   is the menu's link; each day's line is `#d-MM-DD`, where
   `seasons.html?day=` sends a day with no card. Not Wander: Wander

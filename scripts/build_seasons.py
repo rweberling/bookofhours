@@ -136,6 +136,8 @@ TODAY = """<script>
   var k = String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   var li = document.querySelector('.kalendar li[data-day="' + k + '"]');
   if (li) li.setAttribute('aria-current', 'date');
+  // Only the season it is now is called the current one (Ryan, 29 December 2026).
+  if (li || (k === '02-29' && document.getElementById('d-02-28'))) document.getElementById('kal-now').hidden = false;
   var emblem = document.getElementById('kal-emblem');
   if (emblem && typeof SEASON_EMBLEMS !== 'undefined') emblem.innerHTML = SEASON_EMBLEMS['%s'] || '';
 })();
@@ -146,7 +148,7 @@ TODAY = """<script>
 def render(template, season, ctx):
     url = f'{SITE}/seasons/{season}/'
     span, article = body(season, ctx)
-    title = f'{LABEL[season]}: The Current Season'
+    title = LABEL[season]
     description = (f'{LABEL[season]} in The Earthly Book of Hours, {span}: a species or phenomenon for '
                    'each day, with a historical image and a reading, and each week’s essay.')
     t = template
@@ -159,7 +161,9 @@ def render(template, season, ctx):
     t = replace_once(t, r'<title>[^<]*</title>', f'<title>{esc(title)} — The Earthly Book of Hours</title>')
     t = replace_once(t, r'<p class="page-kicker">[^<]*</p>', '<p class="page-kicker">The Seasons</p>')
     t = replace_once(t, r'<h1 class="page-title">[^<]*</h1>', f'<h1 class="page-title">{LABEL[season]}</h1>')
-    t = replace_once(t, r'<p class="page-subtitle">[^<]*</p>', f'<p class="page-subtitle">The Current Season ✦ {span}</p>')
+    # "The Current Season" only on the season it is: TODAY shows it.
+    subtitle = f'<p class="page-subtitle"><span id="kal-now" hidden>The Current Season ✦ </span>{span}</p>'
+    t = replace_once(t, r'<p class="page-subtitle">[^<]*</p>', subtitle)
     t = replace_once(t, r'<article class="content-block">.*?</article>', article, re.S)
     t = replace_once(t, r'<div class="turn-the-page visible incipit-onward">.*?</div>',
                      '<div class="turn-the-page visible incipit-onward"><span class="ttp-bracket">[</span>'
@@ -172,7 +176,6 @@ def render(template, season, ctx):
         f'<span aria-current="page">{LABEL[k]}</span>' if k == season else f'<a href="/seasons/{k}/">{LABEL[k]}</a>'
         for k in ORDER)
     t = replace_once(t, r'<p class="incipit-rooms">.*?</p>', f'<p class="incipit-rooms">{rooms}</p>', re.S)
-    subtitle = f'<p class="page-subtitle">The Current Season ✦ {span}</p>'
     t = replace_once(t, re.escape(subtitle), f'{subtitle}\n    <nav class="incipit-rooms kal-seasons" aria-label="The four seasons">{rooms}</nav>')
     # The menu: this page is The Current Season, not the Incipit.
     t = replace_once(t, r'<a class="active" href="seasons-incipit.html">', '<a href="seasons-incipit.html">')

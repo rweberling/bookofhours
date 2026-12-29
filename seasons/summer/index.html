@@ -73,7 +73,7 @@
 <meta name="description" content="Summer in The Earthly Book of Hours, June 21 – September 19: a species or phenomenon for each day, with a historical image and a reading, and each week’s essay.">
 <meta name="application-name" content="The Earthly Book of Hours">
 <meta name="author" content="Ryan Weberling">
-<meta property="og:title" content="Summer: The Current Season — The Earthly Book of Hours">
+<meta property="og:title" content="Summer — The Earthly Book of Hours">
 <meta property="og:description" content="Summer in The Earthly Book of Hours, June 21 – September 19: a species or phenomenon for each day, with a historical image and a reading, and each week’s essay.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Earthly Book of Hours">
@@ -84,7 +84,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://earthlyhours.com/seasons/summer/">
 <link rel="canonical" href="https://earthlyhours.com/seasons/summer/">
-<title>Summer: The Current Season — The Earthly Book of Hours</title>
+<title>Summer — The Earthly Book of Hours</title>
 <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
@@ -135,7 +135,7 @@
 
   <p class="page-kicker">The Seasons</p>
   <h1 class="page-title">Summer</h1>
-  <p class="page-subtitle">The Current Season ✦ June 21 – September 19</p>
+  <p class="page-subtitle"><span id="kal-now" hidden>The Current Season ✦ </span>June 21 – September 19</p>
     <nav class="incipit-rooms kal-seasons" aria-label="The four seasons"><a href="/seasons/winter/">Winter</a><span class="sep" aria-hidden="true">✦</span><a href="/seasons/spring/">Spring</a><span class="sep" aria-hidden="true">✦</span><span aria-current="page">Summer</span><span class="sep" aria-hidden="true">✦</span><a href="/seasons/autumn/">Autumn</a></nav>
 
   <article class="content-block kalendar">
@@ -213,6 +213,8 @@
   var k = String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   var li = document.querySelector('.kalendar li[data-day="' + k + '"]');
   if (li) li.setAttribute('aria-current', 'date');
+  // Only the season it is now is called the current one (Ryan, 29 December 2026).
+  if (li || (k === '02-29' && document.getElementById('d-02-28'))) document.getElementById('kal-now').hidden = false;
   var emblem = document.getElementById('kal-emblem');
   if (emblem && typeof SEASON_EMBLEMS !== 'undefined') emblem.innerHTML = SEASON_EMBLEMS['summer'] || '';
 })();
