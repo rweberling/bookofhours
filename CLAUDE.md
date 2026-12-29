@@ -639,7 +639,10 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   logs, almanacs, patents, instructions, records, the sea-ice bulletin),
   experimental poetry and nonfiction, philosophy. Tilt each week
   slightly more toward plants than animals (trees, shrubs, mosses,
-  lichens, fungi, seeds and fruit; Ryan, 28 November 2026). Each week's
+  lichens, fungi, seeds and fruit; Ryan, 28 November 2026). Bring in more
+  geology and landforms too (Ryan, 29 December 2026): bedrock, boulders,
+  drumlins, bogs, barrier beaches, frost and ice at work on the ground; at
+  least one in most weeks' ten. Each week's
   ten also includes at least one piece of philosophy in the public domain
   or under Creative Commons (older translations count), and at least one
   piece of contemporary science or art that can be used freely: US federal
