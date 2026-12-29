@@ -39,17 +39,6 @@ URL:https://earthlyhours.com/days/01-02/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:essay-ahead-20270103@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270103
-SUMMARY:Lectio Terra: Perihelion
-DESCRIPTION:This week's Lectio Terra essay: Perihelion. It comes out on thi
- s day and takes this place in the calendar once it is published.\n\nIts da
- y: https://earthlyhours.com/days/01-03/?utm_source=calendar
-URL:https://earthlyhours.com/days/01-03/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dy-0040@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -1768,6 +1757,23 @@ DESCRIPTION:Blizzard Warning\n\n“...A DANGEROUS WINTER STORM APPROACHING
  LL COMBINE…”\n\nWords: National Weather Service\, 2010 · Image: 2010\
  n\nRead the day: https://earthlyhours.com/days/12-26/?utm_source=calendar
 URL:https://earthlyhours.com/days/12-26/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lt-0040@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261227
+RRULE:FREQ=YEARLY
+SUMMARY:Lectio Terra: Eastern White Pine
+DESCRIPTION:Pinus strobus\n\nBrushing past the soft needles of a white pine
+  is one of my favorite deep-winter sensations. But it’s an encounter tha
+ t also elicits a shadow in my mind. More than 99% of the original forests 
+ in New…\n\nWith Susan Stewart\, Galway Kinnell\, Wilson Flagg\, James Ru
+ ssell Lowell\, Jean-Louis-Auguste Loiseleur-Deslongchamps.\n\nRead the ess
+ ay: https://earthlyhours.com/lectio-terra/eastern-white-pine/?utm_source=c
+ alendar
+URL:https://earthlyhours.com/lectio-terra/eastern-white-pine/?utm_source=ca
+ lendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
