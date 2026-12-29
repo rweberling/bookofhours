@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-28 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-29 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,33 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Oak bullet galls: antique entomology plate, 1909</title>
+    <link>https://earthlyhours.com/days/12-29/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0225/#2026</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Pen drawings of round galls on bare oak twigs, some cut open to show the gall wasp’s cell inside, from a 1909 study of gall wasps.
+
+December 29 in The Earthly Book of Hours, a day-by-day year of nature, art and words: see the full image and the reading that goes with it.
+
+E. L. Beutenmüller, Galls of Holcaspis, plate VII of William Beutenmüller, “The Species of Holcaspis and Their Galls” (1909): figs. 1–3, upper left, are the bullet galls on white oak</description>
+    <enclosure url="https://earthlyhours.com/images/days_beutenmuller_galls_of_holcaspis.jpg" length="1297866" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_beutenmuller_galls_of_holcaspis.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Geologic map of the United States: the USGS National Geologic Map Database</title>
+    <link>https://earthlyhours.com/lectio-terra/cambridge-argillite/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0066/#2026</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 -0500</pubDate>
+    <description>A patchwork of bright colours across the United States, each colour a different kind of bedrock.
+
+From “Lectio Terra: Cambridge Argillite” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+Screenshot from The National Geologic Map Database (U.S. Department of the Interior and the U.S. Geological Survey).</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/196307082.week-20-cambridge-argillite-ludwig-4-8d3fa41dd229.jpg" length="1273158" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/196307082.week-20-cambridge-argillite-ludwig-4-8d3fa41dd229.jpg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Hop-hornbeam wood specimens: real wood slices in an antique book, 1888</title>
     <link>https://earthlyhours.com/days/12-28/</link>
