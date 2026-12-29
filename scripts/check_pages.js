@@ -174,15 +174,22 @@ const load = name => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${name}
   }
 
   // The Current Season (scripts/build_seasons.py): each season's page opens
-  // without script errors and lists its weeks' days; /seasons/ goes on to one.
+  // without script errors and lists its weeks' days, every week's essay at its head; between them the
+  // four list every day of the year once; /seasons/ goes on to one.
   if (!wanted.length) {
+    const listed = [];
     for (const season of ['winter', 'spring', 'summer', 'autumn']) {
       const {page, errors} = await open(`/seasons/${season}/`);
       errors.forEach(e => fail(`seasons/${season}`, `script error: ${e}`));
-      const n = await page.evaluate(() => document.querySelectorAll('.kalendar .kal-day').length);
-      if (n < 91) fail(`seasons/${season}`, `${n} days listed, not 91 or more`);
+      const {days, below} = await page.evaluate(() => ({
+        days: [...document.querySelectorAll('.kalendar .kal-day')].map(li => li.dataset.day),
+        below: [...document.querySelectorAll('.kalendar .kal-day:not(.red-letter) ~ .red-letter')].map(li => li.dataset.day),
+      }));
+      listed.push(...days);
+      if (below.length) fail(`seasons/${season}`, `essay(s) not at the head of the week: ${below.join(', ')}`);
       await page.close();
     }
+    if (listed.length !== 365 || new Set(listed).size !== 365) fail('seasons', `${listed.length} days listed (${new Set(listed).size} different), not 365`);
     const {page} = await open('/seasons/');
     if (!/^\/seasons\/(winter|spring|summer|autumn)\/$/.test(new URL(page.url()).pathname)) fail('/seasons/', `went to ${page.url()}`);
     await page.close();

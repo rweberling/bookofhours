@@ -246,7 +246,12 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   Boston), then its 13 weeks, a line a day (date, subject and second
   name, linked to its page; the essays, published or coming, in red; the
   months in red blackletter where they turn; days not yet written left
-  empty), today marked in the browser with a gold star and band.
+  empty), today marked in the browser with a gold star and band. Each
+  week opens with its essay (Ryan, 29 December 2026): one kept on the eve
+  of its week stands at the head of that week, not the foot of the one
+  before, and the week's dates on this page run from it ("Week 4 ·
+  January 10–16"; the day pages keep the fixed week, 11–17); one that
+  came out later in its week stands first too, its date in words.
   `seasons/` goes on to the season it is now (by the reader's date), and
   is the menu's link; each day's line is `#d-MM-DD`, where
   `seasons.html?day=` sends a day with no card. Not Wander: Wander

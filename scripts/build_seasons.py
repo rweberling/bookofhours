@@ -7,9 +7,14 @@ Usage:
 
 Each season's page is set out as a calendar page in a book of hours
 (Ryan, 22 December 2026, from the site audit): the season's name, its
-turning points, then its thirteen weeks, a line for every day: the date,
-the day's subject with its second name (a link to the day's page), and in
-red the week's essays, published or coming; the months named in red where
+turning points, then its thirteen weeks, each opening with its essay in
+red, published or coming, and then a line for every day: the date and the
+day's subject with its second name (a link to the day's page). An essay
+kept on the eve of its week (a Sunday; scripts/weeks.py) stands at the head
+of the week it opens, not the foot of the one before, and the week's dates
+here run from it; one that came out later in its week, as most of the first
+cycle's did, still stands first, its date in words (Ryan, 29 December
+2026). The months are named in red where
 they turn; days not yet written left as an empty line, so the page shows
 how far the year is written. Today is marked in the browser (a gold star
 and a faint band), since the page itself doesn't change from day to day.
@@ -32,7 +37,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 from build_days import context, esc, range_words  # noqa: E402
 from build_lectio_pages import replace_once, rootify, subject_name  # noqa: E402
-from weeks import MONTHS, coming_week, essay_day, essay_week, parse, season_of_week, week_days, week_of  # noqa: E402
+from weeks import MONTHS, before_week, coming_week, essay_day, essay_week, season_of_week, week_days  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
 TEMPLATE = ROOT / 'seasons-incipit.html'
@@ -71,17 +76,34 @@ def words(k):
     return f'{MONTHS[m - 1]} {d}'
 
 
-def whose(k, week):
-    """"the week's", or, for an essay that opens the next week from its
-    last day (weeks.essay_week), "Week 3's"."""
-    return 'the week’s' if week_of(*parse(k)) == week else f'Week {week}’s'
+def essay_weeks(ctx):
+    """The week each essay heads, by its day, published or coming."""
+    weeks = {k: coming_week(k) for k in (ctx['ahead'] or {}) if k not in ctx['by_date']}
+    for e in ctx['essays']:
+        if essay_day(e) not in ctx['by_date']:
+            weeks[essay_day(e)] = essay_week(e)
+    return weeks
 
 
-def day_line(k, ctx, essays, notes):
+def lines_of(week, heads):
+    """A week's lines: its essays' days, its other days, and the dates it
+    is headed with, which open on its essay's day when that is the eve."""
+    own = [key(m, d) for m, d in week_days(week)]
+    first = [k for k, w in heads.items() if w == week]
+    days = [k for k in own if k not in heads]
+    eve = [k for k in first if k not in own and before_week(k, week)]
+    given = [k for k in own if heads.get(k, week) != week and before_week(k, heads[k])]
+    return first, days, eve + [k for k in own if k not in given]
+
+
+def day_line(k, ctx, essays, notes, late=False):
+    """One line; `late`, an essay standing before earlier days of its week,
+    so its date is given in words and not in the column of dates."""
     card = ctx['by_date'].get(k)
     essay = essays.get(k)
     ahead = (ctx['ahead'] or {})
     note = f'<span class="kal-turn">{esc(notes[k])}</span>' if k in notes else ''
+    when = f', {words(k)}'.replace(f' {int(k[3:])}', f'&nbsp;{int(k[3:])}') if late else ''
     if card:
         s = ctx['subjects'].get(card['subject']) or {}
         second = s.get('scientific') or s.get('latin') or ''
@@ -90,16 +112,16 @@ def day_line(k, ctx, essays, notes):
         cls = 'kal-day'
     elif essay:
         name = subject_name(essay, ctx['subjects'].get(essay.get('subject')))
-        what = f'<a href="/{essay["page"]}">{esc(name)}</a><span class="kal-kind">{whose(k, essay_week(essay))} essay</span>'
+        what = f'<a href="/{essay["page"]}">{esc(name)}</a><span class="kal-kind">the week’s essay{when}</span>'
         cls = 'kal-day red-letter'
     elif k in ahead:
-        what = (f'<a href="/days/{k}/">{esc(ahead[k] or "This week’s essay")}</a>'
-                f'<span class="kal-kind">{whose(k, coming_week(k))} essay, coming</span>')
+        what = (f'<a href="/days/{k}/">{esc(ahead[k] or "The week’s essay")}</a>'
+                f'<span class="kal-kind">{"the week’s essay, " if ahead[k] else ""}coming{when}</span>')
         cls = 'kal-day red-letter'
     else:
         what = '<span class="kal-blank"></span><span class="visually-hidden">not yet written</span>'
         cls = 'kal-day kal-empty'
-    d = int(k[3:])
+    d = '' if late else int(k[3:])
     return f'<li class="{cls}" id="d-{k}" data-day="{k}"><span class="kal-date">{d}</span><span class="kal-what">{what}{note}</span></li>'
 
 
@@ -108,16 +130,21 @@ def body(season, ctx):
     for e in ctx['essays']:
         essays.setdefault(essay_day(e), e)
     notes = {k: text for k, _, text in sum(TURNINGS.values(), []) if text}
+    heads = essay_weeks(ctx)
     weeks, month, first, last = [], None, None, None
     for n in weeks_of(season):
-        keys = [key(m, d) for m, d in week_days(n)]
+        opening, days, keys = lines_of(n, heads)
         first, last = first or keys[0], keys[-1]
+        # An essay with days of its week before it leads them all the same.
+        late = [k for k in opening if k != keys[0]]
         rows = []
-        for k in keys:
+        for k in [k for k in opening if k == keys[0]] + days:
             m = int(k[:2])
             if m != month:
                 rows.append(f'<li class="kal-month">{MONTHS[m - 1]}</li>')
                 month = m
+            rows += [day_line(e, ctx, essays, notes, late=True) for e in late]
+            late = []
             rows.append(day_line(k, ctx, essays, notes))
         weeks.append(f'<section class="kal-week" data-week="{n}"><h2 class="kal-week-head">Week {n}'
                      f'<span class="kal-range">{range_words(keys)}</span></h2>'
@@ -130,7 +157,7 @@ def body(season, ctx):
                   f'    <svg class="kal-emblem" id="kal-emblem" viewBox="0 0 24 24" fill="none" aria-hidden="true"></svg>\n'
                   f'    <p class="kal-turnings">{turnings}</p>\n'
                   f'    <p class="kal-intro">Thirteen weeks, from {words(first)} to {words(last)}: a species or phenomenon '
-                  f'for each day, and in red, each week’s essay. Days not yet written stand empty until they are.</p>\n'
+                  f'for each day, and at the head of each week, in red, its essay. Days not yet written stand empty until they are.</p>\n'
                   f'  </div>\n  {"".join(weeks)}\n</article>')
 
 
