@@ -39,28 +39,28 @@ URL:https://earthlyhours.com/days/01-02/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:essay-ahead-20270103@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270103
-SUMMARY:Lectio Terra: Perihelion
-DESCRIPTION:This week's Lectio Terra essay: Perihelion. It comes out on thi
- s day and takes this place in the calendar once it is published.\n\nIts da
- y: https://earthlyhours.com/days/01-03/?utm_source=calendar
-URL:https://earthlyhours.com/days/01-03/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dy-0040@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270104
+DTSTART;VALUE=DATE:20270103
 RRULE:FREQ=YEARLY
 SUMMARY:Purple Sandpiper
 DESCRIPTION:Calidris maritima\n\n“It is no longer “very abundant” in 
  Boston harbor\, as it was in Audubon’s day\, but small numbers still fre
  quent the outer ledges in winter. And it may be seen at that season on the
   rocky wave-washed…”\n\nWords: Edward Howe Forbush\, 1912 · Image: Jo
- seph Stubbs\, 1825\n\nRead the day: https://earthlyhours.com/days/01-04/?u
+ seph Stubbs\, 1825\n\nRead the day: https://earthlyhours.com/days/01-03/?u
  tm_source=calendar
+URL:https://earthlyhours.com/days/01-03/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:essay-ahead-20270103@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:Lectio Terra: Perihelion
+DESCRIPTION:This week's Lectio Terra essay: Perihelion. It opens the week a
+ nd takes this place in the calendar once it is published.\n\nIts day: http
+ s://earthlyhours.com/days/01-04/?utm_source=calendar
 URL:https://earthlyhours.com/days/01-04/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -140,28 +140,28 @@ URL:https://earthlyhours.com/days/01-09/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:essay-ahead-20270110@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270110
-SUMMARY:Lectio Terra: Snow Flea
-DESCRIPTION:This week's Lectio Terra essay: Snow Flea. It comes out on this
-  day and takes this place in the calendar once it is published.\n\nIts day
- : https://earthlyhours.com/days/01-10/?utm_source=calendar
-URL:https://earthlyhours.com/days/01-10/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dy-0042@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270111
+DTSTART;VALUE=DATE:20270110
 RRULE:FREQ=YEARLY
 SUMMARY:Plough Monday
 DESCRIPTION:The Fool Plough\n\n“‘Rude though it was\, the Plough proces
  sion threw a life into the dreary scenery of winter\, as it came winding a
  long the quiet rutted lanes\, on its way from one village to another\; for
   the ploughmen…”\n\nWords: A Lincolnshire correspondent\, 1863 · Imag
- e: 1863\n\nRead the day: https://earthlyhours.com/days/01-11/?utm_source=c
+ e: 1863\n\nRead the day: https://earthlyhours.com/days/01-10/?utm_source=c
  alendar
+URL:https://earthlyhours.com/days/01-10/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:essay-ahead-20270110@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:Lectio Terra: Snow Flea
+DESCRIPTION:This week's Lectio Terra essay: Snow Flea. It opens the week an
+ d takes this place in the calendar once it is published.\n\nIts day: https
+ ://earthlyhours.com/days/01-11/?utm_source=calendar
 URL:https://earthlyhours.com/days/01-11/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -213,64 +213,52 @@ END:VEVENT
 BEGIN:VEVENT
 UID:essay-ahead-20270117@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270117
+DTSTART;VALUE=DATE:20270118
 SUMMARY:Lectio Terra: Red Fox
-DESCRIPTION:This week's Lectio Terra essay: Red Fox. It comes out on this d
- ay and takes this place in the calendar once it is published.\n\nIts day: 
- https://earthlyhours.com/days/01-17/?utm_source=calendar
-URL:https://earthlyhours.com/days/01-17/?utm_source=calendar
+DESCRIPTION:This week's Lectio Terra essay: Red Fox. It opens the week and 
+ takes this place in the calendar once it is published.\n\nIts day: https:/
+ /earthlyhours.com/days/01-18/?utm_source=calendar
+URL:https://earthlyhours.com/days/01-18/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:essay-ahead-20270124@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270124
+DTSTART;VALUE=DATE:20270125
 SUMMARY:Lectio Terra: this week's essay
-DESCRIPTION:This week's Lectio Terra essay. It comes out on this day and ta
- kes this place in the calendar once it is published.\n\nIts day: https://e
- arthlyhours.com/days/01-24/?utm_source=calendar
-URL:https://earthlyhours.com/days/01-24/?utm_source=calendar
+DESCRIPTION:This week's Lectio Terra essay. It opens the week and takes thi
+ s place in the calendar once it is published.\n\nIts day: https://earthlyh
+ ours.com/days/01-25/?utm_source=calendar
+URL:https://earthlyhours.com/days/01-25/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:essay-ahead-20270131@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270131
+DTSTART;VALUE=DATE:20270201
 SUMMARY:Lectio Terra: this week's essay
-DESCRIPTION:This week's Lectio Terra essay. It comes out on this day and ta
- kes this place in the calendar once it is published.\n\nIts day: https://e
- arthlyhours.com/days/01-31/?utm_source=calendar
-URL:https://earthlyhours.com/days/01-31/?utm_source=calendar
+DESCRIPTION:This week's Lectio Terra essay. It opens the week and takes thi
+ s place in the calendar once it is published.\n\nIts day: https://earthlyh
+ ours.com/days/02-01/?utm_source=calendar
+URL:https://earthlyhours.com/days/02-01/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dy-0043@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270201
+DTSTART;VALUE=DATE:20270202
 RRULE:FREQ=YEARLY
 SUMMARY:Hemlock Woolly Adelgid
 DESCRIPTION:Adelges tsugae\n\nWords: Nathan P. Havill and Ligia C. Vieira a
  nd Scott M. Salom\, 2016 · Image: Nathan P. Havill\, 2016\n\nRead the day
- : https://earthlyhours.com/days/02-01/?utm_source=calendar
-URL:https://earthlyhours.com/days/02-01/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0001-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260227
-SUMMARY:Lectio Terra: Witch Hazel
-DESCRIPTION:Hamamelis virginiana\n\nTo any stray readers of this intermitte
- nt project\, which I am now calling by a new name:\n\nWith Friedrich Nietz
- sche\, William Hamilton Gibson.\n\nRead the essay: https://earthlyhours.co
- m/lectio-terra/witch-hazel/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/witch-hazel/?utm_source=calendar
+ : https://earthlyhours.com/days/02-02/?utm_source=calendar
+URL:https://earthlyhours.com/days/02-02/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0001@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270227
+DTSTART;VALUE=DATE:20260222
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Witch Hazel
 DESCRIPTION:Hamamelis virginiana\n\nTo any stray readers of this intermitte
@@ -281,24 +269,9 @@ URL:https://earthlyhours.com/lectio-terra/witch-hazel/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0002-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260306
-SUMMARY:Lectio Terra: American Robin
-DESCRIPTION:Turdus migratorius\n\nLast week were the first morning bird son
- gs that I have noticed\, riding quietly in the car with my partner after d
- ropping our kids at school. I didn’t know it at the time\, but that brig
- ht morning lay…\n\nWith Emily Dickinson\, Robert Ridgway.\n\nRead the es
- say: https://earthlyhours.com/lectio-terra/american-robin/?utm_source=cale
- ndar
-URL:https://earthlyhours.com/lectio-terra/american-robin/?utm_source=calend
- ar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0002@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270306
+DTSTART;VALUE=DATE:20260301
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: American Robin
 DESCRIPTION:Turdus migratorius\n\nLast week were the first morning bird son
@@ -309,26 +282,12 @@ DESCRIPTION:Turdus migratorius\n\nLast week were the first morning bird son
  ndar
 URL:https://earthlyhours.com/lectio-terra/american-robin/?utm_source=calend
  ar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0003-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260312
-SUMMARY:Lectio Terra: Sugar Maple
-DESCRIPTION:Acer saccharum\n\nWelcome to maple time\, if you live in my cor
- ner of North America. The sap of the sugar maple (Acer Saccharum) has been
-  flowing now in most places for several weeks\, and the sugar shacks are b
- usy…\n\nWith Annika Hansteen-Izora\, Walter H. Crockett\, E. Jones.\n\nR
- ead the essay: https://earthlyhours.com/lectio-terra/sugar-maple/?utm_sour
- ce=calendar
-URL:https://earthlyhours.com/lectio-terra/sugar-maple/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0003@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270312
+DTSTART;VALUE=DATE:20260308
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Sugar Maple
 DESCRIPTION:Acer saccharum\n\nWelcome to maple time\, if you live in my cor
@@ -341,22 +300,9 @@ URL:https://earthlyhours.com/lectio-terra/sugar-maple/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0004-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260320
-SUMMARY:Lectio Terra: Paper Birch
-DESCRIPTION:Betula papyrifera\n\nPaper birch (Betula papyrifera)\, also kno
- wn as canoe birch or American white birch\, is a mid-sized deciduous tree 
- native to northern North America. It can be found across the northern half
-  of the…\n\nWith Robert Frost\, Gifford Pinchot.\n\nRead the essay: http
- s://earthlyhours.com/lectio-terra/paper-birch/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/paper-birch/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0004@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270320
+DTSTART;VALUE=DATE:20260315
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Paper Birch
 DESCRIPTION:Betula papyrifera\n\nPaper birch (Betula papyrifera)\, also kno
@@ -365,24 +311,12 @@ DESCRIPTION:Betula papyrifera\n\nPaper birch (Betula papyrifera)\, also kno
   of the…\n\nWith Robert Frost\, Gifford Pinchot.\n\nRead the essay: http
  s://earthlyhours.com/lectio-terra/paper-birch/?utm_source=calendar
 URL:https://earthlyhours.com/lectio-terra/paper-birch/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0005-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260327
-SUMMARY:Lectio Terra: Rain Clouds
-DESCRIPTION:Nimbostratus praecipitatio\n\nIf you didn’t know that The Int
- ernational Cloud Atlas exists\, then you do now.\n\nWith Johann Wolfgang v
- on Goethe\, Jenny Odell.\n\nRead the essay: https://earthlyhours.com/lecti
- o-terra/rain-clouds/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/rain-clouds/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0005@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270327
+DTSTART;VALUE=DATE:20260322
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Rain Clouds
 DESCRIPTION:Nimbostratus praecipitatio\n\nIf you didn’t know that The Int
@@ -393,22 +327,9 @@ URL:https://earthlyhours.com/lectio-terra/rain-clouds/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0006-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260403
-SUMMARY:Lectio Terra: Dutch Crocus
-DESCRIPTION:Crocus vernus\n\nThe crocuses likely have already come and gone
- . They can return each spring almost too early\, before the snow melts\, b
- efore the robins return\, before the atmosphere warms (let alone the soil)
- . Here…\n\nWith Guillaume Barth\, William Herbert.\n\nRead the essay: ht
- tps://earthlyhours.com/lectio-terra/dutch-crocus/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/dutch-crocus/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0006@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270403
+DTSTART;VALUE=DATE:20260329
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Dutch Crocus
 DESCRIPTION:Crocus vernus\n\nThe crocuses likely have already come and gone
@@ -417,23 +338,12 @@ DESCRIPTION:Crocus vernus\n\nThe crocuses likely have already come and gone
  . Here…\n\nWith Guillaume Barth\, William Herbert.\n\nRead the essay: ht
  tps://earthlyhours.com/lectio-terra/dutch-crocus/?utm_source=calendar
 URL:https://earthlyhours.com/lectio-terra/dutch-crocus/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0007-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260410
-SUMMARY:Lectio Terra: Ostrich Fern
-DESCRIPTION:Matteuccia struthiopteris\n\nWhat IS existing?\n\nWith Martin H
- eidegger\, Douglas Houghton Campbell.\n\nRead the essay: https://earthlyho
- urs.com/lectio-terra/ostrich-fern/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/ostrich-fern/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0007@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270410
+DTSTART;VALUE=DATE:20260405
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Ostrich Fern
 DESCRIPTION:Matteuccia struthiopteris\n\nWhat IS existing?\n\nWith Martin H
@@ -443,24 +353,9 @@ URL:https://earthlyhours.com/lectio-terra/ostrich-fern/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0008-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260417
-SUMMARY:Lectio Terra: Eastern Cottontail
-DESCRIPTION:Sylvilagus floridanus\n\nFew creatures are more storied than th
- e rabbit and its cousin\, the hare. Their manifestations extend across the
-  globe\, ranging from cosmology and folklore (Nanabozho and Br’er Rabbit
- ) into…\n\nWith Zora Neale Hurston\, Ernest Thompson Seton.\n\nRead the 
- essay: https://earthlyhours.com/lectio-terra/eastern-cottontail/?utm_sourc
- e=calendar
-URL:https://earthlyhours.com/lectio-terra/eastern-cottontail/?utm_source=ca
- lendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0008@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270417
+DTSTART;VALUE=DATE:20260412
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Eastern Cottontail
 DESCRIPTION:Sylvilagus floridanus\n\nFew creatures are more storied than th
@@ -471,26 +366,12 @@ DESCRIPTION:Sylvilagus floridanus\n\nFew creatures are more storied than th
  e=calendar
 URL:https://earthlyhours.com/lectio-terra/eastern-cottontail/?utm_source=ca
  lendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0009-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260425
-SUMMARY:Lectio Terra: Great Mullein
-DESCRIPTION:Verbascum thapsus\n\nThis one’s a day late\; I had to catch u
- p on my day job and be an insomniac for a couple nights. Do you have any s
- uggested species or sources for me to include in future dispatches? Send m
- e an email.\n\nWith Ashia Ajani\, Hildegard von Bingen.\n\nRead the essay:
-  https://earthlyhours.com/lectio-terra/great-mullein/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/great-mullein/?utm_source=calenda
- r
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0009@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270425
+DTSTART;VALUE=DATE:20260419
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Great Mullein
 DESCRIPTION:Verbascum thapsus\n\nThis one’s a day late\; I had to catch u
@@ -503,22 +384,9 @@ URL:https://earthlyhours.com/lectio-terra/great-mullein/?utm_source=calenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0010-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260501
-SUMMARY:Lectio Terra: Sheet Moss
-DESCRIPTION:Hypnum imponens\n\nIf there’s a plant that reminds me of God\
- , it’s probably moss. Indeed\, the plant’s biology is as ornate and ra
- refied as any systematic theology. Ubiquitous and abundant but amorphously
-  changing…\n\nWith Hildegard von Bingen\, Michael Marder.\n\nRead the es
- say: https://earthlyhours.com/lectio-terra/sheet-moss/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/sheet-moss/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0010@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270501
+DTSTART;VALUE=DATE:20260426
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Sheet Moss
 DESCRIPTION:Hypnum imponens\n\nIf there’s a plant that reminds me of God\
@@ -527,25 +395,12 @@ DESCRIPTION:Hypnum imponens\n\nIf there’s a plant that reminds me of God\
   changing…\n\nWith Hildegard von Bingen\, Michael Marder.\n\nRead the es
  say: https://earthlyhours.com/lectio-terra/sheet-moss/?utm_source=calendar
 URL:https://earthlyhours.com/lectio-terra/sheet-moss/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0011-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260508
-SUMMARY:Lectio Terra: Cambridge Argillite
-DESCRIPTION:Argillita cantabrigiensis\n\nIt’s worth at least checking you
- r bedrock. You may find a surprising history beneath your feet.\n\nWith Lu
- dwig Wittgenstein\, The Dana Brothers.\n\nRead the essay: https://earthlyh
- ours.com/lectio-terra/cambridge-argillite/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/cambridge-argillite/?utm_source=c
- alendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0011@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270508
+DTSTART;VALUE=DATE:20260503
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Cambridge Argillite
 DESCRIPTION:Argillita cantabrigiensis\n\nIt’s worth at least checking you
@@ -557,22 +412,9 @@ URL:https://earthlyhours.com/lectio-terra/cambridge-argillite/?utm_source=c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0012-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260515
-SUMMARY:Lectio Terra: Common Lilac
-DESCRIPTION:Syringa vulgaris\n\nThe lilac—so pure\, so sweet\, so artific
- ial. Although only 20 to 25 species of lilacs exist in the wild\, more tha
- n 2\,000 named cultivars (according to the official International Lilac Re
- gistrar) have…\n\nWith Amy Lowell\, Ronald Firbank.\n\nRead the essay: h
- ttps://earthlyhours.com/lectio-terra/common-lilac/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/common-lilac/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0012@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270515
+DTSTART;VALUE=DATE:20260510
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Common Lilac
 DESCRIPTION:Syringa vulgaris\n\nThe lilac—so pure\, so sweet\, so artific
@@ -581,25 +423,12 @@ DESCRIPTION:Syringa vulgaris\n\nThe lilac—so pure\, so sweet\, so artific
  gistrar) have…\n\nWith Amy Lowell\, Ronald Firbank.\n\nRead the essay: h
  ttps://earthlyhours.com/lectio-terra/common-lilac/?utm_source=calendar
 URL:https://earthlyhours.com/lectio-terra/common-lilac/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0013-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260522
-SUMMARY:Lectio Terra: Living Soil
-DESCRIPTION:Mycobacterium vaccae\n\nThis week goes long on history and biol
- ogy—the latter not my forte. Bear with me as I venture into the science 
- of the small. The surprising story is worth it.\n\nWith Jenifer Wightman\,
-  Graham A.W. Rook.\n\nRead the essay: https://earthlyhours.com/lectio-terr
- a/living-soil/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/living-soil/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0013@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270522
+DTSTART;VALUE=DATE:20260517
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Living Soil
 DESCRIPTION:Mycobacterium vaccae\n\nThis week goes long on history and biol
@@ -611,22 +440,9 @@ URL:https://earthlyhours.com/lectio-terra/living-soil/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0014-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260529
-SUMMARY:Lectio Terra: Common Reed
-DESCRIPTION:Phragmites australis\n\nAre you looking for Rumi-related AI slo
- p? Well\, YouTube has it! (No links provided here.) Perhaps this is not su
- rprising. Since his introduction into English and Western European languag
- es during the…\n\nWith Rumi\, A.R. Horwood.\n\nRead the essay: https://e
- arthlyhours.com/lectio-terra/common-reed/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/common-reed/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0014@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270529
+DTSTART;VALUE=DATE:20260524
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Common Reed
 DESCRIPTION:Phragmites australis\n\nAre you looking for Rumi-related AI slo
@@ -635,25 +451,12 @@ DESCRIPTION:Phragmites australis\n\nAre you looking for Rumi-related AI slo
  es during the…\n\nWith Rumi\, A.R. Horwood.\n\nRead the essay: https://e
  arthlyhours.com/lectio-terra/common-reed/?utm_source=calendar
 URL:https://earthlyhours.com/lectio-terra/common-reed/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0015-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260606
-SUMMARY:Lectio Terra: Wool Sower Wasp
-DESCRIPTION:Callirhytis seminator\n\nWe thought they were fungal. Or maybe 
- even artificial.\n\nWith E.P. Felt\, Francesco Redi of Arezzo.\n\nRead the
-  essay: https://earthlyhours.com/lectio-terra/wool-sower-wasp/?utm_source=
- calendar
-URL:https://earthlyhours.com/lectio-terra/wool-sower-wasp/?utm_source=calen
- dar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0015@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270606
+DTSTART;VALUE=DATE:20260531
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Wool Sower Wasp
 DESCRIPTION:Callirhytis seminator\n\nWe thought they were fungal. Or maybe 
@@ -665,24 +468,9 @@ URL:https://earthlyhours.com/lectio-terra/wool-sower-wasp/?utm_source=calen
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0016-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260612
-SUMMARY:Lectio Terra: Pink Lady’s Slipper
-DESCRIPTION:Cypripedium acaule\n\nAlong the same walk that I first encounte
- red the wool sower wasp\, I found an old friend. No\, not that type of old
-  friend—just a flower I’ve come to know over the past nine or so years
- . It has a…\n\nWith Grace Greylock Niles\, C.S. Young.\n\nRead the essay
- : https://earthlyhours.com/lectio-terra/pink-ladys-slipper/?utm_source=cal
- endar
-URL:https://earthlyhours.com/lectio-terra/pink-ladys-slipper/?utm_source=ca
- lendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0016@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270612
+DTSTART;VALUE=DATE:20260607
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Pink Lady’s Slipper
 DESCRIPTION:Cypripedium acaule\n\nAlong the same walk that I first encounte
@@ -693,24 +481,12 @@ DESCRIPTION:Cypripedium acaule\n\nAlong the same walk that I first encounte
  endar
 URL:https://earthlyhours.com/lectio-terra/pink-ladys-slipper/?utm_source=ca
  lendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0017-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260619
-SUMMARY:Lectio Terra: Sunspots
-DESCRIPTION:Maculae solares\n\nA weather update from outer space:\n\nWith G
- alileo Galilei feat. The Roman Inquisition\, Simon Barraclough.\n\nRead th
- e essay: https://earthlyhours.com/lectio-terra/sunspots/?utm_source=calend
- ar
-URL:https://earthlyhours.com/lectio-terra/sunspots/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0017@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270619
+DTSTART;VALUE=DATE:20260614
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Sunspots
 DESCRIPTION:Maculae solares\n\nA weather update from outer space:\n\nWith G
@@ -721,23 +497,9 @@ URL:https://earthlyhours.com/lectio-terra/sunspots/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0018-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260628
-SUMMARY:Lectio Terra: Serviceberry
-DESCRIPTION:Amelanchier canadensis\n\nIt’s not every day you get to exper
- ience a new taste\, a new texture—a new food—at the same time as your 
- child\, while both perched atop a long-tail cargo bicycle behind their ele
- mentary school.\n\nWith Robin Wall Kimmerer\, K.M. Wiegand.\n\nRead the es
- say: https://earthlyhours.com/lectio-terra/serviceberry/?utm_source=calend
- ar
-URL:https://earthlyhours.com/lectio-terra/serviceberry/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0018@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270628
+DTSTART;VALUE=DATE:20260621
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Serviceberry
 DESCRIPTION:Amelanchier canadensis\n\nIt’s not every day you get to exper
@@ -747,25 +509,12 @@ DESCRIPTION:Amelanchier canadensis\n\nIt’s not every day you get to exper
  say: https://earthlyhours.com/lectio-terra/serviceberry/?utm_source=calend
  ar
 URL:https://earthlyhours.com/lectio-terra/serviceberry/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0019-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260710
-SUMMARY:Lectio Terra: Red Currant
-DESCRIPTION:Ribes rubrum\n\nAfter a week off to make some progress on my bo
- ok of hours project\, we continue our regularly scheduled berry programmin
- g with another red one adored by my oldest son.\n\nWith Maud Grieve\, The 
- Ohio Agricultural Experiment Station.\n\nRead the essay: https://earthlyho
- urs.com/lectio-terra/red-currant/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/red-currant/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0019@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270710
+DTSTART;VALUE=DATE:20260705
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Red Currant
 DESCRIPTION:Ribes rubrum\n\nAfter a week off to make some progress on my bo
@@ -777,23 +526,9 @@ URL:https://earthlyhours.com/lectio-terra/red-currant/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0020-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260719
-SUMMARY:Lectio Terra: Corn
-DESCRIPTION:Zea mays\n\nIn my personal opinion\, much resisted by the chatb
- ots I consulted\, corn is the berries of the vegetable world. Indeed\, cor
- n—specifically\, sweet corn—is unique among commonly eaten plants in t
- hat it…\n\nWith Haudenosaunee Storytellers\, Emily Pauline Johnson.\n\nR
- ead the essay: https://earthlyhours.com/lectio-terra/corn/?utm_source=cale
- ndar
-URL:https://earthlyhours.com/lectio-terra/corn/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0020@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270719
+DTSTART;VALUE=DATE:20260712
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Corn
 DESCRIPTION:Zea mays\n\nIn my personal opinion\, much resisted by the chatb
@@ -803,27 +538,12 @@ DESCRIPTION:Zea mays\n\nIn my personal opinion\, much resisted by the chatb
  ead the essay: https://earthlyhours.com/lectio-terra/corn/?utm_source=cale
  ndar
 URL:https://earthlyhours.com/lectio-terra/corn/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0021-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260725
-SUMMARY:Lectio Terra: Highbush Blueberry
-DESCRIPTION:Vaccinium corymbosum\n\nRounding out my quartet of summer berri
- es (fraudulent\, actual\, or imaginatively so)\, we arrive now at the blue
- berry—my apologies to the sweet strawberry\, that rosaceous receptacle\,
-  which will have to…\n\nWith Joseph J. White\, Inc.\, Alix Beeston on El
- lena Savage.\n\nRead the essay: https://earthlyhours.com/lectio-terra/high
- bush-blueberry/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/highbush-blueberry/?utm_source=ca
- lendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0021@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270725
+DTSTART;VALUE=DATE:20260719
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Highbush Blueberry
 DESCRIPTION:Vaccinium corymbosum\n\nRounding out my quartet of summer berri
@@ -837,24 +557,9 @@ URL:https://earthlyhours.com/lectio-terra/highbush-blueberry/?utm_source=ca
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0022-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260801
-SUMMARY:Lectio Terra: Butterfly Weed
-DESCRIPTION:Asclepias tuberosa\n\nI came to appreciate butterfly weed throu
- gh my wife Meghan’s occasional summer pickings. The plant’s clustered 
- orange blooms can look like small flames or fireworks hovering above a mea
- dow- or…\n\nWith Paul Muldoon\, Nathaniel Lord Britton.\n\nRead the essa
- y: https://earthlyhours.com/lectio-terra/butterfly-weed/?utm_source=calend
- ar
-URL:https://earthlyhours.com/lectio-terra/butterfly-weed/?utm_source=calend
- ar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0022@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270801
+DTSTART;VALUE=DATE:20260726
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Butterfly Weed
 DESCRIPTION:Asclepias tuberosa\n\nI came to appreciate butterfly weed throu
@@ -865,25 +570,12 @@ DESCRIPTION:Asclepias tuberosa\n\nI came to appreciate butterfly weed throu
  ar
 URL:https://earthlyhours.com/lectio-terra/butterfly-weed/?utm_source=calend
  ar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0023-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260807
-SUMMARY:Lectio Terra: Dog Days
-DESCRIPTION:Dies caniculares\n\nThis week’s post is dedicated to my highl
- y anxious first-and-only childhood dog\, Cricket\; my father-in-law\, Walt
- er\; and dog lovers everywhere except outside my bedroom window at night.\
- n\nWith Horace\, Heraclitus.\n\nRead the essay: https://earthlyhours.com/l
- ectio-terra/dog-days/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/dog-days/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0023@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270807
+DTSTART;VALUE=DATE:20260802
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Dog Days
 DESCRIPTION:Dies caniculares\n\nThis week’s post is dedicated to my highl
@@ -895,23 +587,9 @@ URL:https://earthlyhours.com/lectio-terra/dog-days/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0024-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260814
-SUMMARY:Lectio Terra: Perseids
-DESCRIPTION:Lacrimae Sancti Laurentii\n\nAt the risk of this becoming an ex
- traterrestrial blog\, I am continuing last week’s astronomical theme as 
- we exit the peak of the Perseids meteor shower. Although it offers no liqu
- id relief to the…\n\nWith Han Dynasty Scribes\, Henry David Thoreau.\n\n
- Read the essay: https://earthlyhours.com/lectio-terra/perseids/?utm_source
- =calendar
-URL:https://earthlyhours.com/lectio-terra/perseids/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0024@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270814
+DTSTART;VALUE=DATE:20260809
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Perseids
 DESCRIPTION:Lacrimae Sancti Laurentii\n\nAt the risk of this becoming an ex
@@ -921,25 +599,12 @@ DESCRIPTION:Lacrimae Sancti Laurentii\n\nAt the risk of this becoming an ex
  Read the essay: https://earthlyhours.com/lectio-terra/perseids/?utm_source
  =calendar
 URL:https://earthlyhours.com/lectio-terra/perseids/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0025-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260822
-SUMMARY:Lectio Terra: Cucurbits
-DESCRIPTION:Cucurbitaceae\n\nTo untangle the messy world of squashes and me
- lons\, I will be spending the next three weeks zooming in on some of our f
- avorite summer delectations\, moving from the broad gourd family (Cucurbit
- aceae)…\n\nWith Marge Piercy\, Padraig Regan.\n\nRead the essay: https:/
- /earthlyhours.com/lectio-terra/cucurbits/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/cucurbits/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0025@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270822
+DTSTART;VALUE=DATE:20260816
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Cucurbits
 DESCRIPTION:Cucurbitaceae\n\nTo untangle the messy world of squashes and me
@@ -951,22 +616,9 @@ URL:https://earthlyhours.com/lectio-terra/cucurbits/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0026-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260829
-SUMMARY:Lectio Terra: Melons and Cucumbers
-DESCRIPTION:Cucumis\n\nWhich is messier\, the history of words or of plants
- ?\n\nWith Robert Hass\, Marcus Aurelius (and William Cowper\, too).\n\nRea
- d the essay: https://earthlyhours.com/lectio-terra/melons-and-cucumbers/?u
- tm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/melons-and-cucumbers/?utm_source=
- calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0026@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270829
+DTSTART;VALUE=DATE:20260823
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Melons and Cucumbers
 DESCRIPTION:Cucumis\n\nWhich is messier\, the history of words or of plants
@@ -975,24 +627,12 @@ DESCRIPTION:Cucumis\n\nWhich is messier\, the history of words or of plants
  tm_source=calendar
 URL:https://earthlyhours.com/lectio-terra/melons-and-cucumbers/?utm_source=
  calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0027-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260911
-SUMMARY:Lectio Terra: Watermelon
-DESCRIPTION:Citrullus lanatus\n\nThis week's post is dedicated to my dad\, 
- who always has a watermelon-in-progress in his fridge\, covered with an el
- astic shower cap.\n\nWith Sylvia Plath\, Pliny the Elder.\n\nRead the essa
- y: https://earthlyhours.com/lectio-terra/watermelon/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/watermelon/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0027@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270911
+DTSTART;VALUE=DATE:20260906
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Watermelon
 DESCRIPTION:Citrullus lanatus\n\nThis week's post is dedicated to my dad\, 
@@ -1003,24 +643,9 @@ URL:https://earthlyhours.com/lectio-terra/watermelon/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0028-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260920
-SUMMARY:Lectio Terra: Northern Red Oak
-DESCRIPTION:Quercus rubra\n\nWelcome to the woodlands. There is\, of course
- \, more I would like to say about the late summer hærfest\, but the call 
- of the forest is irresistible\, especially near the fall equinox\, as the 
- light…\n\nWith Susan Fenimore Cooper\, George Francis Heath\, James Geor
- ge Frazer.\n\nRead the essay: https://earthlyhours.com/lectio-terra/northe
- rn-red-oak/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/northern-red-oak/?utm_source=cale
- ndar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0028@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270920
+DTSTART;VALUE=DATE:20260920
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Northern Red Oak
 DESCRIPTION:Quercus rubra\n\nWelcome to the woodlands. There is\, of course
@@ -1030,28 +655,13 @@ DESCRIPTION:Quercus rubra\n\nWelcome to the woodlands. There is\, of course
  ge Frazer.\n\nRead the essay: https://earthlyhours.com/lectio-terra/northe
  rn-red-oak/?utm_source=calendar
 URL:https://earthlyhours.com/lectio-terra/northern-red-oak/?utm_source=cale
- ndar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0029-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20260927
-SUMMARY:Lectio Terra: Shagbark Hickory
-DESCRIPTION:Carya ovata\n\nFew trees in New England\, except perhaps the ma
- rvelous paper birch (Betula papyrifera)\, have quite the visual appeal of 
- the shagbark hickory. The distinction is in the name. A fully shagged-out 
- trunk…\n\nWith Carl Sandburg\, Vladimir Nabokov\, Charles S. Sargent.\n\
- nRead the essay: https://earthlyhours.com/lectio-terra/shagbark-hickory/?u
- tm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/shagbark-hickory/?utm_source=cale
  ndar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0029@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20270927
+DTSTART;VALUE=DATE:20260927
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Shagbark Hickory
 DESCRIPTION:Carya ovata\n\nFew trees in New England\, except perhaps the ma
@@ -1065,22 +675,9 @@ URL:https://earthlyhours.com/lectio-terra/shagbark-hickory/?utm_source=cale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0030-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261004
-SUMMARY:Lectio Terra: Common Pawpaw
-DESCRIPTION:Asimina triloba\n\nThanks to for suggesting this week’s topic
- !\n\nWith Jean Anthelme Brillat-Savarin\, Daniel H. Janzen and Paul S. Mar
- tin\, A.C. Whitford.\n\nRead the essay: https://earthlyhours.com/lectio-te
- rra/common-pawpaw/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/common-pawpaw/?utm_source=calenda
- r
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0030@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20271004
+DTSTART;VALUE=DATE:20261004
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Common Pawpaw
 DESCRIPTION:Asimina triloba\n\nThanks to for suggesting this week’s topic
@@ -1089,27 +686,12 @@ DESCRIPTION:Asimina triloba\n\nThanks to for suggesting this week’s topic
  rra/common-pawpaw/?utm_source=calendar
 URL:https://earthlyhours.com/lectio-terra/common-pawpaw/?utm_source=calenda
  r
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0032-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261018
-SUMMARY:Lectio Terra: Staghorn Sumac
-DESCRIPTION:Rhus typhina\n\nIs it a bush? Is it a tree? Is it a poison? Is 
- it lemonade? In the lower gaps of the forest\, or in its damaged peripheri
- es\, the sumac thrives. Like the pawpaw\, it often spreads through root su
- ckers…\n\nWith Cole Swanson\, Katharine Lee Bates\, J. Francis Macbride.
- \n\nRead the essay: https://earthlyhours.com/lectio-terra/staghorn-sumac/?
- utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/staghorn-sumac/?utm_source=calend
- ar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0032@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20271018
+DTSTART;VALUE=DATE:20261018
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Staghorn Sumac
 DESCRIPTION:Rhus typhina\n\nIs it a bush? Is it a tree? Is it a poison? Is 
@@ -1123,22 +705,9 @@ URL:https://earthlyhours.com/lectio-terra/staghorn-sumac/?utm_source=calend
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0031-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261025
-SUMMARY:Lectio Terra: Ghost Pipe
-DESCRIPTION:Monotropa uniflora\n\nI felt nearly obligated\, given the time 
- of year\, to dedicate this week’s entry to the venerable pumpkin\, that 
- special gourd so eternally loved and multifariously depicted by Yayoi Kusa
- ma (may she…\n\nWith Emily Dickinson\, Merlin Sheldrake.\n\nRead the ess
- ay: https://earthlyhours.com/lectio-terra/ghost-pipe/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/ghost-pipe/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0031@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20271025
+DTSTART;VALUE=DATE:20261025
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Ghost Pipe
 DESCRIPTION:Monotropa uniflora\n\nI felt nearly obligated\, given the time 
@@ -1147,25 +716,12 @@ DESCRIPTION:Monotropa uniflora\n\nI felt nearly obligated\, given the time
  ma (may she…\n\nWith Emily Dickinson\, Merlin Sheldrake.\n\nRead the ess
  ay: https://earthlyhours.com/lectio-terra/ghost-pipe/?utm_source=calendar
 URL:https://earthlyhours.com/lectio-terra/ghost-pipe/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0033-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261101
-SUMMARY:Lectio Terra: First Frost
-DESCRIPTION:Prima pruina\n\nWe interrupt this fall’s journey through the 
- northeast woodlands with a reflection on the threshold that is the first f
- rost (prima pruina\, if it were a Latin binomial).\n\nWith William Cullen 
- Bryant\, Hannah Arendt\, Homer C. Sampson\, Thomas Hardy.\n\nRead the essa
- y: https://earthlyhours.com/lectio-terra/first-frost/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/first-frost/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0033@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20271101
+DTSTART;VALUE=DATE:20261101
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: First Frost
 DESCRIPTION:Prima pruina\n\nWe interrupt this fall’s journey through the 
@@ -1177,23 +733,9 @@ URL:https://earthlyhours.com/lectio-terra/first-frost/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0034-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261108
-SUMMARY:Lectio Terra: Wintergreen
-DESCRIPTION:Gaultheria procumbens\n\nInstead of receiving its first frost t
- his week\, the Boston area experienced a final illusion of summer\, with c
- lear blue skies and gentle warm breezes. Then the rain set in for a few da
- ys. The…\n\nWith Jacob Bigelow\, Henry David Thoreau\, Linda M. Sweeting
- .\n\nRead the essay: https://earthlyhours.com/lectio-terra/wintergreen/?ut
- m_source=calendar
-URL:https://earthlyhours.com/lectio-terra/wintergreen/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0034@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20271108
+DTSTART;VALUE=DATE:20261108
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Wintergreen
 DESCRIPTION:Gaultheria procumbens\n\nInstead of receiving its first frost t
@@ -1203,27 +745,12 @@ DESCRIPTION:Gaultheria procumbens\n\nInstead of receiving its first frost t
  .\n\nRead the essay: https://earthlyhours.com/lectio-terra/wintergreen/?ut
  m_source=calendar
 URL:https://earthlyhours.com/lectio-terra/wintergreen/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lt-0035-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261115
-SUMMARY:Lectio Terra: Eastern Grey Squirrel
-DESCRIPTION:Sciurus carolinensis\n\nMy brother called them “joeys” and 
- “jojos” as a child\, for reasons that escape me. Maybe he was thinking
-  of young marsupials or mispronouncing the word “chipmunk.” At any rat
- e\, squirrels were one of…\n\nWith Meriwether Lewis\, John Burroughs\, R
- alph Waldo Emerson.\n\nRead the essay: https://earthlyhours.com/lectio-ter
- ra/eastern-grey-squirrel/?utm_source=calendar
-URL:https://earthlyhours.com/lectio-terra/eastern-grey-squirrel/?utm_source
- =calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lt-0035@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20271115
+DTSTART;VALUE=DATE:20261115
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Eastern Grey Squirrel
 DESCRIPTION:Sciurus carolinensis\n\nMy brother called them “joeys” and 
@@ -1237,24 +764,9 @@ URL:https://earthlyhours.com/lectio-terra/eastern-grey-squirrel/?utm_source
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0036-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261122
-SUMMARY:Lectio Terra: Fen and Wetland
-DESCRIPTION:Fenn\n\nWhile fall may be the season of the woodlands\, the tra
- nsition into winter can shift plant and animal activity toward the lower\,
-  tighter structure of all those water-adjacent landforms: fens…\n\nWith 
- Charles Kingsley\, Amy Lowell\, Arielle Kaplan\, John Clare.\n\nRead the e
- ssay: https://earthlyhours.com/lectio-terra/fen-and-wetland/?utm_source=ca
- lendar
-URL:https://earthlyhours.com/lectio-terra/fen-and-wetland/?utm_source=calen
- dar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0036@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20271122
+DTSTART;VALUE=DATE:20261122
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Fen and Wetland
 DESCRIPTION:Fenn\n\nWhile fall may be the season of the woodlands\, the tra
@@ -1461,23 +973,9 @@ URL:https://earthlyhours.com/days/12-05/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0037-first@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261206
-SUMMARY:Lectio Terra: Orion
-DESCRIPTION:al-Jabbār\n\nI’ve never really been able to identify constel
- lations. Even the easy ones—yes\, even the Big Dipper\, which\, it turns
-  out\, isn't technically a constellation at all but an asterism tucked ins
- ide the…\n\nWith William Hazlitt\, Walter de la Mare\, Adrienne Rich.\n\
- nRead the essay: https://earthlyhours.com/lectio-terra/orion/?utm_source=c
- alendar
-URL:https://earthlyhours.com/lectio-terra/orion/?utm_source=calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lt-0037@earthlyhours.com
 DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20271206
+DTSTART;VALUE=DATE:20261206
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Orion
 DESCRIPTION:al-Jabbār\n\nI’ve never really been able to identify constel
@@ -1786,9 +1284,24 @@ URL:https://earthlyhours.com/days/12-26/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lt-0040@earthlyhours.com
+UID:dy-0034@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261227
+RRULE:FREQ=YEARLY
+SUMMARY:American Hop-hornbeam
+DESCRIPTION:Ostrya virginiana\n\n“A rather small tree with fine spray\, d
+ eveloping a full\, round top when growing alone\, and often with twisted t
+ runks. Its hop-like fruit\, which develops early and remains on until late
+ \, characterizes…”\n\nWords: Romeyn B. Hough\, 1888 · Image: Henri-Jo
+ seph Redouté\, 1819\n\nRead the day: https://earthlyhours.com/days/12-27/
+ ?utm_source=calendar
+URL:https://earthlyhours.com/days/12-27/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lt-0040@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261228
 RRULE:FREQ=YEARLY
 SUMMARY:Lectio Terra: Eastern White Pine
 DESCRIPTION:Pinus strobus\n\nBrushing past the soft needles of a white pine
@@ -1800,21 +1313,6 @@ DESCRIPTION:Pinus strobus\n\nBrushing past the soft needles of a white pine
  alendar
 URL:https://earthlyhours.com/lectio-terra/eastern-white-pine/?utm_source=ca
  lendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dy-0034@earthlyhours.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261228
-RRULE:FREQ=YEARLY
-SUMMARY:American Hop-hornbeam
-DESCRIPTION:Ostrya virginiana\n\n“A rather small tree with fine spray\, d
- eveloping a full\, round top when growing alone\, and often with twisted t
- runks. Its hop-like fruit\, which develops early and remains on until late
- \, characterizes…”\n\nWords: Romeyn B. Hough\, 1888 · Image: Henri-Jo
- seph Redouté\, 1819\n\nRead the day: https://earthlyhours.com/days/12-28/
- ?utm_source=calendar
-URL:https://earthlyhours.com/days/12-28/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
