@@ -5300,5 +5300,62 @@
     "type": "book",
     "contributors": [{ "id": "a-john-gould", "name": "John Gould", "role": "author", "wikidata": "Q313787" }],
     "publisher": "the author"
+  },
+  {
+    "id": "e-0302",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "type": "article",
+    "title": "Pine",
+    "container": "The Paris Review",
+    "contributors": [{ "id": "a-susan-stewart", "name": "Susan Stewart", "role": "author" }],
+    "volume": "207",
+    "issued": "2013",
+    "identifiers": {}
+  },
+  {
+    "id": "e-0303",
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "type": "article",
+    "title": "Fergus Falling",
+    "container": "The New Yorker",
+    "contributors": [{ "id": "a-galway-kinnell", "name": "Galway Kinnell", "role": "author" }],
+    "issued": "1978-08-28",
+    "identifiers": {}
+  },
+  {
+    "id": "e-0304",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "type": "book",
+    "title": "A Year Among the Trees; or, The Woods and By-Ways of New England",
+    "contributors": [{ "id": "a-wilson-flagg", "name": "Wilson Flagg", "role": "author" }],
+    "publisher": "Estes and Lauriat",
+    "issued": "1881",
+    "identifiers": {}
+  },
+  {
+    "id": "e-0305",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "type": "book",
+    "title": "Poems, vol. II",
+    "contributors": [{ "id": "a-james-russell-lowell", "name": "James Russell Lowell", "role": "author" }],
+    "publisher": "Ticknor, Reed, and Fields",
+    "issued": "1849",
+    "identifiers": {}
+  },
+  {
+    "id": "e-0306",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "type": "book",
+    "title": "Nouveau Duhamel, ou Traité des arbres et arbustes que l’on cultive en France en pleine terre, tome cinquième",
+    "contributors": [
+      {
+        "id": "a-jean-louis-auguste-loiseleur-deslongchamps",
+        "name": "Jean-Louis-Auguste Loiseleur-Deslongchamps",
+        "role": "author"
+      }
+    ],
+    "publisher": "Étienne Michel and Arthus-Bertrand",
+    "issued": "1812",
+    "identifiers": {}
   }
 ]

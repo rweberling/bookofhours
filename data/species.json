@@ -767,5 +767,20 @@
       }
     },
     "gbif": "11945016"
+  },
+  {
+    "id": "sp-0062",
+    "name": "Eastern White Pine",
+    "scientific": "Pinus strobus",
+    "rank": "species",
+    "hashtags": ["whitepine", "pines", "trees"],
+    "gloss": {
+      "text": "<em>Pinus</em>, the Latin name of the pine; <em>strobus</em>, for its cone. In England it is the Weymouth pine, after the Lord Weymouth who planted it there; in Mohawk, <em>Tsioneratase’kowa</em>, the Great White Pine, the tree of peace.",
+      "source": {
+        "label": "Morton Arboretum, “Eastern white pine”",
+        "url": "https://mortonarb.org/plant-and-protect/trees-and-plants/eastern-white-pine/"
+      }
+    },
+    "gbif": "5284982"
   }
 ]

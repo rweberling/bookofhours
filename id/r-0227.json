@@ -1,0 +1,112 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0227/",
+  "id": "r-0227",
+  "shownIn": "seasons",
+  "text": "In the storm, like a prophet o’ermaddened,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thou singest and tossest thy branches;<br>Thy heart with the terror is gladdened,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thou forebodest the dread avalanches,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When whole mountains swoop valeward.<br><br>In the calm thou o’erstretchest the valleys,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;With thine arms, as if blessings imploring,<br>Like an old king led forth from his palace,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When his people to battle are pouring<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;From the city beneath him.<br><br>[…]<br><br>Thou alone know’st the splendor of winter,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;’Mid thy snow-silvered, hushed precipices,<br>Hearing crags of green ice groan and splinter,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And then plunge down the muffled abysses<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In the quiet of midnight.<br><br>Thou alone know’st the glory of summer,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gazing down on thy broad seas of forest,<br>On thy subjects, that send a proud murmur<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to thee, to their sachem, who towerest<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;From thy bleak throne to heaven.",
+  "citation": {
+    "display": "<strong>James Russell Lowell. From “<a href=\"https://www.google.com/books/edition/Poems/EuEtAAAAMAAJ?hl=en&amp;gbpv=1&amp;pg=PA33&amp;printsec=frontcover&amp;dq=pine-tree\" rel=\"noopener\" target=\"_blank\">To a Pine-Tree</a>.” 1848. Rpt. </strong><em><strong>Poems. </strong></em><strong>Vol. II. Boston: Ticknor, Reed, and Fields, 1849. 33-34, 35.</strong>",
+    "edition": {
+      "id": "e-0305",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "type": "book",
+      "title": "Poems, vol. II",
+      "contributors": [
+        {
+          "id": "a-james-russell-lowell",
+          "name": "James Russell Lowell",
+          "role": "author"
+        }
+      ],
+      "publisher": "Ticknor, Reed, and Fields",
+      "issued": "1849",
+      "identifiers": {}
+    },
+    "title": "To a Pine-Tree",
+    "written": "1848",
+    "locator": {
+      "page": "33–34, 35",
+      "url": "https://www.google.com/books/edition/Poems/EuEtAAAAMAAJ?hl=en&amp;gbpv=1&amp;pg=PA33&amp;printsec=frontcover&amp;dq=pine-tree",
+      "label": "Google Books"
+    },
+    "bibliography": "Lowell, James Russell. \"To a Pine-Tree.\" 1848. <em>Poems</em>, vol. II, Ticknor, Reed, and Fields, 1849, pp. 33–34, 35."
+  },
+  "lectio": {
+    "post": "lt-0040",
+    "place": 4
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0062"
+    ]
+  },
+  "display": {
+    "verse": true
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0062/",
+        "id": "sp-0062",
+        "name": "Eastern White Pine",
+        "scientific": "Pinus strobus"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0305/",
+      "id": "e-0305",
+      "name": "Poems, vol. II"
+    },
+    "post": {
+      "id": "lt-0040",
+      "title": "Week 2: Eastern White Pine (Susan Stewart, Galway Kinnell, Wilson Flagg, James Russell Lowell, Jean-Louis-Auguste Loiseleur-Deslongchamps)",
+      "published": "2026-12-29",
+      "url": "https://earthlyhours.com/lectio-terra/eastern-white-pine/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0253/",
+        "id": "i-0253",
+        "name": "Thomas Cole, White Pine"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0254/",
+        "id": "i-0254",
+        "name": "Winslow Homer, Old Settlers"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0224/",
+        "id": "r-0224",
+        "name": "Susan Stewart, “Pine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0225/",
+        "id": "r-0225",
+        "name": "Galway Kinnell, “Fergus Falling”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0226/",
+        "id": "r-0226",
+        "name": "Wilson Flagg, “The White Pine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0228/",
+        "id": "r-0228",
+        "name": "Jean-Louis-Auguste Loiseleur-Deslongchamps, “PINUS Strobus”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0256/",
+        "id": "i-0256",
+        "name": "Pancrace Bessa, PINUS Strobus, PIN de Weymouth"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

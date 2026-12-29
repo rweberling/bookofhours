@@ -1,0 +1,105 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0254/",
+  "id": "i-0254",
+  "shownIn": "seasons",
+  "file": "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-2-a528337e19ff.jpeg",
+  "caption": "<em><a href=\"https://collections.mfa.org/objects/4994/old-settlers\" rel=\"noopener\" target=\"_blank\">Old Settlers</a> </em>(1892). Winslow Homer. Watercolor over graphite on paper. Museum of Fine Arts, Boston.",
+  "lectio": {
+    "post": "lt-0040",
+    "place": 2
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0062"
+    ]
+  },
+  "display": {
+    "size": [
+      1140,
+      1600
+    ]
+  },
+  "alt": "A watercolour of tall old pines rising out of the top of the picture, their straight grey trunks set with dark green tufts, against blue hills and a pale, clouded sky. Below, a bear stands on a great fallen trunk, and a smaller dark one climbs up behind it.",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "pin": {
+    "title": "Old Settlers: Winslow Homer watercolor of old pines and bears, 1892",
+    "about": "Tall, straight pines above blue hills, with a bear on a fallen trunk below, in a watercolor by Winslow Homer."
+  },
+  "title": "Old Settlers",
+  "date": "1892",
+  "creator": {
+    "id": "a-winslow-homer",
+    "name": "Winslow Homer"
+  },
+  "institution": "Museum of Fine Arts, Boston",
+  "bibliography": "Homer, Winslow. <em>Old Settlers</em>. 1892, watercolor over graphite on paper, Museum of Fine Arts, Boston.",
+  "links": [
+    {
+      "role": "cited",
+      "label": "MFA Boston",
+      "url": "https://collections.mfa.org/objects/4994/old-settlers"
+    }
+  ],
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0062/",
+        "id": "sp-0062",
+        "name": "Eastern White Pine",
+        "scientific": "Pinus strobus"
+      }
+    ],
+    "post": {
+      "id": "lt-0040",
+      "title": "Week 2: Eastern White Pine (Susan Stewart, Galway Kinnell, Wilson Flagg, James Russell Lowell, Jean-Louis-Auguste Loiseleur-Deslongchamps)",
+      "published": "2026-12-29",
+      "url": "https://earthlyhours.com/lectio-terra/eastern-white-pine/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0253/",
+        "id": "i-0253",
+        "name": "Thomas Cole, White Pine"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0224/",
+        "id": "r-0224",
+        "name": "Susan Stewart, “Pine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0225/",
+        "id": "r-0225",
+        "name": "Galway Kinnell, “Fergus Falling”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0226/",
+        "id": "r-0226",
+        "name": "Wilson Flagg, “The White Pine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0227/",
+        "id": "r-0227",
+        "name": "James Russell Lowell, “To a Pine-Tree”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0228/",
+        "id": "r-0228",
+        "name": "Jean-Louis-Auguste Loiseleur-Deslongchamps, “PINUS Strobus”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0256/",
+        "id": "i-0256",
+        "name": "Pancrace Bessa, PINUS Strobus, PIN de Weymouth"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

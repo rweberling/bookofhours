@@ -1,0 +1,99 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0062/",
+  "id": "sp-0062",
+  "name": "Eastern White Pine",
+  "scientific": "Pinus strobus",
+  "rank": "species",
+  "hashtags": [
+    "whitepine",
+    "pines",
+    "trees"
+  ],
+  "gloss": {
+    "text": "<em>Pinus</em>, the Latin name of the pine; <em>strobus</em>, for its cone. In England it is the Weymouth pine, after the Lord Weymouth who planted it there; in Mohawk, <em>Tsioneratase’kowa</em>, the Great White Pine, the tree of peace.",
+    "source": {
+      "label": "Morton Arboretum, “Eastern white pine”",
+      "url": "https://mortonarb.org/plant-and-protect/trees-and-plants/eastern-white-pine/"
+    }
+  },
+  "gbif": "5284982",
+  "records": [
+    "r-0224",
+    "r-0225",
+    "r-0226",
+    "r-0227",
+    "r-0228",
+    "i-0253",
+    "i-0254",
+    "i-0255",
+    "i-0256"
+  ],
+  "related": {
+    "seasons": [
+      {
+        "@id": "https://earthlyhours.com/id/winter/",
+        "id": "winter",
+        "name": "Winter"
+      }
+    ],
+    "posts": [
+      {
+        "id": "lt-0040",
+        "title": "Week 2: Eastern White Pine (Susan Stewart, Galway Kinnell, Wilson Flagg, James Russell Lowell, Jean-Louis-Auguste Loiseleur-Deslongchamps)",
+        "published": "2026-12-29",
+        "url": "https://earthlyhours.com/lectio-terra/eastern-white-pine/"
+      }
+    ],
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0224/",
+        "id": "r-0224",
+        "name": "Susan Stewart, “Pine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0225/",
+        "id": "r-0225",
+        "name": "Galway Kinnell, “Fergus Falling”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0226/",
+        "id": "r-0226",
+        "name": "Wilson Flagg, “The White Pine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0227/",
+        "id": "r-0227",
+        "name": "James Russell Lowell, “To a Pine-Tree”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0228/",
+        "id": "r-0228",
+        "name": "Jean-Louis-Auguste Loiseleur-Deslongchamps, “PINUS Strobus”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0253/",
+        "id": "i-0253",
+        "name": "Thomas Cole, White Pine"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0254/",
+        "id": "i-0254",
+        "name": "Winslow Homer, Old Settlers"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0255/",
+        "id": "i-0255",
+        "name": "John Hull and Robert Sanderson Sr., Pine tree shilling"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0256/",
+        "id": "i-0256",
+        "name": "Pancrace Bessa, PINUS Strobus, PIN de Weymouth"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

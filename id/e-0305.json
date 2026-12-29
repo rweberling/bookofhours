@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0305/",
+  "id": "e-0305",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "type": "book",
+  "title": "Poems, vol. II",
+  "contributors": [
+    {
+      "id": "a-james-russell-lowell",
+      "name": "James Russell Lowell",
+      "role": "author"
+    }
+  ],
+  "publisher": "Ticknor, Reed, and Fields",
+  "issued": "1849",
+  "identifiers": {},
+  "citedBy": [
+    "r-0227"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0227/",
+        "id": "r-0227",
+        "name": "James Russell Lowell, “To a Pine-Tree”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

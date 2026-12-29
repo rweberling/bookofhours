@@ -1,0 +1,34 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0302/",
+  "id": "e-0302",
+  "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+  "type": "article",
+  "title": "Pine",
+  "container": "The Paris Review",
+  "contributors": [
+    {
+      "id": "a-susan-stewart",
+      "name": "Susan Stewart",
+      "role": "author"
+    }
+  ],
+  "volume": "207",
+  "issued": "2013",
+  "identifiers": {},
+  "citedBy": [
+    "r-0224"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0224/",
+        "id": "r-0224",
+        "name": "Susan Stewart, “Pine”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

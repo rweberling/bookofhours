@@ -7799,5 +7799,150 @@
       "title": "Witches' butter jelly fungus: antique line drawing, 1900",
       "about": "Tremella mesenterica at natural size on a broken stick, drawn by Val. W. Starnes for Charles McIlvaine's One Thousand American Fungi."
     }
+  },
+  {
+    "id": "i-0253",
+    "shownIn": "seasons",
+    "file": "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-1-bd5556f70772.jpeg",
+    "caption": "<em><a href=\"https://dia.org/collection/white-pine/38636\" rel=\"noopener\" target=\"_blank\">White Pine</a></em> (c. 1832). Thomas Cole. Pen and ink over graphite. Detroit Institute of Arts.",
+    "lectio": { "post": "lt-0040", "place": 1 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0062"]
+    },
+    "display": {
+      "size": [628, 979]
+    },
+    "alt": "A pen-and-ink drawing on buff paper of a tall white pine: a bare, forking trunk with long, nearly level branches reaching out on both sides, each ending in tufts of needles. Handwritten notes on its bark and foliage run up from the lower left, and at the foot is written W. Pine.",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "pin": {
+      "title": "White Pine: Thomas Cole’s pen-and-ink tree study, about 1832",
+      "about": "A tall white pine with long level branches and tufted needles, drawn in ink by Thomas Cole, with his notes on its bark and foliage."
+    },
+    "title": "White Pine",
+    "date": "1832~",
+    "creator": { "id": "a-thomas-cole", "name": "Thomas Cole" },
+    "institution": "Detroit Institute of Arts",
+    "bibliography": "Cole, Thomas. <em>White Pine</em>. C. 1832, pen and ink over graphite, Detroit Institute of Arts.",
+    "links": [
+      {
+        "role": "cited",
+        "label": "Detroit Institute of Arts",
+        "url": "https://dia.org/collection/white-pine/38636"
+      }
+    ]
+  },
+  {
+    "id": "i-0254",
+    "shownIn": "seasons",
+    "file": "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-2-a528337e19ff.jpeg",
+    "caption": "<em><a href=\"https://collections.mfa.org/objects/4994/old-settlers\" rel=\"noopener\" target=\"_blank\">Old Settlers</a> </em>(1892). Winslow Homer. Watercolor over graphite on paper. Museum of Fine Arts, Boston.",
+    "lectio": { "post": "lt-0040", "place": 2 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0062"]
+    },
+    "display": {
+      "size": [1140, 1600]
+    },
+    "alt": "A watercolour of tall old pines rising out of the top of the picture, their straight grey trunks set with dark green tufts, against blue hills and a pale, clouded sky. Below, a bear stands on a great fallen trunk, and a smaller dark one climbs up behind it.",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "pin": {
+      "title": "Old Settlers: Winslow Homer watercolor of old pines and bears, 1892",
+      "about": "Tall, straight pines above blue hills, with a bear on a fallen trunk below, in a watercolor by Winslow Homer."
+    },
+    "title": "Old Settlers",
+    "date": "1892",
+    "creator": { "id": "a-winslow-homer", "name": "Winslow Homer" },
+    "institution": "Museum of Fine Arts, Boston",
+    "bibliography": "Homer, Winslow. <em>Old Settlers</em>. 1892, watercolor over graphite on paper, Museum of Fine Arts, Boston.",
+    "links": [
+      {
+        "role": "cited",
+        "label": "MFA Boston",
+        "url": "https://collections.mfa.org/objects/4994/old-settlers"
+      }
+    ]
+  },
+  {
+    "id": "i-0255",
+    "shownIn": "seasons",
+    "file": "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-3-1882a898fec6.jpeg",
+    "caption": "<a href=\"https://www.metmuseum.org/art/collection/search/7437\" rel=\"noopener\" target=\"_blank\">Pine tree shilling</a> (c. 1667-1682). John Hull and Robert Sanderson Sr. Silver coin. The Metropolitan Museum of Art.",
+    "lectio": { "post": "lt-0040", "place": 3 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0062"]
+    },
+    "display": {
+      "size": [585, 563]
+    },
+    "alt": "A worn, unevenly round silver coin on a grey ground: a pine tree with upswept branches and spreading roots inside a ring of beads, and around it, in large uneven capitals, the letters MASATHVSETS IN, the first of them nearly rubbed away.",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "pin": {
+      "title": "Pine tree shilling: Massachusetts silver coin, about 1667–1682",
+      "about": "A colonial silver shilling stamped with a pine tree, made in Boston by John Hull and Robert Sanderson."
+    },
+    "title": "Pine tree shilling",
+    "date": "1667~/1682~",
+    "creator": [
+      { "id": "a-john-hull", "name": "John Hull" },
+      { "id": "a-robert-sanderson-sr", "name": "Robert Sanderson Sr." }
+    ],
+    "institution": "The Metropolitan Museum of Art",
+    "bibliography": "Hull, John, and Robert Sanderson Sr. Pine tree shilling. C. 1667–1682, silver, The Metropolitan Museum of Art, 33.120.378.",
+    "links": [
+      {
+        "role": "cited",
+        "label": "The Met",
+        "url": "https://www.metmuseum.org/art/collection/search/7437"
+      }
+    ]
+  },
+  {
+    "id": "i-0256",
+    "shownIn": "seasons",
+    "file": "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-4-cbc880df3051.jpeg",
+    "caption": "“<a href=\"https://digitalcollections.nypl.org/items/3c0fd800-c5fa-012f-16e2-58d385a7bc34?canvasIndex=0\" rel=\"noopener\" target=\"_blank\">PINUS Strobus, PIN de Weymouth</a>” (1812). Plate 76 from <em><a href=\"https://bibdigital.rjb.csic.es/medias/ef/e8/bf/b0/efe8bfb0-168e-40ee-a7e5-7b6cd831ffe1/files/DUH_Trait_arbr_5.pdf\" rel=\"noopener\" target=\"_blank\">Nouveau Duhamel, ou Traité des arbres et arbustes que l’on cultive en France en pleine terre</a></em>. Tome cinquième. Color-printed stipple engraving, from a drawing by Pancrace Bessa. Real Jardín Botánico.",
+    "lectio": { "post": "lt-0040", "place": 4 },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0062"]
+    },
+    "display": {
+      "size": [580, 799]
+    },
+    "alt": "A colour-printed engraving of a white pine branch: long, fine blue-green needles in sprays, two hanging brown cones with open scales, a large one at the right and another behind the stem at the left, and a single winged seed. Lettered PINUS Strobus, PIN de Weymouth.",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "pin": {
+      "title": "White pine: antique botanical engraving after Pancrace Bessa, 1812",
+      "about": "A branch of eastern white pine with long needles and two hanging cones, a color-printed plate from the Nouveau Duhamel."
+    },
+    "title": "PINUS Strobus, PIN de Weymouth",
+    "date": "1812",
+    "creator": { "id": "a-pancrace-bessa", "name": "Pancrace Bessa" },
+    "institution": "Real Jardín Botánico",
+    "bibliography": "Bessa, Pancrace. \"PINUS Strobus, PIN de Weymouth.\" Plate 76. <em>Nouveau Duhamel, ou Traité des arbres et arbustes que l’on cultive en France en pleine terre</em>, vol. 5, Étienne Michel and Arthus-Bertrand, 1812.",
+    "locator": {
+      "plate": "76",
+      "url": "https://bibdigital.rjb.csic.es/medias/ef/e8/bf/b0/efe8bfb0-168e-40ee-a7e5-7b6cd831ffe1/files/DUH_Trait_arbr_5.pdf",
+      "label": "Real Jardín Botánico"
+    },
+    "links": [
+      {
+        "role": "copy",
+        "label": "NYPL Digital Collections",
+        "url": "https://digitalcollections.nypl.org/items/3c0fd800-c5fa-012f-16e2-58d385a7bc34?canvasIndex=0"
+      }
+    ],
+    "edition": "e-0306"
   }
 ]

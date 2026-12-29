@@ -1,0 +1,131 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0256/",
+  "id": "i-0256",
+  "shownIn": "seasons",
+  "file": "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-4-cbc880df3051.jpeg",
+  "caption": "“<a href=\"https://digitalcollections.nypl.org/items/3c0fd800-c5fa-012f-16e2-58d385a7bc34?canvasIndex=0\" rel=\"noopener\" target=\"_blank\">PINUS Strobus, PIN de Weymouth</a>” (1812). Plate 76 from <em><a href=\"https://bibdigital.rjb.csic.es/medias/ef/e8/bf/b0/efe8bfb0-168e-40ee-a7e5-7b6cd831ffe1/files/DUH_Trait_arbr_5.pdf\" rel=\"noopener\" target=\"_blank\">Nouveau Duhamel, ou Traité des arbres et arbustes que l’on cultive en France en pleine terre</a></em>. Tome cinquième. Color-printed stipple engraving, from a drawing by Pancrace Bessa. Real Jardín Botánico.",
+  "lectio": {
+    "post": "lt-0040",
+    "place": 4
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0062"
+    ]
+  },
+  "display": {
+    "size": [
+      580,
+      799
+    ]
+  },
+  "alt": "A colour-printed engraving of a white pine branch: long, fine blue-green needles in sprays, two hanging brown cones with open scales, a large one at the right and another behind the stem at the left, and a single winged seed. Lettered PINUS Strobus, PIN de Weymouth.",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "pin": {
+    "title": "White pine: antique botanical engraving after Pancrace Bessa, 1812",
+    "about": "A branch of eastern white pine with long needles and two hanging cones, a color-printed plate from the Nouveau Duhamel."
+  },
+  "title": "PINUS Strobus, PIN de Weymouth",
+  "date": "1812",
+  "creator": {
+    "id": "a-pancrace-bessa",
+    "name": "Pancrace Bessa"
+  },
+  "institution": "Real Jardín Botánico",
+  "bibliography": "Bessa, Pancrace. \"PINUS Strobus, PIN de Weymouth.\" Plate 76. <em>Nouveau Duhamel, ou Traité des arbres et arbustes que l’on cultive en France en pleine terre</em>, vol. 5, Étienne Michel and Arthus-Bertrand, 1812.",
+  "locator": {
+    "plate": "76",
+    "url": "https://bibdigital.rjb.csic.es/medias/ef/e8/bf/b0/efe8bfb0-168e-40ee-a7e5-7b6cd831ffe1/files/DUH_Trait_arbr_5.pdf",
+    "label": "Real Jardín Botánico"
+  },
+  "links": [
+    {
+      "role": "copy",
+      "label": "NYPL Digital Collections",
+      "url": "https://digitalcollections.nypl.org/items/3c0fd800-c5fa-012f-16e2-58d385a7bc34?canvasIndex=0"
+    }
+  ],
+  "edition": {
+    "id": "e-0306",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "type": "book",
+    "title": "Nouveau Duhamel, ou Traité des arbres et arbustes que l’on cultive en France en pleine terre, tome cinquième",
+    "contributors": [
+      {
+        "id": "a-jean-louis-auguste-loiseleur-deslongchamps",
+        "name": "Jean-Louis-Auguste Loiseleur-Deslongchamps",
+        "role": "author"
+      }
+    ],
+    "publisher": "Étienne Michel and Arthus-Bertrand",
+    "issued": "1812",
+    "identifiers": {}
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0062/",
+        "id": "sp-0062",
+        "name": "Eastern White Pine",
+        "scientific": "Pinus strobus"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0306/",
+      "id": "e-0306",
+      "name": "Nouveau Duhamel, ou Traité des arbres et arbustes que l’on cultive en France en pleine terre, tome cinquième"
+    },
+    "post": {
+      "id": "lt-0040",
+      "title": "Week 2: Eastern White Pine (Susan Stewart, Galway Kinnell, Wilson Flagg, James Russell Lowell, Jean-Louis-Auguste Loiseleur-Deslongchamps)",
+      "published": "2026-12-29",
+      "url": "https://earthlyhours.com/lectio-terra/eastern-white-pine/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0253/",
+        "id": "i-0253",
+        "name": "Thomas Cole, White Pine"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0254/",
+        "id": "i-0254",
+        "name": "Winslow Homer, Old Settlers"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0224/",
+        "id": "r-0224",
+        "name": "Susan Stewart, “Pine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0225/",
+        "id": "r-0225",
+        "name": "Galway Kinnell, “Fergus Falling”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0226/",
+        "id": "r-0226",
+        "name": "Wilson Flagg, “The White Pine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0227/",
+        "id": "r-0227",
+        "name": "James Russell Lowell, “To a Pine-Tree”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0228/",
+        "id": "r-0228",
+        "name": "Jean-Louis-Auguste Loiseleur-Deslongchamps, “PINUS Strobus”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

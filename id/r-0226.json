@@ -1,0 +1,109 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0226/",
+  "id": "r-0226",
+  "shownIn": "seasons",
+  "text": "<p>At first sight of a full-grown and well-proportioned White Pine we are struck with its evident adaptedness to all purposes of shade and shelter, in its widespread, horizontal branches, and in its silken tufted foliage. It is not impenetrable to sunshine, but admits it in constant flickering beams of light; and we perceive immediately that there is no other tree in whose shade it would be more agreeable to recline on a hot summer’s day, or under whose protection we might obtain a greater amount of comfort in winter. The uniform arrangement of its branches in whorls, forming a series of stages one above another, its tasselled foliage in long, silky tufts at the ends of the branches, and its symmetrical outline, constitute in the most obvious sense a beautiful tree. These tufts, though not pendulous, have none of the stiff bristling appearance of the other pines; and their verdure is of a sober, not a sombre tint, though rather dull in lustre.</p><p></p><p>The symmetry or formality which some writers condemn in the style of this tree is not of a disagreeable kind, like that of the Norway spruce. It is combined both with majesty and grace, and increases the grandeur of its appearance, like the architectural proportions of a temple in which grandeur could not be produced without symmetry. This tree has much of the amplitude so remarkable in the cedar of Lebanon. Hence the look of primness, which the firs always retain, is counteracted by its nobleness and altitude. It is combined also with a certain negligent habit of its leafy robes, that softens its dignity into grace, and causes it to wear its honors like one who feels no constraint under their burden.</p>",
+  "citation": {
+    "display": "Wilson Flagg. From “<a href=\"https://hdl.handle.net/2027/loc.ark:/13960/t51g1hd5p?urlappend=%3Bseq=331\" rel=\"noopener\" target=\"_blank\">The White Pine</a>.” <em>A Year Among the Trees; or, The Woods and By-Ways of New England</em>. Boston: Estes and Lauriat, 1881. 309-310.",
+    "edition": {
+      "id": "e-0304",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "type": "book",
+      "title": "A Year Among the Trees; or, The Woods and By-Ways of New England",
+      "contributors": [
+        {
+          "id": "a-wilson-flagg",
+          "name": "Wilson Flagg",
+          "role": "author"
+        }
+      ],
+      "publisher": "Estes and Lauriat",
+      "issued": "1881",
+      "identifiers": {}
+    },
+    "title": "The White Pine",
+    "written": "1881",
+    "locator": {
+      "page": "309–310",
+      "url": "https://hdl.handle.net/2027/loc.ark:/13960/t51g1hd5p?urlappend=%3Bseq=331",
+      "label": "HathiTrust"
+    },
+    "bibliography": "Flagg, Wilson. \"The White Pine.\" <em>A Year Among the Trees; or, The Woods and By-Ways of New England</em>, Estes and Lauriat, 1881, pp. 309–310."
+  },
+  "lectio": {
+    "post": "lt-0040",
+    "place": 3
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0062"
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0062/",
+        "id": "sp-0062",
+        "name": "Eastern White Pine",
+        "scientific": "Pinus strobus"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0304/",
+      "id": "e-0304",
+      "name": "A Year Among the Trees; or, The Woods and By-Ways of New England"
+    },
+    "post": {
+      "id": "lt-0040",
+      "title": "Week 2: Eastern White Pine (Susan Stewart, Galway Kinnell, Wilson Flagg, James Russell Lowell, Jean-Louis-Auguste Loiseleur-Deslongchamps)",
+      "published": "2026-12-29",
+      "url": "https://earthlyhours.com/lectio-terra/eastern-white-pine/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0253/",
+        "id": "i-0253",
+        "name": "Thomas Cole, White Pine"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0254/",
+        "id": "i-0254",
+        "name": "Winslow Homer, Old Settlers"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0224/",
+        "id": "r-0224",
+        "name": "Susan Stewart, “Pine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0225/",
+        "id": "r-0225",
+        "name": "Galway Kinnell, “Fergus Falling”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0227/",
+        "id": "r-0227",
+        "name": "James Russell Lowell, “To a Pine-Tree”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0228/",
+        "id": "r-0228",
+        "name": "Jean-Louis-Auguste Loiseleur-Deslongchamps, “PINUS Strobus”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0256/",
+        "id": "i-0256",
+        "name": "Pancrace Bessa, PINUS Strobus, PIN de Weymouth"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

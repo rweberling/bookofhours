@@ -1,0 +1,111 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0225/",
+  "id": "r-0225",
+  "shownIn": "seasons",
+  "citation": {
+    "display": "Galway Kinnell. From “<a href=\"https://www.newyorker.com/magazine/1978/08/28/fergus-falling\" rel=\"noopener\" target=\"_blank\">Fergus Falling</a>.” <em>The New Yorker</em> (August 28, 1978).",
+    "edition": {
+      "id": "e-0303",
+      "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+      "type": "article",
+      "title": "Fergus Falling",
+      "container": "The New Yorker",
+      "contributors": [
+        {
+          "id": "a-galway-kinnell",
+          "name": "Galway Kinnell",
+          "role": "author"
+        }
+      ],
+      "issued": "1978-08-28",
+      "identifiers": {}
+    },
+    "title": "Fergus Falling",
+    "written": "1978",
+    "locator": {
+      "url": "https://www.newyorker.com/magazine/1978/08/28/fergus-falling",
+      "label": "The New Yorker"
+    },
+    "bibliography": "Kinnell, Galway. \"Fergus Falling.\" <em>The New Yorker</em>, 28 Aug. 1978."
+  },
+  "lectio": {
+    "post": "lt-0040",
+    "place": 2
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0062"
+    ]
+  },
+  "display": {
+    "verse": true
+  },
+  "firstLine": "He climbed to the top …",
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0062/",
+        "id": "sp-0062",
+        "name": "Eastern White Pine",
+        "scientific": "Pinus strobus"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0303/",
+      "id": "e-0303",
+      "name": "Fergus Falling"
+    },
+    "post": {
+      "id": "lt-0040",
+      "title": "Week 2: Eastern White Pine (Susan Stewart, Galway Kinnell, Wilson Flagg, James Russell Lowell, Jean-Louis-Auguste Loiseleur-Deslongchamps)",
+      "published": "2026-12-29",
+      "url": "https://earthlyhours.com/lectio-terra/eastern-white-pine/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0253/",
+        "id": "i-0253",
+        "name": "Thomas Cole, White Pine"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0254/",
+        "id": "i-0254",
+        "name": "Winslow Homer, Old Settlers"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0224/",
+        "id": "r-0224",
+        "name": "Susan Stewart, “Pine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0226/",
+        "id": "r-0226",
+        "name": "Wilson Flagg, “The White Pine”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0227/",
+        "id": "r-0227",
+        "name": "James Russell Lowell, “To a Pine-Tree”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/r-0228/",
+        "id": "r-0228",
+        "name": "Jean-Louis-Auguste Loiseleur-Deslongchamps, “PINUS Strobus”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0256/",
+        "id": "i-0256",
+        "name": "Pancrace Bessa, PINUS Strobus, PIN de Weymouth"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

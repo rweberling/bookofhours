@@ -14,6 +14,7 @@
     "sp-0049",
     "ph-0019",
     "ph-0025",
+    "sp-0062",
     "sp-0050",
     "sp-0051",
     "sp-0052",
@@ -76,6 +77,12 @@
         "id": "ph-0025",
         "name": "The Nor’easter",
         "scientific": "Blizzard Warning"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0062/",
+        "id": "sp-0062",
+        "name": "Eastern White Pine",
+        "scientific": "Pinus strobus"
       },
       {
         "@id": "https://earthlyhours.com/id/sp-0050/",

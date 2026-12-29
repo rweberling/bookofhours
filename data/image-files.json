@@ -5690,6 +5690,118 @@
         }
       ]
     },
+    "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-1-bd5556f70772.jpeg": {
+      "bytes": 332125,
+      "width": 1230,
+      "height": 1918,
+      "sha256": "b1c1902f613a10935d5eac8d74faffad649f78e46dec31a5abb1e8939aa5cea5",
+      "settings": "89e48fac760f",
+      "credit": "a06c68d13390",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-1-bd5556f70772-800.webp",
+          "width": 800,
+          "height": 1247,
+          "bytes": 127054
+        },
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-1-bd5556f70772-1600.webp",
+          "width": 1230,
+          "height": 1918,
+          "bytes": 259420
+        },
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-1-bd5556f70772-2400.webp",
+          "width": 1230,
+          "height": 1918,
+          "bytes": 259420
+        }
+      ]
+    },
+    "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-2-a528337e19ff.jpeg": {
+      "bytes": 291410,
+      "width": 1140,
+      "height": 1600,
+      "sha256": "97b0e3834b87812289ab2dddde18f0006549c88529150f4477e663dbbd8dd174",
+      "settings": "89e48fac760f",
+      "credit": "a06c68d13390",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-2-a528337e19ff-800.webp",
+          "width": 800,
+          "height": 1123,
+          "bytes": 131514
+        },
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-2-a528337e19ff-1600.webp",
+          "width": 1140,
+          "height": 1600,
+          "bytes": 239972
+        },
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-2-a528337e19ff-2400.webp",
+          "width": 1140,
+          "height": 1600,
+          "bytes": 239972
+        }
+      ]
+    },
+    "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-3-1882a898fec6.jpeg": {
+      "bytes": 323088,
+      "width": 1456,
+      "height": 1402,
+      "sha256": "f079f06166a47358a98827a62abbd0ade4d12b0261bb313fb48c5333a5f80e42",
+      "settings": "89e48fac760f",
+      "credit": "a06c68d13390",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-3-1882a898fec6-800.webp",
+          "width": 800,
+          "height": 770,
+          "bytes": 83652
+        },
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-3-1882a898fec6-1600.webp",
+          "width": 1456,
+          "height": 1402,
+          "bytes": 285886
+        },
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-3-1882a898fec6-2400.webp",
+          "width": 1456,
+          "height": 1402,
+          "bytes": 285886
+        }
+      ]
+    },
+    "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-4-cbc880df3051.jpeg": {
+      "bytes": 451291,
+      "width": 1456,
+      "height": 2007,
+      "sha256": "6d784d1b7f1f6df309bd81d598ed98540de737a4ef21c3e426d1d86e2b09ded7",
+      "settings": "89e48fac760f",
+      "credit": "a06c68d13390",
+      "copies": [
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-4-cbc880df3051-800.webp",
+          "width": 800,
+          "height": 1103,
+          "bytes": 134482
+        },
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-4-cbc880df3051-1600.webp",
+          "width": 1456,
+          "height": 2007,
+          "bytes": 356990
+        },
+        {
+          "file": "images/web/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-4-cbc880df3051-2400.webp",
+          "width": 1456,
+          "height": 2007,
+          "bytes": 356990
+        }
+      ]
+    },
     "images/transit_abbott.jpg": {
       "bytes": 194717,
       "width": 1297,

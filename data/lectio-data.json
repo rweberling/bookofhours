@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/import_substack.py",
-  "generatedAt": "2026-12-22T05:09:57+00:00",
+  "generatedAt": "2026-12-29T05:49:18+00:00",
   "seasons": {
     "spring": [
       {
@@ -4137,6 +4137,125 @@
             {
               "from": "r-0207",
               "text": "The Snowy Owl is one of the dramatic figures of the winter landscape, and appears like a personification of Boreas himself, coming to superintend the arranging of his snow-drapery."
+            }
+          ]
+        }
+      },
+      {
+        "id": "lt-0040",
+        "aliases": [
+          "week-2-eastern-white-pine-susan-stewart"
+        ],
+        "postId": "230836791.week-2-eastern-white-pine-susan-stewart",
+        "season": "winter",
+        "title": "Week 2: Eastern White Pine (Susan Stewart, Galway Kinnell, Wilson Flagg, James Russell Lowell, Jean-Louis-Auguste Loiseleur-Deslongchamps)",
+        "subtitle": "Royal green winter peace (and wreckage)",
+        "published": "2026-12-29",
+        "day": "12-27",
+        "canonicalUrl": "https://laurentia.substack.com/p/week-2-eastern-white-pine-susan-stewart",
+        "images": [
+          {
+            "src": "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-1-bd5556f70772.jpeg",
+            "alt": "Week 2: Eastern White Pine (Susan Stewart, Galway Kinnell, Wilson Flagg, James Russell Lowell, Jean-Louis-Auguste Loiseleur-Deslongchamps)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!bT-j!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8fe05de-1ee3-420b-9032-78fd0ea322da_1230x1918.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-2-a528337e19ff.jpeg",
+            "alt": "Week 2: Eastern White Pine (Susan Stewart, Galway Kinnell, Wilson Flagg, James Russell Lowell, Jean-Louis-Auguste Loiseleur-Deslongchamps)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!NLRk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05e0bda5-655c-464a-8ed6-cc299f96823c_1140x1600.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-3-1882a898fec6.jpeg",
+            "alt": "Week 2: Eastern White Pine (Susan Stewart, Galway Kinnell, Wilson Flagg, James Russell Lowell, Jean-Louis-Auguste Loiseleur-Deslongchamps)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!uu_I!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ae8c181-cd45-4946-a631-408b621c8a96_2878x2771.jpeg"
+          },
+          {
+            "src": "images/lectio-terra/230836791.week-2-eastern-white-pine-susan-stewart-4-cbc880df3051.jpeg",
+            "alt": "Week 2: Eastern White Pine (Susan Stewart, Galway Kinnell, Wilson Flagg, James Russell Lowell, Jean-Louis-Auguste Loiseleur-Deslongchamps)",
+            "remoteSrc": "https://substackcdn.com/image/fetch/$s_!NLcP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ebbe4ba-bb46-4589-adb1-3db11ddf4be6_2499x3444.jpeg"
+          }
+        ],
+        "body": [
+          {
+            "image": "i-0253"
+          },
+          {
+            "heading": "Headnote",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0117",
+            "blocks": [
+              0,
+              4
+            ]
+          },
+          {
+            "image": "i-0254"
+          },
+          {
+            "writing": "w-0117",
+            "blocks": [
+              4,
+              5
+            ]
+          },
+          {
+            "heading": "Readings",
+            "tag": "h2"
+          },
+          {
+            "reading": "r-0224"
+          },
+          {
+            "reading": "r-0225"
+          },
+          {
+            "reading": "r-0226"
+          },
+          {
+            "reading": "r-0227"
+          },
+          {
+            "reading": "r-0228"
+          },
+          {
+            "heading": "Supplementum",
+            "tag": "h2"
+          },
+          {
+            "writing": "w-0118",
+            "blocks": [
+              0,
+              1
+            ],
+            "figures": [
+              "i-0255"
+            ]
+          },
+          {
+            "image": "i-0256"
+          }
+        ],
+        "page": "lectio-terra/eastern-white-pine/",
+        "subject": "sp-0062",
+        "syndication": {
+          "hashtags": [
+            "oldgrowth",
+            "winslowhomer"
+          ],
+          "excerpts": [
+            {
+              "from": "w-0117",
+              "text": "Brushing past the soft needles of a white pine is one of my favorite deep-winter sensations. But it’s an encounter that also elicits a shadow in my mind."
+            },
+            {
+              "from": "w-0117",
+              "text": "Maybe the lesson (if we want one) has something to do with accepting both: the joy and the devastation, the simplicity and the shadow."
+            },
+            {
+              "from": "r-0226",
+              "text": "It is combined also with a certain negligent habit of its leafy robes, that softens its dignity into grace, and causes it to wear its honors like one who feels no constraint under their burden."
             }
           ]
         }

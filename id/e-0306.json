@@ -1,0 +1,39 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0306/",
+  "id": "e-0306",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "type": "book",
+  "title": "Nouveau Duhamel, ou Traité des arbres et arbustes que l’on cultive en France en pleine terre, tome cinquième",
+  "contributors": [
+    {
+      "id": "a-jean-louis-auguste-loiseleur-deslongchamps",
+      "name": "Jean-Louis-Auguste Loiseleur-Deslongchamps",
+      "role": "author"
+    }
+  ],
+  "publisher": "Étienne Michel and Arthus-Bertrand",
+  "issued": "1812",
+  "identifiers": {},
+  "citedBy": [
+    "r-0228",
+    "i-0256"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0228/",
+        "id": "r-0228",
+        "name": "Jean-Louis-Auguste Loiseleur-Deslongchamps, “PINUS Strobus”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0256/",
+        "id": "i-0256",
+        "name": "Pancrace Bessa, PINUS Strobus, PIN de Weymouth"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}
