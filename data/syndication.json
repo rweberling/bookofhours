@@ -592,7 +592,7 @@
   "arena": {
     "on": true,
     "user": "ryan-weberling",
-    "maxBlocks": 190,
+    "maxBlocks": 179,
     "channels": {
       "umbrella": {
         "id": 6001417,

@@ -49,8 +49,10 @@ What it keeps (data/syndication.json, "arena"):
             its channel changes (an essay filed under another season), the
             block is moved: put in the new channel, seen to be there, and
             only then taken out of the old one, the block itself kept.
-  maxBlocks the most blocks it will make (the free plan allows 200 in all,
-            including blocks made by hand).
+  maxBlocks the most blocks it will make. The free plan allows 200
+            connections in all: these blocks, the 15 links between the
+            channels, about 5 made by hand (28 December 2026), and one
+            place kept free for moving a block.
 
 An image that stops being shareable (now a draft, or its rights changed)
 is only reported; its block is left for a person to remove. Writes pause
