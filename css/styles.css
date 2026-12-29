@@ -2486,7 +2486,10 @@ button.wander-btn:hover { opacity: 1; color: var(--accent); }
   transition: color 3s ease;
 }
 .page-action:hover { color: var(--accent); }
-a.page-action { text-decoration: none; }
+/* A link among the actions reads as the buttons do (a button takes no
+   capitals or tracking from the row), and none breaks across lines. */
+a.page-action { text-decoration: none; text-transform: none; letter-spacing: normal; }
+.page-action { white-space: nowrap; }
 
 /* A card's heading that opens its section's pane — the hour's name
    (Wander the Hours), the season's (Wander the Seasons), the weather's
@@ -2532,6 +2535,8 @@ a.pane-link { text-decoration: none; }
 .incipit-rooms a:hover { color: var(--accent); opacity: 1; }
 .incipit-rooms .sep { color: var(--gold); margin: 0 0.9em 0 0.62em; letter-spacing: 0; font-size: 8px; vertical-align: middle; }
 .incipit-rooms [aria-current] { color: var(--accent); }
+.incipit-rooms a, .incipit-rooms [aria-current] { white-space: nowrap; }
+@media (max-width: 480px) { .incipit-rooms { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; row-gap: 4px; font-size: 11px; letter-spacing: 0.16em; } .incipit-rooms .sep { margin: 0 0.7em 0 0.5em; } }
 
 /* An incipit with no subtitle: keep the subtitle's gap under the title. */
 .page-title + .content-block { margin-top: 22px; }
