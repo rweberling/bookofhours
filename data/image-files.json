@@ -1042,6 +1042,34 @@
         }
       ]
     },
+    "images/days_hitchcock_frost_rent_fig47.jpg": {
+      "bytes": 529415,
+      "width": 1475,
+      "height": 2130,
+      "sha256": "a902a1a1d035232832966e40f902793ec5cce855e79de7e1fa32c7fbe06faca8",
+      "settings": "89e48fac760f",
+      "credit": "fc35508950cd",
+      "copies": [
+        {
+          "file": "images/web/days_hitchcock_frost_rent_fig47-800.webp",
+          "width": 800,
+          "height": 1155,
+          "bytes": 90506
+        },
+        {
+          "file": "images/web/days_hitchcock_frost_rent_fig47-1600.webp",
+          "width": 1475,
+          "height": 2130,
+          "bytes": 192486
+        },
+        {
+          "file": "images/web/days_hitchcock_frost_rent_fig47-2400.webp",
+          "width": 1475,
+          "height": 2130,
+          "bytes": 192486
+        }
+      ]
+    },
     "images/days_holland_moth_book_plate_xi.jpg": {
       "bytes": 3336296,
       "width": 2699,

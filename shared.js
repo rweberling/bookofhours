@@ -185,6 +185,8 @@ function loadDays() {
     daysPromise = fetch('data/days.json')
       .then(response => (response.ok ? response.json() : []))
       .then(days => (Array.isArray(days) ? days : []).filter(d => PREVIEW_DRAFTS || !d.draft))
+      // A draft waiting to take a released card's date is the one shown.
+      .then(days => days.filter(d => d.draft || !days.some(o => o.draft && o.date === d.date)))
       .catch(error => { console.error(error); return []; });
   }
   return daysPromise;

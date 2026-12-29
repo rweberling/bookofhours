@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0308/",
+  "id": "e-0308",
+  "type": "book",
+  "title": "Final Report on the Geology of Massachusetts, vol. 2",
+  "contributors": [
+    {
+      "id": "a-edward-hitchcock",
+      "name": "Edward Hitchcock",
+      "role": "author"
+    }
+  ],
+  "publisher": "J. H. Butler",
+  "issued": "1841",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "60741140R.nlm.nih.gov"
+  },
+  "citedBy": [
+    "r-0229",
+    "i-0258"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0229/",
+        "id": "r-0229",
+        "name": "Edward Hitchcock, “Singular Rent in the Soil by Frost”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0258/",
+        "id": "i-0258",
+        "name": "Edward Hitchcock, Fig. 47"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

@@ -1,0 +1,68 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0229/",
+  "id": "r-0229",
+  "shownIn": "days",
+  "text": "<p>On the most elevated part of this spot in the spring of 1818, I found a fissure one inch wide, and 14 inches deep, which formed an almost perfect ellipse, whose longer diameter was 9 rods, and the shorter one, 5 1-2 rods. […]</p><p>I impute this unique phenomenon to the expansive power of frost. […] During the succeeding night a violent detonation was heard by a family living a mile distant, which they said resembled the cracking of the ground by frost, though so powerful as to throw down some of their furniture.</p>",
+  "citation": {
+    "display": "Edward Hitchcock, “Singular Rent in the Soil by Frost,” from <a href=\"https://archive.org/details/60741140R.nlm.nih.gov/page/n339/mode/1up\" target=\"_blank\"><em>Final Report on the Geology of Massachusetts</em></a>, vol. 2 (1841), pp. 320–321",
+    "bibliography": "Hitchcock, Edward. “Singular Rent in the Soil by Frost.” <em>Final Report on the Geology of Massachusetts</em>, vol. 2, J. H. Butler, 1841, pp. 320–321.",
+    "title": "Singular Rent in the Soil by Frost",
+    "written": "1841",
+    "locator": {
+      "page": "320–321",
+      "url": "https://archive.org/details/60741140R.nlm.nih.gov/page/n339/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0308",
+      "type": "book",
+      "title": "Final Report on the Geology of Massachusetts, vol. 2",
+      "contributors": [
+        {
+          "id": "a-edward-hitchcock",
+          "name": "Edward Hitchcock",
+          "role": "author"
+        }
+      ],
+      "publisher": "J. H. Butler",
+      "issued": "1841",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "60741140R.nlm.nih.gov"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "phenomena": [
+      {
+        "id": "ph-0032",
+        "basis": "grounded",
+        "note": "The state geologist’s account of ground burst by frost in a Deerfield meadow, and the detonation heard a mile away."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0032/",
+        "id": "ph-0032",
+        "name": "Frost Quake",
+        "scientific": "Cryoseism"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0308/",
+      "id": "e-0308",
+      "name": "Final Report on the Geology of Massachusetts, vol. 2"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

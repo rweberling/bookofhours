@@ -1,0 +1,41 @@
+{
+  "@id": "https://earthlyhours.com/id/ph-0032/",
+  "id": "ph-0032",
+  "name": "Frost Quake",
+  "latin": "Cryoseism",
+  "wikidata": null,
+  "hashtags": [
+    "frostquake",
+    "geology",
+    "winter"
+  ],
+  "gloss": {
+    "text": "<em>Cryoseism</em>, from the Greek for “icy cold” and “shaking”, is the geologists’ word for a frost quake: water in the ground freezes and swells until the ground cracks, with a boom and a shake that may be taken for an earthquake’s, but are felt only close by.",
+    "source": {
+      "label": "Maine Geological Survey, “Cryoseisms”",
+      "url": "https://www.maine.gov/dacf/mgs/hazards/earthquakes/quake-cryoseism.htm"
+    }
+  },
+  "records": [
+    "r-0229",
+    "i-0258"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0229/",
+        "id": "r-0229",
+        "name": "Edward Hitchcock, “Singular Rent in the Soil by Frost”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0258/",
+        "id": "i-0258",
+        "name": "Edward Hitchcock, Fig. 47"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

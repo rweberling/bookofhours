@@ -5378,5 +5378,15 @@
     "issued": "1819",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": { "internetArchive": "northamericansyl03mich", "oclc": "4598632", "lccn": "agr28000778" }
+  },
+  {
+    "id": "e-0308",
+    "type": "book",
+    "title": "Final Report on the Geology of Massachusetts, vol. 2",
+    "contributors": [{ "id": "a-edward-hitchcock", "name": "Edward Hitchcock", "role": "author" }],
+    "publisher": "J. H. Butler",
+    "issued": "1841",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "60741140R.nlm.nih.gov" }
   }
 ]

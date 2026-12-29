@@ -7977,5 +7977,38 @@
       "title": "Hop-hornbeam branch and hop-like fruit: antique botanical engraving, 1819",
       "about": "A hop-hornbeam branch with its papery, hop-shaped fruit clusters, drawn by Henri-Joseph Redouté for Michaux’s The North American Sylva."
     }
+  },
+  {
+    "id": "i-0258",
+    "shownIn": "days",
+    "file": "images/days_hitchcock_frost_rent_fig47.jpg",
+    "caption": "A rent in the soil by frost at Deerfield, Massachusetts, in section and plan, Fig. 47 in Edward Hitchcock’s <a href=\"https://archive.org/details/60741140R.nlm.nih.gov/page/n339/mode/1up\" target=\"_blank\"><em>Final Report on the Geology of Massachusetts</em></a>, vol. 2 (1841), p. 320",
+    "alt": "A black line engraving on tan paper, a map of a field seen from above: in the middle an oval ring of cracks, split down its length by a dark jagged rent with broken slabs tilted on either side. A curved line and shaded slopes run round the right, a dark shaded band down the left, and a small ornate arrow lies below. A narrow strip along the top shows the ground from the side, two slabs pushed up against each other under a dotted line marked High Water Mark.",
+    "bibliography": "Hitchcock, Edward. Fig. 47. In <em>Final Report on the Geology of Massachusetts</em>, vol. 2, J. H. Butler, 1841, p. 320.",
+    "creator": { "id": "a-edward-hitchcock", "name": "Edward Hitchcock" },
+    "title": "Fig. 47",
+    "date": "1841",
+    "institution": "National Library of Medicine",
+    "source": {
+      "url": "https://archive.org/download/60741140R.nlm.nih.gov/page/n339.jpg",
+      "retrieved": "2026-12-29"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": "e-0308",
+    "locator": {
+      "page": "320",
+      "url": "https://archive.org/details/60741140R.nlm.nih.gov/page/n339/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "phenomena": ["ph-0032"]
+    },
+    "pin": {
+      "title": "Frost quake at Deerfield, Massachusetts: antique geology engraving, 1841",
+      "about": "Ground cracked open by frost in a Deerfield meadow in 1818, mapped from above and in section for Edward Hitchcock’s report on the geology of Massachusetts."
+    }
   }
 ]

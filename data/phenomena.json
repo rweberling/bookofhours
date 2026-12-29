@@ -385,5 +385,19 @@
         "url": "https://archive.org/details/cu31924002969099/page/n27/mode/1up"
       }
     }
+  },
+  {
+    "id": "ph-0032",
+    "name": "Frost Quake",
+    "latin": "Cryoseism",
+    "wikidata": null,
+    "hashtags": ["frostquake", "geology", "winter"],
+    "gloss": {
+      "text": "<em>Cryoseism</em>, from the Greek for “icy cold” and “shaking”, is the geologists’ word for a frost quake: water in the ground freezes and swells until the ground cracks, with a boom and a shake that may be taken for an earthquake’s, but are felt only close by.",
+      "source": {
+        "label": "Maine Geological Survey, “Cryoseisms”",
+        "url": "https://www.maine.gov/dacf/mgs/hazards/earthquakes/quake-cryoseism.htm"
+      }
+    }
   }
 ]
