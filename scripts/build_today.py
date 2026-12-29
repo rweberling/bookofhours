@@ -62,7 +62,7 @@ from datafile import CREDIT, SUPPORT_URL, creator_names, load  # noqa: E402
 from build_days import range_words, reading_author, week_keys  # noqa: E402
 from build_lectio_pages import posts  # noqa: E402
 from build_year_feed import first_showing  # noqa: E402
-from weeks import coming_week, essay_day, essay_week, season_of_week, week_days  # noqa: E402
+from weeks import coming_day, essay_day  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
 HOME = ZoneInfo('America/New_York')
@@ -104,7 +104,7 @@ class Book:
         self.readings = {r['id']: r for r in load('readings')}
         self.images = {i['id']: i for i in load('images')}
         self.files = load('image-files')['files']
-        self.ahead = {e['date'][5:]: e.get('subject') or ''
+        self.ahead = {f"{coming_day(date.fromisoformat(e['date'])):%m-%d}": e.get('subject') or ''
                       for e in json.loads((ROOT / 'data' / 'syndication.json').read_text())
                       .get('calendar', {}).get('essaysAhead', [])}
 
@@ -145,11 +145,6 @@ def build(as_of, book=None):
     out = {'builtFor': as_of.isoformat(), 'date': key,
            'week': number, 'weekDates': range_words(keys) if number else None, 'season': season}
     card, essay = book.days.get(key), book.essay_on(as_of)
-    if not card and (essay or key in book.ahead):
-        # An essay's day is given the week the essay opens, as its page is.
-        number = essay_week(essay) if essay else coming_week(key)
-        out.update(week=number, weekDates=range_words([f'{m:02d}-{d:02d}' for m, d in week_days(number)]),
-                   season=season_of_week(number))
     if card:
         subject = book.subjects.get(card['subject'], {})
         reading = book.readings.get(card.get('reading'), {})
@@ -175,7 +170,7 @@ def build(as_of, book=None):
         name = book.ahead[key]
         out.update(kind='ahead', title=f'Lectio Terra: {name}' if name else 'This week’s essay',
                    description=('This week’s essay' + (f', on {name},' if name else '')
-                                + ' comes out today, and will be on its page once it is published.'),
+                                + ' opens the week, and will be on its page once it is published.'),
                    subject=None, words=None, image=None, url=f'{SITE}/days/{key}/', picture=None)
     else:
         out.update(kind='none', title=None, description=None, subject=None, words=None, image=None,

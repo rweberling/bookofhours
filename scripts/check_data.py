@@ -33,7 +33,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from weeks import before_week, essay_day, essay_week, parse as parse_day, season_of_week, week_days  # noqa: E402
+from weeks import essay_day, essay_week, season_of_week  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
@@ -273,13 +273,12 @@ def main():
         for e in items:
             if e.get('published') and season_of_week(essay_week(e)) != season:
                 errors.append(f'{e["id"]}: filed under {season}, but Week {essay_week(e)} is in {season_of_week(essay_week(e))}')
-            # An essay opens its week: one kept on the eve of its week
-            # means the week should open that day (scripts/weeks.py).
+            # Its day in the book is its week's first (weeks.essay_day), so
+            # no released card may stand there.
             if e.get('published') and e.get('page'):
-                n = essay_week(e)
-                if parse_day(essay_day(e)) not in week_days(n) and before_week(essay_day(e), n):
-                    errors.append(f'{e["id"]}: kept on {essay_day(e)}, before Week {n} begins: '
-                                  f'add {n} to EVE_WEEKS in scripts/weeks.py and shared.js')
+                card = next((d for d in days if d.get('date') == essay_day(e) and not d.get('draft')), None)
+                if card:
+                    errors.append(f'{card["id"]}: on {card["date"]}, the day of its week\'s essay ({e["id"]})')
 
     # Each post's subject is a species or phenomenon record, whose names
     # the Seasons page shows; the post doesn't keep a copy of them.

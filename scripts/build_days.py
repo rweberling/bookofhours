@@ -51,8 +51,7 @@ from datafile import creator_names, load  # noqa: E402
 from build_lectio_pages import (latin_name, posts, replace_once, rootify, subject_name,  # noqa: E402
                                 web_version, WEB_WIDTHS)
 from image_ld import image_ld  # noqa: E402
-from weeks import (_offset, before_week, coming_week, essay_day, essay_week, parse,  # noqa: E402
-                   season_name, season_of_week, week_days, week_of)
+from weeks import coming_day, essay_day, parse, season_name, season_of_week, week_days, week_of  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
 TEMPLATE = ROOT / 'seasons.html'
@@ -168,90 +167,60 @@ def range_words(keys):
             else f'{MONTHS[m1 - 1]} {d1} – {MONTHS[m2 - 1]} {d2}')
 
 
-def essays_of_week(number, essays):
-    """essaysOfWeek(): every post of the week (weeks.essay_week: the week
-    its title names, though it may have come out just after it), in the order of the book's year."""
-    return sorted((e for e in essays if essay_week(e) == number), key=lambda e: _offset(*parse(essay_day(e))))
-
-
 def coming():
-    """The coming essays (calendar.essaysAhead): [(date, subject)]."""
-    return sorted((date.fromisoformat(a['date']), a.get('subject') or '')
+    """The coming essays (calendar.essaysAhead, by the date each is due
+    out), by their day in the book (weeks.coming_day): [(date, subject)]."""
+    return sorted((coming_day(date.fromisoformat(a['date'])), a.get('subject') or '')
                   for a in (load('syndication').get('calendar') or {}).get('essaysAhead', []))
 
 
 def fulfilled(essays):
     """{MM-DD of a coming essay: the published post that came out for it}.
-    A post fulfils a coming essay when it is kept on that day, or else
-    when it is the same week's and came out within six days of it."""
-    used, out = set(), {}
-    aheads = [(day, f'{day:%m-%d}') for day, _ in coming()]
-    for exact in (True, False):
-        for day, key in aheads:
-            if key in out:
-                continue
-            match = next((e for e in essays if e['id'] not in used and (
-                essay_day(e) == key if exact else
-                essay_week(e) == coming_week(key)
-                and abs((date.fromisoformat(e['published']) - day).days) <= 6)), None)
-            if match:
-                used.add(match['id'])
-                out[key] = match
-    return out
+    A post fulfils a coming essay when it is the same week's."""
+    by_day = {essay_day(e): e for e in essays}
+    return {f'{day:%m-%d}': by_day[f'{day:%m-%d}'] for day, _ in coming() if f'{day:%m-%d}' in by_day}
 
 
 def post_address(season, entry):
     return f'/{entry["page"]}' if entry.get('page') else f'seasons.html?season={season}&entry={entry["id"]}'
 
 
-def week_html(key, by_date, essays, names, by_subject, ahead=None, week=None):
-    """The week above a day: the day's own, or (week) the one an essay
-    kept on that day belongs to."""
-    number = week or week_of(*parse(key))
+def week_html(key, by_date, essays, names, by_subject, ahead=None):
+    """The week above a day."""
+    number = week_of(*parse(key))
     keys = [f'{m:02d}-{d:02d}' for m, d in week_days(number)]
-    # The essays, {MM-DD: (name, address, week)}: each published post on its
-    # day, and each coming essay on its day's placeholder page, days/MM-DD/;
-    # not a day with a card.
+    # The essays, {MM-DD: (name, address)}: each published post on its day
+    # in the book (weeks.essay_day: its week's first), and each coming essay
+    # on its day's placeholder page, days/MM-DD/; not a day with a card.
     found = {}
-    for essay in essays_of_week(number, essays) + [e for e in essays if essay_day(e) in keys]:
+    for essay in essays:
         found.setdefault(essay_day(essay), (
-            subject_name(essay, by_subject.get(essay.get('subject'))),
-            post_address(essay['season'], essay), essay_week(essay)))
+            subject_name(essay, by_subject.get(essay.get('subject'))), post_address(essay['season'], essay)))
     for k, name in (ahead or {}).items():
-        if k in keys or coming_week(k) == number:
-            found.setdefault(k, (name or 'This week’s essay', f'/days/{k}/', coming_week(k)))
-    found = {k: v for k, v in found.items() if k not in by_date}
-    # The week's own essay may be kept outside its days: out late, after
-    # them, or on the eve of a week not yet in weeks.EVE_WEEKS. It stands
-    # at that end of the strip. An essay kept on one of these
-    # days that belongs to another week is named as that week's.
-    own = {k for k, v in found.items() if v[2] == number}
-    outside = sorted(own - set(keys))
-    shown = ([k for k in outside if before_week(k, number)] + keys
-             + [k for k in outside if not before_week(k, number)])
+        found.setdefault(k, (name or 'This week’s essay', f'/days/{k}/'))
+    found = {k: v for k, v in found.items() if k in keys and k not in by_date}
     # Red-letter days (Ryan, 22 December 2026): the essay days are set in
     # rubric red in the strip itself, as feasts were in a calendar, in place
     # of a separate line naming them (renderWeek() in seasons.js the same).
     red = ' class="red-letter" title="The week’s essay"'
     items = []
-    for k in shown:
+    for k in keys:
         card = by_date.get(k)
-        name = (names.get(card['subject'], '') if card else found[k][0] if k in own
-                else f'Week {found[k][2]}’s essay' if k in found else '')
+        name = names.get(card['subject'], '') if card else found[k][0] if k in found else ''
         day = int(k.split('-')[1])
         label = f'<span class="season-week-date">{day}</span>' + (
             f' <span class="season-week-subject">{esc(name)}</span>' if name else '')
         if k == key:
-            items.append(f'<li{red if k in own else ""} aria-current="date">{label}</li>')
+            items.append(f'<li{red if k in found else ""} aria-current="date">{label}</li>')
         elif card:
             items.append(f'<li><a href="/days/{k}/">{label}</a></li>')
         elif k in found:
-            items.append(f'<li{red if k in own else ""}><a href="{esc(found[k][1])}">{label}</a></li>')
+            items.append(f'<li{red}><a href="{esc(found[k][1])}">{label}</a></li>')
         else:
             items.append(f'<li class="season-week-empty">{label}</li>')
     note = WEEK_NOTES.get(key)
     note_line = f'<p class="season-week-note">{esc(note)}</p>' if note else ''
-    pages = sum(1 for k in shown if k in by_date or k in own)
+    pages = sum(1 for k in keys if k in by_date or k in found)
     return (f'<p class="season-week-head">Week {number} · {range_words(keys)}</p>{note_line}'
             f'<ol class="season-week-days">{"".join(items)}</ol>'), pages
 
@@ -427,20 +396,20 @@ def render(template, day, ctx):
 def render_ahead(template, key, name, ctx):
     """A coming essay's day, until the essay is in (Ryan, 6 December
     2026: the essays are often ready only part way through their day):
-    the week above, and a note that the essay comes out on this day and
-    will be here, with the letters. Kept out of search (noindex)."""
+    the week above, and a note that the essay opens the week and will be
+    here once it is out, with the letters. Kept out of search (noindex)."""
     url = f'{SITE}/days/{key}/'
     when = date_words(key)
     named = name or 'This week’s essay'
     title = f'{when}: {name}, this week’s essay' if name else f'{when}: this week’s essay'
     subject = next((s for s in ctx['subjects'].values() if name and s.get('name') == name), {})
     description = (f'{when} in The Earthly Book of Hours: this week’s essay'
-                   + (f', on {name},' if name else '') + ' comes out today and will be here once it is published.')
-    week, _ = week_html(key, ctx['by_date'], ctx['essays'], ctx['names'], ctx['subjects'], ctx['ahead'], coming_week(key))
-    number = coming_week(key)
+                   + (f', on {name},' if name else '') + ' opens the week, and will be here once it is published.')
+    week, _ = week_html(key, ctx['by_date'], ctx['essays'], ctx['names'], ctx['subjects'], ctx['ahead'])
+    number = week_of(*parse(key))
     note = re.sub(r'<(?!/?(em|i)\b)[^>]+>', '', ((subject.get('gloss') or {}).get('text')) or '')
     body = (f'<p>This week’s essay{", on " + esc(name) + "," if name else ""} '
-            f'comes out on {when}, and will be here once it is published.</p>'
+            f'opens the week, and will be here once it is published.</p>'
             + (f'<p>{note}</p>' if note else '')
             + '<p>To have it by email, subscribe to <a href="#letters">the letters</a>. '
               'The week’s other days are above.</p>')
@@ -540,15 +509,8 @@ def other_pages():
         key = essay_day(essay)
         if essay.get('page') and key not in ctx['by_date'] and key not in ctx['ahead']:
             out[OUT / key / 'index.html'] = render_onward(key, essay)
-    # A coming essay that came out on another day (a day late): the day it
-    # was expected on goes on to it too, so a link to its placeholder
-    # still leads somewhere.
-    for key, essay in fulfilled(ctx['essays']).items():
-        page = OUT / key / 'index.html'
-        if essay.get('page') and key not in ctx['by_date'] and page not in out:
-            out[page] = render_onward(key, essay)
     out[OUT / 'ahead.json'] = json.dumps(
-        [{'date': k, 'subject': v, 'week': coming_week(k)} for k, v in ctx['ahead'].items()], ensure_ascii=False) + '\n'
+        [{'date': k, 'subject': v} for k, v in ctx['ahead'].items()], ensure_ascii=False) + '\n'
     # days/forward.json, {"MM-DD": address}: where seasons.html sends each
     # date (a card's page, a coming essay's placeholder, a published
     # essay's own page), so it can go on before loading anything else

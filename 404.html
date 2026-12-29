@@ -94,7 +94,12 @@
     if (fixed !== p) {
       if (!/\/$/.test(fixed) && !/\.[a-z0-9]+$/i.test(fixed)) fixed += '/';
       location.replace(fixed + location.search + location.hash);
+      return;
     }
+    // A day with no page of its own (an essay's old day, before each moved
+    // to the first of its week, 29 December 2026): its line in its season.
+    var day = /^\/days\/(\d\d-\d\d)\/?(?:index\.html)?$/.exec(p);
+    if (day) location.replace('/seasons.html?day=' + day[1]);
   })();
 </script>
 

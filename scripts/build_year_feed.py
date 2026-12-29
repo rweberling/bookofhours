@@ -16,9 +16,7 @@ What a day holds, as the Seasons page shows it:
              in only when their rights are open (NoC-US or a public-domain
              mark, as on Bluesky); otherwise the reading's citation alone.
   an essay   a Lectio Terra essay on its own day (the day the Seasons
-             page opens it): its fixed day, its first publication day
-             unless another was pinned (weeks.essay_day), as in
-             feed.xml: its first figure, its readers, the opening of its
+             page opens it): the first of its week (weeks.essay_day): its first figure, its readers, the opening of its
              headnote, and a link to its page.
 
 The year comes round again: a card returns on its date every year, and an
@@ -97,11 +95,9 @@ def same_day(day, mmdd):
 
 
 def first_showing(entry):
-    """The first day an essay is shown on: its fixed day (essay_day) in the
-    year nearest its publication. Usually the publication day itself; a
-    pinned day may fall a little before it (Bay Scallop, out on 15 December
-    2026 and pinned to its planned Sunday, the 13th), and the essay still
-    shows on that day in its first year, though it came out after."""
+    """The first day an essay is shown on: its day in the book (essay_day)
+    in the year nearest its publication, usually a day or two before or
+    after it."""
     published = date.fromisoformat(entry['published'])
     month, mday = (int(x) for x in essay_day(entry).split('-'))
     days = []

@@ -14,8 +14,8 @@
     "sp-0049",
     "ph-0019",
     "ph-0025",
-    "sp-0062",
     "sp-0050",
+    "sp-0062",
     "sp-0051",
     "sp-0052",
     "ph-0021",
@@ -80,17 +80,17 @@
         "scientific": "Blizzard Warning"
       },
       {
-        "@id": "https://earthlyhours.com/id/sp-0062/",
-        "id": "sp-0062",
-        "name": "Eastern White Pine",
-        "scientific": "Pinus strobus"
-      },
-      {
         "@id": "https://earthlyhours.com/id/sp-0050/",
         "id": "sp-0050",
         "name": "American Hop-hornbeam",
         "scientific": "Ostrya virginiana",
         "wikidata": "Q1489573"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0062/",
+        "id": "sp-0062",
+        "name": "Eastern White Pine",
+        "scientific": "Pinus strobus"
       },
       {
         "@id": "https://earthlyhours.com/id/sp-0051/",

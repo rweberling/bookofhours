@@ -216,8 +216,8 @@ async function showPostWeek(entry) {
 /* ── The day ──────────────────────────────────────────────────────
    On a day with a card (data/days.json), the page opens on it: the
    day's subject, its image and its reading, with the week around it
-   above: the week's Lectio Terra essay (essayWeek() in shared.js), which
-   as a rule opens it, and its days, each a
+   above: its Lectio Terra essay on its first day (essayDayKey() in
+   shared.js), and its other days, each a
    link to its own card. Each released
    day has its own page, days/MM-DD/ (scripts/build_days.py), and an
    essay's day is its essay's page; seasons.html ("Today") and
@@ -236,50 +236,22 @@ function dayWords(month, day) {
   return `${MONTH_NAMES[month - 1]} ${day}`;
 }
 
-// Every post of the week (essayWeek()), in the order of the book's year;
-// essays_of_week() in scripts/build_days.py keeps the same.
-function essaysOfWeek(week) {
-  return Object.values(lectioSeasons || {}).flat()
-    .filter(e => e.published && essayWeek(e) === week.week)
-    .sort((a, b) => yearPlace(essayDayKey(a)) - yearPlace(essayDayKey(b)));
-}
-
-// The essays in a week's strip: {MM-DD: {name, href, essay, week, own}},
-// the week's own, and any other week's kept on one of its days (own:
-// false): each published post on its day, and each coming essay
-// (days/ahead.json, which leaves out the ones already published) on its
-// placeholder page; not a day with a card. week_html() in
-// scripts/build_days.py keeps the same.
+// The essays in a week's strip, {MM-DD: {name, href, essay}}: each published
+// post on its day in the book (essayDayKey(): its week's first), and each
+// coming essay (days/ahead.json, which leaves out the ones already
+// published) on its placeholder page; not a day with a card. week_html()
+// in scripts/build_days.py keeps the same.
 function weekEssays(week, byDate) {
   const found = new Map();
   const keys = new Set(week.days.map(d => d.key));
-  const kept = Object.values(lectioSeasons || {}).flat()
-    .filter(e => e.published && keys.has(essayDayKey(e)));
-  const add = (k, name, href, essay, n) => {
-    if (!found.has(k) && !byDate.has(k)) found.set(k, { name, href, essay, week: n, own: n === week.week });
+  const add = (k, name, href, essay) => {
+    if (keys.has(k) && !found.has(k) && !byDate.has(k)) found.set(k, { name, href, essay });
   };
-  for (const essay of [...essaysOfWeek(week), ...kept]) {
+  Object.values(lectioSeasons || {}).flat().filter(e => e.published).forEach(essay =>
     add(essayDayKey(essay), resolveSpeciesFields(essay).species,
-      postAddress(essay.season || season.key, essay), essay, essayWeek(essay));
-  }
-  aheadDays.forEach((ahead, k) => {
-    if (keys.has(k) || ahead.week === week.week) add(k, ahead.subject, `/days/${k}/`, null, ahead.week);
-  });
+      postAddress(essay.season || season.key, essay), essay));
+  aheadDays.forEach((subject, k) => add(k, subject, `/days/${k}/`, null));
   return found;
-}
-
-// The strip's days: the week's own, with its essay's day at the end where
-// it came out late (or at the start, where it is kept on the eve of a week
-// not yet in EVE_WEEKS, shared.js).
-function weekStrip(week, essays) {
-  const keys = new Set(week.days.map(d => d.key));
-  const start = yearPlace(week.days[0].key);
-  const before = [], after = [];
-  [...essays].filter(([k, e]) => e.own && !keys.has(k)).sort((a, b) => a[0].localeCompare(b[0])).forEach(([k]) => {
-    const [month, day] = k.split('-').map(Number);
-    ((yearPlace(k) - start + 365) % 365 > 182 ? before : after).push({ month, day, key: k });
-  });
-  return [...before, ...week.days, ...after];
 }
 
 // Where a day is read: its own page once released, else (a draft) here
@@ -378,7 +350,7 @@ async function showDayPage() {
   // round the week's pages as on a day.
   if (aheadDays.has(DAY_PAGE)) {
     const [month, dayOfMonth] = DAY_PAGE.split('-').map(Number);
-    const week = weekNumbered(aheadDays.get(DAY_PAGE).week || weekOf(month, dayOfMonth).week, isLeapYear(new Date().getFullYear()));
+    const week = weekOf(month, dayOfMonth, isLeapYear(new Date().getFullYear()));
     renderWeek(week, DAY_PAGE, days, await loadSubjects());
   }
 }
@@ -420,19 +392,18 @@ function renderWeek(week, currentKey, days, subjects) {
   // Red-letter days (Ryan, 22 December 2026): the essay days in rubric
   // red in the strip itself, as build_days.py writes them.
   const red = ' class="red-letter" title="The week\u2019s essay"';
-  const strip = weekStrip(week, essays);
-  const items = strip.map(d => {
+  const items = week.days.map(d => {
     const card = byDate.get(d.key);
     const own = essays.get(d.key);
     const name = card ? (subjects.get(card.subject) || {}).name || ''
-      : own ? (own.own ? essayName(own) : `Week ${own.week}\u2019s essay`) : '';
+      : own ? essayName(own) : '';
     const label = `<span class="season-week-date">${d.day}</span>${name ? ` <span class="season-week-subject">${escapeHTML(name)}</span>` : ''}`;
-    if (d.key === currentKey) return `<li${own && own.own ? red : ''} aria-current="date">${label}</li>`;
+    if (d.key === currentKey) return `<li${own ? red : ''} aria-current="date">${label}</li>`;
     if (card) return `<li><a href="${escapeHTML(dayHref(d.key, card))}">${label}</a></li>`;
-    if (own) return `<li${own.own ? red : ''}><a href="${escapeHTML(own.href)}">${label}</a></li>`;
+    if (own) return `<li${red}><a href="${escapeHTML(own.href)}">${label}</a></li>`;
     return `<li class="season-week-empty">${label}</li>`;
   }).join('');
-  weekPages = strip.map(d => d.key).filter(k => byDate.has(k) || (essays.has(k) && essays.get(k).own));
+  weekPages = week.days.map(d => d.key).filter(k => byDate.has(k) || essays.has(k));
   weekPageLinks = new Map(weekPages.map(k => [k, byDate.has(k) ? dayHref(k, byDate.get(k)) : essays.get(k).href]));
   weekPageKey = currentKey;
   if (weekPages.length > 1) document.getElementById('season-turn-part').hidden = false;
@@ -464,7 +435,7 @@ function loadAhead() {
   if (!aheadPromise) {
     aheadPromise = fetch('/days/ahead.json')
       .then(response => (response.ok ? response.json() : []))
-      .then(list => { aheadDays = new Map((Array.isArray(list) ? list : []).map(a => [a.date, { subject: a.subject || '', week: a.week }])); return aheadDays; })
+      .then(list => { aheadDays = new Map((Array.isArray(list) ? list : []).map(a => [a.date, a.subject || ''])); return aheadDays; })
       .catch(() => aheadDays);
   }
   return aheadPromise;
@@ -1197,26 +1168,22 @@ async function buildPaneDays() {
   const key = weekPageKey || DAY_PAGE || monthDayKey(now.getMonth() + 1, now.getDate());
   const [km, kd] = key.split('-').map(Number);
   const leap = isLeapYear(now.getFullYear());
-  // On an essay's own day, the essay's week, as its page shows.
-  const opens = aheadDays.has(key) ? aheadDays.get(key).week
-    : (e => e && essayWeek(e))(Object.values(lectioSeasons).flat().find(e => e.published && essayDayKey(e) === key));
-  const week = opens && !days.some(d => d.date === key) ? weekNumbered(opens, leap) : weekOf(km, kd, leap);
+  const week = weekOf(km, kd, leap);
   const byDate = new Map(days.map(d => [d.date, d]));
   // The week's essays, published or coming (days/ahead.json), as in the
   // week strip.
   const essays = weekEssays(week, byDate);
-  const rows = weekStrip(week, essays).map(d => {
+  const rows = week.days.map(d => {
     const card = byDate.get(d.key);
     const own = essays.get(d.key);
     const here = d.key === key;
-    const whose = own && !own.own ? `Week ${own.week}\u2019s essay` : 'The week\u2019s essay';
     let what = '<span class="pane-day-none" aria-hidden="true">\u00b7</span>';
     if (card) {
       what = `<a href="${escapeHTML(dayHref(d.key, card))}">${escapeHTML((subjects.get(card.subject) || {}).name || '')}</a>`;
     } else if (own && own.essay) {
-      what = `<a href="${escapeHTML(dayHref(d.key, null, own.essay))}"><em>${whose}:</em> ${escapeHTML(own.name)}</a>`;
+      what = `<a href="${escapeHTML(dayHref(d.key, null, own.essay))}"><em>The week\u2019s essay:</em> ${escapeHTML(own.name)}</a>`;
     } else if (own) {
-      what = `<a href="${escapeHTML(own.href)}"><em>${whose}${own.name ? ':' : ', to come'}</em>${own.name ? ` ${escapeHTML(own.name)}` : ''}</a>`;
+      what = `<a href="${escapeHTML(own.href)}"><em>The week\u2019s essay${own.name ? ':' : ', to come'}</em>${own.name ? ` ${escapeHTML(own.name)}` : ''}</a>`;
     }
     return `<li${here ? ' aria-current="date"' : ''}><span class="pane-day-date">${MONTH_NAMES[d.month - 1]} ${d.day}</span><span class="pane-day-what">${here ? '<span class="pane-day-here" aria-hidden="true">\u2726</span> ' : ''}${what}</span></li>`;
   }).join('');

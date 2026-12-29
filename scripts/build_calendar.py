@@ -16,20 +16,19 @@ Every day of the book's year is an all-day event that repeats each year:
              the words and the image, and the day's page,
              days/MM-DD/ (Ryan, 28 November 2026: a pointer to
              the page, not the whole card).
-  an essay   a Lectio Terra post on the day it was first published, then
-             every year on the same day; or, where another day was pinned
-             (weeks.essay_day; the Seasons page keeps the same rule), on
-             that day every year from its first (Ryan, 22 December 2026):
+  an essay   a Lectio Terra post on its day in the book, the first of its
+             week (weeks.essay_day; Ryan, 29 December 2026), whatever day
+             it came out on, every year from its first:
              its subject's second name, the opening of its headnote, its
              readers, and its page.
   the year's eve, 20 December, outside the weeks, unless a card stands
              on that day (the Solstice Eve card, from 2026).
-  an essay ahead  a placeholder on each coming essay's Sunday, from the
+  an essay ahead  a placeholder on each coming essay's day, from the
              list the weekly run copies off the review desk
              (syndication.json, calendar.essaysAhead: date and subject):
              "Lectio Terra: <subject>", or "this week's essay" with no
              subject yet, not repeating (Ryan, 1 December 2026: so a
-             subscriber's week has no hole on its Sunday). It drops out by
+             subscriber's week has no hole in it). It drops out by
              itself once a post is published for that week, and the real
              essay takes its place.
 
@@ -65,7 +64,8 @@ sys.path.insert(0, str(HERE))
 from datafile import creator_names, load  # noqa: E402
 from syndicate import OPEN_RIGHTS, plain  # noqa: E402
 from build_lectio_pages import posts, readers, subject_name, subjects, summary  # noqa: E402
-from weeks import coming_week, essay_day, essay_week  # noqa: E402
+from build_year_feed import first_showing  # noqa: E402
+from weeks import coming_day, essay_day  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
 NAME = 'The Earthly Book of Hours'
@@ -230,38 +230,22 @@ def events(config, today):
         if not (entry.get('page') and entry.get('published')):
             continue
         name = subject_name(entry, by_subject.get(entry.get('subject')))
-        first = date.fromisoformat(entry['published'])
         title, notes, url = f'Lectio Terra: {name}', essay_notes(entry, names.get(entry.get('subject'))), f'{SITE}/{entry["page"]}'
-        again = essay_day(entry)
-        if again != entry['published'][5:]:
-            # Pinned to another day (an essay out a day or two late, kept
-            # on the day it was meant for): there from its first year on,
-            # on the pinned date nearest its publication (Ryan, 22
-            # December 2026: Snowy Owl on the 21st, not the 22nd).
-            month, day = map(int, again.split('-'))
-            pinned = min((date(first.year + d, month, day) for d in (-1, 0, 1)),
-                         key=lambda x: abs((x - first).days))
-            out.append((again, event(entry['id'], pinned, title, notes, url)))
-            continue
-        # Its first showing, on its publication day, then every year
-        # from the next on the same day.
-        out.append((entry['published'][5:], event(f'{entry["id"]}-first', first, title, notes, url,
-                                                  repeat=False)))
-        out.append((again, event(entry['id'], date(first.year + 1, month_day(again)[0], month_day(again)[1]),
-                                 title, notes, url)))
-    published = [(date.fromisoformat(e['published']), essay_week(e)) for _, e in posts(load('lectio-data'))
-                 if e.get('page') and e.get('published')]
+        # Its first showing is its day nearest its publication: a day or
+        # two before or after it, as a rule (first_showing()).
+        out.append((essay_day(entry), event(entry['id'], first_showing(entry), title, notes, url)))
+    published = {essay_day(e) for _, e in posts(load('lectio-data')) if e.get('page') and e.get('published')}
     for ahead in config.get('essaysAhead', []):
-        day = date.fromisoformat(ahead['date'])
-        week = coming_week(f'{day:%m-%d}')
-        if any(abs((p - day).days) <= 6 and w == week for p, w in published):
+        due = date.fromisoformat(ahead['date'])
+        day = coming_day(due)
+        if f'{day:%m-%d}' in published:
             continue  # the essay is out: its own event stands for this one
         name = ahead.get('subject') or ''
         title = f'Lectio Terra: {name}' if name else "Lectio Terra: this week's essay"
-        notes = (f"This week's Lectio Terra essay{': ' + name if name else ''}. It comes out on this day "
+        notes = (f"This week's Lectio Terra essay{': ' + name if name else ''}. It opens the week "
                  'and takes this place in the calendar once it is published.\n\n'
                  f'Its day: {SITE}/days/{day:%m-%d}/')
-        out.append((f'{day:%m-%d}', event(f'essay-ahead-{day:%Y%m%d}', day, title, notes,
+        out.append((f'{day:%m-%d}', event(f'essay-ahead-{due:%Y%m%d}', day, title, notes,
                                           f'{SITE}/days/{day:%m-%d}/', repeat=False)))
     if not any(d == '12-20' for d, _ in out):  # a card on the eve stands in for it
         out.append(('12-20', event('years-eve', first_on_or_after('12-20', start),

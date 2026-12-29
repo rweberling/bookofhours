@@ -72,15 +72,12 @@ function leanSeasons(date = new Date()) {
 // Week 1 begins on 21 December, every year, so every date sits in the
 // same week each year and the daily cards recur unchanged. 52 weeks make
 // 364 days: 20 December, the year's eve, is Week 52's eighth, and in leap
-// years 29 February joins Week 10. A week is its essay and the days after
-// it (Ryan, 29 December 2026): Weeks 2–9 (EVE_WEEKS) open a day before the
-// count of sevens, on their essay's Sunday, so Week 1 has six days and
-// Week 9 eight. Each season is 13 weeks of the count:
+// years 29 February joins Week 10. A week is its essay, on its first day,
+// and the days after it (Ryan, 29 December 2026). Each season is 13 weeks of the count:
 // Winter 1–13, Spring 14–26, Summer 27–39, Autumn 40–52, so each opens on
 // its solstice or within two days of its equinox.
 // scripts/weeks.py keeps the same rule for the build scripts.
 const WEEK_ONE = { month: 12, day: 21 };
-const EVE_WEEKS = [2, 3, 4, 5, 6, 7, 8, 9];
 const DAYS_IN_MONTH = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];   // a common year
 
 // Days from 1 January in a common year (0–364).
@@ -101,11 +98,6 @@ function monthDayKey(month, day) {
   return `${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
 }
 
-// A week's first day, counted from 21 December (Week 53: the year's end).
-function weekOpens(week) {
-  return week === 53 ? 365 : (week - 1) * 7 - (EVE_WEEKS.includes(week) ? 1 : 0);
-}
-
 // The week a month and day fall in: { week, season, days: [{month, day,
 // key}, ...] }. 20 December, the year's eve, is Week 52's eighth day
 // (Ryan, 20 December 2026); 29 February is in Week 10, and its days include
@@ -113,16 +105,14 @@ function weekOpens(week) {
 function weekOf(month, day, leap = false) {
   if (month === 2 && day === 29) return weekNumbered(10, true);
   const offset = (dayOfYear(month, day) - dayOfYear(WEEK_ONE.month, WEEK_ONE.day) + 365) % 365;
-  let week = 52;
-  while (weekOpens(week) > offset) week--;
-  return weekNumbered(week, leap);
+  return weekNumbered(Math.min(Math.floor(offset / 7) + 1, 52), leap);
 }
 
 function weekNumbered(week, leap = false) {
-  const start = dayOfYear(WEEK_ONE.month, WEEK_ONE.day);
+  const start = dayOfYear(WEEK_ONE.month, WEEK_ONE.day) + (week - 1) * 7;
   const days = [];
-  for (let n = weekOpens(week); n < weekOpens(week + 1); n++) {
-    const { month, day } = monthDayOf(start + n);
+  for (let i = 0; i < (week === 52 ? 8 : 7); i++) {
+    const { month, day } = monthDayOf(start + i);
     days.push({ month, day, key: monthDayKey(month, day) });
     if (leap && month === 2 && day === 28) days.push({ month: 2, day: 29, key: '02-29' });
   }
@@ -145,20 +135,18 @@ const SEASON_RANGES = Object.fromEntries(SEASONS.map(season => {
   return [season.key, `${MONTH_NAMES[first.month - 1]} ${first.day} – ${MONTH_NAMES[last.month - 1]} ${last.day}`];
 }));
 
-// The day ("MM-DD") an essay is kept on, every year: its fixed `day`,
-// its first publication day unless another was pinned.
-// scripts/weeks.py's essay_day() keeps the same rule.
+// The day ("MM-DD") an essay has in the book, every year: the first day of
+// the week its title names ("Week 2: Eastern White Pine"), whenever it came
+// out (Ryan, 29 December 2026); with no week in its title, its publication
+// day. scripts/weeks.py's essay_day() keeps the same rule.
 function essayDayKey(essay) {
-  return essay.day || essay.published.slice(5);
+  const named = /^Week (\d+):/.exec(essay.title || '');
+  return named ? weekNumbered(Number(named[1])).days[0].key : essay.published.slice(5);
 }
 
-// The week an essay belongs to (Ryan, 29 December 2026): the one its title
-// names ("Week 2: Eastern White Pine"), which nearly always holds its day
-// (a few of the first cycle's came out just after theirs). With no number
-// in its title, its day's week. scripts/weeks.py's essay_week() is the same.
+// The week an essay belongs to: the one its title names, else its day's.
+// scripts/weeks.py's essay_week() is the same.
 function essayWeek(essay) {
-  const named = /^Week (\d+):/.exec(essay.title || '');
-  if (named) return Number(named[1]);
   const [month, day] = essayDayKey(essay).split('-').map(Number);
   return weekOf(month, day).week;
 }
