@@ -383,7 +383,7 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   Blueberries · 32 Butterfly Weed · 33 Dog Days · 34 Perseids · 35
   Cucurbits · 36 Cucumis · 37 (placeholder) · 38 Watermelon · 39
   (placeholder) · 40 Northern Red Oak · 41 Shagbark Hickory · 42 Common
-  Pawpaw · 43 Works in Progress (no study) · 44 Staghorn Sumac · 45 Ghost
+  Pawpaw · 43 (placeholder; Works in Progress went out instead) · 44 Staghorn Sumac · 45 Ghost
   Pipe · 46 First Frost · 47 Wintergreen · 48 Eastern Grey Squirrel · 49 Fen
   and Wetland · 50 (placeholder; Turkey Tail planned). Red Oak sits on its
   calendar week, 40; its phenology may suit 37 better. To check how the
