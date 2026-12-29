@@ -49,7 +49,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import FEED_CREDIT, load, save  # noqa: E402
 from copy_lectio import EMPTY_EDGE, SUBSTACK_LINE  # noqa: E402
 from post_render import render_post_body  # noqa: E402
-from weeks import MONTHS, _offset, essay_day, essay_week, parse, season_name  # noqa: E402
+from weeks import MONTHS, SEASONS, _offset, essay_day, essay_week, parse, season_name, week_days  # noqa: E402
 from image_ld import image_ld  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -421,13 +421,37 @@ def assign_pages(data, wanted, everything):
     return added
 
 
+def week_range(week):
+    """A week's dates, month first: "December 28 – January 3"."""
+    days = week_days(week)
+    (m1, d1), (m2, d2) = days[0], days[-1]
+    return (f'{MONTHS[m1 - 1]} {d1}–{d2}' if m1 == m2
+            else f'{MONTHS[m1 - 1]} {d1} – {MONTHS[m2 - 1]} {d2}')
+
+
+# The Essays opens with the season it is by the reader's date, then goes on
+# round the year (Ryan, 29 December 2026). The page itself is the same all
+# year, so the browser turns it; currentSeason() is in shared.js.
+CURRENT_FIRST = """<script>
+(function () {
+  var list = document.querySelector('.lectio-contents');
+  var now = list && list.querySelector('[data-season="' + currentSeason() + '"]');
+  if (!now) return;
+  while (list.firstElementChild !== now) list.appendChild(list.firstElementChild);
+})();
+</script>
+"""
+
+
 def contents(data, by_subject):
     """lectio-terra/ itself: every post with a page, by season, in the
     Seasons Incipit's page (its frame, menu and type)."""
     url = f'{SITE}/lectio-terra/'
-    description = 'The essays, Lectio Terra: every weekly essay of The Earthly Book of Hours, by season, with its readers and date.'
+    description = 'The essays, Lectio Terra: every weekly essay of The Earthly Book of Hours, by season, with its readers and week.'
     sections = []
-    for season, items in data['seasons'].items():
+    # The book's year, from winter; CURRENT_FIRST then opens it at the reader's season.
+    for season in SEASONS:
+        items = data['seasons'].get(season) or []
         rows = []
         # In the order of the book's year, from the season's first week.
         for entry in sorted(items, key=lambda e: _offset(*parse(essay_day(e))) if e.get('published') else 999):
@@ -435,14 +459,16 @@ def contents(data, by_subject):
                 continue
             subject = by_subject.get(entry.get('subject'))
             latin = f' <em class="contents-latin">{escape(latin_name(subject))}</em>' if latin_name(subject) else ''
-            details = [escape(', '.join(entry.get('readings') or []))]
+            details = [escape(', '.join(readers(entry)))]
             if entry.get('published'):
-                details.append(long_date(entry['published']))
+                # Its place in the book, not the day it came out (Ryan, 29 December 2026).
+                week = essay_week(entry)
+                details.append(f'<span class="contents-week">Week {week}, {week_range(week)}</span>')
             rows.append(f'      <li><a href="{entry["page"]}">{escape(subject_name(entry, subject))}</a>{latin}'
                         f'<span class="contents-details">{" · ".join(d for d in details if d)}</span></li>')
         if rows:
-            sections.append(f'    <h2 class="content-subhead">{season.capitalize()}</h2>\n'
-                            f'    <ul class="contents-list">\n' + '\n'.join(rows) + '\n    </ul>')
+            sections.append(f'    <section data-season="{season}">\n    <h2 class="content-subhead">{season.capitalize()}</h2>\n'
+                            f'    <ul class="contents-list">\n' + '\n'.join(rows) + '\n    </ul>\n    </section>')
 
     t = CONTENTS_TEMPLATE.read_text(encoding='utf-8')
     t = replace_once(t, r'<head>\n', '<head>\n<!-- Built by scripts/build_lectio_pages.py from data/lectio-data.json and seasons-incipit.html; edit those, not this. -->\n<base href="/">\n')
@@ -465,6 +491,7 @@ def contents(data, by_subject):
                      '<span class="ttp-bracket">]</span></div>', re.S)
     # The menu's Incipit item is the Incipit's own; nothing in it is this page.
     t = replace_once(t, r'<a class="active" href="seasons-incipit.html">', '<a href="seasons-incipit.html">')
+    t = t.replace('</body>', CURRENT_FIRST + '</body>', 1)
     return rootify(t)
 
 

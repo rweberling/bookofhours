@@ -1070,7 +1070,7 @@ def index_page(col, groups):
         url=f'{SITE}/id/', canonical=f'{SITE}/id/', json_url=f'{SITE}/id/index.json', json_ld='', kind='The collection',
         rid=f'{sum(len(i) for _, i in groups)} records',
         body=intro + '\n\n' + '\n\n'.join(parts)).replace('<p class="publication-name"><a href="/id/">The Earthly Book of Hours · Records</a></p>',
-                                                       '<p class="publication-name">The Earthly Book of Hours</p>')
+                                                       '<p class="publication-name"><a href="/">The Earthly Book of Hours</a></p>\n  <p class="contents-link"><a href="#site-nav">Contents</a></p>')
 
 
 def wanted():

@@ -299,6 +299,16 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   essay the letters card, and no calendar line (`showCalendarRubric()`,
   `showSubscribe()` in `shared.js`). The Hours and Weather are as they
   were. No catchword under "turn the page" (Ryan: not sure about it).
+- The head of every page (Ryan, 29 December 2026): the book's name links
+  to `/` (plain text on the home page itself), and under it a quiet
+  "Contents" (`.contents-link`) scrolls to the menu at the foot (`nav.js`).
+  Not on the Weather, whose menu is already in view, nor on the single
+  record pages, which keep "← Today". The markup is written in each
+  hand-kept page and in `build_postcards.py` and `build_records.py`.
+- The Essays (`lectio-terra/`, `contents()` in `build_lectio_pages.py`)
+  opens with the season it is by the reader's date, then goes round the
+  year, and gives each essay's week and its dates, not the day it was
+  published (Ryan, 29 December 2026).
 - Weighting lives in `shared.js` (`pickAtmosphereAware`, one lean for
   both pages): weather matches and the current season lean the picks
   (season tags only add weight, ×3). On the Hours page only the first

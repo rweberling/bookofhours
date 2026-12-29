@@ -360,6 +360,24 @@ ornament.addEventListener('touchstart', e => e.preventDefault(), { passive: fals
 });
 })();
 
+/* ── Contents ─────────────────────────────────────────────────────
+   The link under the book's name at the head of a page leads to the menu
+   at its foot (Ryan, 29 December 2026). Scrolled to here, because on a
+   page with <base href="/"> "#site-nav" alone would open the home page.
+────────────────────────────────────────────────────────────────── */
+(() => {
+const nav = document.getElementById('site-nav');
+const link = document.querySelector('.contents-link a');
+if (!nav || !link) return;
+link.addEventListener('click', event => {
+  event.preventDefault();
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // The keyboard goes on from the menu's first item.
+  nav.querySelector('a')?.focus({ preventScroll: true });
+  nav.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'end' });
+});
+})();
+
 /* ── The clasp ────────────────────────────────────────────────────
    On a long page, once the reader has gone a screen or so down, a small
    drawn arrow comes up in the middle of the frame's lower edge. A tap goes to the

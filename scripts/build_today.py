@@ -248,7 +248,8 @@ def home(as_of, book=None):
     t = t.replace('</head>', HOME_HEAD.read_text(encoding='utf-8')
                   + FORWARD % as_of.strftime('%m-%d') + '</head>', 1)
     t = re.sub(r'<body([^>]*)>', lambda m: f'<body{m.group(1)} data-home="{path}">', t, count=1)
-    t = t.replace('<p class="publication-name">The Earthly Book of Hours</p>',
+    # The book's name is a link to this page everywhere else, so plain here.
+    t = t.replace('<p class="publication-name"><a href="/">The Earthly Book of Hours</a></p>',
                   '<p class="publication-name">The Earthly Book of Hours</p>\n'
                   f'  <p class="home-sentence">{SENTENCE}</p>', 1)
     return t
