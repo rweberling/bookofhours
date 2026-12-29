@@ -248,6 +248,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   months in red blackletter where they turn; days not yet written left
   empty), today marked in the browser with a gold star and band. Each
   week opens with its essay, on its first day (Ryan, 29 December 2026).
+  The four seasons' names stand under the title, this one marked, and
+  again at the foot (Ryan, 29 December 2026).
   `seasons/` goes on to the season it is now (by the reader's date), and
   is the menu's link; each day's line is `#d-MM-DD`, where
   `seasons.html?day=` sends a day with no card. Not Wander: Wander

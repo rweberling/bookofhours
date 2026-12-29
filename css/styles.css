@@ -3258,6 +3258,8 @@ a.record-mark::after { inset: -6px -8px; }
    red blackletter where they turn, today with a gold star and band. The
    selectors carry the page's own article so the Incipit's text styles
    don't reach in. */
+.page-subtitle:has(+ .kal-seasons) { margin-bottom: 12px; }
+.incipit-rooms.kal-seasons { margin: 0 0 38px; }
 main .content-block.kalendar { max-width: 620px; }
 main .content-block.kalendar .kal-head { text-align: center; margin-bottom: 30px; }
 main .content-block.kalendar .kal-emblem { width: 46px; height: 46px; color: var(--gold); display: block; margin: 0 auto 14px; }

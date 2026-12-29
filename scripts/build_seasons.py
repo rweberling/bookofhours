@@ -166,11 +166,14 @@ def render(template, season, ctx):
                      '<a class="page-action" href="/">today</a><span class="ttp-sep" aria-hidden="true">|</span>'
                      '<a class="page-action" href="/seasons.html#wander">wander the seasons</a>'
                      '<span class="ttp-bracket">]</span></div>', re.S)
-    # The four seasons side by side at the foot, this one marked.
+    # The four seasons side by side, this one marked: under the title (Ryan,
+    # 29 December 2026) and again at the foot, thirteen weeks down.
     rooms = '<span class="sep" aria-hidden="true">✦</span>'.join(
         f'<span aria-current="page">{LABEL[k]}</span>' if k == season else f'<a href="/seasons/{k}/">{LABEL[k]}</a>'
         for k in ORDER)
     t = replace_once(t, r'<p class="incipit-rooms">.*?</p>', f'<p class="incipit-rooms">{rooms}</p>', re.S)
+    subtitle = f'<p class="page-subtitle">The Current Season ✦ {span}</p>'
+    t = replace_once(t, re.escape(subtitle), f'{subtitle}\n    <nav class="incipit-rooms kal-seasons" aria-label="The four seasons">{rooms}</nav>')
     # The menu: this page is The Current Season, not the Incipit.
     t = replace_once(t, r'<a class="active" href="seasons-incipit.html">', '<a href="seasons-incipit.html">')
     t = replace_once(t, r'<a href="seasons/">The Current Season</a>', '<a class="active" href="seasons/">The Current Season</a>')
