@@ -5310,7 +5310,9 @@
     "contributors": [{ "id": "a-susan-stewart", "name": "Susan Stewart", "role": "author" }],
     "volume": "207",
     "issued": "2013",
-    "identifiers": {}
+    "identifiers": {},
+    "rightsNote": "in copyright — quoted as fair use (Ryan, 29 December 2026); to be removed if the rights holder asks",
+    "rightsNotePrivate": true
   },
   {
     "id": "e-0303",
@@ -5320,7 +5322,9 @@
     "container": "The New Yorker",
     "contributors": [{ "id": "a-galway-kinnell", "name": "Galway Kinnell", "role": "author" }],
     "issued": "1978-08-28",
-    "identifiers": {}
+    "identifiers": {},
+    "rightsNote": "in copyright — quoted as fair use (Ryan, 29 December 2026); to be removed if the rights holder asks",
+    "rightsNotePrivate": true
   },
   {
     "id": "e-0304",
