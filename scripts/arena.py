@@ -428,27 +428,28 @@ def moves(c):
 
 
 def move_blocks(c, api, due, out):
-    """Move each block to its image's channel. A block is taken out of the
-    old channel only once Are.na lists it in the new one, so a run cut
-    short leaves it in both, never in neither, and the next run finishes."""
+    """Move each block to its image's channel, one at a time: a block is
+    taken out of the old channel only once Are.na lists it in the new one,
+    so a run cut short leaves it in both, never in neither, and the next
+    run finishes. Are.na's limit counts connections (a block in two
+    channels is two), so one free place is enough, and blocks already in
+    both go first, which frees theirs."""
     channels = c.arena['channels']
 
     def held(key):
         # A block's and a channel's ids can coincide, so blocks only.
         return {i['id']: (i.get('connection') or {}).get('id')
                 for i in api.contents(channels[key]['id']) if i.get('type') != 'Channel'}
-    there = {key: held(key) for key in {new for *_, new in due}}
-    for image, b, old, new in due:
+    there = {key: held(key) for key in {k for *_, was, now in due for k in (was, now)}}
+    both = [d for d in due if d[1]['id'] in there[d[3]]]
+    moved = 0
+    for image, b, old, new in both + [d for d in due if d not in both]:
         if b['id'] not in there[new]:
             api.call('POST', '/connections', {'connectable_id': b['id'],
                                               'connectable_type': 'Block',
                                               'channel_ids': [channels[new]['id']]})
-    there = {key: held(key) for key in {k for _, _, *pair in due for k in pair}}
-    moved = 0
-    for image, b, old, new in due:
-        if b['id'] not in there[new]:
-            out.write(f'- {image["id"]}: block {b["id"]} is not in {channels[new]["title"]} yet; next run\n')
-            continue
+            if b['id'] not in held(new):
+                raise RuntimeError(f'block {b["id"]} was put in {new} but Are.na does not list it there')
         if b['id'] in there[old]:
             connection = there[old][b['id']]
             if not connection:
@@ -457,7 +458,9 @@ def move_blocks(c, api, due, out):
         b['channel'] = new
         save('syndication', c.config)
         moved += 1
-    out.write(f'- moved {moved} blocks\n')
+    line = f'- moved {moved} blocks ({len(both)} were already in both channels)\n'
+    out.write(line)
+    print(line, end='', file=sys.stderr)
 
 
 def show(c, image, block, out):
