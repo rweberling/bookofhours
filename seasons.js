@@ -216,8 +216,8 @@ async function showPostWeek(entry) {
 /* ── The day ──────────────────────────────────────────────────────
    On a day with a card (data/days.json), the page opens on it: the
    day's subject, its image and its reading, with the week around it
-   above: the week's Lectio Terra essay (essayWeek() in shared.js: often
-   kept on the day before the week begins) and its seven days, each a
+   above: the week's Lectio Terra essay (essayWeek() in shared.js), which
+   as a rule opens it, and its days, each a
    link to its own card. Each released
    day has its own page, days/MM-DD/ (scripts/build_days.py), and an
    essay's day is its essay's page; seasons.html ("Today") and
@@ -268,9 +268,9 @@ function weekEssays(week, byDate) {
   return found;
 }
 
-// The strip's days: the week's seven, with its own essay's day at the
-// start where it is kept on the eve of the week it opens (Ryan, 29
-// December 2026), or at the end where it came out late.
+// The strip's days: the week's own, with its essay's day at the end where
+// it came out late (or at the start, where it is kept on the eve of a week
+// not yet in EVE_WEEKS, shared.js).
 function weekStrip(week, essays) {
   const keys = new Set(week.days.map(d => d.key));
   const start = yearPlace(week.days[0].key);
@@ -1180,7 +1180,7 @@ async function buildSpeciesGrid() {
 /* ── Wander the Seasons: the days ─────────────────────────────── */
 
 // Under the dial's key: the calendar's line (shared.js), then This Week
-// (its seven days, one line each: the card's subject, or the week's
+// (its days, one line each: the card's subject, or the week's
 // essay; Ryan, 23 November 2026), then The Essays, with the sign-in lock under that
 // heading when the gate is on. (No dots on the dial for the days: Ryan,
 // 23 November 2026.) Built once per page load.
@@ -1197,7 +1197,7 @@ async function buildPaneDays() {
   const key = weekPageKey || DAY_PAGE || monthDayKey(now.getMonth() + 1, now.getDate());
   const [km, kd] = key.split('-').map(Number);
   const leap = isLeapYear(now.getFullYear());
-  // On an essay's own day, the week it opens, as its page shows.
+  // On an essay's own day, the essay's week, as its page shows.
   const opens = aheadDays.has(key) ? aheadDays.get(key).week
     : (e => e && essayWeek(e))(Object.values(lectioSeasons).flat().find(e => e.published && essayDayKey(e) === key));
   const week = opens && !days.some(d => d.date === key) ? weekNumbered(opens, leap) : weekOf(km, kd, leap);

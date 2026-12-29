@@ -413,16 +413,17 @@ a published dataset carries the metadata and only public-domain texts.
   the calendar; `seasons.html?day=MM-DD&preview` shows it for review.
 
 The weeks are fixed by date and counted from the winter solstice: Week 1
-begins on 21 December, 20 December is Week 52's eighth day, 29 February
+begins on 21 December, Weeks 2–9 each on their essay's Sunday (Week 2 on 27
+December, Week 9 on 14 February; `EVE_WEEKS`), Weeks 10–52 by sevens from
+22 February, 20 December is Week 52's eighth day, 29 February
 joins Week 10, and each season is 13 weeks: Winter 1–13, Spring 14–26,
 Summer 27–39, Autumn 40–52, the last three of each named "Late Winter"
 and so on
 (`scripts/weeks.py`, and the same rule in `shared.js`). On a day with a
 card, the Seasons page opens on it, with the week around it: the week's
 Lectio Terra essay and its days. An essay's week is the one its title names
-("Week 2: …"; `essay_week()`, `essayWeek()`): a Sunday essay opens the week
-that begins the next morning, so its day can be the one before its week, and
-the strip then begins with it (Ryan, 29 December 2026).
+("Week 2: …"; `essay_week()`, `essayWeek()`): a week is a Sunday essay and
+the days after it (Ryan, 29 December 2026).
 The same days make the year's feed, `year.xml` (`scripts/build_year_feed.py`):
 each day's card, and each essay on its own day, the last 14 days at a
 time. An essay's day is its post's `day`, its publication day unless

@@ -170,8 +170,7 @@ def range_words(keys):
 
 def essays_of_week(number, essays):
     """essaysOfWeek(): every post of the week (weeks.essay_week: the week
-    its title names, though it may be kept on the day before the week
-    begins), in the order of the book's year."""
+    its title names, though it may have come out just after it), in the order of the book's year."""
     return sorted((e for e in essays if essay_week(e) == number), key=lambda e: _offset(*parse(essay_day(e))))
 
 
@@ -222,9 +221,9 @@ def week_html(key, by_date, essays, names, by_subject, ahead=None, week=None):
         if k in keys or coming_week(k) == number:
             found.setdefault(k, (name or 'This week’s essay', f'/days/{k}/', coming_week(k)))
     found = {k: v for k, v in found.items() if k not in by_date}
-    # The week's own essay may be kept outside its seven days: on the eve
-    # of the week it opens (Ryan, 29 December 2026), or, out late, after
-    # it. It stands at that end of the strip. An essay kept on one of these
+    # The week's own essay may be kept outside its days: out late, after
+    # them, or on the eve of a week not yet in weeks.EVE_WEEKS. It stands
+    # at that end of the strip. An essay kept on one of these
     # days that belongs to another week is named as that week's.
     own = {k for k, v in found.items() if v[2] == number}
     outside = sorted(own - set(keys))

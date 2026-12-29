@@ -10,7 +10,7 @@ For the day candidates (CLAUDE.md, "Day candidates"): a starting list of
 what is actually out there that week, before any reading or image is looked
 for. It counts research-grade iNaturalist observations in the six New
 England states (Massachusetts, Connecticut, Rhode Island, Vermont, New
-Hampshire, Maine) over the given years, for the week's seven days and for
+Hampshire, Maine) over the given years, for the week's days and for
 the whole year, and ranks each species by its peak: its share of the
 week's observations against its share of the year's. Using shares rather
 than raw counts allows for there being fewer observers in winter. A

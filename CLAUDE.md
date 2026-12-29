@@ -247,11 +247,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   name, linked to its page; the essays, published or coming, in red; the
   months in red blackletter where they turn; days not yet written left
   empty), today marked in the browser with a gold star and band. Each
-  week opens with its essay (Ryan, 29 December 2026): one kept on the eve
-  of its week stands at the head of that week, not the foot of the one
-  before, and the week's dates on this page run from it ("Week 4 ·
-  January 10–16"; the day pages keep the fixed week, 11–17); one that
-  came out later in its week stands first too, its date in words.
+  week opens with its essay (Ryan, 29 December 2026); one that came out
+  later in its week stands first too, its date in words.
   `seasons/` goes on to the season it is now (by the reader's date), and
   is the menu's link; each day's line is `#d-MM-DD`, where
   `seasons.html?day=` sends a day with no card. Not Wander: Wander
@@ -353,7 +350,14 @@ Read `data/README.md` first: it explains every file and field. The essentials:
 ## The days (begun Thanksgiving 2026)
 
 - The Seasons' year runs in 52 fixed weeks counted from the winter
-  solstice: Week 1 begins 21 December; 20 December, the year's eve, is
+  solstice. A week is a Sunday essay and the days after it (Ryan, 29
+  December 2026): Week 1 is 21–26 December, Weeks 2–9 open on their
+  essay's Sunday (Week 2, 27 December – 2 January; Week 4, 10–16 January;
+  Week 9, 14–21 February, eight days), and from Week 10, 22 February, the
+  weeks run by sevens. `EVE_WEEKS` in `scripts/weeks.py` and `shared.js`
+  names the weeks that open a day early; when a week still without a study
+  (28, 37, 39, 43, 50) gets one on the Sunday before it, add it to both
+  (`check_data.py` says when). 20 December, the year's eve, is
   Week 52's eighth day (13–20 December; Ryan, 20 December 2026, in place
   of a one-day "week" outside the weeks); 29 February joins Week 10; each season is 13 weeks
   following the sun: Winter 1–13, Spring 14–26, Summer 27–39, Autumn
@@ -364,13 +368,10 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   in; `weekOf()` in `shared.js` keeps the same rule.
 - Lectio Terra post titles ("Week NN:") carry the week the study was meant
   for, not the publish date (Ryan, 3 December 2026): a post out a day or
-  two late, usually a late Sunday, keeps its intended week. From Week 1 of
-  2026–27 the weeks run Monday to Sunday, and a Sunday essay belongs to
-  the week it opens, the one that begins the next morning (Ryan, 29
-  December 2026): Snowy Owl, on the solstice itself, is Week 1; White
-  Pine, 27 December, Week 2 (28 December – 3 January); 3 January, Week 3;
-  14 February, Week 9; and Witch Hazel already holds Week 10. No dates
-  move, and in later years each essay still falls on the eve of its week. The first cycle began at Week 10 (Witch Hazel) and works
+  two late, usually a late Sunday, keeps its intended week. A Sunday essay
+  opens its week (Ryan, 29 December 2026): Snowy Owl, on the solstice
+  itself, is Week 1; White Pine, 27 December, Week 2; 3 January, Week 3;
+  14 February, Week 9; and Witch Hazel already holds Week 10. The first cycle began at Week 10 (Witch Hazel) and works
   round the year, so every week eventually gets a study. A week with none
   yet has a numbered placeholder in `unassigned` (`study-week-NN`, "Study
   for Week NN, to be written"); fill it by importing the real post, then
@@ -417,12 +418,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   there; once the essay is imported the page forwards to it. `days/ahead.json`
   (built) carries the coming essays to `seasons.js`. Each day page shows the card with
   the week above: its number and dates, its essay
-  (the week its title names; kept on the day before the week begins, it
-  stands first in the strip, before the seven days, and the Sunday at the
-  strip's end, the next week's essay, is named as that, "Week 3's essay",
-  not in red; Ryan, 29 December 2026; `essays_of_week()` and `fulfilled()`
-  in `build_days.py`, `weekEssays()` and `weekStrip()` in `seasons.js`)
-  and its seven days. On the
+  (the week its title names, which it opens as a rule; `essays_of_week()`
+  and `fulfilled()` in `build_days.py`, `weekEssays()` and `weekStrip()`
+  in `seasons.js`) and its days. On the
   essay's own day it opens the essay with the same header. With no card
   it shows the season's essays as before. On a day (or an essay's day),
   "turn the page" goes round the week's pages, its cards and its essay,
@@ -458,11 +456,10 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   keeps the day it came out, with none pinned (Ryan, 15 November 2026:
   rationalize and move days near the end of the first cycle, not now).
   The weekday
-  drifts a day a year: until 20 December 2026 the weeks run Sunday to
-  Saturday (essays out on Sundays, the week's first day); from Week 1, 21
-  December 2026, Monday to Sunday, so the seventh day is a Sunday through
-  2027, and the cards fill Monday to Saturday either way. In 2027–28 the
-  seventh day is a Monday: decide then whether essays come out on it.
+  drifts a day a year: until 20 December 2026, and from 27 December 2026
+  to 20 February 2027 (Weeks 2–9), the weeks run Sunday to Saturday, the
+  essay on the first day; from Week 10, 22 February 2027, they run Monday
+  to Sunday. The cards fill Monday to Saturday either way.
 - Sun-tied cards (planned, to build when the first is approved, before
   the March 2027 equinox): a card marked `"sun": "summer-solstice"` (or
   `vernal-equinox`, `autumnal-equinox`) keeps its `date` as its home and
@@ -688,7 +685,7 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   instead"). The Monday leads task (trig_01SjVsateoeRdEPG91uRzxej)
   reads the next one for its subject and sets `leadsSent`. Each weekly
   run keeps a record for each of the next five weeks (`week` is the week
-  the essay opens, `coming_week()`, not the one its Sunday closes; adding a
+  the essay opens, `coming_week()`; adding a
   missing week's, on the Sunday before it, with an empty subject; never moving or changing
   one Ryan set), shows the week's
   essay on its day candidates, and says in the email which coming essays
@@ -705,11 +702,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   image's maker; "(not yet released)" on a draft, "—" for a day with no
   card), headed "The days ahead" with those days' own week as the site
   gives it ("The days ahead — Week 50 · November 29 – December 5"; Ryan
-  uses "the days ahead" all year, not "this week's days"). Until 20
-  December a Sunday opens its week, so the days are the essay's own
-  week; from Week 1 (21 December) a Sunday closes its week and its essay opens
-  the next, so the days after it are the essay's own week again ("Week 2 ·
-  December 28 – January 3").
+  uses "the days ahead" all year, not "this week's days"). The Sunday's
+  essay opens the week, so the days are the essay's own ("Week 3 ·
+  January 3–9").
 - Records with `kind: "season"` (ids `<date>-sNN`) are season-tag
   proposals for pieces already on the site, not nominations: never copy
   them to the Sheet or count them as candidates. Each run applies the

@@ -10,11 +10,8 @@ Each season's page is set out as a calendar page in a book of hours
 turning points, then its thirteen weeks, each opening with its essay in
 red, published or coming, and then a line for every day: the date and the
 day's subject with its second name (a link to the day's page). An essay
-kept on the eve of its week (a Sunday; scripts/weeks.py) stands at the head
-of the week it opens, not the foot of the one before, and the week's dates
-here run from it; one that came out later in its week, as most of the first
-cycle's did, still stands first, its date in words (Ryan, 29 December
-2026). The months are named in red where
+that came out later in its week, as most of the first cycle's did, still
+stands first, its date in words (Ryan, 29 December 2026). The months are named in red where
 they turn; days not yet written left as an empty line, so the page shows
 how far the year is written. Today is marked in the browser (a gold star
 and a faint band), since the page itself doesn't change from day to day.
@@ -37,7 +34,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 from build_days import context, esc, range_words  # noqa: E402
 from build_lectio_pages import replace_once, rootify, subject_name  # noqa: E402
-from weeks import MONTHS, before_week, coming_week, essay_day, essay_week, season_of_week, week_days  # noqa: E402
+from weeks import MONTHS, coming_week, essay_day, essay_week, season_of_week, week_days  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
 TEMPLATE = ROOT / 'seasons-incipit.html'
@@ -86,14 +83,9 @@ def essay_weeks(ctx):
 
 
 def lines_of(week, heads):
-    """A week's lines: its essays' days, its other days, and the dates it
-    is headed with, which open on its essay's day when that is the eve."""
+    """A week's lines: its essays' days, its other days, and its dates."""
     own = [key(m, d) for m, d in week_days(week)]
-    first = [k for k, w in heads.items() if w == week]
-    days = [k for k in own if k not in heads]
-    eve = [k for k in first if k not in own and before_week(k, week)]
-    given = [k for k in own if heads.get(k, week) != week and before_week(k, heads[k])]
-    return first, days, eve + [k for k in own if k not in given]
+    return [k for k, w in heads.items() if w == week], [k for k in own if k not in heads], own
 
 
 def day_line(k, ctx, essays, notes, late=False):
