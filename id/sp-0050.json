@@ -21,7 +21,7 @@
   "inaturalist": "54771",
   "records": [
     "r-0186",
-    "i-0219"
+    "i-0257"
   ],
   "related": {
     "seasons": [
@@ -46,9 +46,9 @@
         "name": "Romeyn B. Hough, “The American Woods”"
       },
       {
-        "@id": "https://earthlyhours.com/id/i-0219/",
-        "id": "i-0219",
-        "name": "Romeyn B. Hough, Ostrya virginica (specimen 41)"
+        "@id": "https://earthlyhours.com/id/i-0257/",
+        "id": "i-0257",
+        "name": "Henri-Joseph Redouté, Iron Wood, Carpinus ostrya"
       }
     ]
   },

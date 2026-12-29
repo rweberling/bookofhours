@@ -19,8 +19,7 @@
     "lccn": "01030999"
   },
   "citedBy": [
-    "r-0186",
-    "i-0219"
+    "r-0186"
   ],
   "related": {
     "citedBy": [
@@ -28,11 +27,6 @@
         "@id": "https://earthlyhours.com/id/r-0186/",
         "id": "r-0186",
         "name": "Romeyn B. Hough, “The American Woods”"
-      },
-      {
-        "@id": "https://earthlyhours.com/id/i-0219/",
-        "id": "i-0219",
-        "name": "Romeyn B. Hough, Ostrya virginica (specimen 41)"
       }
     ]
   },

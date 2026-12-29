@@ -6722,7 +6722,8 @@
     "pin": {
       "title": "Hop-hornbeam wood specimens: real wood slices in an antique book, 1888",
       "about": "Three paper-thin slices of real hop-hornbeam wood mounted in a gold-printed card, from Hough’s The American Woods."
-    }
+    },
+    "draft": true
   },
   {
     "id": "i-0220",
@@ -7944,5 +7945,37 @@
       }
     ],
     "edition": "e-0306"
+  },
+  {
+    "id": "i-0257",
+    "shownIn": "days",
+    "file": "images/days_michaux_hop_hornbeam.jpg",
+    "caption": "Henri-Joseph Redouté (drawing) and Gabriel (engraving), <em>Iron Wood</em>, plate 109 from François André Michaux, <a href=\"https://archive.org/details/northamericansyl03mich/page/n54/mode/1up\" target=\"_blank\"><em>The North American Sylva</em></a>, vol. 3 (1819), colour-printed stipple engraving: the hop-hornbeam’s fruit hangs in papery clusters “like hops”",
+    "alt": "A botanical plate of a hop-hornbeam branch: finely toothed green leaves along a slender brown twig, with two hanging clusters of overlapping, papery, coppery-tan bracts shaped like hops, and a single small seed in its husk drawn apart at the foot. Engraved below: Iron Wood, Carpinus ostrya.",
+    "bibliography": "Redouté, Henri-Joseph, and Gabriel. <em>Iron Wood, Carpinus ostrya</em>. Plate 109 in François André Michaux, <em>The North American Sylva</em>, vol. 3, C. d’Hautel, 1819.",
+    "creator": { "id": "a-henri-joseph-redoute", "name": "Henri-Joseph Redouté", "wikidata": "Q3130410" },
+    "title": "Iron Wood, Carpinus ostrya",
+    "date": "1819",
+    "institution": "University of Pittsburgh Library System",
+    "source": {
+      "url": "https://archive.org/download/northamericansyl03mich/page/n54_w3000.jpg",
+      "retrieved": "2026-12-29"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "edition": "e-0307",
+    "locator": {
+      "url": "https://archive.org/details/northamericansyl03mich/page/n54/mode/1up",
+      "label": "Internet Archive"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": ["sp-0050"]
+    },
+    "pin": {
+      "title": "Hop-hornbeam branch and hop-like fruit: antique botanical engraving, 1819",
+      "about": "A hop-hornbeam branch with its papery, hop-shaped fruit clusters, drawn by Henri-Joseph Redouté for Michaux’s The North American Sylva."
+    }
   }
 ]

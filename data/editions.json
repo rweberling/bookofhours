@@ -5357,5 +5357,22 @@
     "publisher": "Étienne Michel and Arthus-Bertrand",
     "issued": "1812",
     "identifiers": {}
+  },
+  {
+    "id": "e-0307",
+    "type": "book",
+    "title": "The North American Sylva, vol. 3",
+    "contributors": [
+      {
+        "id": "a-francois-andre-michaux",
+        "name": "François André Michaux",
+        "role": "author",
+        "wikidata": "Q2986883"
+      }
+    ],
+    "publisher": "C. d’Hautel",
+    "issued": "1819",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "northamericansyl03mich", "oclc": "4598632", "lccn": "agr28000778" }
   }
 ]
