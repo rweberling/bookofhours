@@ -83,7 +83,8 @@ def inline(node):
 
 def bold(text):
     """Bold a citation, with no space inside the asterisks."""
-    text = text.strip()
+    # A citation set in bold on Substack has its own asterisks already.
+    text = text.replace('**', '').strip()
     return f'**{text}**' if text else ''
 
 
@@ -97,7 +98,7 @@ def verse(li):
             lines = []
             continue
         indent = re.search(r'--indent:\s*([\d.]+)', span.get('style', ''))
-        lead = '\u00a0' * round(float(indent.group(1)) * 6) if indent else ''
+        lead = '\u00a0' * round(float(indent.group(1))) if indent else ''
         lines.append(lead + inline(span))
     stanzas.append(lines)
     return ['\\\n'.join(lines) for lines in stanzas if lines]
