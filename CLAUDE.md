@@ -356,7 +356,7 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   date are separate: Ryan publishes around Sunday, and an essay's day in
   the book is the first of the week its title names, whenever it came out
   (`essay_day()`, `essayDayKey()`; no field stores it). No card goes on a
-  week's first day; where there is no essay yet (Weeks 28, 37, 39, 43, 50)
+  week's first day; where there is no essay yet (Weeks 26, 37, 39, 43, 50)
   it stays open for one. 20 December, the year's eve, is
   Week 52's eighth day (13–20 December; Ryan, 20 December 2026, in place
   of a one-day "week" outside the weeks); 29 February joins Week 10; each season is 13 weeks
@@ -384,8 +384,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   13 Paper Birch · 14 Nimbostratus · 15 Dutch Crocus · 16 Ostrich Fern ·
   17 Eastern Cottontail · 18 Great Mullein · 19 Sheet Moss · 20 Cambridge
   Argillite · 21 Common Lilac · 22 Mycobacterium vaccae · 23 Common Reed ·
-  24 Wool Sower Wasp · 25 Pink Lady's Slipper · 26 Maculae Solares · 27
-  Serviceberry · 28 (placeholder) · 29 Redcurrants · 30 Corn · 31
+  24 Wool Sower Wasp · 25 Pink Lady's Slipper · 26 (placeholder) ·
+  27 Maculae Solares (opening summer on the solstice; Ryan, 29 December 2026) ·
+  28 Serviceberry · 29 Redcurrants · 30 Corn · 31
   Blueberries · 32 Butterfly Weed · 33 Dog Days · 34 Perseids · 35
   Cucurbits · 36 Cucumis · 37 (placeholder) · 38 Watermelon · 39
   (placeholder) · 40 Northern Red Oak · 41 Shagbark Hickory · 42 Common

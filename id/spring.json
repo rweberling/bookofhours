@@ -19,8 +19,7 @@
     "sp-0011",
     "sp-0012",
     "sp-0013",
-    "sp-0014",
-    "ph-0003"
+    "sp-0014"
   ],
   "related": {
     "subjects": [
@@ -106,13 +105,6 @@
         "name": "Pink Lady’s Slipper",
         "scientific": "Cypripedium acaule",
         "wikidata": "Q744706"
-      },
-      {
-        "@id": "https://earthlyhours.com/id/ph-0003/",
-        "id": "ph-0003",
-        "name": "Sunspots",
-        "scientific": "Maculae solares",
-        "wikidata": "Q6582994"
       }
     ]
   },

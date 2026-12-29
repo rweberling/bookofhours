@@ -8,6 +8,7 @@
   ],
   "vocabulary": "seasons",
   "subjects": [
+    "ph-0003",
     "sp-0015",
     "sp-0016",
     "sp-0017",
@@ -21,6 +22,13 @@
   ],
   "related": {
     "subjects": [
+      {
+        "@id": "https://earthlyhours.com/id/ph-0003/",
+        "id": "ph-0003",
+        "name": "Sunspots",
+        "scientific": "Maculae solares",
+        "wikidata": "Q6582994"
+      },
       {
         "@id": "https://earthlyhours.com/id/sp-0015/",
         "id": "sp-0015",
