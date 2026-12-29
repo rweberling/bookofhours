@@ -419,7 +419,10 @@ Summer 27–39, Autumn 40–52, the last three of each named "Late Winter"
 and so on
 (`scripts/weeks.py`, and the same rule in `shared.js`). On a day with a
 card, the Seasons page opens on it, with the week around it: the week's
-Lectio Terra essay (the one published within the week) and its other days.
+Lectio Terra essay and its days. An essay's week is the one its title names
+("Week 2: …"; `essay_week()`, `essayWeek()`): a Sunday essay opens the week
+that begins the next morning, so its day can be the one before its week, and
+the strip then begins with it (Ryan, 29 December 2026).
 The same days make the year's feed, `year.xml` (`scripts/build_year_feed.py`):
 each day's card, and each essay on its own day, the last 14 days at a
 time. An essay's day is its post's `day`, its publication day unless

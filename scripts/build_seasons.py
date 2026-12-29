@@ -32,7 +32,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 from build_days import context, esc, range_words  # noqa: E402
 from build_lectio_pages import replace_once, rootify, subject_name  # noqa: E402
-from weeks import MONTHS, essay_day, season_of_week, week_days  # noqa: E402
+from weeks import MONTHS, coming_week, essay_day, essay_week, parse, season_of_week, week_days, week_of  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
 TEMPLATE = ROOT / 'seasons-incipit.html'
@@ -71,6 +71,12 @@ def words(k):
     return f'{MONTHS[m - 1]} {d}'
 
 
+def whose(k, week):
+    """"the week's", or, for an essay that opens the next week from its
+    last day (weeks.essay_week), "Week 3's"."""
+    return 'the week’s' if week_of(*parse(k)) == week else f'Week {week}’s'
+
+
 def day_line(k, ctx, essays, notes):
     card = ctx['by_date'].get(k)
     essay = essays.get(k)
@@ -84,11 +90,11 @@ def day_line(k, ctx, essays, notes):
         cls = 'kal-day'
     elif essay:
         name = subject_name(essay, ctx['subjects'].get(essay.get('subject')))
-        what = f'<a href="/{essay["page"]}">{esc(name)}</a><span class="kal-kind">the week’s essay</span>'
+        what = f'<a href="/{essay["page"]}">{esc(name)}</a><span class="kal-kind">{whose(k, essay_week(essay))} essay</span>'
         cls = 'kal-day red-letter'
     elif k in ahead:
         what = (f'<a href="/days/{k}/">{esc(ahead[k] or "This week’s essay")}</a>'
-                '<span class="kal-kind">the week’s essay, coming</span>')
+                f'<span class="kal-kind">{whose(k, coming_week(k))} essay, coming</span>')
         cls = 'kal-day red-letter'
     else:
         what = '<span class="kal-blank"></span><span class="visually-hidden">not yet written</span>'

@@ -143,6 +143,23 @@ function essayDayKey(essay) {
   return essay.day || essay.published.slice(5);
 }
 
+// The week an essay belongs to (Ryan, 29 December 2026): the one its title
+// names ("Week 2: Eastern White Pine"), which need not hold its day: a
+// Sunday essay opens the week that begins the next morning. With no number
+// in its title, its day's week. scripts/weeks.py's essay_week() is the same.
+function essayWeek(essay) {
+  const named = /^Week (\d+):/.exec(essay.title || '');
+  if (named) return Number(named[1]);
+  const [month, day] = essayDayKey(essay).split('-').map(Number);
+  return weekOf(month, day).week;
+}
+
+// A day's place in the book's year, counted from the winter solstice.
+function yearPlace(key) {
+  const [month, day] = key.split('-').map(Number);
+  return (dayOfYear(month, day) - dayOfYear(WEEK_ONE.month, WEEK_ONE.day) + 365) % 365;
+}
+
 function isLeapYear(year) {
   return (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
 }

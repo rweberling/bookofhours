@@ -358,15 +358,23 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   `shared.js`; Ryan, 27 December 2026). `scripts/weeks.py [MM-DD]` says which week a date is
   in; `weekOf()` in `shared.js` keeps the same rule.
 - Lectio Terra post titles ("Week NN:") carry the week the study was meant
-  for, matching the site's weeks, not the publish date (Ryan, 3 December
-  2026): a post out a day or two late, usually a late Sunday, keeps its
-  intended week. The first cycle began at Week 10 (Witch Hazel) and works
+  for, not the publish date (Ryan, 3 December 2026): a post out a day or
+  two late, usually a late Sunday, keeps its intended week. From Week 1 of
+  2026–27 the weeks run Monday to Sunday, and a Sunday essay belongs to
+  the week it opens, the one that begins the next morning (Ryan, 29
+  December 2026): Snowy Owl, on the solstice itself, is Week 1; White
+  Pine, 27 December, Week 2 (28 December – 3 January); 3 January, Week 3;
+  14 February, Week 9; and Witch Hazel already holds Week 10. No dates
+  move, and in later years each essay still falls on the eve of its week. The first cycle began at Week 10 (Witch Hazel) and works
   round the year, so every week eventually gets a study. A week with none
   yet has a numbered placeholder in `unassigned` (`study-week-NN`, "Study
   for Week NN, to be written"); fill it by importing the real post, then
   drop the stub. Non-study posts (Works in Progress) stay unnumbered.
-  Titles are cosmetic: the week itself is always computed from the date.
-  Weeks held so far: 10 Witch Hazel · 11 American Robin · 12 Sugar Maple ·
+  The title's number is the essay's week everywhere on the site
+  (`essay_week()` in `scripts/weeks.py`, `essayWeek()` in `shared.js`), so
+  check it when importing; a day's own week is always computed from its
+  date, and so is a coming essay's (`coming_week()`).
+  Weeks held so far: 1 Snowy Owl · 2 Eastern White Pine · 10 Witch Hazel · 11 American Robin · 12 Sugar Maple ·
   13 Paper Birch · 14 Nimbostratus · 15 Dutch Crocus · 16 Ostrich Fern ·
   17 Eastern Cottontail · 18 Great Mullein · 19 Sheet Moss · 20 Cambridge
   Argillite · 21 Common Lilac · 22 Mycobacterium vaccae · 23 Common Reed ·
@@ -404,11 +412,12 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   there; once the essay is imported the page forwards to it. `days/ahead.json`
   (built) carries the coming essays to `seasons.js`. Each day page shows the card with
   the week above: its number and dates, its essay
-  (the post published within the week; a week can hold more than one,
-  published or coming, each on its own day: Week 1 of 2026 has Snowy Owl
-  on the 21st and White Pine on the 27th, Ryan, 19 December 2026;
-  `essays_of_week()` and `fulfilled()` in `build_days.py`, `weekEssays()`
-  in `seasons.js`) and its seven days. On the
+  (the week its title names; kept on the day before the week begins, it
+  stands first in the strip, before the seven days, and the Sunday at the
+  strip's end, the next week's essay, is named as that, "Week 3's essay",
+  not in red; Ryan, 29 December 2026; `essays_of_week()` and `fulfilled()`
+  in `build_days.py`, `weekEssays()` and `weekStrip()` in `seasons.js`)
+  and its seven days. On the
   essay's own day it opens the essay with the same header. With no card
   it shows the season's essays as before. On a day (or an essay's day),
   "turn the page" goes round the week's pages, its cards and its essay,
@@ -439,8 +448,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   its post's `day`: its publication day, unless Ryan pins another
   (decided 15 November 2026; `essay_day()` in `scripts/weeks.py`,
   `essayDayKey()` in `shared.js`, used by the Seasons page, `year.xml`
-  and the calendar). A week can then hold its essay on any of its days,
-  and in later years more than one. For the first cycle every essay
+  and the calendar). An essay's week is another matter: it is the
+  one its title names (see the post titles, above). For the first cycle every essay
   keeps the day it came out, with none pinned (Ryan, 15 November 2026:
   rationalize and move days near the end of the first cycle, not now).
   The weekday
@@ -670,8 +679,9 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   takes a day candidate as the essay with "make this the week's essay
   instead"). The Monday leads task (trig_01SjVsateoeRdEPG91uRzxej)
   reads the next one for its subject and sets `leadsSent`. Each weekly
-  run keeps a record for each of the next five weeks (adding a missing
-  week's, on its Sunday, with an empty subject; never moving or changing
+  run keeps a record for each of the next five weeks (`week` is the week
+  the essay opens, `coming_week()`, not the one its Sunday closes; adding a
+  missing week's, on the Sunday before it, with an empty subject; never moving or changing
   one Ryan set), shows the week's
   essay on its day candidates, and says in the email which coming essays
   have no subject. It also copies the coming essays (publication date and
@@ -689,8 +699,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   gives it ("The days ahead — Week 50 · November 29 – December 5"; Ryan
   uses "the days ahead" all year, not "this week's days"). Until 20
   December a Sunday opens its week, so the days are the essay's own
-  week; from Week 1 (21 December) a Sunday closes its week, so the days
-  after it are the next week's, and the heading says so ("Week 2 ·
+  week; from Week 1 (21 December) a Sunday closes its week and its essay opens
+  the next, so the days after it are the essay's own week again ("Week 2 ·
   December 28 – January 3").
 - Records with `kind: "season"` (ids `<date>-sNN`) are season-tag
   proposals for pieces already on the site, not nominations: never copy

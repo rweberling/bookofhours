@@ -53,7 +53,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import CREDIT, SUPPORT_URL, creator_names, creators, load, text_with_notes  # noqa: E402
 from build_shared import render as render_shared  # noqa: E402
 from image_ld import OPEN, PD, image_ld, is_open, person_ld  # noqa: E402,F401
-from weeks import _offset as weeks_offset, essay_day, season_of_week, week_days, week_of  # noqa: E402
+from weeks import _offset as weeks_offset, essay_day, essay_week, season_of_week, week_days, week_of  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'id'
@@ -777,8 +777,7 @@ def day_page(col, did):
     for e in col.posts.values():
         if not (e.get('published') and e.get('page')):
             continue
-        m, d = (int(x) for x in essay_day(e).split('-'))
-        if number and week_of(m, d) == number:
+        if number and essay_week(e) == number:
             essays.append(f'<a href="/{e["page"]}">{escape(post_name(col, e))}</a>')
     the_day = dl([
         ('Date', f'{date}, every year'),

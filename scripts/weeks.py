@@ -19,6 +19,7 @@ Usage:
   python3 scripts/weeks.py 11-26        # the week a date (MM-DD) falls in
 """
 
+import re
 import sys
 from datetime import date, timedelta
 
@@ -57,6 +58,31 @@ def essay_day(entry):
     out, as a card stays on its date). shared.js's essayDayKey() keeps
     the same rule."""
     return entry.get('day') or entry['published'][5:]
+
+
+def essay_week(entry):
+    """The week an essay belongs to (Ryan, 29 December 2026): the one its
+    title names ("Week 2: Eastern White Pine"), which need not hold its
+    day. The weeks run Monday to Sunday from Week 1 of 2026-27, and a
+    Sunday essay opens the week that begins the next morning, so White
+    Pine, kept on 27 December, heads Week 2. A post with no number in its
+    title is in its day's week. essayWeek() in shared.js is the same."""
+    named = re.match(r'Week (\d+):', entry.get('title') or '')
+    return int(named.group(1)) if named else week_of(*parse(essay_day(entry)))
+
+
+def coming_week(key):
+    """The week a coming essay, due on a day ("MM-DD"), will belong to: a
+    week's last day opens the next week; any other day, its own."""
+    day = parse(key)
+    week = week_of(*day)
+    return week % 52 + 1 if day == week_days(week)[-1] else week
+
+
+def before_week(key, week):
+    """Whether a day outside a week comes before it (an essay on its eve)
+    or after it (one that came out late)."""
+    return (_offset(*parse(key)) - _offset(*week_days(week)[0])) % 365 > 182
 
 
 def season_of_week(week):

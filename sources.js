@@ -238,7 +238,7 @@ function buildSources(collection, lectio, days = [], subjects = new Map()) {
   SEASON_KEYS.forEach(key => {
     const posts = ((lectio && lectio.seasons && lectio.seasons[key]) || []);
     const folds = posts.map(week => {
-      const n = week.published ? (w => (w.threshold ? 'eve' : w.week))(weekOfKey(week.published.slice(5))) : null;
+      const n = week.published ? essayWeek(week) : null;
       return { post: week, n, order: n === null ? 99 : place(n), published: week.published || '' };
     });
     // A week with days but no essay of its own (in this season) gets a fold.

@@ -49,7 +49,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import FEED_CREDIT, load, save  # noqa: E402
 from copy_lectio import EMPTY_EDGE, SUBSTACK_LINE  # noqa: E402
 from post_render import render_post_body  # noqa: E402
-from weeks import MONTHS, _offset, essay_day, parse, season_name, week_of  # noqa: E402
+from weeks import MONTHS, _offset, essay_day, essay_week, parse, season_name  # noqa: E402
 from image_ld import image_ld  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -317,6 +317,7 @@ def post_entry(entry):
     data = {'id': entry['id'], 'readingLabels': entry.get('readingLabels') or []}
     if entry.get('published'):
         data['day'] = essay_day(entry)
+        data['week'] = essay_week(entry)
     text = json.dumps(data, ensure_ascii=False).replace('</', '<\\/')
     return f'<script type="application/json" id="post-entry">{text}</script>\n'
 
@@ -378,7 +379,7 @@ def render(template, season, entry, subject, alone, post_pages, alts, modified=N
     subtitle = season.capitalize()
     if entry.get('published'):
         m, d = (int(x) for x in essay_day(entry).split('-'))
-        subtitle = season_name(week_of(m, d)) + f' ✦ {MONTHS[m - 1]} {d}'
+        subtitle = season_name(essay_week(entry)) + f' ✦ {MONTHS[m - 1]} {d}'
     t = replace_once(t, r'(?<=aria-describedby="season-reading-subtitle-hint">)(?=</button>)', subtitle)
     t = replace_once(t, r'(?<=<button class="pane-link" id="season-reading-title" type="button" aria-describedby="season-reading-subtitle-hint">)[^<]*', escape(name))
     if latin_name(subject):

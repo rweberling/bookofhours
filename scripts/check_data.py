@@ -33,7 +33,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from weeks import essay_day, season_of_day  # noqa: E402
+from weeks import essay_day, essay_week, season_of_week  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
@@ -268,11 +268,11 @@ def main():
         if (season, target) not in post_place:
             errors.append(f'{owner}: links to Seasons entry {target} in {season}, which is not there')
 
-    # Each post is filed under the season of its own day (scripts/weeks.py).
+    # Each post is filed under the season of its own week (scripts/weeks.py).
     for season, items in lectio.get('seasons', {}).items():
         for e in items:
-            if e.get('published') and season_of_day(essay_day(e)) != season:
-                errors.append(f'{e["id"]}: filed under {season}, but {essay_day(e)} is in {season_of_day(essay_day(e))}')
+            if e.get('published') and season_of_week(essay_week(e)) != season:
+                errors.append(f'{e["id"]}: filed under {season}, but Week {essay_week(e)} is in {season_of_week(essay_week(e))}')
 
     # Each post's subject is a species or phenomenon record, whose names
     # the Seasons page shows; the post doesn't keep a copy of them.

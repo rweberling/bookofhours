@@ -30,7 +30,7 @@ Every day of the book's year is an all-day event that repeats each year:
              "Lectio Terra: <subject>", or "this week's essay" with no
              subject yet, not repeating (Ryan, 1 December 2026: so a
              subscriber's week has no hole on its Sunday). It drops out by
-             itself once a post is published in that week, and the real
+             itself once a post is published for that week, and the real
              essay takes its place.
 
 A card starts on its first date on or after the calendar's "start"
@@ -65,7 +65,7 @@ sys.path.insert(0, str(HERE))
 from datafile import creator_names, load  # noqa: E402
 from syndicate import OPEN_RIGHTS, plain  # noqa: E402
 from build_lectio_pages import posts, readers, subject_name, subjects, summary  # noqa: E402
-from weeks import essay_day, week_of  # noqa: E402
+from weeks import coming_week, essay_day, essay_week  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
 NAME = 'The Earthly Book of Hours'
@@ -249,13 +249,13 @@ def events(config, today):
                                                   repeat=False)))
         out.append((again, event(entry['id'], date(first.year + 1, month_day(again)[0], month_day(again)[1]),
                                  title, notes, url)))
-    published = [date.fromisoformat(e['published']) for _, e in posts(load('lectio-data'))
+    published = [(date.fromisoformat(e['published']), essay_week(e)) for _, e in posts(load('lectio-data'))
                  if e.get('page') and e.get('published')]
     for ahead in config.get('essaysAhead', []):
         day = date.fromisoformat(ahead['date'])
-        week = week_of(day.month, day.day)
-        if any(abs((p - day).days) <= 6 and week_of(p.month, p.day) == week for p in published):
-            continue  # the essay is out: its own event stands in this week
+        week = coming_week(f'{day:%m-%d}')
+        if any(abs((p - day).days) <= 6 and w == week for p, w in published):
+            continue  # the essay is out: its own event stands for this one
         name = ahead.get('subject') or ''
         title = f'Lectio Terra: {name}' if name else "Lectio Terra: this week's essay"
         notes = (f"This week's Lectio Terra essay{': ' + name if name else ''}. It comes out on this day "

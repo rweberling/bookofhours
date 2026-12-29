@@ -17,7 +17,7 @@ readings.
 --fetch is the weekly way in: no export is needed. It reads the
 publication's archive (SUBSTACK below), takes every post not yet imported,
 writes them in the export's layout to a folder of its own, and gives each
-"Week NN: ..." post its season by the week it was published in
+"Week NN: ..." post its season by the week in its title
 (winter Weeks 1-13, spring 14-26, summer 27-39, autumn 40-52:
 scripts/weeks.py) in season-assignments.json, unless it has
 one already. Other posts (Works in Progress and the like) stay unassigned,
@@ -46,7 +46,7 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import load_posts, save_posts  # noqa: E402
-from weeks import season_of_day  # noqa: E402
+from weeks import season_of_week  # noqa: E402
 
 SEASONS = ('spring', 'summer', 'autumn', 'winter')
 ALLOWED_TAGS = {
@@ -443,13 +443,13 @@ def fetch_export(export_dir, known_slugs, since=''):
 
 def assign_seasons(rows, assignments, path):
     """A season for each fetched "Week NN:" post that has none, by the week
-    it was published in (scripts/weeks.py); saved to the assignments file."""
+    its title names (scripts/weeks.py); saved to the assignments file."""
     added = []
     for row in rows:
         slug = row['post_id'].split('.', 1)[1]
         if slug in assignments or not WEEK_POST.match(row['title']):
             continue
-        assignments[slug] = season_of_day(row['post_date'][5:10])
+        assignments[slug] = season_of_week(int(re.match(r'Week (\d+)', row['title']).group(1)))
         added.append(f'{slug} [{assignments[slug]}]')
     if added:
         path.write_text(json.dumps(assignments, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
