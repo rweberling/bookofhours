@@ -39,6 +39,17 @@ URL:https://earthlyhours.com/days/01-02/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:essay-ahead-20270103@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270103
+SUMMARY:Lectio Terra: Perihelion
+DESCRIPTION:This week's Lectio Terra essay: Perihelion. It comes out on thi
+ s day and takes this place in the calendar once it is published.\n\nIts da
+ y: https://earthlyhours.com/days/01-03/?utm_source=calendar
+URL:https://earthlyhours.com/days/01-03/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dy-0040@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270104
