@@ -166,14 +166,17 @@ URL:https://earthlyhours.com/days/01-11/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dy-0043@earthlyhours.com
+UID:dy-0056@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270112
 RRULE:FREQ=YEARLY
-SUMMARY:Hemlock Woolly Adelgid
-DESCRIPTION:Adelges tsugae\n\nWords: Nathan P. Havill and Ligia C. Vieira a
- nd Scott M. Salom\, 2016 · Image: Nathan P. Havill\, 2016\n\nRead the day
- : https://earthlyhours.com/days/01-12/?utm_source=calendar
+SUMMARY:Frost Quake
+DESCRIPTION:Cryoseism\n\n“On the most elevated part of this spot in the s
+ pring of 1818\, I found a fissure one inch wide\, and 14 inches deep\, whi
+ ch formed an almost perfect ellipse\, whose longer diameter was 9 rods\, a
+ nd the…”\n\nWords: Edward Hitchcock\, 1841 · Image: Edward Hitchcock\
+ , 1841\n\nRead the day: https://earthlyhours.com/days/01-12/?utm_source=ca
+ lendar
 URL:https://earthlyhours.com/days/01-12/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -238,6 +241,18 @@ DESCRIPTION:This week's Lectio Terra essay. It comes out on this day and ta
  kes this place in the calendar once it is published.\n\nIts day: https://e
  arthlyhours.com/days/01-31/?utm_source=calendar
 URL:https://earthlyhours.com/days/01-31/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dy-0043@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270201
+RRULE:FREQ=YEARLY
+SUMMARY:Hemlock Woolly Adelgid
+DESCRIPTION:Adelges tsugae\n\nWords: Nathan P. Havill and Ligia C. Vieira a
+ nd Scott M. Salom\, 2016 · Image: Nathan P. Havill\, 2016\n\nRead the day
+ : https://earthlyhours.com/days/02-01/?utm_source=calendar
+URL:https://earthlyhours.com/days/02-01/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
