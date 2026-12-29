@@ -45,7 +45,10 @@ What it keeps (data/syndication.json, "arena"):
             and the four seasons, "hours" and the eight watches, "weather".
   blocks    per image ID, the block's "id", its "channel" key and a
             "digest" of what was sent. When a record's title, description
-            or alt text changes, the block is updated to match.
+            or alt text changes, the block is updated to match. When
+            its channel changes (an essay filed under another season), the
+            block is moved: put in the new channel, seen to be there, and
+            only then taken out of the old one, the block itself kept.
   maxBlocks the most blocks it will make (the free plan allows 200 in all,
             including blocks made by hand).
 
@@ -415,6 +418,48 @@ def plan(c):
     return new, changed, gone
 
 
+def moves(c):
+    """The blocks sitting in a channel that is no longer their image's:
+    (image, block record, old channel key, new channel key)."""
+    blocks = c.arena.setdefault('blocks', {})
+    return [(i, blocks[i['id']], blocks[i['id']]['channel'], c.channel_of(i))
+            for i in c.figures()
+            if i['id'] in blocks and blocks[i['id']]['channel'] != c.channel_of(i)]
+
+
+def move_blocks(c, api, due, out):
+    """Move each block to its image's channel. A block is taken out of the
+    old channel only once Are.na lists it in the new one, so a run cut
+    short leaves it in both, never in neither, and the next run finishes."""
+    channels = c.arena['channels']
+
+    def held(key):
+        # A block's and a channel's ids can coincide, so blocks only.
+        return {i['id']: (i.get('connection') or {}).get('id')
+                for i in api.contents(channels[key]['id']) if i.get('type') != 'Channel'}
+    there = {key: held(key) for key in {new for *_, new in due}}
+    for image, b, old, new in due:
+        if b['id'] not in there[new]:
+            api.call('POST', '/connections', {'connectable_id': b['id'],
+                                              'connectable_type': 'Block',
+                                              'channel_ids': [channels[new]['id']]})
+    there = {key: held(key) for key in {k for _, _, *pair in due for k in pair}}
+    moved = 0
+    for image, b, old, new in due:
+        if b['id'] not in there[new]:
+            out.write(f'- {image["id"]}: block {b["id"]} is not in {channels[new]["title"]} yet; next run\n')
+            continue
+        if b['id'] in there[old]:
+            connection = there[old][b['id']]
+            if not connection:
+                raise RuntimeError(f'block {b["id"]}: Are.na gave no connection id in {old}')
+            api.call('DELETE', f'/connections/{connection}')
+        b['channel'] = new
+        save('syndication', c.config)
+        moved += 1
+    out.write(f'- moved {moved} blocks\n')
+
+
 def show(c, image, block, out):
     key = c.channel_of(image)
     out.write(f'### {image["id"]} → {c.arena["channels"][key]["title"]}\n\n')
@@ -473,6 +518,14 @@ def main():
     out.write(f'- {len(new)} new blocks'
               + (': ' + ', '.join(f'{c.arena["channels"][k]["title"]} {n}' for k, n in counts.items()) if counts else '')
               + f'; {len(changed)} to update; {len(blocks)} already up\n')
+    due = moves(c)
+    if due:
+        pairs = {}
+        for *_, was, now in due:
+            pairs[was, now] = pairs.get((was, now), 0) + 1
+        titles = {k: ch['title'] for k, ch in c.arena['channels'].items()}
+        out.write(f'- {len(due)} blocks to move: '
+                  + ', '.join(f'{titles[a]} to {titles[b]} {n}' for (a, b), n in pairs.items()) + '\n')
     for iid, b in gone:
         out.write(f'- {iid} is no longer shared (draft or rights) but its block {b["id"]} is still up: remove it by hand\n')
 
@@ -482,6 +535,8 @@ def main():
             show(c, image, block, out)
         return
 
+    if due:
+        move_blocks(c, api, due, out)
     made = 0
     for image, block in new:
         if not live(block['value']):

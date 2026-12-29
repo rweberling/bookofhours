@@ -143,7 +143,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   Spring, Summer or Autumn, the Hours images in their watch's channel
   inside The Hours, the Weather images in The Weather. Free plan: 200
   blocks in all, so never put a block in two channels (`maxBlocks` caps
-  it). Blocks follow their records' changes; a figure that stops being
+  it). Blocks follow their records' changes, and move to another
+  channel when an essay's season changes; a figure that stops being
   shareable is only reported. `--dry-run`, `--show i-NNNN`, `--limit N`;
   `data/syndication.json` ("arena") keeps the channel and block IDs. No
   shop or support links there (Are.na's terms are non-commercial).
