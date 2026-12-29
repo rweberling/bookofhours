@@ -281,7 +281,7 @@
   },
   {
     "id": "dy-0043",
-    "date": "01-12",
+    "date": "02-01",
     "subject": "sp-0054",
     "reading": "r-0202",
     "image": "i-0232"
@@ -381,7 +381,6 @@
     "date": "01-12",
     "subject": "ph-0032",
     "reading": "r-0229",
-    "image": "i-0258",
-    "draft": true
+    "image": "i-0258"
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0056/",
+  "id": "dy-0056",
+  "date": "01-12",
+  "subject": "ph-0032",
+  "reading": "r-0229",
+  "image": "i-0258",
+  "related": {
+    "url": "https://earthlyhours.com/days/01-12/",
+    "week": 4,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0032/",
+      "id": "ph-0032",
+      "name": "Frost Quake",
+      "scientific": "Cryoseism"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0229/",
+      "id": "r-0229",
+      "name": "Edward Hitchcock, “Singular Rent in the Soil by Frost”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0258/",
+      "id": "i-0258",
+      "name": "Edward Hitchcock, Fig. 47"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

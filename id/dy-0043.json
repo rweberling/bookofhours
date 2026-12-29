@@ -1,13 +1,13 @@
 {
   "@id": "https://earthlyhours.com/id/dy-0043/",
   "id": "dy-0043",
-  "date": "01-12",
+  "date": "02-01",
   "subject": "sp-0054",
   "reading": "r-0202",
   "image": "i-0232",
   "related": {
-    "url": "https://earthlyhours.com/days/01-12/",
-    "week": 4,
+    "url": "https://earthlyhours.com/days/02-01/",
+    "week": 7,
     "season": "winter",
     "subject": {
       "@id": "https://earthlyhours.com/id/sp-0054/",
