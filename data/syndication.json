@@ -280,6 +280,12 @@
       "stream": "essay",
       "post": "lt-0040",
       "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n5ryb6vha62i"
+    },
+    {
+      "date": "2026-12-29",
+      "stream": "day",
+      "post": "dy-0036",
+      "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n5ss3i4qht2h"
     }
   ],
   "essays": {
@@ -908,7 +914,11 @@
       "i-0237": { "id": 54718654, "channel": "winter", "digest": "05e7d1dcbbb0bc7d" },
       "i-0239": { "id": 54718655, "channel": "winter", "digest": "04ec37aa3f7b81b2" },
       "i-0240": { "id": 54770988, "channel": "weather", "digest": "65037b6a08785688" },
-      "i-0248": { "id": 54879279, "channel": "weather", "digest": "09262d784957464c" }
+      "i-0248": { "id": 54879279, "channel": "weather", "digest": "09262d784957464c" },
+      "i-0253": { "id": 54984053, "channel": "winter", "digest": "10ef14b089469d7f" },
+      "i-0254": { "id": 54984054, "channel": "winter", "digest": "aa282f1228fd1ecb" },
+      "i-0255": { "id": 54984056, "channel": "winter", "digest": "80d57ea340c47559" },
+      "i-0256": { "id": 54984057, "channel": "winter", "digest": "35ba4a70d182c306" }
     }
   },
   "calendar": {
