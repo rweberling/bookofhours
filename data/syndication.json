@@ -419,7 +419,7 @@
     },
     "lt-0017": {
       "document": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/site.standard.document/3mzvuimlwz427",
-      "digest": "34609d6cc88ad854",
+      "digest": "be6447a7404c331f",
       "ref": {
         "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3monz7ycndk2n",
         "cid": "bafyreibo7uvzchms7bky244ksrmws2ttgyon7pcs6db3dv6rniqr75m544"
@@ -785,10 +785,10 @@
       "i-0079": { "id": 52730915, "channel": "spring", "digest": "5073c0a1afb0e8e5" },
       "i-0080": { "id": 52730916, "channel": "spring", "digest": "ba13f576acb24346" },
       "i-0081": { "id": 52730917, "channel": "spring", "digest": "475a99045ac04ce7" },
-      "i-0082": { "id": 52730918, "channel": "spring", "digest": "0f374ed40d2cd044" },
-      "i-0083": { "id": 52730919, "channel": "spring", "digest": "3d83ed6a438a2e49" },
-      "i-0085": { "id": 52730920, "channel": "summer", "digest": "15d206b4dae04326" },
-      "i-0086": { "id": 52730921, "channel": "summer", "digest": "844bceaa3be5fedf" },
+      "i-0082": { "id": 52730918, "channel": "summer", "digest": "2729c4a0955266d7" },
+      "i-0083": { "id": 52730919, "channel": "summer", "digest": "d33e2951e1fea870" },
+      "i-0085": { "id": 52730920, "channel": "summer", "digest": "de2a5517ea91ca02" },
+      "i-0086": { "id": 52730921, "channel": "summer", "digest": "0b1214d00b791f0d" },
       "i-0088": { "id": 52730923, "channel": "summer", "digest": "c3e80dc467004b39" },
       "i-0089": { "id": 52730925, "channel": "summer", "digest": "31fc67bbdd0c44f7" },
       "i-0090": { "id": 52730926, "channel": "summer", "digest": "a3c50fd7f4f7fd38" },
@@ -883,7 +883,7 @@
       "i-0160": { "id": 52731090, "channel": "weather", "digest": "8a4868c2809df31c" },
       "i-0161": { "id": 52731091, "channel": "weather", "digest": "dc61afacb68f5b72" },
       "i-0063": { "id": 52810238, "channel": "spring", "digest": "6aaca49cefe60767" },
-      "i-0087": { "id": 52810239, "channel": "summer", "digest": "4c8cb92fcb1149f1" },
+      "i-0087": { "id": 52810239, "channel": "summer", "digest": "6e83b1da8f9ebc2a" },
       "i-0165": { "id": 52810240, "channel": "autumn", "digest": "bd51c60b8662765d" },
       "i-0166": { "id": 52810254, "channel": "autumn", "digest": "5f7c10b59e824fce" },
       "i-0167": { "id": 52810640, "channel": "autumn", "digest": "271071299b8462bf" },
