@@ -230,6 +230,8 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   year of nature, art, and literature, one day at a time: a new species
   or natural phenomenon for each day, accompanied by a historical image
   and a literary or scientific reading, and a weekly in-depth essay."
+  It is set flush left, with an x that closes it for the rest of the
+  reader's day (`eh-sentence` in localStorage; Ryan, 30 December 2026).
 - The Hours page is `hours/index.html` + `hours.js` (since 21 December
   2026; `<base href="/">`, links root-absolute). `?block=hush` (etc.)
   forces an hour.

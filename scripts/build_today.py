@@ -214,6 +214,10 @@ FORWARD = """<script>
   }
   var d = new Date();
   var key = String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  // The sentence, closed with its x today (nav.js), stays closed today.
+  try {
+    if (localStorage.getItem('eh-sentence') === d.toDateString()) document.documentElement.classList.add('sentence-closed');
+  } catch (e) {}
   if (key !== '%s') location.replace('/seasons.html?day=' + key + (q.has('preview') ? '&preview' : '') + h);
 })();
 </script>
