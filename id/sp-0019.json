@@ -14,9 +14,9 @@
   ],
   "signs": [
     "field",
-    "creatures",
     "bloom",
-    "passage"
+    "passage",
+    "guests"
   ],
   "records": [
     "r-0085",
