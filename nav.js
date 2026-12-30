@@ -378,6 +378,26 @@ link.addEventListener('click', event => {
 });
 })();
 
+/* ── The home page's sentence ─────────────────────────────────────
+   Its x closes it for the rest of the reader's day; the next day's page
+   opens with it again (Ryan, 30 December 2026). The home page's first
+   script (scripts/build_today.py) keeps it closed on a reload.
+────────────────────────────────────────────────────────────────── */
+(() => {
+const sentence = document.querySelector('.home-sentence');
+if (!sentence) return;
+const x = document.createElement('button');
+x.type = 'button'; x.className = 'sentence-dismiss';
+x.setAttribute('aria-label', 'Hide this description for today');
+x.textContent = '×';
+x.addEventListener('click', () => {
+  document.documentElement.classList.add('sentence-closed');
+  try { localStorage.setItem('eh-sentence', new Date().toDateString()); } catch (e) { /* closed for this visit only */ }
+  document.querySelector('.contents-link a')?.focus({ preventScroll: true });
+});
+sentence.append(x);
+})();
+
 /* ── The clasp ────────────────────────────────────────────────────
    On a long page, once the reader has gone a screen or so down, a small
    drawn arrow comes up in the middle of the frame's lower edge. A tap goes to the
