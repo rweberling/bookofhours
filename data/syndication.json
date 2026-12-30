@@ -292,6 +292,14 @@
       "stream": "day",
       "post": "dy-0037",
       "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n5vnx2rt5h2q"
+    },
+    {
+      "date": "2026-12-30",
+      "stream": "hour",
+      "watch": "fulcrum",
+      "reading": "r-0021",
+      "image": "i-0020",
+      "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n5wapqnijy22"
     }
   ],
   "essays": {
@@ -924,7 +932,8 @@
       "i-0253": { "id": 54984053, "channel": "winter", "digest": "10ef14b089469d7f" },
       "i-0254": { "id": 54984054, "channel": "winter", "digest": "aa282f1228fd1ecb" },
       "i-0255": { "id": 54984056, "channel": "winter", "digest": "80d57ea340c47559" },
-      "i-0256": { "id": 54984057, "channel": "winter", "digest": "35ba4a70d182c306" }
+      "i-0256": { "id": 54984057, "channel": "winter", "digest": "35ba4a70d182c306" },
+      "i-0259": { "id": 55051972, "channel": "void", "digest": "204955e5fadbdd7f" }
     }
   },
   "calendar": {
