@@ -1,0 +1,47 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0064/",
+  "id": "sp-0064",
+  "name": "Poison Sumac",
+  "scientific": "Toxicodendron vernix",
+  "rank": "species",
+  "hashtags": [
+    "poisonsumac",
+    "shrubs",
+    "wetlands"
+  ],
+  "gloss": {
+    "text": "<em>Toxicodendron</em>, “poison tree”; <em>vernix</em>, varnish, for the lacquer its Japanese cousin yields. Bigelow knew it as <em>Rhus vernix</em>, and Massachusetts, he says, as “Dogwood”.",
+    "source": {
+      "label": "Bigelow, <em>American Medical Botany</em>, vol. 1 (1817), pp. 96–98",
+      "url": "https://archive.org/details/10285649bsb/page/n137/mode/1up"
+    }
+  },
+  "signs": [
+    "shore"
+  ],
+  "wikidata": "Q7002291",
+  "gbif": "3190626",
+  "inaturalist": "54767",
+  "records": [
+    "r-0232",
+    "i-0261"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0232/",
+        "id": "r-0232",
+        "name": "Jacob Bigelow, “American Medical Botany”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0261/",
+        "id": "i-0261",
+        "name": "Jacob Bigelow, Rhus vernix (plate X)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

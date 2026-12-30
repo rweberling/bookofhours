@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0051/",
+  "id": "dy-0051",
+  "date": "01-23",
+  "subject": "ph-0029",
+  "reading": "r-0218",
+  "image": "i-0247",
+  "related": {
+    "url": "https://earthlyhours.com/days/01-23/",
+    "week": 5,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0029/",
+      "id": "ph-0029",
+      "name": "The Coldest Day",
+      "scientific": "Climate Normals, 1991–2020"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0218/",
+      "id": "r-0218",
+      "name": "NOAA National Centers for Environmental Information, “When to Expect the Coldest Day of the Year”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0247/",
+      "id": "i-0247",
+      "name": "Isaac I. Stevens, Isothermal Chart of the Region North of the 36th Parallel between the Atlantic & Pacific Oceans"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

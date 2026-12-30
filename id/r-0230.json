@@ -1,0 +1,62 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0230/",
+  "id": "r-0230",
+  "shownIn": "hours",
+  "text": "<p>When I consider the short duration of my life, swallowed up in the eternity before and after, the little space which I fill, and even can see, engulfed in the infinite immensity of spaces of which I am ignorant, and which know me not, I am frightened, and am astonished at being here rather than there; for there is no reason why here rather than there, why now rather than then. Who has put me here? By whose order and direction have this place and time been alloted to me?</p><p>The eternal silence of these infinite spaces frightens me.</p>",
+  "citation": {
+    "display": "Blaise Pascal, translated by W. F. Trotter, <em>Pensées</em> nos. 205–206, from <a href=\"https://archive.org/details/harvardclassicst0000blai/page/n85/mode/1up\" target=\"_blank\"><em>Thoughts</em></a> (Harvard Classics, 1910), p. 78",
+    "bibliography": "Pascal, Blaise. <em>Thoughts</em>. Translated by W. F. Trotter. The Harvard Classics, vol. 48, P. F. Collier and Son, 1910, p. 78.",
+    "title": "Thoughts",
+    "written": "1670",
+    "locator": {
+      "page": "78",
+      "url": "https://archive.org/details/harvardclassicst0000blai/page/n85/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0309",
+      "type": "book",
+      "title": "Thoughts, Letters and Minor Works (The Harvard Classics, vol. 48)",
+      "contributors": [
+        {
+          "id": "a-blaise-pascal",
+          "name": "Blaise Pascal",
+          "role": "author",
+          "wikidata": "Q1290"
+        },
+        {
+          "id": "a-w-f-trotter",
+          "name": "W. F. Trotter",
+          "role": "translator"
+        }
+      ],
+      "publisher": "P. F. Collier and Son",
+      "issued": "1910",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "harvardclassicst0000blai"
+      },
+      "original-date": "1670"
+    }
+  },
+  "tags": {
+    "hours": [
+      "void"
+    ],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "related": {
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0309/",
+      "id": "e-0309",
+      "name": "Thoughts, Letters and Minor Works (The Harvard Classics, vol. 48)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

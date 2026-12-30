@@ -1,0 +1,69 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0231/",
+  "id": "r-0231",
+  "shownIn": "days",
+  "text": "<p>It is the object of the following paper, to describe those insects of Eastern New York, which occur in their perfect state in the winter, and are peculiar to that season and the early part of spring. They are objects of curiosity, as coming forth to our view in full maturity and vigor, at that time in the year when almost every other member of the animal and vegetable kingdoms is reposing in torpidity under the chilling influence of solstitial cold.</p>",
+  "citation": {
+    "display": "Asa Fitch, from <a href=\"https://archive.org/details/101187261.nlm.nih.gov\" target=\"_blank\">“Winter Insects of Eastern New York”</a> (1847), p. 1",
+    "bibliography": "Fitch, Asa. “Winter Insects of Eastern New York.” Offprint from <em>The American Journal of Agriculture and Science</em>, vol. 5, 1847, p. 1.",
+    "title": "Winter Insects of Eastern New York",
+    "written": "1847",
+    "locator": {
+      "page": "1",
+      "url": "https://archive.org/details/101187261.nlm.nih.gov",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0310",
+      "type": "article",
+      "title": "Winter Insects of Eastern New York",
+      "container": "The American Journal of Agriculture and Science, vol. 5 (offprint)",
+      "contributors": [
+        {
+          "id": "a-asa-fitch",
+          "name": "Asa Fitch",
+          "role": "author"
+        }
+      ],
+      "issued": "1847",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "101187261.nlm.nih.gov"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0063",
+        "basis": "grounded",
+        "note": "Fitch's paper on the insects that come out in winter, among them the Mid-winter Boreus he named."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0063/",
+        "id": "sp-0063",
+        "name": "Mid-winter Boreus",
+        "scientific": "Boreus brumalis",
+        "wikidata": "Q4472057"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0310/",
+      "id": "e-0310",
+      "name": "Winter Insects of Eastern New York"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

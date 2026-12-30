@@ -72,7 +72,20 @@
       "@id": "https://earthlyhours.com/id/e-0292/",
       "id": "e-0292",
       "name": "The American Woods, Part I"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0048/",
+      "id": "dy-0048",
+      "date": "01-19",
+      "url": "https://earthlyhours.com/days/01-19/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0215/",
+        "id": "r-0215",
+        "name": "George B. Emerson, “A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts”"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918",

@@ -49,6 +49,19 @@
         "name": "The Coldest Day",
         "scientific": "Climate Normals, 1991–2020"
       }
+    ],
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0051/",
+      "id": "dy-0051",
+      "date": "01-23",
+      "url": "https://earthlyhours.com/days/01-23/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0218/",
+        "id": "r-0218",
+        "name": "NOAA National Centers for Environmental Information, “When to Expect the Coldest Day of the Year”"
+      }
     ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",

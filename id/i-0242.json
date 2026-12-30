@@ -45,6 +45,19 @@
         "name": "The Stove-heated Room",
         "scientific": "Le poêle"
       }
+    ],
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0046/",
+      "id": "dy-0046",
+      "date": "01-15",
+      "url": "https://earthlyhours.com/days/01-15/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0213/",
+        "id": "r-0213",
+        "name": "René Descartes, “Discourse on the Method”"
+      }
     ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",

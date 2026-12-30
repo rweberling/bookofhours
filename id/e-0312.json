@@ -1,0 +1,35 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0312/",
+  "id": "e-0312",
+  "type": "book",
+  "title": "British Entomology (King’s College London copy, bound as vol. 4)",
+  "contributors": [
+    {
+      "id": "a-john-curtis",
+      "name": "John Curtis",
+      "role": "author"
+    }
+  ],
+  "publisher": "the author",
+  "issued": "1823/1840",
+  "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "identifiers": {
+    "internetArchive": "b21300185_0004"
+  },
+  "citedBy": [
+    "i-0260"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0260/",
+        "id": "i-0260",
+        "name": "John Curtis, Boreus hyemalis (folio 118)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

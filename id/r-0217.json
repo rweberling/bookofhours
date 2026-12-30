@@ -69,7 +69,20 @@
       "@id": "https://earthlyhours.com/id/e-0294/",
       "id": "e-0294",
       "name": "A Treatise on Some of the Insects Injurious to Vegetation, new edition (Orange Judd)"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0050/",
+      "id": "dy-0050",
+      "date": "01-21",
+      "url": "https://earthlyhours.com/days/01-21/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0246/",
+        "id": "i-0246",
+        "name": "W. J. Holland, Plate XI"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918",

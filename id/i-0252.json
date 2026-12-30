@@ -70,7 +70,8 @@
         "@id": "https://earthlyhours.com/id/sp-0061/",
         "id": "sp-0061",
         "name": "Witches’ Butter",
-        "scientific": "Tremella mesenterica"
+        "scientific": "Tremella mesenterica",
+        "wikidata": "Q19733"
       }
     ],
     "edition": {

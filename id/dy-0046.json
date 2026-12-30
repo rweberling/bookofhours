@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0046/",
+  "id": "dy-0046",
+  "date": "01-15",
+  "subject": "ph-0026",
+  "reading": "r-0213",
+  "image": "i-0242",
+  "related": {
+    "url": "https://earthlyhours.com/days/01-15/",
+    "week": 4,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0026/",
+      "id": "ph-0026",
+      "name": "The Stove-heated Room",
+      "scientific": "Le poêle"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0213/",
+      "id": "r-0213",
+      "name": "René Descartes, “Discourse on the Method”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0242/",
+      "id": "i-0242",
+      "name": "Stove Tile with Saint George and the Dragon"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

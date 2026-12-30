@@ -5388,5 +5388,61 @@
     "issued": "1841",
     "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
     "identifiers": { "internetArchive": "60741140R.nlm.nih.gov" }
+  },
+  {
+    "id": "e-0309",
+    "type": "book",
+    "title": "Thoughts, Letters and Minor Works (The Harvard Classics, vol. 48)",
+    "contributors": [
+      {
+        "id": "a-blaise-pascal",
+        "name": "Blaise Pascal",
+        "role": "author",
+        "wikidata": "Q1290"
+      },
+      { "id": "a-w-f-trotter", "name": "W. F. Trotter", "role": "translator" }
+    ],
+    "publisher": "P. F. Collier and Son",
+    "issued": "1910",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "harvardclassicst0000blai" },
+    "original-date": "1670"
+  },
+  {
+    "id": "e-0310",
+    "type": "article",
+    "title": "Winter Insects of Eastern New York",
+    "container": "The American Journal of Agriculture and Science, vol. 5 (offprint)",
+    "contributors": [{ "id": "a-asa-fitch", "name": "Asa Fitch", "role": "author" }],
+    "issued": "1847",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "101187261.nlm.nih.gov" }
+  },
+  {
+    "id": "e-0311",
+    "type": "book",
+    "title": "American Medical Botany, Being a Collection of the Native Medicinal Plants of the United States, vol. 1",
+    "contributors": [
+      {
+        "id": "a-jacob-bigelow",
+        "name": "Jacob Bigelow",
+        "role": "author",
+        "wikidata": "Q1236142"
+      }
+    ],
+    "publisher": "Cummings and Hilliard",
+    "issued": "1817",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": { "internetArchive": "10285649bsb" }
+  },
+  {
+    "id": "e-0312",
+    "type": "book",
+    "title": "British Entomology (King’s College London copy, bound as vol. 4)",
+    "contributors": [{ "id": "a-john-curtis", "name": "John Curtis", "role": "author" }],
+    "publisher": "the author",
+    "issued": "1823/1840",
+    "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "identifiers": { "internetArchive": "b21300185_0004" }
   }
 ]

@@ -1,0 +1,79 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0261/",
+  "id": "i-0261",
+  "shownIn": "days",
+  "file": "images/days_bigelow_poison_sumach_plate_x.jpg",
+  "caption": "Jacob Bigelow, <em>Rhus vernix</em>, plate X of <a href=\"https://archive.org/details/10285649bsb/page/n138/mode/1up\" target=\"_blank\"><em>American Medical Botany</em></a>, vol. 1 (1817), colour engraving printed on thin paper, the facing text showing through",
+  "alt": "A colour plate of a branch of poison sumac in soft grey-green: long pointed leaflets in pairs on pinkish-purple stems, a spray of small round pale berries at the top left and tiny flower clusters, printed on thin paper through which the lines of text on the next page show faintly.",
+  "bibliography": "Bigelow, Jacob. <em>Rhus vernix</em>, plate X. In <em>American Medical Botany</em>, vol. 1, Cummings and Hilliard, 1817. Bayerische Staatsbibliothek copy.",
+  "creator": {
+    "id": "a-jacob-bigelow",
+    "name": "Jacob Bigelow",
+    "wikidata": "Q1236142"
+  },
+  "title": "Rhus vernix (plate X)",
+  "date": "1817",
+  "institution": "Bayerische Staatsbibliothek",
+  "source": {
+    "url": "https://archive.org/download/10285649bsb/page/n138.jpg",
+    "retrieved": "2026-12-30"
+  },
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "edition": {
+    "id": "e-0311",
+    "type": "book",
+    "title": "American Medical Botany, Being a Collection of the Native Medicinal Plants of the United States, vol. 1",
+    "contributors": [
+      {
+        "id": "a-jacob-bigelow",
+        "name": "Jacob Bigelow",
+        "role": "author",
+        "wikidata": "Q1236142"
+      }
+    ],
+    "publisher": "Cummings and Hilliard",
+    "issued": "1817",
+    "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "identifiers": {
+      "internetArchive": "10285649bsb"
+    }
+  },
+  "locator": {
+    "url": "https://archive.org/details/10285649bsb/page/n138/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0064"
+    ]
+  },
+  "pin": {
+    "title": "Poison sumac: antique colour botanical plate, Bigelow's American Medical Botany, 1817",
+    "about": "A branch of poison sumac with its pale berries, from Jacob Bigelow's American Medical Botany, printed in Boston."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0064/",
+        "id": "sp-0064",
+        "name": "Poison Sumac",
+        "scientific": "Toxicodendron vernix",
+        "wikidata": "Q7002291"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0311/",
+      "id": "e-0311",
+      "name": "American Medical Botany, Being a Collection of the Native Medicinal Plants of the United States, vol. 1"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

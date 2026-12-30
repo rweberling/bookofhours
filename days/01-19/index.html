@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Built by scripts/build_days.py from data/days.json and seasons.html; edit those, not this. -->
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- shared:head, from partials/head.html (run scripts/build_shared.py); edit it there -->
+<!-- Security (steward's review, 18 December 2026; trimmed 20 December at
+     Ryan's word). GitHub Pages can't send headers, so the policy rides
+     here, first in the head. Only the parts that never need upkeep: no
+     plugins, and no <base> pointing off the site. It lists no outside
+     hosts, so a new embed or service needs no change here. -->
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" href="/images/emblemicon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/emblemicon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/emblemicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/emblemicon/favicon-16x16.png">
+<link rel="shortcut icon" href="/images/emblemicon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/emblemicon/apple-touch-icon.png">
+<link rel="manifest" href="/images/emblemicon/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Lectio Terra" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The Year" href="/year.xml">
+<meta name="apple-mobile-web-app-title" content="Earthly Hours">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<!-- Analytics, on earthlyhours.com only: a copy served anywhere else (a
+     local test server, say) counts nothing.
+     Cloudflare Web Analytics: cookieless page counts. Runs alongside the
+     Google tag for now, to compare the two. (If the site is ever proxied
+     through Cloudflare, turn off its automatic setup, or visits count twice.)
+     Google tag (gtag.js); display_mode tells home-screen visits from browser ones. -->
+<script>
+  // The site maker's own visits: opening any page with ?me marks this
+  // browser (?notme unmarks it). Its visits then go to Google Analytics as
+  // internal traffic, which the Internal traffic data filter leaves out,
+  // and Cloudflare's counter, which has no such filter, isn't loaded at
+  // all (Ryan, 8 December 2026). The mark is in localStorage, which Safari
+  // clears after about a week away, as it does the analytics cookie.
+  var earthlyMe = false;
+  try {
+    var query = new URLSearchParams(location.search);
+    if (query.has('me')) localStorage.setItem('earthlyhours-me', '1');
+    if (query.has('notme')) localStorage.removeItem('earthlyhours-me');
+    if (query.has('me') || query.has('notme')) {
+      query.delete('me'); query.delete('notme');
+      history.replaceState(history.state, '', location.pathname + (query.toString() ? '?' + query : '') + location.hash);
+    }
+    earthlyMe = localStorage.getItem('earthlyhours-me') === '1';
+  } catch (e) {}
+  if (/(^|\.)earthlyhours\.com$/.test(location.hostname)) {
+    [earthlyMe ? null : ['https://static.cloudflareinsights.com/beacon.min.js', { cfBeacon: '{"token": "512cda5e961b4191b6f08cbcb80fc315"}' }],
+     ['https://www.googletagmanager.com/gtag/js?id=G-P4407N365M', {}]].filter(Boolean).forEach(function (item) {
+      var script = document.createElement('script');
+      script.async = true; script.src = item[0];
+      Object.keys(item[1]).forEach(function (key) { script.dataset[key] = item[1][key]; });
+      document.head.appendChild(script);
+    });
+  }
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var gaSettings = {
+    display_mode: (window.matchMedia('(display-mode: standalone)').matches
+      || window.navigator.standalone === true) ? 'standalone' : 'browser'
+  };
+  if (earthlyMe) gaSettings.traffic_type = 'internal';
+  gtag('config', 'G-P4407N365M', gaSettings);
+</script>
+<!-- /shared:head -->
+<meta name="description" content="January 19 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Yellow Birch (Betula alleghaniensis), in season in New England, with words by George B. Emerson and an image by Romeyn B. Hough.">
+<meta property="og:title" content="January 19: Yellow Birch">
+<meta property="og:description" content="January 19 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Yellow Birch (Betula alleghaniensis), in season in New England, with words by George B. Emerson and an image by Romeyn B. Hough.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Earthly Book of Hours">
+<meta property="og:image" content="https://earthlyhours.com/days/01-19/card.jpg?v=b94c395212">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="January 19: Yellow Birch, the day’s card. A black card with gold lettering, 17. Betula lutea, Yellow Birch, Gray Birch, holding three thin slices of real wood in gold frames: the top a warm brown cross-section showing curved growth rings, the two below paler pinkish-tan slices with a silky sheen, labelled transverse, radial and tangential section.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="January 19: Yellow Birch">
+<meta name="twitter:description" content="January 19 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Yellow Birch (Betula alleghaniensis), in season in New England, with words by George B. Emerson and an image by Romeyn B. Hough.">
+<meta name="twitter:image" content="https://earthlyhours.com/days/01-19/card.jpg?v=b94c395212">
+<meta name="twitter:image:alt" content="January 19: Yellow Birch, the day’s card. A black card with gold lettering, 17. Betula lutea, Yellow Birch, Gray Birch, holding three thin slices of real wood in gold frames: the top a warm brown cross-section showing curved growth rings, the two below paler pinkish-tan slices with a silky sheen, labelled transverse, radial and tangential section.">
+<meta property="og:url" content="https://earthlyhours.com/days/01-19/">
+<link rel="canonical" href="https://earthlyhours.com/days/01-19/">
+<meta name="application-name" content="The Earthly Book of Hours">
+<title>January 19: Yellow Birch — The Earthly Book of Hours</title>
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/signs.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "January 19: Yellow Birch",
+  "description": "January 19 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Yellow Birch (Betula alleghaniensis), in season in New England, with words by George B. Emerson and an image by Romeyn B. Hough.",
+  "url": "https://earthlyhours.com/days/01-19/",
+  "image": "https://earthlyhours.com/days/01-19/card.jpg?v=b94c395212",
+  "mainEntity": {
+    "@id": "https://earthlyhours.com/id/dy-0048/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "The Earthly Book of Hours",
+    "url": "https://earthlyhours.com/"
+  },
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "contentUrl": "https://earthlyhours.com/images/web/days_hough_american_woods_yellow_birch-1600.webp",
+    "url": "https://earthlyhours.com/images/web/days_hough_american_woods_yellow_birch-1600.webp",
+    "license": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "acquireLicensePage": "https://earthlyhours.com/id/i-0244/",
+    "creditText": "Romeyn B. Hough, Internet Archive (scan)",
+    "creator": [
+      {
+        "@type": "Person",
+        "name": "Romeyn B. Hough",
+        "sameAs": "https://www.wikidata.org/wiki/Q18385149"
+      }
+    ],
+    "caption": "A black card with gold lettering, 17. Betula lutea, Yellow Birch, Gray Birch, holding three thin slices of real wood in gold frames: the top a warm brown cross-section showing curved growth rings, the two below paler pinkish-tan slices with a silky sheen, labelled transverse, radial and tangential section."
+  },
+  "about": {
+    "@type": "Thing",
+    "@id": "https://earthlyhours.com/id/sp-0058/",
+    "name": "Yellow Birch",
+    "alternateName": "Betula alleghaniensis",
+    "sameAs": "https://www.wikidata.org/wiki/Q1499241"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "The Earthly Book of Hours",
+      "item": "https://earthlyhours.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "The Seasons",
+      "item": "https://earthlyhours.com/seasons.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "January 19: Yellow Birch",
+      "item": "https://earthlyhours.com/days/01-19/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="season-reading-page" data-day="01-19">
+<!-- shared:frame, from partials/frame.html (run scripts/build_shared.py); edit it there -->
+<div class="outer-frame"></div>
+<div class="corner corner-tl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-tr">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-bl">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<div class="corner corner-br">
+  <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M4 4 L4 20 M4 4 L20 4" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+    <path d="M4 4 Q15 4 15 15 Q15 26 4 26" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor" opacity="0.45"/>
+  </svg>
+</div>
+<!-- /shared:frame -->
+<!-- The figures' lightbox (openLightbox() in shared.js) -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Expanded image view" aria-modal="true">
+  <img id="lightbox-img" src="" alt="">
+  <p class="lightbox-caption" id="lightbox-caption"></p>
+</div>
+
+<main class="page keepsake-frame season-reading">
+  <p class="publication-name"><a href="/">The Earthly Book of Hours</a></p>
+  <p class="contents-link"><a href="#site-nav">Contents</a></p>
+  <div class="rule-ornament" aria-hidden="true"><div class="line"></div><div class="lozenge">✦</div><div class="diamond"></div><div class="lozenge">✦</div><div class="line"></div></div>
+  <p class="block-subtitle"><button class="pane-link" id="season-reading-subtitle" type="button" aria-describedby="season-reading-subtitle-hint">Winter ✦ January 19</button></p>
+  <span class="visually-hidden" id="season-reading-subtitle-hint">Open Wander the Seasons</span>
+  <h1 class="block-name"><button class="pane-link" id="season-reading-title" type="button" aria-describedby="season-reading-subtitle-hint">Yellow Birch</button></h1>
+  <div class="season-reading-meta"><em id="season-reading-latin"><a class="latin-link" href="/id/sp-0058/" title="alleghaniensis, “of the Alleghenies”. Emerson knew the tree as Betula excelsa, the tall birch, and Hough’s card names it Betula lutea, the yellow.">Betula alleghaniensis</a></em></div>
+  <aside class="margin-signs" id="margin-signs" aria-label="Signs in the margin" data-page="/days/01-19/"><div class="margin-signs-row"><button class="margin-sign" type="button" data-sign="canopy" aria-expanded="false" title="The canopy" aria-label="The canopy: a related page"><svg viewBox="0 0 24 24" aria-hidden="true"><path transform="translate(-0.6 0.42)" d="M12 21V8M12 2.8C16 2.8 18.5 5.6 18.5 9C18.5 12.4 16 15.2 12 15.2C8 15.2 5.5 12.4 5.5 9C5.5 5.6 8 2.8 12 2.8M12 12.5L9 9.5M12 10.5L15 7.5M8 21C10 20.3 14 20.3 16 21"/><path transform="translate(-0.3 0.21)" d="M12 21V8M12 2.8C16 2.8 18.5 5.6 18.5 9C18.5 12.4 16 15.2 12 15.2C8 15.2 5.5 12.4 5.5 9C5.5 5.6 8 2.8 12 2.8M12 12.5L9 9.5M12 10.5L15 7.5M8 21C10 20.3 14 20.3 16 21"/><path transform="translate(0 0.0)" d="M12 21V8M12 2.8C16 2.8 18.5 5.6 18.5 9C18.5 12.4 16 15.2 12 15.2C8 15.2 5.5 12.4 5.5 9C5.5 5.6 8 2.8 12 2.8M12 12.5L9 9.5M12 10.5L15 7.5M8 21C10 20.3 14 20.3 16 21"/><path transform="translate(0.3 -0.21)" d="M12 21V8M12 2.8C16 2.8 18.5 5.6 18.5 9C18.5 12.4 16 15.2 12 15.2C8 15.2 5.5 12.4 5.5 9C5.5 5.6 8 2.8 12 2.8M12 12.5L9 9.5M12 10.5L15 7.5M8 21C10 20.3 14 20.3 16 21"/><path transform="translate(0.6 -0.42)" d="M12 21V8M12 2.8C16 2.8 18.5 5.6 18.5 9C18.5 12.4 16 15.2 12 15.2C8 15.2 5.5 12.4 5.5 9C5.5 5.6 8 2.8 12 2.8M12 12.5L9 9.5M12 10.5L15 7.5M8 21C10 20.3 14 20.3 16 21"/></svg></button></div></aside>
+  <!-- The week around a day (seasons.js, showDay): filled and shown only on a day with a card. -->
+  <nav class="season-week" id="season-week" aria-label="This week"><p class="season-week-head">Week 5 · January 18–24</p><ol class="season-week-days"><li class="red-letter" title="The week’s essay"><a href="/days/01-18/"><span class="season-week-date">18</span> <span class="season-week-subject">Red Fox</span></a></li><li aria-current="date"><span class="season-week-date">19</span> <span class="season-week-subject">Yellow Birch</span></li><li><a href="/days/01-20/"><span class="season-week-date">20</span> <span class="season-week-subject">The January Thaw</span></a></li><li><a href="/days/01-21/"><span class="season-week-date">21</span> <span class="season-week-subject">Promethea Moth</span></a></li><li class="season-week-empty"><span class="season-week-date">22</span></li><li><a href="/days/01-23/"><span class="season-week-date">23</span> <span class="season-week-subject">The Coldest Day</span></a></li><li class="season-week-empty"><span class="season-week-date">24</span></li></ol></nav>
+  <article class="season-post" aria-live="polite">
+    <p class="season-post-dek" id="season-reading-dek"></p>
+    <div id="season-reading-body" data-keep-names="[&quot;George B. Emerson&quot;, &quot;Romeyn B. Hough&quot;]"><figure class="day-figure"><a target="_blank" href="/images/days_hough_american_woods_yellow_birch.jpg"><img alt="A black card with gold lettering, 17. Betula lutea, Yellow Birch, Gray Birch, holding three thin slices of real wood in gold frames: the top a warm brown cross-section showing curved growth rings, the two below paler pinkish-tan slices with a silky sheen, labelled transverse, radial and tangential section." data-master="images/days_hough_american_woods_yellow_birch.jpg" sizes="(max-width: 680px) 92vw, 640px" srcset="/images/web/days_hough_american_woods_yellow_birch-800.webp 800w, /images/web/days_hough_american_woods_yellow_birch-1600.webp 1600w, /images/web/days_hough_american_woods_yellow_birch-2400.webp 2400w" src="/images/web/days_hough_american_woods_yellow_birch-1600.webp"></a><figcaption id="day-caption">Romeyn B. Hough, <em>Betula lutea</em>, specimen 17 of <a href="https://archive.org/details/americanwoodsexh01hougrich/page/n130/mode/1up" target="_blank"><em>The American Woods, Exhibited by Actual Specimens</em></a>, Part I (1888): three slices of the wood itself, cut across, along the radius and along the grain<a class="record-mark" href="/id/i-0244/" title="The record: i-0244" aria-label="The record, i-0244">¶</a></figcaption></figure><ol class="day-reading"><li id="day-quote"><p>In its native forests, the yellow birch is a lofty tree, lifting its head into the sunshine among the tall hemlocks, rock maples and ashes, with which it grows. It is distinguished by its yellowish bark of a soft silken texture, and silvery or pearly lustre. […] On the larger branches in young trunks, the bark begins to assume a metallic lustre, with the horizontal dots long and conspicuous, and the epidermis loose in narrow strips, hanging out like the frayed ends of narrow ribbons.</p></li></ol><div class="reading-citation" id="day-attr">George B. Emerson, “The Yellow Birch,” from <a href="https://archive.org/details/reportontreesshr00emer/page/n229/mode/1up" target="_blank"><em>A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts</em></a> (1846), p. 206<a class="record-mark" href="/id/r-0215/" title="The record: r-0215" aria-label="The record, r-0215">¶</a></div></div>
+  </article>
+  <div class="phenomena season-post-observation"><p class="phenomena-list" id="season-reading-observation"></p></div>
+  <div class="turn-the-page visible season-turn"><span class="ttp-bracket">[</span><span class="season-turn-part" id="season-turn-part"><button class="page-action" id="season-turn-page" aria-label="Load another species reading">turn the page</button><span class="ttp-sep" aria-hidden="true">|</span></span><button class="page-action" id="keep-page" type="button" aria-label="Keep this page: save it as an image or copy its link">keep this page</button><span class="ttp-bracket">]</span></div>
+  <footer class="page-footer" style="opacity:1;"><div class="rule-ornament" style="max-width:260px; margin-bottom:0;" aria-hidden="true"><div class="line"></div><div class="diamond"></div><div class="line"></div></div><p class="colophon"><span>A day in <a href="/seasons-incipit.html">the Seasons</a></span></p><button class="pane-link season-emblem-link" id="season-emblem-open" type="button" aria-label="Wander the Seasons"><svg class="season-emblem" id="season-emblem" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg></button></footer>
+</main>
+<!-- shared:nav, from partials/nav.html (run scripts/build_shared.py); edit it there -->
+<nav class="site-nav" id="site-nav">
+  <a class="nav-today" href="/">Today</a>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-hours-trigger">The Hours</button>
+    <div class="nav-hours-menu" id="nav-hours-menu">
+      <a href="/hours-incipit.html">Incipit</a>
+      <a href="/hours/">The Current Hour</a>
+      <a href="/hours/#wander">Wander the Hours</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-weather-trigger">The Weather</button>
+    <div class="nav-hours-menu" id="nav-weather-menu">
+      <a href="/weather-incipit.html">Incipit</a>
+      <a href="/weather.html">The Current Weather</a>
+      <a href="/weather.html#wander">Wander the Weather</a>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <div class="nav-hours-group">
+    <button class="nav-hours-trigger" id="nav-seasons-trigger">The Seasons</button>
+    <div class="nav-hours-menu" id="nav-seasons-menu">
+      <a href="/seasons-incipit.html">Incipit</a>
+      <a href="/seasons/">The Current Season</a>
+      <button class="wander-btn" id="season-wander-open">Wander the Seasons</button>
+    </div>
+  </div>
+  <span class="nav-divider">✦</span>
+  <a href="/about.html">About</a>
+  <span class="nav-divider">✦</span>
+  <a href="/sources.html">Sources</a>
+  <span class="nav-divider">✦</span>
+  <a href="/editions.html">Keep the Book</a>
+</nav>
+<!-- /shared:nav -->
+<div class="wander-pane" id="season-pane" role="dialog" aria-label="The Seasons" aria-modal="true">
+  <button class="wander-close" id="season-close" aria-label="Close">✦ &nbsp;Close</button>
+  <p class="wander-heading">The Seasons</p>
+  <p class="wander-subheading" id="season-subheading">One species or phenomenon for each day of the year, and an essay for each week.</p>
+  <div class="season-dial-wrap" aria-hidden="true"><svg id="season-dial" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg"></svg></div>
+  <p class="season-dial-caption" id="season-dial-caption"></p>
+  <p class="dial-legend" aria-hidden="true"><span class="dial-key"><span class="dial-key-star">✦</span>You are here</span><span class="dial-key"><span class="dial-key-quarter"></span>Solstice or equinox</span><span class="dial-key"><span class="dial-key-cross"></span>Cross-quarter day</span></p>
+  <div class="species-grid species-season-groups" id="species-grid"></div>
+</div>
+<script type="module" src="dfos-siwd.js"></script>
+<script src="shared.js"></script>
+<script src="atmosphere.js"></script>
+<script src="seasons.js"></script>
+<script src="keep.js"></script>
+<script src="signs.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

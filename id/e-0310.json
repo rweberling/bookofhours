@@ -1,0 +1,35 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0310/",
+  "id": "e-0310",
+  "type": "article",
+  "title": "Winter Insects of Eastern New York",
+  "container": "The American Journal of Agriculture and Science, vol. 5 (offprint)",
+  "contributors": [
+    {
+      "id": "a-asa-fitch",
+      "name": "Asa Fitch",
+      "role": "author"
+    }
+  ],
+  "issued": "1847",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "101187261.nlm.nih.gov"
+  },
+  "citedBy": [
+    "r-0231"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0231/",
+        "id": "r-0231",
+        "name": "Asa Fitch, “Winter Insects of Eastern New York”"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

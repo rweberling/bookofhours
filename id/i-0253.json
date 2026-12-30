@@ -51,7 +51,8 @@
         "@id": "https://earthlyhours.com/id/sp-0062/",
         "id": "sp-0062",
         "name": "Eastern White Pine",
-        "scientific": "Pinus strobus"
+        "scientific": "Pinus strobus",
+        "wikidata": "Q157230"
       }
     ],
     "post": {

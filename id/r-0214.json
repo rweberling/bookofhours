@@ -71,7 +71,20 @@
       "@id": "https://earthlyhours.com/id/e-0290/",
       "id": "e-0290",
       "name": "Physical Science in the Time of Nero"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0047/",
+      "id": "dy-0047",
+      "date": "01-17",
+      "url": "https://earthlyhours.com/days/01-17/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0243/",
+        "id": "i-0243",
+        "name": "John La Farge, Snow Field, Morning, Roxbury"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918",

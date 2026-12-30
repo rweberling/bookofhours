@@ -72,7 +72,20 @@
       "@id": "https://earthlyhours.com/id/e-0295/",
       "id": "e-0295",
       "name": "The Moth Book"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0050/",
+      "id": "dy-0050",
+      "date": "01-21",
+      "url": "https://earthlyhours.com/days/01-21/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0217/",
+        "id": "r-0217",
+        "name": "Thaddeus William Harris, “A Treatise on Some of the Insects Injurious to Vegetation”"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918",

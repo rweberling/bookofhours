@@ -1,0 +1,77 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0260/",
+  "id": "i-0260",
+  "shownIn": "days",
+  "file": "images/days_curtis_boreus_british_entomology_118.jpg",
+  "caption": "John Curtis, <em>Boreus hyemalis</em>, folio 118 of <a href=\"https://archive.org/details/b21300185_0004/page/n227/mode/1up\" target=\"_blank\"><em>British Entomology</em></a> (1826), hand-coloured engraving: the European snow scorpionfly, cousin of Fitch’s, on a sprig of moss",
+  "alt": "A tall cream page with a small hand-coloured engraving: a long-legged, long-snouted insect with an orange-brown body and dark bands, beneath a green sprig of moss with red-capped spore stalks, and below them outline drawings of its antenna, mouthparts and other parts, numbered.",
+  "bibliography": "Curtis, John. <em>Boreus hyemalis</em>. Folio 118 in <em>British Entomology</em>, the author, 1826. King’s College London, Foyle Special Collections.",
+  "creator": {
+    "id": "a-john-curtis",
+    "name": "John Curtis"
+  },
+  "title": "Boreus hyemalis (folio 118)",
+  "date": "1826-05-01",
+  "institution": "King’s College London, Foyle Special Collections Library",
+  "source": {
+    "url": "https://archive.org/download/b21300185_0004/page/n227.jpg",
+    "retrieved": "2026-12-30"
+  },
+  "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "edition": {
+    "id": "e-0312",
+    "type": "book",
+    "title": "British Entomology (King’s College London copy, bound as vol. 4)",
+    "contributors": [
+      {
+        "id": "a-john-curtis",
+        "name": "John Curtis",
+        "role": "author"
+      }
+    ],
+    "publisher": "the author",
+    "issued": "1823/1840",
+    "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "identifiers": {
+      "internetArchive": "b21300185_0004"
+    }
+  },
+  "locator": {
+    "url": "https://archive.org/details/b21300185_0004/page/n227/mode/1up",
+    "label": "Internet Archive"
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      "sp-0063"
+    ]
+  },
+  "pin": {
+    "title": "Snow scorpionfly: hand-coloured engraving, Curtis's British Entomology, 1826",
+    "about": "A tiny winter insect, the snow scorpionfly Boreus, beneath a sprig of moss, engraved and coloured by John Curtis."
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0063/",
+        "id": "sp-0063",
+        "name": "Mid-winter Boreus",
+        "scientific": "Boreus brumalis",
+        "wikidata": "Q4472057"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0312/",
+      "id": "e-0312",
+      "name": "British Entomology (King’s College London copy, bound as vol. 4)"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

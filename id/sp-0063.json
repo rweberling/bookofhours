@@ -1,0 +1,48 @@
+{
+  "@id": "https://earthlyhours.com/id/sp-0063/",
+  "id": "sp-0063",
+  "name": "Mid-winter Boreus",
+  "scientific": "Boreus brumalis",
+  "rank": "species",
+  "hashtags": [
+    "snowscorpionfly",
+    "winterinsects",
+    "insects"
+  ],
+  "gloss": {
+    "text": "<em>Boreus</em>, from Boreas, the north wind; <em>brumalis</em>, of midwinter. Fitch named it in 1847 and gave it its English name, “The Mid-winter Boreus”: it “appears abroad earlier in the season, and in colder weather” than its snow-born cousin.",
+    "source": {
+      "label": "Fitch, “Winter Insects of Eastern New York” (1847)",
+      "url": "https://archive.org/details/101187261.nlm.nih.gov"
+    }
+  },
+  "signs": [
+    "floor",
+    "creatures"
+  ],
+  "wikidata": "Q4472057",
+  "gbif": "1031900",
+  "inaturalist": "207875",
+  "records": [
+    "r-0231",
+    "i-0260"
+  ],
+  "related": {
+    "records": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0231/",
+        "id": "r-0231",
+        "name": "Asa Fitch, “Winter Insects of Eastern New York”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0260/",
+        "id": "i-0260",
+        "name": "John Curtis, Boreus hyemalis (folio 118)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

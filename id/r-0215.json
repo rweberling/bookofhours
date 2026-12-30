@@ -63,7 +63,20 @@
       "@id": "https://earthlyhours.com/id/e-0291/",
       "id": "e-0291",
       "name": "A Report on the Trees and Shrubs Growing Naturally in the Forests of Massachusetts"
-    }
+    },
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0048/",
+      "id": "dy-0048",
+      "date": "01-19",
+      "url": "https://earthlyhours.com/days/01-19/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/i-0244/",
+        "id": "i-0244",
+        "name": "Romeyn B. Hough, Betula lutea, specimen 17"
+      }
+    ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "dataset": "https://doi.org/10.5281/zenodo.23603918",

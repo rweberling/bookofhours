@@ -305,48 +305,42 @@
     "date": "01-15",
     "subject": "ph-0026",
     "reading": "r-0213",
-    "image": "i-0242",
-    "draft": true
+    "image": "i-0242"
   },
   {
     "id": "dy-0047",
     "date": "01-17",
     "subject": "ph-0027",
     "reading": "r-0214",
-    "image": "i-0243",
-    "draft": true
+    "image": "i-0243"
   },
   {
     "id": "dy-0048",
     "date": "01-19",
     "subject": "sp-0058",
     "reading": "r-0215",
-    "image": "i-0244",
-    "draft": true
+    "image": "i-0244"
   },
   {
     "id": "dy-0049",
     "date": "01-20",
     "subject": "ph-0028",
     "reading": "r-0216",
-    "image": "i-0245",
-    "draft": true
+    "image": "i-0245"
   },
   {
     "id": "dy-0050",
     "date": "01-21",
     "subject": "sp-0059",
     "reading": "r-0217",
-    "image": "i-0246",
-    "draft": true
+    "image": "i-0246"
   },
   {
     "id": "dy-0051",
     "date": "01-23",
     "subject": "ph-0029",
     "reading": "r-0218",
-    "image": "i-0247",
-    "draft": true
+    "image": "i-0247"
   },
   {
     "id": "dy-0052",
@@ -382,5 +376,21 @@
     "subject": "ph-0032",
     "reading": "r-0229",
     "image": "i-0258"
+  },
+  {
+    "id": "dy-0057",
+    "date": "01-16",
+    "subject": "sp-0063",
+    "reading": "r-0231",
+    "image": "i-0260",
+    "draft": true
+  },
+  {
+    "id": "dy-0058",
+    "date": "01-26",
+    "subject": "sp-0064",
+    "reading": "r-0232",
+    "image": "i-0261",
+    "draft": true
   }
 ]

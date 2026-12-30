@@ -1,0 +1,47 @@
+{
+  "@id": "https://earthlyhours.com/id/i-0259/",
+  "id": "i-0259",
+  "shownIn": "hours",
+  "file": "images/hours_munch_girl_by_the_window.jpg",
+  "caption": "Edvard Munch, <a href=\"https://www.artic.edu/artworks/154235\" target=\"_blank\"><em>The Girl by the Window</em></a> (1893), oil on canvas",
+  "alt": "A girl in a long white nightgown stands at a tall window in a dark room at night, holding back the curtain and looking out at the blue night, one lit window across the way; pale moonlight falls in squares on the floor at her feet.",
+  "bibliography": "Munch, Edvard. <em>The Girl by the Window</em>. 1893, oil on canvas, Art Institute of Chicago, 2000.50.",
+  "creator": {
+    "id": "a-edvard-munch",
+    "name": "Edvard Munch",
+    "wikidata": "Q41406"
+  },
+  "title": "The Girl by the Window",
+  "date": "1893",
+  "institution": "Art Institute of Chicago",
+  "shelfmark": "2000.50",
+  "links": [
+    {
+      "role": "cited",
+      "label": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/154235"
+    }
+  ],
+  "source": {
+    "url": "https://www.artic.edu/iiif/2/d7df2633-3b40-f570-c906-211503a37cde/full/3000,/0/default.jpg",
+    "retrieved": "2026-12-30"
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "tags": {
+    "hours": [
+      "void"
+    ],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ]
+  },
+  "pin": {
+    "title": "The Girl by the Window: Edvard Munch painting of a moonlit night, 1893",
+    "about": "A girl in a white nightgown looks out of a dark room into the blue night, painted by Edvard Munch."
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

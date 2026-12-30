@@ -1,0 +1,42 @@
+{
+  "@id": "https://earthlyhours.com/id/e-0311/",
+  "id": "e-0311",
+  "type": "book",
+  "title": "American Medical Botany, Being a Collection of the Native Medicinal Plants of the United States, vol. 1",
+  "contributors": [
+    {
+      "id": "a-jacob-bigelow",
+      "name": "Jacob Bigelow",
+      "role": "author",
+      "wikidata": "Q1236142"
+    }
+  ],
+  "publisher": "Cummings and Hilliard",
+  "issued": "1817",
+  "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+  "identifiers": {
+    "internetArchive": "10285649bsb"
+  },
+  "citedBy": [
+    "r-0232",
+    "i-0261"
+  ],
+  "related": {
+    "citedBy": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0232/",
+        "id": "r-0232",
+        "name": "Jacob Bigelow, “American Medical Botany”"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0261/",
+        "id": "i-0261",
+        "name": "Jacob Bigelow, Rhus vernix (plate X)"
+      }
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

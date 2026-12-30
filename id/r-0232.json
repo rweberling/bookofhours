@@ -1,0 +1,70 @@
+{
+  "@id": "https://earthlyhours.com/id/r-0232/",
+  "id": "r-0232",
+  "shownIn": "days",
+  "text": "<p>The fine, smooth foliage of the Rhus vernix render it one of the most elegant of our native shrubs, while its well known poisonous qualities make it an object of aversion, and deter most persons from a near inspection of its structure and characteristics. From Canada to Carolina it is a common tenant of swamps and meadows, usually attaining the height of ten or fifteen feet, but sometimes rising into a tree of twice that altitude. The names of Poison tree, Poison wood, Poison ash, &amp;c. are applied to it in different parts of the United States. In Massachusetts it is universally known by the name of Dogwood. This appellation, being applied throughout the country to Cornus florida, serves to shew the fallacy of depending on vulgar or provincial names for the distinction of plants.</p>",
+  "citation": {
+    "display": "Jacob Bigelow, “Rhus Vernix: Poison Sumach or Dogwood,” from <a href=\"https://archive.org/details/10285649bsb/page/n137/mode/1up\" target=\"_blank\"><em>American Medical Botany</em></a>, vol. 1 (1817), pp. 96–97",
+    "bibliography": "Bigelow, Jacob. <em>American Medical Botany</em>. Vol. 1, Cummings and Hilliard, 1817, pp. 96–97.",
+    "title": "American Medical Botany",
+    "written": "1817",
+    "locator": {
+      "page": "96–97",
+      "url": "https://archive.org/details/10285649bsb/page/n137/mode/1up",
+      "label": "Internet Archive"
+    },
+    "edition": {
+      "id": "e-0311",
+      "type": "book",
+      "title": "American Medical Botany, Being a Collection of the Native Medicinal Plants of the United States, vol. 1",
+      "contributors": [
+        {
+          "id": "a-jacob-bigelow",
+          "name": "Jacob Bigelow",
+          "role": "author",
+          "wikidata": "Q1236142"
+        }
+      ],
+      "publisher": "Cummings and Hilliard",
+      "issued": "1817",
+      "rights": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+      "identifiers": {
+        "internetArchive": "10285649bsb"
+      }
+    }
+  },
+  "tags": {
+    "hours": [],
+    "weather": [],
+    "seasons": [
+      "winter"
+    ],
+    "species": [
+      {
+        "id": "sp-0064",
+        "basis": "grounded",
+        "note": "Bigelow on the poison sumach of the swamps, called Dogwood in Massachusetts."
+      }
+    ]
+  },
+  "related": {
+    "about": [
+      {
+        "@id": "https://earthlyhours.com/id/sp-0064/",
+        "id": "sp-0064",
+        "name": "Poison Sumac",
+        "scientific": "Toxicodendron vernix",
+        "wikidata": "Q7002291"
+      }
+    ],
+    "edition": {
+      "@id": "https://earthlyhours.com/id/e-0311/",
+      "id": "e-0311",
+      "name": "American Medical Botany, Being a Collection of the Native Medicinal Plants of the United States, vol. 1"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

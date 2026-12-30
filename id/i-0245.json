@@ -49,6 +49,19 @@
         "name": "The January Thaw",
         "scientific": "Panta rhei"
       }
+    ],
+    "day": {
+      "@id": "https://earthlyhours.com/id/dy-0049/",
+      "id": "dy-0049",
+      "date": "01-20",
+      "url": "https://earthlyhours.com/days/01-20/"
+    },
+    "alongside": [
+      {
+        "@id": "https://earthlyhours.com/id/r-0216/",
+        "id": "r-0216",
+        "name": "Heraclitus, “Early Greek Philosophy”"
+      }
     ]
   },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",

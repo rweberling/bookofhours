@@ -5655,5 +5655,85 @@
         }
       ]
     }
+  },
+  {
+    "id": "r-0230",
+    "shownIn": "hours",
+    "text": "<p>When I consider the short duration of my life, swallowed up in the eternity before and after, the little space which I fill, and even can see, engulfed in the infinite immensity of spaces of which I am ignorant, and which know me not, I am frightened, and am astonished at being here rather than there; for there is no reason why here rather than there, why now rather than then. Who has put me here? By whose order and direction have this place and time been alloted to me?</p><p>The eternal silence of these infinite spaces frightens me.</p>",
+    "citation": {
+      "display": "Blaise Pascal, translated by W. F. Trotter, <em>Pensées</em> nos. 205–206, from <a href=\"https://archive.org/details/harvardclassicst0000blai/page/n85/mode/1up\" target=\"_blank\"><em>Thoughts</em></a> (Harvard Classics, 1910), p. 78",
+      "bibliography": "Pascal, Blaise. <em>Thoughts</em>. Translated by W. F. Trotter. The Harvard Classics, vol. 48, P. F. Collier and Son, 1910, p. 78.",
+      "title": "Thoughts",
+      "written": "1670",
+      "locator": {
+        "page": "78",
+        "url": "https://archive.org/details/harvardclassicst0000blai/page/n85/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0309"
+    },
+    "tags": {
+      "hours": ["void"],
+      "weather": [],
+      "seasons": ["winter"]
+    }
+  },
+  {
+    "id": "r-0231",
+    "shownIn": "days",
+    "text": "<p>It is the object of the following paper, to describe those insects of Eastern New York, which occur in their perfect state in the winter, and are peculiar to that season and the early part of spring. They are objects of curiosity, as coming forth to our view in full maturity and vigor, at that time in the year when almost every other member of the animal and vegetable kingdoms is reposing in torpidity under the chilling influence of solstitial cold.</p>",
+    "citation": {
+      "display": "Asa Fitch, from <a href=\"https://archive.org/details/101187261.nlm.nih.gov\" target=\"_blank\">“Winter Insects of Eastern New York”</a> (1847), p. 1",
+      "bibliography": "Fitch, Asa. “Winter Insects of Eastern New York.” Offprint from <em>The American Journal of Agriculture and Science</em>, vol. 5, 1847, p. 1.",
+      "title": "Winter Insects of Eastern New York",
+      "written": "1847",
+      "locator": {
+        "page": "1",
+        "url": "https://archive.org/details/101187261.nlm.nih.gov",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0310"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0063",
+          "basis": "grounded",
+          "note": "Fitch's paper on the insects that come out in winter, among them the Mid-winter Boreus he named."
+        }
+      ]
+    }
+  },
+  {
+    "id": "r-0232",
+    "shownIn": "days",
+    "text": "<p>The fine, smooth foliage of the Rhus vernix render it one of the most elegant of our native shrubs, while its well known poisonous qualities make it an object of aversion, and deter most persons from a near inspection of its structure and characteristics. From Canada to Carolina it is a common tenant of swamps and meadows, usually attaining the height of ten or fifteen feet, but sometimes rising into a tree of twice that altitude. The names of Poison tree, Poison wood, Poison ash, &amp;c. are applied to it in different parts of the United States. In Massachusetts it is universally known by the name of Dogwood. This appellation, being applied throughout the country to Cornus florida, serves to shew the fallacy of depending on vulgar or provincial names for the distinction of plants.</p>",
+    "citation": {
+      "display": "Jacob Bigelow, “Rhus Vernix: Poison Sumach or Dogwood,” from <a href=\"https://archive.org/details/10285649bsb/page/n137/mode/1up\" target=\"_blank\"><em>American Medical Botany</em></a>, vol. 1 (1817), pp. 96–97",
+      "bibliography": "Bigelow, Jacob. <em>American Medical Botany</em>. Vol. 1, Cummings and Hilliard, 1817, pp. 96–97.",
+      "title": "American Medical Botany",
+      "written": "1817",
+      "locator": {
+        "page": "96–97",
+        "url": "https://archive.org/details/10285649bsb/page/n137/mode/1up",
+        "label": "Internet Archive"
+      },
+      "edition": "e-0311"
+    },
+    "tags": {
+      "hours": [],
+      "weather": [],
+      "seasons": ["winter"],
+      "species": [
+        {
+          "id": "sp-0064",
+          "basis": "grounded",
+          "note": "Bigelow on the poison sumach of the swamps, called Dogwood in Massachusetts."
+        }
+      ]
+    }
   }
 ]

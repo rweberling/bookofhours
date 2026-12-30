@@ -1,0 +1,33 @@
+{
+  "@id": "https://earthlyhours.com/id/dy-0047/",
+  "id": "dy-0047",
+  "date": "01-17",
+  "subject": "ph-0027",
+  "reading": "r-0214",
+  "image": "i-0243",
+  "related": {
+    "url": "https://earthlyhours.com/days/01-17/",
+    "week": 4,
+    "season": "winter",
+    "subject": {
+      "@id": "https://earthlyhours.com/id/ph-0027/",
+      "id": "ph-0027",
+      "name": "A Snowy Day",
+      "scientific": "Dies nivalis"
+    },
+    "reading": {
+      "@id": "https://earthlyhours.com/id/r-0214/",
+      "id": "r-0214",
+      "name": "Seneca, “Physical Science in the Time of Nero”"
+    },
+    "image": {
+      "@id": "https://earthlyhours.com/id/i-0243/",
+      "id": "i-0243",
+      "name": "John La Farge, Snow Field, Morning, Roxbury"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dataset": "https://doi.org/10.5281/zenodo.23603918",
+  "creditText": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",
+  "support": "https://earthlyhours.com/editions.html"
+}

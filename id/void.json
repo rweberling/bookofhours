@@ -11,10 +11,12 @@
     "r-0002",
     "r-0003",
     "r-0004",
+    "r-0230",
     "i-0001",
     "i-0002",
     "i-0003",
-    "i-0004"
+    "i-0004",
+    "i-0259"
   ],
   "related": {
     "records": [
@@ -39,6 +41,11 @@
         "name": "Maurice Blanchot, “Thomas the Obscure”"
       },
       {
+        "@id": "https://earthlyhours.com/id/r-0230/",
+        "id": "r-0230",
+        "name": "Blaise Pascal, “Thoughts”"
+      },
+      {
         "@id": "https://earthlyhours.com/id/i-0001/",
         "id": "i-0001",
         "name": "Louisa S. Cook, Louisa S. Cook, Geometrical Psychology, or, The Science of Representation: An Abstract of …"
@@ -57,6 +64,11 @@
         "@id": "https://earthlyhours.com/id/i-0004/",
         "id": "i-0004",
         "name": "Odilon Redon, The Eye, Like a Strange Balloon, Mounts toward Infinity"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/i-0259/",
+        "id": "i-0259",
+        "name": "Edvard Munch, The Girl by the Window"
       }
     ]
   },

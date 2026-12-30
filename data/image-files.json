@@ -454,6 +454,34 @@
         }
       ]
     },
+    "images/days_bigelow_poison_sumach_plate_x.jpg": {
+      "bytes": 436857,
+      "width": 2027,
+      "height": 3178,
+      "sha256": "bd7f5ec4651aa43cf0cc57ee0d5146c2c7217da2fa4691e005b88a42ed06401e",
+      "settings": "89e48fac760f",
+      "credit": "ab82f99b4455",
+      "copies": [
+        {
+          "file": "images/web/days_bigelow_poison_sumach_plate_x-800.webp",
+          "width": 800,
+          "height": 1254,
+          "bytes": 65880
+        },
+        {
+          "file": "images/web/days_bigelow_poison_sumach_plate_x-1600.webp",
+          "width": 1600,
+          "height": 2509,
+          "bytes": 167636
+        },
+        {
+          "file": "images/web/days_bigelow_poison_sumach_plate_x-2400.webp",
+          "width": 2027,
+          "height": 3178,
+          "bytes": 234990
+        }
+      ]
+    },
     "images/days_birdlore_christmas_census.jpg": {
       "bytes": 1130644,
       "width": 2025,
@@ -703,6 +731,34 @@
           "width": 2400,
           "height": 1679,
           "bytes": 1173726
+        }
+      ]
+    },
+    "images/days_curtis_boreus_british_entomology_118.jpg": {
+      "bytes": 235580,
+      "width": 1901,
+      "height": 3455,
+      "sha256": "2a6c03cc900fe48939c5b5788258ceec03704ba51765917c677ce3264915b3bd",
+      "settings": "89e48fac760f",
+      "credit": "db92e2e3b692",
+      "copies": [
+        {
+          "file": "images/web/days_curtis_boreus_british_entomology_118-800.webp",
+          "width": 800,
+          "height": 1454,
+          "bytes": 30538
+        },
+        {
+          "file": "images/web/days_curtis_boreus_british_entomology_118-1600.webp",
+          "width": 1600,
+          "height": 2908,
+          "bytes": 81234
+        },
+        {
+          "file": "images/web/days_curtis_boreus_british_entomology_118-2400.webp",
+          "width": 1901,
+          "height": 3455,
+          "bytes": 109096
         }
       ]
     },
@@ -2243,6 +2299,34 @@
           "width": 2400,
           "height": 3151,
           "bytes": 486090
+        }
+      ]
+    },
+    "images/hours_munch_girl_by_the_window.jpg": {
+      "bytes": 1919992,
+      "width": 2029,
+      "height": 3000,
+      "sha256": "e52ee68c739d3cd934f469a7deb60eb140e765883daa7315b62f430dd4007c05",
+      "settings": "89e48fac760f",
+      "credit": "f5815426a57d",
+      "copies": [
+        {
+          "file": "images/web/hours_munch_girl_by_the_window-800.webp",
+          "width": 800,
+          "height": 1183,
+          "bytes": 96420
+        },
+        {
+          "file": "images/web/hours_munch_girl_by_the_window-1600.webp",
+          "width": 1600,
+          "height": 2366,
+          "bytes": 333120
+        },
+        {
+          "file": "images/web/hours_munch_girl_by_the_window-2400.webp",
+          "width": 2029,
+          "height": 3000,
+          "bytes": 522888
         }
       ]
     },

@@ -56,7 +56,8 @@
         "@id": "https://earthlyhours.com/id/sp-0060/",
         "id": "sp-0060",
         "name": "Common Juniper",
-        "scientific": "Juniperus communis"
+        "scientific": "Juniperus communis",
+        "wikidata": "Q26325"
       }
     ],
     "edition": {

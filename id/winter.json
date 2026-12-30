@@ -31,6 +31,12 @@
     "ph-0032",
     "ph-0031",
     "sp-0061",
+    "ph-0026",
+    "ph-0027",
+    "sp-0058",
+    "ph-0028",
+    "sp-0059",
+    "ph-0029",
     "sp-0054",
     "sp-0001",
     "sp-0002",
@@ -90,7 +96,8 @@
         "@id": "https://earthlyhours.com/id/sp-0062/",
         "id": "sp-0062",
         "name": "Eastern White Pine",
-        "scientific": "Pinus strobus"
+        "scientific": "Pinus strobus",
+        "wikidata": "Q157230"
       },
       {
         "@id": "https://earthlyhours.com/id/sp-0051/",
@@ -161,7 +168,8 @@
         "@id": "https://earthlyhours.com/id/sp-0060/",
         "id": "sp-0060",
         "name": "Common Juniper",
-        "scientific": "Juniperus communis"
+        "scientific": "Juniperus communis",
+        "wikidata": "Q26325"
       },
       {
         "@id": "https://earthlyhours.com/id/ph-0024/",
@@ -185,7 +193,46 @@
         "@id": "https://earthlyhours.com/id/sp-0061/",
         "id": "sp-0061",
         "name": "Witches’ Butter",
-        "scientific": "Tremella mesenterica"
+        "scientific": "Tremella mesenterica",
+        "wikidata": "Q19733"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0026/",
+        "id": "ph-0026",
+        "name": "The Stove-heated Room",
+        "scientific": "Le poêle"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0027/",
+        "id": "ph-0027",
+        "name": "A Snowy Day",
+        "scientific": "Dies nivalis"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0058/",
+        "id": "sp-0058",
+        "name": "Yellow Birch",
+        "scientific": "Betula alleghaniensis",
+        "wikidata": "Q1499241"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0028/",
+        "id": "ph-0028",
+        "name": "The January Thaw",
+        "scientific": "Panta rhei"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/sp-0059/",
+        "id": "sp-0059",
+        "name": "Promethea Moth",
+        "scientific": "Callosamia promethea",
+        "wikidata": "Q1797509"
+      },
+      {
+        "@id": "https://earthlyhours.com/id/ph-0029/",
+        "id": "ph-0029",
+        "name": "The Coldest Day",
+        "scientific": "Climate Normals, 1991–2020"
       },
       {
         "@id": "https://earthlyhours.com/id/sp-0054/",

@@ -811,7 +811,9 @@
       }
     },
     "gbif": "2684709",
-    "signs": ["field", "forage", "evergreen"]
+    "signs": ["field", "forage", "evergreen"],
+    "wikidata": "Q26325",
+    "inaturalist": "58725"
   },
   {
     "id": "sp-0061",
@@ -827,7 +829,9 @@
       }
     },
     "gbif": "11945016",
-    "signs": ["floor", "custom", "guests"]
+    "signs": ["floor", "custom", "guests"],
+    "wikidata": "Q19733",
+    "inaturalist": "48529"
   },
   {
     "id": "sp-0062",
@@ -843,6 +847,44 @@
       }
     },
     "gbif": "5284982",
-    "signs": ["canopy", "evergreen"]
+    "signs": ["canopy", "evergreen"],
+    "wikidata": "Q157230",
+    "inaturalist": "52391"
+  },
+  {
+    "id": "sp-0063",
+    "name": "Mid-winter Boreus",
+    "scientific": "Boreus brumalis",
+    "rank": "species",
+    "hashtags": ["snowscorpionfly", "winterinsects", "insects"],
+    "gloss": {
+      "text": "<em>Boreus</em>, from Boreas, the north wind; <em>brumalis</em>, of midwinter. Fitch named it in 1847 and gave it its English name, “The Mid-winter Boreus”: it “appears abroad earlier in the season, and in colder weather” than its snow-born cousin.",
+      "source": {
+        "label": "Fitch, “Winter Insects of Eastern New York” (1847)",
+        "url": "https://archive.org/details/101187261.nlm.nih.gov"
+      }
+    },
+    "signs": ["floor", "creatures"],
+    "wikidata": "Q4472057",
+    "gbif": "1031900",
+    "inaturalist": "207875"
+  },
+  {
+    "id": "sp-0064",
+    "name": "Poison Sumac",
+    "scientific": "Toxicodendron vernix",
+    "rank": "species",
+    "hashtags": ["poisonsumac", "shrubs", "wetlands"],
+    "gloss": {
+      "text": "<em>Toxicodendron</em>, “poison tree”; <em>vernix</em>, varnish, for the lacquer its Japanese cousin yields. Bigelow knew it as <em>Rhus vernix</em>, and Massachusetts, he says, as “Dogwood”.",
+      "source": {
+        "label": "Bigelow, <em>American Medical Botany</em>, vol. 1 (1817), pp. 96–98",
+        "url": "https://archive.org/details/10285649bsb/page/n137/mode/1up"
+      }
+    },
+    "signs": ["shore"],
+    "wikidata": "Q7002291",
+    "gbif": "3190626",
+    "inaturalist": "54767"
   }
 ]
