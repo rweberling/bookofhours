@@ -70,7 +70,7 @@
 {"url": "/days/12-01/", "name": "Skim Ice", "latin": "Nilas", "when": "December 1", "signs": ["shore", "elements"], "image": "images/days_thin_ice_rescue_1917.jpg"},
 {"url": "/days/12-02/", "name": "Fall Cankerworm", "latin": "Alsophila pometaria", "when": "December 2", "signs": ["canopy", "creatures"], "image": "images/days_usda_fall_cankerworm.jpg"},
 {"url": "/days/12-03/", "name": "Winter Moth", "latin": "Operophtera brumata", "when": "December 3", "signs": ["canopy", "creatures"], "image": "images/days_theobald_winter_moth.jpg"},
-{"url": "/days/12-04/", "name": "Winter Spiders", "latin": "Araneae", "when": "December 4", "signs": ["creatures"], "image": "images/days_emerton_tetragnatha_web.jpg"},
+{"url": "/days/12-04/", "name": "Winter Spiders", "latin": "Araneae", "when": "December 4", "signs": ["field", "creatures"], "image": "images/days_emerton_tetragnatha_web.jpg"},
 {"url": "/days/12-05/", "name": "Princess Pine", "latin": "Dendrolycopodium obscurum", "when": "December 5", "signs": ["floor", "custom", "evergreen"], "image": "images/days_weir_christmas_greens.jpg"},
 {"url": "/lectio-terra/orion/", "name": "Orion", "latin": "al-Jabbār", "when": "Week 51", "signs": ["sky"], "essay": true, "image": "images/lectio-terra/222224700.week-51-orion-william-hazlitt-walter-1-007176f88b98.jpeg"},
 {"url": "/days/12-07/", "name": "Earliest Sunset", "latin": "Aequatio temporis", "when": "December 7", "signs": ["sky", "time"], "image": "images/days_inness_winter_sky.jpg"},
