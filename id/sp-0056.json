@@ -19,6 +19,9 @@
   "wikidata": "Q170177",
   "gbif": "5959143",
   "inaturalist": "144594",
+  "signs": [
+    "track"
+  ],
   "records": [
     "r-0207",
     "r-0208",

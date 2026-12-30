@@ -16,6 +16,9 @@
       "url": "https://cloudatlas.wmo.int/en/nimbostratus-ns.html"
     }
   },
+  "signs": [
+    "water"
+  ],
   "records": [
     "r-0046",
     "r-0047",

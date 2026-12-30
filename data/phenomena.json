@@ -11,7 +11,8 @@
         "label": "WMO International Cloud Atlas",
         "url": "https://cloudatlas.wmo.int/en/nimbostratus-ns.html"
       }
-    }
+    },
+    "signs": ["water"]
   },
   {
     "id": "ph-0002",
@@ -21,7 +22,8 @@
     "hashtags": ["geology", "bedrock", "rocks"],
     "gloss": {
       "text": "A coinage for the book, in the form of a scientific name: argillite (from Greek <em>árgillos</em>, clay), the slaty bedrock of Cambridge (Latin <em>Cantabrigia</em>)."
-    }
+    },
+    "signs": ["stone"]
   },
   {
     "id": "ph-0003",
@@ -29,7 +31,8 @@
     "latin": "Maculae solares",
     "wikidata": "Q6582994",
     "hashtags": ["sunspots", "sun", "astronomy"],
-    "gloss": { "text": "Latin, “spots of the sun”." }
+    "gloss": { "text": "Latin, “spots of the sun”." },
+    "signs": ["sun"]
   },
   {
     "id": "ph-0004",
@@ -39,7 +42,8 @@
     "hashtags": ["dogdays", "sirius", "summer"],
     "gloss": {
       "text": "Latin, “the days of the little dog”: the hot weeks when Sirius, the Dog Star (<em>Canicula</em>), rises with the sun."
-    }
+    },
+    "signs": ["star", "sun"]
   },
   {
     "id": "ph-0005",
@@ -49,7 +53,8 @@
     "hashtags": ["perseids", "meteors", "astronomy"],
     "gloss": {
       "text": "Latin, “the tears of Saint Lawrence”: the Perseids peak about 12 August, close to his feast day on the 10th, and the meteors have long been called his tears."
-    }
+    },
+    "signs": ["star"]
   },
   {
     "id": "ph-0006",
@@ -57,7 +62,8 @@
     "latin": "Prima pruina",
     "wikidata": null,
     "hashtags": ["frost", "firstfrost", "weather"],
-    "gloss": { "text": "A coinage for the book: Latin, “the first hoarfrost”." }
+    "gloss": { "text": "A coinage for the book: Latin, “the first hoarfrost”." },
+    "signs": ["ice"]
   },
   {
     "id": "ph-0007",
@@ -68,7 +74,8 @@
     "gloss": {
       "text": "The World Meteorological Organization’s term, from Russian, for a thin, elastic crust of new ice, up to 10 centimetres thick, that bends without breaking. It is a sea-ice word, borrowed here for the ponds.",
       "source": { "label": "WMO Sea-Ice Nomenclature", "url": "https://library.wmo.int/idurl/4/41953" }
-    }
+    },
+    "signs": ["ice", "water"]
   },
   {
     "id": "ph-0008",
@@ -78,7 +85,8 @@
     "hashtags": ["earliestsunset", "sunset", "winter"],
     "gloss": {
       "text": "Latin, “the equation of time”: the difference, through the year, between the clock and the sun. Because of it the earliest sunset comes about two weeks before the solstice, and the latest sunrise about two weeks after."
-    }
+    },
+    "signs": ["sun"]
   },
   {
     "id": "ph-0009",
@@ -92,7 +100,8 @@
         "label": "Parker, <em>Iroquois Uses of Maize</em>, p. 27",
         "url": "https://archive.org/details/iroquoisusesofma00parkrich/page/n30/mode/1up"
       }
-    }
+    },
+    "signs": ["fruit", "hearth"]
   },
   {
     "id": "ph-0010",
@@ -106,7 +115,8 @@
         "label": "NASA Science: Geminids",
         "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
       }
-    }
+    },
+    "signs": ["star"]
   },
   {
     "id": "ph-0011",
@@ -120,7 +130,8 @@
         "label": "<em>Bird-Lore</em>, December 1900, p. 192",
         "url": "https://archive.org/details/sim_bird-lore_1900-12_2_6/page/n37/mode/1up"
       }
-    }
+    },
+    "signs": ["track", "hearth"]
   },
   {
     "id": "ph-0012",
@@ -130,7 +141,8 @@
     "hashtags": ["solstice", "daylength", "almanac"],
     "gloss": {
       "text": "Latin, from <em>sol</em>, the sun, and <em>sistere</em>, to stand still: the word “solstice” comes from it."
-    }
+    },
+    "signs": ["sun"]
   },
   {
     "id": "ph-0013",
@@ -140,7 +152,8 @@
     "hashtags": ["solstice", "wintersolstice", "sunrise"],
     "gloss": {
       "text": "Persian, “the night of Yalda”: the longest night of the year, kept in Iran and far beyond on the eve of the winter solstice, with pomegranates, watermelon and readings from Hafez."
-    }
+    },
+    "signs": ["water", "sun"]
   },
   {
     "id": "ph-0014",
@@ -150,7 +163,8 @@
     "hashtags": ["fens", "wetlands", "marshes"],
     "gloss": {
       "text": "Old English, “marsh, mud, dirt”: one of the oldest wetland words, reaching back through Proto-Germanic <em>*fanja-</em>, “swamp, marsh”, to the Proto-Indo-European root <em>*pen-</em>, “swamp”."
-    }
+    },
+    "signs": ["water"]
   },
   {
     "id": "ph-0015",
@@ -164,7 +178,8 @@
         "label": "NASA Science: Quadrantids",
         "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/"
       }
-    }
+    },
+    "signs": ["star"]
   },
   {
     "id": "ph-0016",
@@ -178,7 +193,8 @@
         "label": "Lewis and Short, <em>A Latin Dictionary</em>: <em>bruma</em>",
         "url": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=bruma"
       }
-    }
+    },
+    "signs": ["sun"]
   },
   {
     "id": "ph-0017",
@@ -188,7 +204,8 @@
     "hashtags": ["solstice", "daylight", "sun"],
     "gloss": {
       "text": "<em>Dies crescentes</em>, “the growing days”: a plain Latin coinage for the weeks after the winter solstice, when each day gains a little light, by seconds at first."
-    }
+    },
+    "signs": ["sun"]
   },
   {
     "id": "ph-0018",
@@ -202,7 +219,8 @@
         "label": "Whittier, <em>Snow-Bound</em> (1866), p. 12",
         "url": "https://archive.org/details/snowboundwinteri01whit/page/n23/mode/1up"
       }
-    }
+    },
+    "signs": ["ice"]
   },
   {
     "id": "ph-0019",
@@ -216,7 +234,8 @@
         "label": "Wiktionary: <em>Tannenbaum</em>",
         "url": "https://en.wiktionary.org/wiki/Tannenbaum"
       }
-    }
+    },
+    "signs": ["tree", "hearth"]
   },
   {
     "id": "ph-0020",
@@ -230,7 +249,8 @@
         "label": "The Met, <em>Book of the Images of the Fixed Stars</em>",
         "url": "https://www.metmuseum.org/art/collection/search/446297"
       }
-    }
+    },
+    "signs": ["star"]
   },
   {
     "id": "ph-0021",
@@ -244,7 +264,8 @@
         "label": "IERS, Bulletin C 52 (Paris, 6 July 2016)",
         "url": "https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.52"
       }
-    }
+    },
+    "signs": ["sun"]
   },
   {
     "id": "ph-0022",
@@ -258,7 +279,8 @@
         "label": "Lewis and Short, <em>A Latin Dictionary</em>: <em>anniversarius</em>",
         "url": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=anniversarius"
       }
-    }
+    },
+    "signs": ["sun"]
   },
   {
     "id": "ph-0023",
@@ -272,7 +294,8 @@
         "label": "Hone, <em>The Every-Day Book</em>, vol. 1 (1826; 1878 printing), Twelfth Night",
         "url": "https://archive.org/details/everydaybookorgu01hone/page/n48/mode/2up"
       }
-    }
+    },
+    "signs": ["tree", "fruit", "hearth"]
   },
   {
     "id": "ph-0024",
@@ -286,7 +309,8 @@
         "label": "Chambers, <em>The Book of Days</em>, vol. 1 (1863), p. 94",
         "url": "https://archive.org/details/bookofdaysmiscel01chamuoft/page/n107/mode/1up"
       }
-    }
+    },
+    "signs": ["stone", "hearth"]
   },
   {
     "id": "ph-0025",
@@ -300,7 +324,8 @@
         "label": "National Weather Service, Taunton, Mass., blizzard warning of 26 December 2010",
         "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=WSWBOX&sdate=2010-12-25&edate=2010-12-27&fmt=text"
       }
-    }
+    },
+    "signs": ["ice"]
   },
   {
     "id": "ph-0026",
@@ -314,7 +339,8 @@
         "label": "Descartes, <em>Discourse on the Method</em>, trans. Veitch (1899), p. 11",
         "url": "https://archive.org/details/discourseonthem00descuoft/page/n22/mode/1up"
       }
-    }
+    },
+    "signs": ["hearth"]
   },
   {
     "id": "ph-0027",
@@ -328,7 +354,8 @@
         "label": "Seneca, <em>Physical Science in the Time of Nero</em>, trans. Clarke (1910), p. 180",
         "url": "https://archive.org/details/physicalsciencei00seneiala"
       }
-    }
+    },
+    "signs": ["ice"]
   },
   {
     "id": "ph-0028",
@@ -342,7 +369,8 @@
         "label": "Burnet, <em>Early Greek Philosophy</em> (1908), p. 150",
         "url": "https://archive.org/details/burnetgreek00burnrich/page/n165/mode/1up"
       }
-    }
+    },
+    "signs": ["ice", "water"]
   },
   {
     "id": "ph-0029",
@@ -356,7 +384,8 @@
         "label": "NOAA National Centers for Environmental Information, “When to Expect the Coldest Day of the Year”",
         "url": "https://www.ncei.noaa.gov/news/when-expect-coldest-day-year"
       }
-    }
+    },
+    "signs": ["ice"]
   },
   {
     "id": "ph-0030",
@@ -370,7 +399,8 @@
         "label": "<em>Hoveys’ Illustrated Guide and Seed Catalogue</em> (1885)",
         "url": "https://archive.org/details/hoveysillustrate1885hove/page/n23/mode/1up"
       }
-    }
+    },
+    "signs": ["flower", "hearth"]
   },
   {
     "id": "ph-0031",
@@ -384,7 +414,8 @@
         "label": "Inwards, <em>Weather Lore</em> (1893), pp. 10–11",
         "url": "https://archive.org/details/cu31924002969099/page/n27/mode/1up"
       }
-    }
+    },
+    "signs": ["flower", "ice", "sun"]
   },
   {
     "id": "ph-0032",
@@ -398,6 +429,7 @@
         "label": "Maine Geological Survey, “Cryoseisms”",
         "url": "https://www.maine.gov/dacf/mgs/hazards/earthquakes/quake-cryoseism.htm"
       }
-    }
+    },
+    "signs": ["ice", "stone"]
   }
 ]

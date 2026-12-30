@@ -19,6 +19,9 @@
   "gbif": "5331779",
   "inaturalist": "49882",
   "wikidata": "Q1499241",
+  "signs": [
+    "tree"
+  ],
   "records": [
     "r-0215",
     "i-0244"

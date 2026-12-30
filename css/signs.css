@@ -1,0 +1,64 @@
+/* The signs in the margin (signs.js, scripts/signs.py): the marks on a
+   day's or an essay's page, and the card a mark opens. In a file of its
+   own so that a change here doesn't redraw every day's share card
+   (CARD_CODE in scripts/build_days.py). */
+.margin-signs[hidden] { display: none; }
+.margin-signs { position: relative; width: 100%; margin: -14px 0 20px; }
+.margin-signs-row { display: flex; justify-content: center; gap: 8px; }
+.margin-sign {
+  -webkit-appearance: none; appearance: none;
+  background: none; border: 0; padding: 7px; cursor: pointer;
+  color: var(--gold); transition: color 0.2s ease;
+}
+.margin-sign svg {
+  display: block; width: 32px; height: 32px; overflow: visible;
+  fill: none; stroke: currentColor; stroke-width: 0.85;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.margin-sign:hover, .margin-sign[aria-expanded="true"] { color: var(--accent); }
+.margin-sign:focus-visible, .sign-card :focus-visible { outline: 1px solid var(--accent); outline-offset: 2px; }
+
+.sign-card {
+  position: absolute; z-index: 40; top: calc(100% + 8px); left: 50%;
+  width: min(320px, 100%); transform: translateX(-50%);
+  background: var(--bg); border: 1px solid var(--ink-faint);
+  box-shadow: 0 10px 30px rgba(20, 12, 4, 0.28);
+  padding: 14px 18px 6px; text-align: center;
+}
+.sign-card-head {
+  display: flex; justify-content: space-between; gap: 12px;
+  font-family: var(--font-reading); font-style: italic; font-size: 16px;
+  color: var(--accent); margin-bottom: 10px;
+}
+.sign-card-count { color: var(--ink-faint); }
+.sign-card-page { display: block; color: var(--ink); text-decoration: none; }
+.sign-card-page img { display: block; width: 100%; height: 170px; object-fit: cover; object-position: 50% 35%; margin-bottom: 12px; background: var(--bg-dark); }
+.sign-card-name { display: block; font-family: var(--font-title); font-size: 23px; line-height: 1.2; }
+.sign-card-page:hover .sign-card-name { color: var(--accent); }
+.sign-card-line { display: block; font-family: var(--font-reading); font-style: italic; font-size: 15px; line-height: 1.4; color: var(--ink-faint); }
+.sign-card-line.is-essay { color: var(--accent); }
+.sign-card-turn {
+  display: flex; justify-content: center; align-items: center; gap: 12px;
+  margin-top: 12px; border-top: 0.5px solid var(--rule);
+  font-family: var(--font-text); font-size: 16px; color: var(--ink-light);
+}
+.sign-card-turn :is(a, button) { min-height: 44px; display: inline-flex; align-items: center; color: inherit; text-decoration: none; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; white-space: nowrap; }
+.sign-card-turn :is(a, button):hover { color: var(--accent); }
+.sign-card-turn span { color: var(--gold); opacity: 0.7; }
+
+/* Where the page has a right margin, the signs stand in it and travel
+   down beside the text (the left one holds an essay's part headings). */
+@media (min-width: 900px) {
+  .margin-signs {
+    position: absolute; top: 0; bottom: 0; left: calc(100% - 52px);
+    width: 48px; margin: 0; pointer-events: none; z-index: 40;
+  }
+  .margin-signs-row {
+    position: sticky; top: 96px; margin-top: 330px;
+    flex-direction: column; align-items: center; gap: 6px; pointer-events: auto;
+  }
+  .margin-sign { padding: 5px; }
+  .margin-sign svg { width: 38px; height: 38px; }
+  .sign-card { top: var(--sign-top, 0); left: auto; right: calc(100% + 10px); width: 320px; transform: none; }
+}
+@media print { .margin-signs { display: none !important; } }

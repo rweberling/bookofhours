@@ -19,6 +19,9 @@
   "gbif": "1866341",
   "inaturalist": "81580",
   "wikidata": "Q1797509",
+  "signs": [
+    "moth"
+  ],
   "records": [
     "r-0217",
     "i-0246"

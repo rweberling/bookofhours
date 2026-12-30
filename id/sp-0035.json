@@ -12,6 +12,10 @@
   "wikidata": "Q26597",
   "gbif": "2498273",
   "inaturalist": "7170",
+  "signs": [
+    "track",
+    "water"
+  ],
   "records": [
     "r-0140",
     "i-0171"

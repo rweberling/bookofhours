@@ -19,6 +19,10 @@
   "wikidata": "Q5712309",
   "gbif": "2049739",
   "inaturalist": "61513",
+  "signs": [
+    "moth",
+    "tree"
+  ],
   "records": [
     "r-0202",
     "i-0232"

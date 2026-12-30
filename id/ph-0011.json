@@ -16,6 +16,10 @@
       "url": "https://archive.org/details/sim_bird-lore_1900-12_2_6/page/n37/mode/1up"
     }
   },
+  "signs": [
+    "track",
+    "hearth"
+  ],
   "records": [
     "r-0151",
     "i-0183"

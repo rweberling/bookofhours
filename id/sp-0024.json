@@ -12,6 +12,10 @@
     "hickory",
     "trees"
   ],
+  "signs": [
+    "tree",
+    "fruit"
+  ],
   "records": [
     "r-0101",
     "r-0102",

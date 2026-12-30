@@ -12,6 +12,10 @@
     "maize",
     "crops"
   ],
+  "signs": [
+    "fruit",
+    "hearth"
+  ],
   "records": [
     "r-0081",
     "r-0082",

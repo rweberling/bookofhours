@@ -15,6 +15,10 @@
   "wikidata": "Q468698",
   "gbif": "5333230",
   "inaturalist": "49186",
+  "signs": [
+    "tree",
+    "fruit"
+  ],
   "records": [
     "r-0160",
     "i-0191"

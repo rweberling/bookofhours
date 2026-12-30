@@ -16,6 +16,10 @@
       "url": "https://library.wmo.int/idurl/4/41953"
     }
   },
+  "signs": [
+    "ice",
+    "water"
+  ],
   "records": [
     "r-0138",
     "i-0175"

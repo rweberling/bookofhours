@@ -326,6 +326,19 @@ def main():
                 errors.append(f'{r["id"]}: its post {r["lectio"]["post"]} is about {sid}, '
                               f"but it isn't tagged with it (tags.{key})")
 
+    # The signs in the margin (scripts/signs.py): from the vocabulary, three
+    # at most; a subject shown on a page with none yet is a gap.
+    shown = {e.get('subject') for e in posts} | {d.get('subject') for d in load('days')}
+    for s in species + phenomena:
+        marks = s.get('signs') or []
+        for mark in marks:
+            if mark not in {c['id'] for c in vocab.get('signs', [])}:
+                errors.append(f'{s["id"]}: "{mark}" is not in the signs vocabulary')
+        if len(marks) != len(set(marks)) or len(marks) > 3:
+            errors.append(f'{s["id"]}: signs must be three at most, each once')
+        if not marks and s['id'] in shown:
+            gaps[s['id']].append('signs')
+
     # Tags point at the vocabularies. A tag is a plain ID, or an object
     # carrying one (with a basis and a note).
     schemes = {name: {c['id'] for c in concepts} for name, concepts in vocab.items()}

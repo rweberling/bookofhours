@@ -16,6 +16,9 @@
       "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/"
     }
   },
+  "signs": [
+    "star"
+  ],
   "records": [
     "r-0164",
     "i-0199"
