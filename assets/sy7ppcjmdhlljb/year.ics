@@ -225,10 +225,10 @@ BEGIN:VEVENT
 UID:essay-ahead-20270124@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270125
-SUMMARY:Lectio Terra: this week's essay
-DESCRIPTION:This week's Lectio Terra essay. It opens the week and takes thi
- s place in the calendar once it is published.\n\nIts day: https://earthlyh
- ours.com/days/01-25/?utm_source=calendar
+SUMMARY:Lectio Terra: River Otter
+DESCRIPTION:This week's Lectio Terra essay: River Otter. It opens the week 
+ and takes this place in the calendar once it is published.\n\nIts day: htt
+ ps://earthlyhours.com/days/01-25/?utm_source=calendar
 URL:https://earthlyhours.com/days/01-25/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -236,10 +236,10 @@ BEGIN:VEVENT
 UID:essay-ahead-20270131@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270201
-SUMMARY:Lectio Terra: this week's essay
-DESCRIPTION:This week's Lectio Terra essay. It opens the week and takes thi
- s place in the calendar once it is published.\n\nIts day: https://earthlyh
- ours.com/days/02-01/?utm_source=calendar
+SUMMARY:Lectio Terra: Eastern Hemlock
+DESCRIPTION:This week's Lectio Terra essay: Eastern Hemlock. It opens the w
+ eek and takes this place in the calendar once it is published.\n\nIts day:
+  https://earthlyhours.com/days/02-01/?utm_source=calendar
 URL:https://earthlyhours.com/days/02-01/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -253,6 +253,28 @@ DESCRIPTION:Adelges tsugae\n\nWords: Nathan P. Havill and Ligia C. Vieira a
  nd Scott M. Salom\, 2016 · Image: Nathan P. Havill\, 2016\n\nRead the day
  : https://earthlyhours.com/days/02-02/?utm_source=calendar
 URL:https://earthlyhours.com/days/02-02/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:essay-ahead-20270207@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:Lectio Terra: American Beech
+DESCRIPTION:This week's Lectio Terra essay: American Beech. It opens the we
+ ek and takes this place in the calendar once it is published.\n\nIts day: 
+ https://earthlyhours.com/days/02-08/?utm_source=calendar
+URL:https://earthlyhours.com/days/02-08/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:essay-ahead-20270214@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:Lectio Terra: River Ice
+DESCRIPTION:This week's Lectio Terra essay: River Ice. It opens the week an
+ d takes this place in the calendar once it is published.\n\nIts day: https
+ ://earthlyhours.com/days/02-15/?utm_source=calendar
+URL:https://earthlyhours.com/days/02-15/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
