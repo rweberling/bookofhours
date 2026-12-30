@@ -17,9 +17,8 @@
     }
   },
   "signs": [
-    "tree",
-    "fruit",
-    "hearth"
+    "field",
+    "custom"
   ],
   "records": [
     "r-0200",

@@ -1,5 +1,5 @@
 /* The signs in the margin (scripts/signs.py, css/signs.css): each day's and
-   essay's page carries one to three, written into it when it is built.
+   essay's page carries one to four, written into it when it is built.
    Pressing a sign opens a card with one related page, and "turn the page"
    there brings the next, round to the first (Ryan, 30 December 2026: one
    at a time, not a list or an index).
@@ -87,6 +87,18 @@
     row.appendChild(card);
     card.style.setProperty('--sign-top', `${button.offsetTop - 8}px`);
     draw();
+    // Keep the whole card in the window: beside the signs (wide screens) it
+    // moves up; beneath them the page scrolls to it.
+    const box = card.getBoundingClientRect();
+    const below = box.bottom + 40 - window.innerHeight;
+    if (below > 0) {
+      const up = Math.min(below, Math.max(0, box.top - 16));
+      if (box.right <= button.getBoundingClientRect().left) {
+        card.style.setProperty('--sign-top', `${button.offsetTop - 8 - up}px`);
+      } else {
+        window.scrollBy({ top: up, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      }
+    }
   }
 
   aside.addEventListener('click', event => {

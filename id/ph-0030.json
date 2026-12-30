@@ -17,8 +17,9 @@
     }
   },
   "signs": [
-    "flower",
-    "hearth"
+    "field",
+    "custom",
+    "bloom"
   ],
   "records": [
     "r-0220",

@@ -13,7 +13,9 @@
     "weeds"
   ],
   "signs": [
-    "flower"
+    "field",
+    "forage",
+    "bloom"
   ],
   "records": [
     "r-0054",

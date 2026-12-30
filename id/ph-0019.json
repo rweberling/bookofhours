@@ -17,8 +17,9 @@
     }
   },
   "signs": [
-    "tree",
-    "hearth"
+    "canopy",
+    "custom",
+    "evergreen"
   ],
   "records": [
     "r-0177",

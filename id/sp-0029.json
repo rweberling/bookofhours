@@ -16,8 +16,9 @@
     "text": "<em>Meleagris</em> is Greek for the guineafowl; <em>gallopavo</em> is Latin for “chicken-peacock”."
   },
   "signs": [
-    "track",
-    "hearth"
+    "floor",
+    "creatures",
+    "custom"
   ],
   "records": [
     "r-0131",

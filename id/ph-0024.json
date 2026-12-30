@@ -17,8 +17,8 @@
     }
   },
   "signs": [
-    "stone",
-    "hearth"
+    "field",
+    "custom"
   ],
   "records": [
     "r-0201",

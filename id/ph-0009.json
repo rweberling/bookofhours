@@ -17,8 +17,9 @@
     }
   },
   "signs": [
-    "fruit",
-    "hearth"
+    "field",
+    "forage",
+    "custom"
   ],
   "records": [
     "r-0146",

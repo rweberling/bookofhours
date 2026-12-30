@@ -8,7 +8,7 @@
     "gbif": "3152827",
     "inaturalist": "51970",
     "hashtags": ["witchhazel", "hamamelis", "shrubs"],
-    "signs": ["tree", "flower"]
+    "signs": ["canopy", "forage", "bloom"]
   },
   {
     "id": "sp-0002",
@@ -19,7 +19,7 @@
     "gbif": "9510564",
     "inaturalist": "12727",
     "hashtags": ["americanrobin", "robins", "birds"],
-    "signs": ["track"]
+    "signs": ["field", "creatures", "passage"]
   },
   {
     "id": "sp-0003",
@@ -30,7 +30,7 @@
     "gbif": "3189859",
     "inaturalist": "52543",
     "hashtags": ["sugarmaple", "maple", "trees"],
-    "signs": ["tree", "hearth"]
+    "signs": ["canopy", "forage", "custom"]
   },
   {
     "id": "sp-0004",
@@ -41,7 +41,7 @@
     "gbif": "5332120",
     "inaturalist": "49883",
     "hashtags": ["paperbirch", "birch", "trees"],
-    "signs": ["tree"]
+    "signs": ["canopy", "forage"]
   },
   {
     "id": "sp-0005",
@@ -52,7 +52,7 @@
     "gbif": "2747567",
     "inaturalist": "55769",
     "hashtags": ["crocus", "flowers", "bulbs"],
-    "signs": ["flower"]
+    "signs": ["field", "bloom"]
   },
   {
     "id": "sp-0006",
@@ -63,7 +63,7 @@
     "gbif": "2650999",
     "inaturalist": "82574",
     "hashtags": ["ostrichfern", "ferns", "fiddleheads"],
-    "signs": ["frond"]
+    "signs": ["floor", "forage"]
   },
   {
     "id": "sp-0007",
@@ -74,7 +74,7 @@
     "gbif": "2436886",
     "inaturalist": "43111",
     "hashtags": ["cottontail", "rabbits", "mammals"],
-    "signs": ["track"]
+    "signs": ["field", "creatures", "custom"]
   },
   {
     "id": "sp-0008",
@@ -85,7 +85,7 @@
     "gbif": "3171949",
     "inaturalist": "59029",
     "hashtags": ["mullein", "wildflowers", "weeds"],
-    "signs": ["flower"]
+    "signs": ["field", "forage", "bloom"]
   },
   {
     "id": "sp-0009",
@@ -96,7 +96,7 @@
     "gbif": "2681995",
     "inaturalist": "154640",
     "hashtags": ["moss", "mosses", "bryophytes"],
-    "signs": ["frond"]
+    "signs": ["floor"]
   },
   {
     "id": "sp-0010",
@@ -107,7 +107,7 @@
     "gbif": "5415039",
     "inaturalist": "83072",
     "hashtags": ["lilac", "lilacs", "shrubs"],
-    "signs": ["flower"]
+    "signs": ["field", "bloom"]
   },
   {
     "id": "sp-0011",
@@ -118,7 +118,7 @@
     "gbif": "3225191",
     "inaturalist": null,
     "hashtags": ["soil", "microbes", "bacteria"],
-    "signs": ["moth", "stone"]
+    "signs": ["creatures", "elements", "guests"]
   },
   {
     "id": "sp-0012",
@@ -129,7 +129,7 @@
     "gbif": "5290149",
     "inaturalist": "64237",
     "hashtags": ["commonreed", "phragmites", "wetlands"],
-    "signs": ["water"]
+    "signs": ["shore"]
   },
   {
     "id": "sp-0013",
@@ -140,7 +140,7 @@
     "gbif": null,
     "inaturalist": "123900",
     "hashtags": ["gallwasp", "galls", "insects"],
-    "signs": ["moth", "tree"]
+    "signs": ["canopy", "creatures", "guests"]
   },
   {
     "id": "sp-0014",
@@ -151,7 +151,7 @@
     "gbif": "2820380",
     "inaturalist": "47588",
     "hashtags": ["ladysslipper", "orchids", "wildflowers"],
-    "signs": ["flower"]
+    "signs": ["floor", "bloom"]
   },
   {
     "id": "sp-0015",
@@ -162,7 +162,7 @@
     "gbif": "3023833",
     "inaturalist": "133382",
     "hashtags": ["serviceberry", "amelanchier", "shrubs"],
-    "signs": ["tree", "fruit"]
+    "signs": ["canopy", "forage", "bloom"]
   },
   {
     "id": "sp-0016",
@@ -173,7 +173,7 @@
     "gbif": "2986097",
     "inaturalist": "54431",
     "hashtags": ["redcurrant", "currants", "berries"],
-    "signs": ["fruit"]
+    "signs": ["field", "forage"]
   },
   {
     "id": "sp-0017",
@@ -184,7 +184,7 @@
     "gbif": "5290052",
     "inaturalist": "48448",
     "hashtags": ["corn", "maize", "crops"],
-    "signs": ["fruit", "hearth"]
+    "signs": ["field", "forage", "custom"]
   },
   {
     "id": "sp-0018",
@@ -195,7 +195,7 @@
     "gbif": "2882849",
     "inaturalist": "52740",
     "hashtags": ["blueberries", "blueberry", "berries"],
-    "signs": ["fruit"]
+    "signs": ["field", "forage"]
   },
   {
     "id": "sp-0019",
@@ -206,7 +206,7 @@
     "gbif": "3170305",
     "inaturalist": "47912",
     "hashtags": ["butterflyweed", "milkweed", "wildflowers"],
-    "signs": ["moth", "flower"]
+    "signs": ["field", "creatures", "bloom", "passage"]
   },
   {
     "id": "sp-0020",
@@ -217,7 +217,7 @@
     "gbif": "6634",
     "inaturalist": "48620",
     "hashtags": ["squash", "cucurbits", "gourds"],
-    "signs": ["fruit"]
+    "signs": ["field", "forage"]
   },
   {
     "id": "sp-0021",
@@ -228,7 +228,7 @@
     "gbif": "2874568",
     "inaturalist": "54916",
     "hashtags": ["cucumber", "melons", "cucumis"],
-    "signs": ["fruit"]
+    "signs": ["field", "forage"]
   },
   {
     "id": "sp-0022",
@@ -239,7 +239,7 @@
     "gbif": "2874621",
     "inaturalist": "70054",
     "hashtags": ["watermelon", "melons", "fruit"],
-    "signs": ["fruit"]
+    "signs": ["field", "forage"]
   },
   {
     "id": "sp-0023",
@@ -250,7 +250,7 @@
     "gbif": "2880539",
     "inaturalist": "49005",
     "hashtags": ["redoak", "oaks", "trees"],
-    "signs": ["tree"]
+    "signs": ["canopy", "custom"]
   },
   {
     "id": "sp-0024",
@@ -261,7 +261,7 @@
     "gbif": "3054296",
     "inaturalist": "54791",
     "hashtags": ["shagbarkhickory", "hickory", "trees"],
-    "signs": ["tree", "fruit"]
+    "signs": ["canopy", "forage"]
   },
   {
     "id": "sp-0025",
@@ -272,7 +272,7 @@
     "gbif": "3158040",
     "inaturalist": "50897",
     "hashtags": ["pawpaw", "asimina", "fruit"],
-    "signs": ["tree", "fruit"]
+    "signs": ["canopy", "forage"]
   },
   {
     "id": "sp-0026",
@@ -283,7 +283,7 @@
     "gbif": "3190538",
     "inaturalist": "167829",
     "hashtags": ["sumac", "staghornsumac", "shrubs"],
-    "signs": ["tree", "fruit"]
+    "signs": ["canopy", "forage"]
   },
   {
     "id": "sp-0027",
@@ -294,7 +294,7 @@
     "gbif": "2888353",
     "inaturalist": "49477",
     "hashtags": ["ghostpipe", "monotropa", "wildflowers"],
-    "signs": ["flower", "frond"]
+    "signs": ["floor", "bloom", "guests"]
   },
   {
     "id": "sp-0028",
@@ -305,7 +305,7 @@
     "gbif": "2882753",
     "inaturalist": "62376",
     "hashtags": ["wintergreen", "gaultheria", "wildflowers"],
-    "signs": ["fruit"]
+    "signs": ["floor", "forage", "evergreen"]
   },
   {
     "id": "sp-0029",
@@ -319,7 +319,7 @@
     "gloss": {
       "text": "<em>Meleagris</em> is Greek for the guineafowl; <em>gallopavo</em> is Latin for “chicken-peacock”."
     },
-    "signs": ["track", "hearth"]
+    "signs": ["floor", "creatures", "custom"]
   },
   {
     "id": "sp-0030",
@@ -333,7 +333,7 @@
     "gloss": {
       "text": "<em>Vaccinium</em> is an old Latin plant name; <em>macrocarpon</em> is Greek for “large-fruited”."
     },
-    "signs": ["fruit", "water", "hearth"]
+    "signs": ["shore", "forage"]
   },
   {
     "id": "sp-0031",
@@ -347,7 +347,7 @@
     "gloss": {
       "text": "<em>Ilex</em>, the Latin name of the holm oak, became the holly’s; <em>verticillata</em> means “whorled”, for the berries clustered close around the stem. Linnaeus first named it <em>Prinos verticillatus</em> (1753), the name Thoreau and the 1855 plate still use; Asa Gray moved it into the hollies in 1856."
     },
-    "signs": ["fruit"]
+    "signs": ["shore"]
   },
   {
     "id": "sp-0032",
@@ -358,7 +358,7 @@
     "gbif": "5219681",
     "inaturalist": "46017",
     "hashtags": ["squirrels", "easterngraysquirrel", "urbanwildlife"],
-    "signs": ["track"]
+    "signs": ["canopy", "creatures"]
   },
   {
     "id": "sp-0033",
@@ -372,7 +372,7 @@
     "gloss": {
       "text": "<em>Sarcomyxa</em> is Greek for “slimy flesh”; <em>serotina</em> is Latin for “late”."
     },
-    "signs": ["frond"]
+    "signs": ["floor", "forage"]
   },
   {
     "id": "sp-0034",
@@ -386,7 +386,7 @@
     "gloss": {
       "text": "<em>Alsophila</em> is Greek for “grove-loving”; <em>pometaria</em> is Latin, “of the orchard”."
     },
-    "signs": ["moth"]
+    "signs": ["canopy", "creatures"]
   },
   {
     "id": "sp-0035",
@@ -397,7 +397,7 @@
     "wikidata": "Q26597",
     "gbif": "2498273",
     "inaturalist": "7170",
-    "signs": ["track", "water"]
+    "signs": ["shore", "creatures", "passage"]
   },
   {
     "id": "sp-0036",
@@ -411,7 +411,7 @@
     "gloss": {
       "text": "<em>Irradians</em> is Latin, “shining out”, for the ribs that radiate across the shell."
     },
-    "signs": ["water"]
+    "signs": ["shore", "creatures", "forage"]
   },
   {
     "id": "sp-0037",
@@ -425,7 +425,7 @@
     "gloss": {
       "text": "<em>Dendrolycopodium</em> is Greek for “tree wolf’s-foot”, a tree-shaped club moss; <em>obscurum</em> is Latin, “dark” or “hidden”."
     },
-    "signs": ["frond"]
+    "signs": ["floor", "custom", "evergreen"]
   },
   {
     "id": "sp-0038",
@@ -439,7 +439,7 @@
     "gloss": {
       "text": "<em>Versicolor</em> is Latin, “of changing colours”, for the bands across the caps."
     },
-    "signs": ["frond"]
+    "signs": ["floor", "guests"]
   },
   {
     "id": "sp-0039",
@@ -457,7 +457,7 @@
         "url": "https://archive.org/details/squasheshowtogro00gregrich/page/n50/mode/1up"
       }
     },
-    "signs": ["fruit", "hearth"]
+    "signs": ["field", "forage"]
   },
   {
     "id": "sp-0040",
@@ -471,7 +471,7 @@
     "gloss": {
       "text": "<em>Quercus</em> is Latin for oak; <em>alba</em>, “white”, for its pale bark."
     },
-    "signs": ["tree"]
+    "signs": ["canopy"]
   },
   {
     "id": "sp-0041",
@@ -485,7 +485,7 @@
     "gloss": {
       "text": "<em>Opaca</em> is Latin, “shaded” or “dull”: its leaves are less glossy than the English holly’s."
     },
-    "signs": ["tree", "fruit"]
+    "signs": ["canopy", "custom", "evergreen"]
   },
   {
     "id": "sp-0042",
@@ -499,7 +499,7 @@
     "gloss": {
       "text": "Greek, “red plants”: the red seaweeds, which Victorian collectors called sea mosses."
     },
-    "signs": ["frond", "water"]
+    "signs": ["shore"]
   },
   {
     "id": "sp-0043",
@@ -511,7 +511,7 @@
     "gbif": "1496",
     "inaturalist": "47118",
     "gloss": { "text": "Latin, “spiders”: the order that holds them all." },
-    "signs": ["moth"]
+    "signs": ["creatures"]
   },
   {
     "id": "sp-0044",
@@ -529,7 +529,7 @@
         "url": "https://www.umass.edu/agriculture-food-environment/landscape/fact-sheets/winter-moth-in-massachusetts-history-biological-control"
       }
     },
-    "signs": ["moth"]
+    "signs": ["canopy", "creatures"]
   },
   {
     "id": "sp-0045",
@@ -543,7 +543,7 @@
     "wikidata": "Q468698",
     "gbif": "5333230",
     "inaturalist": "49186",
-    "signs": ["tree", "fruit"]
+    "signs": ["canopy", "forage"]
   },
   {
     "id": "sp-0046",
@@ -561,7 +561,7 @@
     "wikidata": "Q81056",
     "gbif": "2439838",
     "inaturalist": "43794",
-    "signs": ["track", "water"]
+    "signs": ["shore", "creatures"]
   },
   {
     "id": "sp-0047",
@@ -579,7 +579,7 @@
     "wikidata": "Q1017264",
     "gbif": "2878190",
     "inaturalist": "130737",
-    "signs": ["tree"]
+    "signs": ["canopy"]
   },
   {
     "id": "sp-0048",
@@ -597,7 +597,7 @@
     "wikidata": "Q7226975",
     "gbif": "2651098",
     "inaturalist": "54412",
-    "signs": ["frond"]
+    "signs": ["floor", "custom", "evergreen"]
   },
   {
     "id": "sp-0049",
@@ -615,7 +615,7 @@
     "wikidata": "Q3331585",
     "gbif": "3169001",
     "inaturalist": "64544",
-    "signs": ["fruit", "hearth"]
+    "signs": ["shore", "forage"]
   },
   {
     "id": "sp-0050",
@@ -633,7 +633,7 @@
     "wikidata": "Q1489573",
     "gbif": "5332289",
     "inaturalist": "54771",
-    "signs": ["tree"]
+    "signs": ["canopy"]
   },
   {
     "id": "sp-0051",
@@ -651,7 +651,7 @@
     "wikidata": "Q14497600",
     "gbif": "1309645",
     "inaturalist": "447171",
-    "signs": ["moth", "tree"]
+    "signs": ["canopy", "creatures", "guests"]
   },
   {
     "id": "sp-0052",
@@ -669,7 +669,7 @@
     "wikidata": "Q248744",
     "gbif": "2607708",
     "inaturalist": "119778",
-    "signs": ["track", "frond"]
+    "signs": ["field", "creatures", "guests"]
   },
   {
     "id": "sp-0053",
@@ -687,7 +687,7 @@
     "wikidata": "Q62359",
     "gbif": "2481743",
     "inaturalist": "3856",
-    "signs": ["track", "water"]
+    "signs": ["shore", "creatures", "passage"]
   },
   {
     "id": "sp-0054",
@@ -705,7 +705,7 @@
     "wikidata": "Q5712309",
     "gbif": "2049739",
     "inaturalist": "61513",
-    "signs": ["moth", "tree"]
+    "signs": ["canopy", "creatures", "guests"]
   },
   {
     "id": "sp-0055",
@@ -723,7 +723,7 @@
     "wikidata": "Q3007914",
     "gbif": "5274950",
     "inaturalist": "54411",
-    "signs": ["frond", "stone"]
+    "signs": ["floor", "elements", "evergreen"]
   },
   {
     "id": "sp-0056",
@@ -741,7 +741,7 @@
     "wikidata": "Q170177",
     "gbif": "5959143",
     "inaturalist": "144594",
-    "signs": ["track"]
+    "signs": ["shore", "creatures", "passage"]
   },
   {
     "id": "sp-0057",
@@ -759,7 +759,7 @@
     "gbif": "5262861",
     "inaturalist": "58700",
     "wikidata": "Q5272287",
-    "signs": ["tree", "frond"]
+    "signs": ["field", "guests"]
   },
   {
     "id": "sp-0058",
@@ -777,7 +777,7 @@
     "gbif": "5331779",
     "inaturalist": "49882",
     "wikidata": "Q1499241",
-    "signs": ["tree"]
+    "signs": ["canopy"]
   },
   {
     "id": "sp-0059",
@@ -795,7 +795,7 @@
     "gbif": "1866341",
     "inaturalist": "81580",
     "wikidata": "Q1797509",
-    "signs": ["moth"]
+    "signs": ["canopy", "creatures"]
   },
   {
     "id": "sp-0060",
@@ -811,7 +811,7 @@
       }
     },
     "gbif": "2684709",
-    "signs": ["tree", "fruit"]
+    "signs": ["field", "forage", "evergreen"]
   },
   {
     "id": "sp-0061",
@@ -827,7 +827,7 @@
       }
     },
     "gbif": "11945016",
-    "signs": ["frond"]
+    "signs": ["floor", "custom", "guests"]
   },
   {
     "id": "sp-0062",
@@ -843,6 +843,6 @@
       }
     },
     "gbif": "5284982",
-    "signs": ["tree"]
+    "signs": ["canopy", "evergreen"]
   }
 ]

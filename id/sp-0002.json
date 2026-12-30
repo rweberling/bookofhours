@@ -13,7 +13,9 @@
     "birds"
   ],
   "signs": [
-    "track"
+    "field",
+    "creatures",
+    "passage"
   ],
   "records": [
     "r-0039",

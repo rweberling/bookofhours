@@ -13,8 +13,9 @@
     "trees"
   ],
   "signs": [
-    "tree",
-    "hearth"
+    "canopy",
+    "forage",
+    "custom"
   ],
   "records": [
     "r-0041",

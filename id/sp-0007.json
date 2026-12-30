@@ -13,7 +13,9 @@
     "mammals"
   ],
   "signs": [
-    "track"
+    "field",
+    "creatures",
+    "custom"
   ],
   "records": [
     "r-0052",

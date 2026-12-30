@@ -263,6 +263,41 @@ const load = name => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${name}
     await page.close();
   }
 
+  // The signs in the margin (signs.js): on a day, an essay and the home page,
+  // on a phone and a desktop, a sign opens a card naming another page that
+  // carries it, inside the window; "turn the page" brings the next; Escape
+  // closes it. And every page the cards lead to is there.
+  if (!wanted.length) {
+    const signed = JSON.parse(fs.readFileSync(path.join(ROOT, 'days/signs.json'), 'utf8'));
+    for (const p of signed) if (!fs.existsSync(path.join(ROOT, p.url, 'index.html'))) fail('days/signs.json', `no page at ${p.url}`);
+    const essay = signed.find(p => p.essay), day = signed.find(p => !p.essay);
+    for (const width of [390, 1280]) for (const at of [essay.url, day.url]) {
+      const where = `signs on ${at} at ${width} px`;
+      const {page, errors} = await open(at, width);
+      const sign = page.locator('.margin-sign').last();
+      const id = await sign.getAttribute('data-sign');
+      await sign.click();
+      await page.waitForSelector('.sign-card-page', {timeout: 5000}).catch(() => fail(where, 'no card opened'));
+      await page.waitForTimeout(700);   // the page may scroll to the card
+      const card = () => page.evaluate(() => {
+        const c = document.querySelector('.sign-card'), b = c && c.getBoundingClientRect();
+        return c && {to: c.querySelector('.sign-card-page').getAttribute('href'), inside: b.left >= 0 && b.right <= innerWidth && b.bottom <= innerHeight};
+      });
+      const first = await card();
+      if (first) {
+        if (!first.inside) fail(where, 'the card runs off the window');
+        if (first.to === at || !signed.some(p => p.url === first.to && p.signs.includes(id))) fail(where, `${id} leads to ${first.to}`);
+        await page.locator('.sign-card-turn button').last().click();
+        const next = await card();
+        if (!next || next.to === first.to) fail(where, '"turn the page" brought no other page');
+        await page.keyboard.press('Escape');
+        if (await card()) fail(where, 'Escape left the card open');
+      }
+      errors.forEach(e => fail(where, `script error: ${e}`));
+      await page.close();
+    }
+  }
+
   await browser.close();
   server.close();
   console.log(`${chosen.length} post page(s)${wanted.length ? '' : `, ${days.length} day page(s) and the Hours, Weather and Seasons pages`} checked.`);

@@ -3,10 +3,12 @@
 lead on to its relations (Ryan, 30 December 2026), after the signs Robert
 Grosseteste drew beside his readings in the 13th century.
 
-Twelve signs (data/vocab.json, "signs": each an id, a label and the
-strokes it is drawn with, on a 24-unit square). A subject's record
+The signs (data/vocab.json, "signs": each an id, a label, a kind and the
+strokes it is drawn with, on a 24-unit square) are places, where a subject
+is found (a page has one at most), and threads, what runs through it. The
+fourteen are provisional (Ryan, 30 December 2026). A subject's record
 (species.json, phenomena.json) names the ones it carries, in "signs",
-three at most; its day's and its essay's pages show them. Pressing one
+four at most; its day's and its essay's pages show them. Pressing one
 opens a card with a related page, one at a time (signs.js, signs.css).
 
 Here for the build scripts: aside() writes a page's signs
