@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-29 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-30 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,33 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Tue, 29 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Reindeer lichen: antique hand-coloured botanical engraving, 1794</title>
+    <link>https://earthlyhours.com/days/12-30/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0226/#2026</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 -0500</pubDate>
+    <description>A pale tuft of reindeer lichen branching like a small bare tree, from Sowerby’s English Botany.
+
+December 30 in The Earthly Book of Hours, a day-by-day year of nature, art and words: see the full image and the reading that goes with it.
+
+James Sowerby, Lichen rangiferinus, Rein-deer Lichen, plate 173 of English Botany, vol. 3 (1794), hand-coloured engraving</description>
+    <enclosure url="https://earthlyhours.com/images/days_sowerby_reindeer_lichen.jpg" length="876207" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_sowerby_reindeer_lichen.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Lilac colour swatches: antique French colour guide, 1905</title>
+    <link>https://earthlyhours.com/lectio-terra/common-lilac/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0068/#2026</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Four swatches of lilac, each a little deeper than the last, from a French guide to naming the colours of flowers.
+
+From “Lectio Terra: Common Lilac” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+“Lilas,” from Répertoire de couleurs pour aider à la détermination des couleurs des fleurs, des feuillages et des fruits, by La Société Française des Chrysanthémistes and René Oberthür, et al. (Oberthür, 1905), p. 176.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/196425624.week-21-common-lilac-amy-lowell-ronald-2-f1266a95c0a4.jpeg" length="150240" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/196425624.week-21-common-lilac-amy-lowell-ronald-2-f1266a95c0a4.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Oak bullet galls: antique entomology plate, 1909</title>
     <link>https://earthlyhours.com/days/12-29/</link>
@@ -690,17 +716,6 @@ November 25 in The Earthly Book of Hours: The Three Sisters.</description>
 November 24 in The Earthly Book of Hours: Hubbard Squash.</description>
     <enclosure url="https://earthlyhours.com/images/days_gregory_squash_house.jpg" length="563857" type="image/jpeg"/>
     <media:content url="https://earthlyhours.com/images/days_gregory_squash_house.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>American Chestnut (Castanea dentata) — Mary Vaux Walcott</title>
-    <link>https://earthlyhours.com/days/11-23/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/id/i-0191/#2026</guid>
-    <pubDate>Mon, 23 Nov 2026 09:00:00 -0500</pubDate>
-    <description>Mary Vaux Walcott, American Chestnut (Castanea dentata) (1932), watercolour
-
-November 23 in The Earthly Book of Hours: American Chestnut.</description>
-    <enclosure url="https://earthlyhours.com/images/days_walcott_american_chestnut.jpg" length="819206" type="image/jpeg"/>
-    <media:content url="https://earthlyhours.com/images/days_walcott_american_chestnut.jpg" medium="image" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

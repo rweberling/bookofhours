@@ -1,31 +1,31 @@
 {
-  "builtFor": "2026-12-29",
-  "date": "12-29",
+  "builtFor": "2026-12-30",
+  "date": "12-30",
   "week": 2,
   "weekDates": "December 28 – January 3",
   "season": "winter",
   "kind": "card",
-  "title": "December 29: Oak Bullet Gall",
-  "description": "December 29 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Oak Bullet Gall (Disholcaspis quercusglobulus), in season in New England, with words by William Beutenmüller and an image by E. L. Beutenmüller.",
+  "title": "December 30: Reindeer Lichen",
+  "description": "December 30 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Reindeer Lichen (Cladonia rangiferina), in season in New England, with words by Carl Linnaeus and an image by James Sowerby.",
   "subject": {
-    "id": "sp-0051",
-    "name": "Oak Bullet Gall",
-    "secondName": "Disholcaspis quercusglobulus"
+    "id": "sp-0052",
+    "name": "Reindeer Lichen",
+    "secondName": "Cladonia rangiferina"
   },
-  "words": "William Beutenmüller",
-  "image": "E. L. Beutenmüller",
-  "url": "https://earthlyhours.com/days/12-29/",
+  "words": "Carl Linnaeus",
+  "image": "James Sowerby",
+  "url": "https://earthlyhours.com/days/12-30/",
   "picture": {
-    "url": "https://earthlyhours.com/images/web/days_beutenmuller_galls_of_holcaspis-800.webp",
-    "alt": "A plate of pen drawings of oak twigs and galls: round, smooth balls singly and in clusters on bare twigs, some cut open to show a small egg-like cell inside, a few oak leaves, and the figures numbered; signed E. L. Beutenmüller.",
+    "url": "https://earthlyhours.com/images/web/days_sowerby_reindeer_lichen-800.webp",
+    "alt": "A hand-coloured engraving on cream paper: a tall, pale grey-lilac tuft of finely branching lichen like a small bare tree, a smaller yellowish sprig beside it, and below, an enlarged tip with tiny brown knobs on its branch ends.",
     "width": 800,
-    "height": 1285
+    "height": 1236
   },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
-    "for": "12-29",
-    "alt": "December 29: Oak Bullet Gall, the day’s card. A plate of pen drawings of oak twigs and galls: round, smooth balls singly and in clusters on bare twigs, some cut open to show a small egg-like cell inside, a few oak leaves, and the figures numbered; signed E. L. Beutenmüller.",
-    "page": "https://earthlyhours.com/days/12-29/"
+    "for": "12-30",
+    "alt": "December 30: Reindeer Lichen, the day’s card. A hand-coloured engraving on cream paper: a tall, pale grey-lilac tuft of finely branching lichen like a small bare tree, a smaller yellowish sprig beside it, and below, an enlarged tip with tiny brown knobs on its branch ends.",
+    "page": "https://earthlyhours.com/days/12-30/"
   },
   "credit": {
     "text": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",

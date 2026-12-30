@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-29 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2026-12-30 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -8,7 +8,14 @@
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Tue, 29 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>30 December: Reindeer Lichen</title>
+    <link>https://earthlyhours.com/days/12-30/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-30#2026</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_sowerby_reindeer_lichen-1600.webp&quot; alt=&quot;A hand-coloured engraving on cream paper: a tall, pale grey-lilac tuft of finely branching lichen like a small bare tree, a smaller yellowish sprig beside it, and below, an enlarged tip with tiny brown knobs on its branch ends.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;James Sowerby, Lichen rangiferinus, Rein-deer Lichen, plate 173 of English Botany, vol. 3 (1794), hand-coloured engraving&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;The reindeer suffers great hardship in autumn, when, the snow being all melted away during summer, a sudden frost freezes the mountain Lichen (&lt;em&gt;L. rangiferinus&lt;/em&gt;), which is his only winter food. When this fails, the animal has no other resource, for he never touches hay. His keepers fell the trees in order to supply him with the filamentous Lichens that clothe their branches; but this kind of food does not supply the place of what is natural to him. It is astonishing how he can get at his proper food through the deep snow that covers it, and by which it is protected from the severe frosts.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Carl Linnaeus, Lycksele Lapland, 1732, from Lachesis Lapponica, or A Tour in Lapland, ed. and trans. James Edward Smith (1811), vol. 1, pp. 161–162&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-30/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>29 December: Oak Bullet Gall</title>
     <link>https://earthlyhours.com/days/12-29/</link>
@@ -99,13 +106,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-17#2026</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_michaux_american_holly-1600.webp&quot; alt=&quot;A botanical plate of an American holly sprig: glossy, spiny-edged leaves in dark and lighter greens along a pale stem, with a cluster of round red berries where the leaves meet. Engraved below: American Holly, Ilex opaca.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Henri-Joseph Redouté (drawing) and Renard (engraving), American Holly, plate 84 from François André Michaux, The North American Sylva, vol. 2 (1819), colour-printed stipple engraving&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;I am unable to mark the northern limit of this tree with as much precision as that of many others; but I believe it does not extend far beyond Long Island, though it is already common in Lower Jersey.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;François André Michaux, “American Holly,” from The North American Sylva, vol. 2 (1819), p. 156&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-17/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>16 December: Sea Mosses</title>
-    <link>https://earthlyhours.com/days/12-16/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-16#2026</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_hervey_sea_mosses-1600.webp&quot; alt=&quot;A colour plate of two pressed red seaweeds in soft coral pink on a white page: above, a fine, loosely tangled, much-branched tuft labelled Lomentaria Baileyana; below, a broader, flat, branching frond labelled Nitophyllum Andersonii. Plate XI.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Lomentaria baileyana and Nitophyllum andersonii, plate XI from A. B. Hervey, Sea Mosses: A Collector’s Guide (1881), colour plate&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;You will be surprised, also, to see what quantities of things you can find as late as November and December. Indeed, if you are to know these plants thoroughly, you must collect them at all seasons of the year. Then you will know when they come, and when they go, and when they are in their greatest perfection.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;A. B. Hervey, “Times and Places for Collecting,” from Sea Mosses: A Collector’s Guide and an Introduction to the Study of Marine Algae (1881), p. 14&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-16/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
