@@ -12,6 +12,11 @@
     "maple",
     "trees"
   ],
+  "signs": [
+    "canopy",
+    "forage",
+    "custom"
+  ],
   "records": [
     "r-0041",
     "r-0042",

@@ -16,6 +16,9 @@
       "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=WSWBOX&sdate=2010-12-25&edate=2010-12-27&fmt=text"
     }
   },
+  "signs": [
+    "elements"
+  ],
   "records": [
     "r-0194",
     "i-0224"

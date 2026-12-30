@@ -16,6 +16,10 @@
       "url": "https://cloudatlas.wmo.int/en/nimbostratus-ns.html"
     }
   },
+  "signs": [
+    "sky",
+    "elements"
+  ],
   "records": [
     "r-0046",
     "r-0047",

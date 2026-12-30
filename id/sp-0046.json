@@ -19,6 +19,10 @@
   "wikidata": "Q81056",
   "gbif": "2439838",
   "inaturalist": "43794",
+  "signs": [
+    "shore",
+    "creatures"
+  ],
   "records": [
     "r-0161",
     "i-0194"

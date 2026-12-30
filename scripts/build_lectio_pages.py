@@ -47,6 +47,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import FEED_CREDIT, load, save  # noqa: E402
+import signs  # noqa: E402
 from copy_lectio import EMPTY_EDGE, SUBSTACK_LINE  # noqa: E402
 from post_render import render_post_body  # noqa: E402
 from weeks import MONTHS, SEASONS, _offset, essay_day, essay_week, parse, season_name, week_days  # noqa: E402
@@ -387,6 +388,7 @@ def render(template, season, entry, subject, alone, post_pages, alts, modified=N
     t = replace_once(t, r'(?<=<p class="season-post-dek" id="season-reading-dek">)', escape(credits))
     t = replace_once(t, r'<div id="season-reading-body"></div>',
                      f'<div id="season-reading-body">\n{body_html(entry, page, post_pages, alts)}\n</div>')
+    t = t.replace(signs.PLACE, signs.aside(subject, f'/{page}'), 1)
     if alone:
         # The season's only post: nothing to turn to (as setSeason() in seasons.js).
         t = replace_once(t, r'<span class="season-turn-part" id="season-turn-part">', '<span class="season-turn-part" id="season-turn-part" hidden>')

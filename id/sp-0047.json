@@ -19,6 +19,9 @@
   "wikidata": "Q1017264",
   "gbif": "2878190",
   "inaturalist": "130737",
+  "signs": [
+    "canopy"
+  ],
   "records": [
     "r-0165",
     "i-0200"

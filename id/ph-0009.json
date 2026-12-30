@@ -16,6 +16,11 @@
       "url": "https://archive.org/details/iroquoisusesofma00parkrich/page/n30/mode/1up"
     }
   },
+  "signs": [
+    "field",
+    "forage",
+    "custom"
+  ],
   "records": [
     "r-0146",
     "i-0178"

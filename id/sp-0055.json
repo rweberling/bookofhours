@@ -19,6 +19,11 @@
   "wikidata": "Q3007914",
   "gbif": "5274950",
   "inaturalist": "54411",
+  "signs": [
+    "floor",
+    "elements",
+    "evergreen"
+  ],
   "records": [
     "r-0206",
     "i-0236"

@@ -12,6 +12,10 @@
     "oaks",
     "trees"
   ],
+  "signs": [
+    "canopy",
+    "custom"
+  ],
   "records": [
     "r-0098",
     "r-0099",

@@ -12,6 +12,11 @@
     "amelanchier",
     "shrubs"
   ],
+  "signs": [
+    "canopy",
+    "forage",
+    "bloom"
+  ],
   "records": [
     "r-0077",
     "r-0078",

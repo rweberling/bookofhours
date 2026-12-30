@@ -51,6 +51,7 @@ from datafile import creator_names, load  # noqa: E402
 from build_lectio_pages import (latin_name, posts, replace_once, rootify, subject_name,  # noqa: E402
                                 web_version, WEB_WIDTHS)
 from image_ld import image_ld  # noqa: E402
+import signs  # noqa: E402
 from weeks import coming_day, essay_day, parse, season_name, season_of_week, week_days, week_of  # noqa: E402
 
 SITE = 'https://earthlyhours.com'
@@ -289,6 +290,8 @@ def card_digest(day, subject, reading, image):
     digest = hashlib.sha256()
     # The image's pin (its Pinterest text) isn't drawn on the card.
     image = {k: v for k, v in image.items() if k != 'pin'}
+    # Nor are the subject's signs (scripts/signs.py).
+    subject = {k: v for k, v in subject.items() if k != 'signs'}
     digest.update(json.dumps([day, subject, reading, image], sort_keys=True, ensure_ascii=False).encode())
     for path in CARD_CODE:
         digest.update(path.read_bytes())
@@ -388,6 +391,7 @@ def render(template, day, ctx):
                      f'<nav class="season-week" id="season-week" aria-label="This week">{week}</nav>')
     t = replace_once(t, r'<div id="season-reading-body"></div>',
                      f'<div id="season-reading-body" data-keep-names="{esc(json.dumps(keep_names(reading, image), ensure_ascii=False))}">{card_html(reading, image)}</div>')
+    t = t.replace(signs.PLACE, signs.aside(subject, f'/days/{key}/'), 1)
     if not turnable:
         t = replace_once(t, r'<span class="season-turn-part" id="season-turn-part">', '<span class="season-turn-part" id="season-turn-part" hidden>')
     return rootify(t)
@@ -511,6 +515,8 @@ def other_pages():
             out[OUT / key / 'index.html'] = render_onward(key, essay)
     out[OUT / 'ahead.json'] = json.dumps(
         [{'date': k, 'subject': v} for k, v in ctx['ahead'].items()], ensure_ascii=False) + '\n'
+    # days/signs.json: the pages the signs in the margin lead to (signs.py).
+    out[OUT / 'signs.json'] = signs.pages_json(ctx)
     # days/forward.json, {"MM-DD": address}: where seasons.html sends each
     # date (a card's page, a coming essay's placeholder, a published
     # essay's own page), so it can go on before loading anything else

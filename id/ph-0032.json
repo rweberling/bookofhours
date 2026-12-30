@@ -16,6 +16,9 @@
       "url": "https://www.maine.gov/dacf/mgs/hazards/earthquakes/quake-cryoseism.htm"
     }
   },
+  "signs": [
+    "elements"
+  ],
   "records": [
     "r-0229",
     "i-0258"

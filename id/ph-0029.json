@@ -16,6 +16,10 @@
       "url": "https://www.ncei.noaa.gov/news/when-expect-coldest-day-year"
     }
   },
+  "signs": [
+    "elements",
+    "time"
+  ],
   "records": [
     "r-0218",
     "i-0247"

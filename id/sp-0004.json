@@ -12,6 +12,10 @@
     "birch",
     "trees"
   ],
+  "signs": [
+    "canopy",
+    "forage"
+  ],
   "records": [
     "r-0044",
     "r-0045",

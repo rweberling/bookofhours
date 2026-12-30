@@ -12,6 +12,11 @@
     "hamamelis",
     "shrubs"
   ],
+  "signs": [
+    "canopy",
+    "forage",
+    "bloom"
+  ],
   "records": [
     "r-0037",
     "r-0038",

@@ -12,6 +12,10 @@
     "hickory",
     "trees"
   ],
+  "signs": [
+    "canopy",
+    "forage"
+  ],
   "records": [
     "r-0101",
     "r-0102",

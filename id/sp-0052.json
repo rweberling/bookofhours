@@ -19,6 +19,11 @@
   "wikidata": "Q248744",
   "gbif": "2607708",
   "inaturalist": "119778",
+  "signs": [
+    "field",
+    "creatures",
+    "guests"
+  ],
   "records": [
     "r-0196",
     "i-0226"

@@ -12,6 +12,11 @@
     "maize",
     "crops"
   ],
+  "signs": [
+    "field",
+    "forage",
+    "custom"
+  ],
   "records": [
     "r-0081",
     "r-0082",

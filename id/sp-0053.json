@@ -19,6 +19,11 @@
   "wikidata": "Q62359",
   "gbif": "2481743",
   "inaturalist": "3856",
+  "signs": [
+    "shore",
+    "creatures",
+    "passage"
+  ],
   "records": [
     "r-0199",
     "i-0229"

@@ -12,6 +12,11 @@
     "galls",
     "insects"
   ],
+  "signs": [
+    "canopy",
+    "creatures",
+    "guests"
+  ],
   "records": [
     "r-0070",
     "r-0071",

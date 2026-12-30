@@ -17,6 +17,10 @@
     }
   },
   "gbif": "5284982",
+  "signs": [
+    "canopy",
+    "evergreen"
+  ],
   "records": [
     "r-0224",
     "r-0225",

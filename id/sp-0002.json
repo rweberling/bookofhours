@@ -12,6 +12,11 @@
     "robins",
     "birds"
   ],
+  "signs": [
+    "field",
+    "creatures",
+    "passage"
+  ],
   "records": [
     "r-0039",
     "r-0040",

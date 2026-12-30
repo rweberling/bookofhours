@@ -12,6 +12,11 @@
     "wildflowers",
     "weeds"
   ],
+  "signs": [
+    "field",
+    "forage",
+    "bloom"
+  ],
   "records": [
     "r-0054",
     "r-0055",

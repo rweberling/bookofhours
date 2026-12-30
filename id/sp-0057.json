@@ -19,6 +19,10 @@
   "gbif": "5262861",
   "inaturalist": "58700",
   "wikidata": "Q5272287",
+  "signs": [
+    "field",
+    "guests"
+  ],
   "records": [
     "r-0212",
     "i-0241"

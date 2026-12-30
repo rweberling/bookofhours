@@ -16,6 +16,9 @@
       "url": "https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.52"
     }
   },
+  "signs": [
+    "time"
+  ],
   "records": [
     "r-0197",
     "i-0227"

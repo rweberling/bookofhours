@@ -302,6 +302,23 @@ Read `data/README.md` first: it explains every file and field. The essentials:
   essay the letters card, and no calendar line (`showCalendarRubric()`,
   `showSubscribe()` in `shared.js`). The Hours and Weather are as they
   were. No catchword under "turn the page" (Ryan: not sure about it).
+- The signs in the margin (Ryan, 30 December 2026; after Grosseteste's
+  marginal signs): each day's and essay's page carries one to four small
+  marks, in the right margin, or in a row under the title on narrow
+  screens. Pressing one opens a card with one related page, and "turn the
+  page" brings the next (one at a time, not a list; a "toggle to list"
+  could come later). Fourteen, provisional until more is written: five
+  places, at most one to a page (the canopy, the forest floor, field and
+  garden, shore and wetland, the sky), and nine threads (creatures, the
+  elements, time, forage and use, culture and custom, in bloom, evergreen,
+  passage, guests and hosts). They are in `data/vocab.json` (`signs`; edit
+  that file by hand, as `save('vocab')` reformats it) and on each subject's
+  record (`signs`): **give every new subject its signs** when a day is
+  built or an essay imported (`check_data.py --gaps` lists any without).
+  `python3 scripts/signs.py` lists every sign's pages. The card is
+  `signs.js` and `css/signs.css`, apart from `seasons.js` and `styles.css`
+  so that a change doesn't redraw the share cards. Placeholders and drafts
+  show none.
 - The head of every page (Ryan, 29 December 2026): the book's name links
   to `/` (plain text on the home page itself), and under it a quiet
   "Contents" (`.contents-link`) scrolls to the menu at the foot (`nav.js`).

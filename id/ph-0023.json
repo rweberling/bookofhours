@@ -16,6 +16,10 @@
       "url": "https://archive.org/details/everydaybookorgu01hone/page/n48/mode/2up"
     }
   },
+  "signs": [
+    "field",
+    "custom"
+  ],
   "records": [
     "r-0200",
     "i-0230"

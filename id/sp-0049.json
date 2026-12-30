@@ -19,6 +19,10 @@
   "wikidata": "Q3331585",
   "gbif": "3169001",
   "inaturalist": "64544",
+  "signs": [
+    "shore",
+    "forage"
+  ],
   "records": [
     "r-0169",
     "i-0204"

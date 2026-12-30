@@ -12,6 +12,11 @@
     "rabbits",
     "mammals"
   ],
+  "signs": [
+    "field",
+    "creatures",
+    "custom"
+  ],
   "records": [
     "r-0052",
     "r-0053",

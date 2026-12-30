@@ -18,7 +18,7 @@ is no database and nothing generated in between.
 | `days.json` | The days (`dy-`): one card a date, each a subject with one reading and one image, shown on the Seasons page on its day |
 | `species.json` | The species and other organisms the posts are about (`sp-`) |
 | `phenomena.json` | The posts' subjects that aren't organisms, such as clouds or the Perseids (`ph-`) |
-| `vocab.json` | The terms everything is tagged with: the eight hours, the four seasons, the twenty weather conditions |
+| `vocab.json` | The terms everything is tagged with: the eight hours, the four seasons, the twenty weather conditions, and the signs in the margin |
 | `postcards.csv` | The postcards, one row each (`pc-`) |
 | `syndication.json` | What `scripts/syndicate.py` posts to Bluesky: the account, the standard.site publication, the standing hashtags, the streams, and what was posted: each essay's records (`essays`) and the `log` of every post made (both written by the script); and `arena`, the Are.na channels and the block made for each figure (`scripts/arena.py`) |
 | `site.json` | Site settings: `suggestedEditionUrl`, the pattern for suggested-edition links (`{isbn}` where the ISBN goes); and `place`, where the Seasons' year is kept (the Boston Basin, near the Charles River: its rounded coordinates, Wikidata IDs and EPA ecoregion levels), named in each post page's structured data |
@@ -256,11 +256,16 @@ Then each kind has its own:
   `{"marker": 1, "text": "…"}`, each referred to in the piece's text.
 - **Species**: `name`, `scientific` (name), `rank`, and their IDs in
   Wikidata (`wikidata`), GBIF (`gbif`) and iNaturalist (`inaturalist`). **Phenomena**: `name`, `latin`, and a Wikidata ID.
+  Both carry `signs`, the marks shown in the margin of their pages: one to
+  four IDs from the `signs` in `vocab.json`, at most one of them a place.
 
 The vocabularies in `vocab.json`: each watch of the Hours with its
 `label`, `startHour` and `endHour` (on the clock) and `subtitle`; each
 season with its `weeks` (first and last); each weather condition with the `group` it sits
-in on the Weather page (The Sky, What Falls, The Air, The Ground).
+in on the Weather page (The Sky, What Falls, The Air, The Ground);
+each sign in the margin with its `kind` (`place`, where a subject is found, or
+`thread`, what runs through it) and `strokes`, the SVG path it is drawn with on
+a 24-unit square. `days/signs.json` (built) lists the pages the signs lead to.
 
 Dates follow [EDTF](https://www.loc.gov/standards/datetime/) (`1872~/1878~`
 means "about 1872 to about 1878").

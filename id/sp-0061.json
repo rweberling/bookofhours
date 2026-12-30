@@ -17,6 +17,11 @@
     }
   },
   "gbif": "11945016",
+  "signs": [
+    "floor",
+    "custom",
+    "guests"
+  ],
   "records": [
     "r-0223",
     "i-0252"

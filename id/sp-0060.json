@@ -17,6 +17,11 @@
     }
   },
   "gbif": "2684709",
+  "signs": [
+    "field",
+    "forage",
+    "evergreen"
+  ],
   "records": [
     "r-0221",
     "i-0250"

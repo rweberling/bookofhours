@@ -12,6 +12,12 @@
     "milkweed",
     "wildflowers"
   ],
+  "signs": [
+    "field",
+    "bloom",
+    "passage",
+    "guests"
+  ],
   "records": [
     "r-0085",
     "r-0086",

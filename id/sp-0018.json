@@ -12,6 +12,10 @@
     "blueberry",
     "berries"
   ],
+  "signs": [
+    "field",
+    "forage"
+  ],
   "records": [
     "r-0083",
     "r-0084",

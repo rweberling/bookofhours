@@ -12,6 +12,11 @@
     "monotropa",
     "wildflowers"
   ],
+  "signs": [
+    "floor",
+    "bloom",
+    "guests"
+  ],
   "records": [
     "r-0112",
     "r-0113",

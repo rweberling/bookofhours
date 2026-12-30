@@ -19,6 +19,10 @@
       "url": "https://www.umass.edu/agriculture-food-environment/landscape/fact-sheets/winter-moth-in-massachusetts-history-biological-control"
     }
   },
+  "signs": [
+    "canopy",
+    "creatures"
+  ],
   "records": [
     "r-0153",
     "i-0185"

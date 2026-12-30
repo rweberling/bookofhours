@@ -15,6 +15,11 @@
   "gloss": {
     "text": "<em>Dendrolycopodium</em> is Greek for “tree wolf’s-foot”, a tree-shaped club moss; <em>obscurum</em> is Latin, “dark” or “hidden”."
   },
+  "signs": [
+    "floor",
+    "custom",
+    "evergreen"
+  ],
   "records": [
     "r-0142",
     "i-0173"
