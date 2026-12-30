@@ -329,13 +329,12 @@ body::before {
   text-align: left; text-wrap: pretty;
   max-width: 34em;
   margin: -12px auto 22px;
-  padding: 0 30px 0 8px;
+  padding: 0 8px 0 30px;
   transition: color 3s ease;
 }
-/* Its x (nav.js) closes it for the rest of the day (Ryan, 30 December
-   2026); then the head of the page is as on every other. */
+/* Its x (nav.js) closes it for a week (Ryan, 30 December 2026); then the head of the page is as on every other. */
 .sentence-dismiss {
-  position: absolute; right: -4px; top: -4px;
+  position: absolute; left: -4px; top: -4px;   /* in the margin, by the first line */
   width: 30px; height: 30px; padding: 0;
   background: none; border: 0; cursor: pointer;
   font: inherit; font-style: normal; line-height: 1;

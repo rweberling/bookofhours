@@ -214,9 +214,9 @@ FORWARD = """<script>
   }
   var d = new Date();
   var key = String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-  // The sentence, closed with its x today (nav.js), stays closed today.
+  // The sentence, closed with its x (nav.js), stays closed for a week.
   try {
-    if (localStorage.getItem('eh-sentence') === d.toDateString()) document.documentElement.classList.add('sentence-closed');
+    if (d.getTime() < Number(localStorage.getItem('eh-sentence'))) document.documentElement.classList.add('sentence-closed');
   } catch (e) {}
   if (key !== '%s') location.replace('/seasons.html?day=' + key + (q.has('preview') ? '&preview' : '') + h);
 })();

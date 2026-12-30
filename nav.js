@@ -379,20 +379,20 @@ link.addEventListener('click', event => {
 })();
 
 /* ── The home page's sentence ─────────────────────────────────────
-   Its x closes it for the rest of the reader's day; the next day's page
-   opens with it again (Ryan, 30 December 2026). The home page's first
-   script (scripts/build_today.py) keeps it closed on a reload.
+   Its x closes it for a week, so a daily reader isn't asked every day
+   (Ryan, 30 December 2026): eh-sentence holds when it opens again. The
+   home page's first script (scripts/build_today.py) keeps it closed.
 ────────────────────────────────────────────────────────────────── */
 (() => {
 const sentence = document.querySelector('.home-sentence');
 if (!sentence) return;
 const x = document.createElement('button');
 x.type = 'button'; x.className = 'sentence-dismiss';
-x.setAttribute('aria-label', 'Hide this description for today');
+x.setAttribute('aria-label', 'Hide this description for a week');
 x.textContent = '×';
 x.addEventListener('click', () => {
   document.documentElement.classList.add('sentence-closed');
-  try { localStorage.setItem('eh-sentence', new Date().toDateString()); } catch (e) { /* closed for this visit only */ }
+  try { localStorage.setItem('eh-sentence', String(Date.now() + 7 * 24 * 60 * 60 * 1000)); } catch (e) { /* closed for this visit only */ }
   document.querySelector('.contents-link a')?.focus({ preventScroll: true });
 });
 sentence.append(x);
