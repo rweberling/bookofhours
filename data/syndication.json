@@ -306,6 +306,14 @@
       "stream": "day",
       "post": "dy-0038",
       "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n5y74lv7sj2o"
+    },
+    {
+      "date": "2026-12-31",
+      "stream": "weather",
+      "conditions": ["clear"],
+      "reading": "r-0105",
+      "image": "i-0133",
+      "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n5yqrwlwce2h"
     }
   ],
   "essays": {
