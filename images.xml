@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-30 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2026-12-31 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,33 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Astronomical regulator clock: 18th-century French longcase clock</title>
+    <link>https://earthlyhours.com/days/12-31/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0227/#2026</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 -0500</pubDate>
+    <description>An astronomer’s clock in ebony and brass by Ferdinand Berthoud, made about 1768–70 to keep time by the stars.
+
+December 31 in The Earthly Book of Hours, a day-by-day year of nature, art and words: see the full image and the reading that goes with it.
+
+Ferdinand Berthoud, Longcase astronomical regulator (about 1768–70): an astronomer’s clock, kept by the stars</description>
+    <enclosure url="https://earthlyhours.com/images/days_berthoud_astronomical_regulator.jpg" length="2267833" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_berthoud_astronomical_regulator.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Lilac calendar: Victorian illustrated calendar, 1865</title>
+    <link>https://earthlyhours.com/lectio-terra/common-lilac/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0069/#2026</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 -0500</pubDate>
+    <description>Two pages of an 1865 calendar framed in sprays of purple lilac, with a lilac poem hand-lettered in brown.
+
+From “Lectio Terra: Common Lilac” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+“Flower fancies: calendar with text; depicting lilacs” (1865), from The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Print Collection, The New York Public Library Digital Collections.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/196425624.week-21-common-lilac-amy-lowell-ronald-3-17dcc15a1e7b.jpeg" length="71492" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/196425624.week-21-common-lilac-amy-lowell-ronald-3-17dcc15a1e7b.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Reindeer lichen: antique hand-coloured botanical engraving, 1794</title>
     <link>https://earthlyhours.com/days/12-30/</link>
@@ -694,28 +720,6 @@ November 27 in The Earthly Book of Hours: American Cranberry.</description>
 November 26 in The Earthly Book of Hours: Wild Turkey.</description>
     <enclosure url="https://earthlyhours.com/images/days_whistler_turkeys.jpg" length="1616700" type="image/jpeg"/>
     <media:content url="https://earthlyhours.com/images/days_whistler_turkeys.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>The march of the Toñwiʹsas — A Seneca youth</title>
-    <link>https://earthlyhours.com/days/11-25/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/id/i-0178/#2026</guid>
-    <pubDate>Wed, 25 Nov 2026 09:00:00 -0500</pubDate>
-    <description>A Seneca youth, the march of the Toñwiʹsas, the women’s society of the three sisters, pen drawing printed as figure 2 in Arthur C. Parker, Iroquois Uses of Maize and Other Food Plants (1910), p. 28 (printed sideways on the page)
-
-November 25 in The Earthly Book of Hours: The Three Sisters.</description>
-    <enclosure url="https://earthlyhours.com/images/days_parker_three_sisters.jpg" length="2715894" type="image/jpeg"/>
-    <media:content url="https://earthlyhours.com/images/days_parker_three_sisters.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Section of Squash-House — James J. H. Gregory</title>
-    <link>https://earthlyhours.com/days/11-24/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/id/i-0177/#2026</guid>
-    <pubDate>Tue, 24 Nov 2026 09:00:00 -0500</pubDate>
-    <description>James J. H. Gregory, “Section of Squash-House,” from Squashes: How to Grow Them (1867), p. 34, wood engraving
-
-November 24 in The Earthly Book of Hours: Hubbard Squash.</description>
-    <enclosure url="https://earthlyhours.com/images/days_gregory_squash_house.jpg" length="563857" type="image/jpeg"/>
-    <media:content url="https://earthlyhours.com/images/days_gregory_squash_house.jpg" medium="image" type="image/jpeg"/>
   </item>
 </channel>
 </rss>
