@@ -211,6 +211,20 @@ URL:https://earthlyhours.com/days/01-14/?utm_source=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dy-0046@earthlyhours.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20270115
+RRULE:FREQ=YEARLY
+SUMMARY:The Stove-heated Room
+DESCRIPTION:Le poêle\n\n“I was then in Germany\, attracted thither by th
+ e wars in that country\, which have not yet been brought to a termination\
+ ; and as I was returning to the army from the coronation of the Emperor\, 
+ the…”\n\nWords: René Descartes\, 1637 · Image: 1475\n\nRead the day:
+  https://earthlyhours.com/days/01-15/?utm_source=calendar
+URL:https://earthlyhours.com/days/01-15/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:essay-ahead-20270117@earthlyhours.com
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270118
