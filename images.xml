@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2026-12-31 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2027-01-01 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,33 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Thu, 31 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Antique hourglass: 18th-century lacquered sand timer</title>
+    <link>https://earthlyhours.com/days/01-01/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0228/#2027</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 -0500</pubDate>
+    <description>An 18th-century hourglass in a dark lacquered frame, its sand run down into the lower bulb.
+
+January 1 in The Earthly Book of Hours, a day-by-day year of nature, art and words: see the full image and the reading that goes with it.
+
+Hourglass, 18th century, glass and lacquer, The Metropolitan Museum of Art</description>
+    <enclosure url="https://earthlyhours.com/images/days_met_hourglass.jpg" length="532640" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_met_hourglass.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Reed swamp: vintage photograph of reeds on a Norfolk Broad, 1919</title>
+    <link>https://earthlyhours.com/lectio-terra/common-reed/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0073/#2027</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 -0500</pubDate>
+    <description>Reeds growing out of still water at the edge of a Norfolk Broad in England, from A New British Flora.
+
+From “Lectio Terra: Common Reed” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+“Reed Swamp at the Margin of a Norfolk Broad,” from A.R. Horwood, A New British Flora: British Wild Flowers in Their Natural Haunts, Vol. IV (London: The Gresham Publishing Company, Ltd., 1919), p. 63.</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/199196456.week-23-common-reed-rumi-ar-harwood-1-1d144754afb2.jpeg" length="527197" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/199196456.week-23-common-reed-rumi-ar-harwood-1-1d144754afb2.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Astronomical regulator clock: 18th-century French longcase clock</title>
     <link>https://earthlyhours.com/days/12-31/</link>
@@ -698,28 +724,6 @@ November 29 in The Earthly Book of Hours: Turkey Tail.</description>
 November 28 in The Earthly Book of Hours: Winterberry.</description>
     <enclosure url="https://earthlyhours.com/images/days_moody_winterberry.jpg" length="1114364" type="image/jpeg"/>
     <media:content url="https://earthlyhours.com/images/days_moody_winterberry.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Merilda. Carrying cranberries — Lewis Wickes Hine</title>
-    <link>https://earthlyhours.com/days/11-27/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/id/i-0193/#2026</guid>
-    <pubDate>Fri, 27 Nov 2026 09:00:00 -0500</pubDate>
-    <description>Lewis Wickes Hine, Merilda. Carrying cranberries, Eldridge Bog, near Rochester, Massachusetts (September 1911), photograph for the National Child Labor Committee
-
-November 27 in The Earthly Book of Hours: American Cranberry.</description>
-    <enclosure url="https://earthlyhours.com/images/days_hine_merilda_cranberries.jpg" length="155740" type="image/jpeg"/>
-    <media:content url="https://earthlyhours.com/images/days_hine_merilda_cranberries.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Turkeys — James McNeill Whistler</title>
-    <link>https://earthlyhours.com/days/11-26/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/id/i-0162/#2026</guid>
-    <pubDate>Thu, 26 Nov 2026 09:00:00 -0500</pubDate>
-    <description>James McNeill Whistler, Turkeys, a Venice courtyard etched in 1880 and published in the “Second Venice Set” (1886). When the edition was complete, the copper was scored with crossed lines so no more could be printed, and this proof was pulled to show that it was finished.
-
-November 26 in The Earthly Book of Hours: Wild Turkey.</description>
-    <enclosure url="https://earthlyhours.com/images/days_whistler_turkeys.jpg" length="1616700" type="image/jpeg"/>
-    <media:content url="https://earthlyhours.com/images/days_whistler_turkeys.jpg" medium="image" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

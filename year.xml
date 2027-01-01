@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2026-12-31 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2027-01-01 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -8,7 +8,14 @@
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Thu, 31 Dec 2026 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>1 January: The Turning Year</title>
+    <link>https://earthlyhours.com/days/01-01/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=01-01#2027</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_met_hourglass-1600.webp&quot; alt=&quot;An hourglass in a dark lacquered frame of turned posts between two round plates, its two glass bulbs joined at a narrow waist, the sand settled in the lower one.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Hourglass, 18th century, glass and lacquer, The Metropolitan Museum of Art&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;42. It is no evil for things to undergo change, and no good for things to subsist in consequence of change.&lt;/p&gt;&lt;p&gt;43. Time is like a river made up of the events which happen, and a violent stream; for as soon as a thing has been seen, it is carried away, and another comes in its place, and this will be carried away too.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Marcus Aurelius, translated by George Long, book IV, 42–43, from The Thoughts of the Emperor Marcus Aurelius Antoninus (1893), pp. 44–45&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/01-01/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>31 December: The Leap Second</title>
     <link>https://earthlyhours.com/days/12-31/</link>
@@ -99,13 +106,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-19#2026</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_browne_quincunx-1600.webp&quot; alt=&quot;A printed diagram: five rows of small open circles joined by straight lines into a lattice of diamonds, each circle at a crossing. Below, in italic script: Quid Quincunce speciosius, qui, in quam cunq; partem spectaueris, rectus est: Quintilian.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;The quincunx, facing the title page of Thomas Browne’s The Garden of Cyrus (1658), with its motto from Quintilian: “What is more beautiful than the quincunx, which, from whatever side you look at it, is straight?”&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;But the Quincunx of Heaven runs low, and ’tis time to close the five ports of knowledge; We are unwilling to spin out our awaking thoughts into the phantasmes of sleep, which often continueth præcogitations; making Cables of Cobwebbes and Wildernesses of handsome Groves.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Thomas Browne, from The Garden of Cyrus (1658), ch. V, p. 200&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-19/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>18 December: The Sun Standing Still</title>
-    <link>https://earthlyhours.com/days/12-18/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-18#2026</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_farmers_almanack_december_1842-1600.webp&quot; alt=&quot;A worn almanac page headed December hath 31 days, 1842, with a woodcut of a horned goat in an oval frame of leaves, a six-line verse beginning Stern winter reigns o&amp;#x27;er all the land, and below it a column of days with holidays and weather notes (Look out for a snow; Clear and quite cold; Snow is near) beside a column of prose headed Farmer&amp;#x27;s Calendar.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;December, from The Farmer’s Almanack for 1842, calculated for Boston (1841), p. 29: a woodcut of Capricorn, a verse, the day-by-day weather and the Farmer’s Calendar&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;Farmers, friends, companions of the sod, we will not be sombrous and down-hearted, because, forsooth, it may hap that we now close the gates upon our pathway, and no more, after this, walk together in our pleasant companionship. . . . We have ploughed, we have sowed, we have reapt, we have mowed; we have enjoyed the fruits of our industry, and relished the good things of life in health and thankfulness. . . . Let there be nothing morose and chilly in parting.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Robert B. Thomas, “Farmer’s Calendar,” December, from The Farmer’s Almanack for 1842 (1841), p. 29&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-18/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
