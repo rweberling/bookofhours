@@ -320,6 +320,14 @@
       "stream": "day",
       "post": "dy-0039",
       "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n62qel3fge2n"
+    },
+    {
+      "date": "2027-01-01",
+      "stream": "hour",
+      "watch": "convivium",
+      "reading": "r-0027",
+      "image": "i-0028",
+      "uri": "at://did:plc:22xbcrtgxutvljovuq4p4ymf/app.bsky.feed.post/3n63bgn44gp2q"
     }
   ],
   "essays": {
