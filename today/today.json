@@ -1,31 +1,31 @@
 {
-  "builtFor": "2027-01-01",
-  "date": "01-01",
+  "builtFor": "2027-01-02",
+  "date": "01-02",
   "week": 2,
   "weekDates": "December 28 – January 3",
   "season": "winter",
   "kind": "card",
-  "title": "January 1: The Turning Year",
-  "description": "January 1 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: The Turning Year (Annus vertens), in season in New England, with words by Marcus Aurelius.",
+  "title": "January 2: Quadrantids",
+  "description": "January 2 in The Earthly Book of Hours, a day-by-day year of art, literature and ecology: Quadrantids (Quadrans Muralis), in season in New England, with words by Daniel Kirkwood and an image by Sidney Hall.",
   "subject": {
-    "id": "ph-0022",
-    "name": "The Turning Year",
-    "secondName": "Annus vertens"
+    "id": "ph-0015",
+    "name": "Quadrantids",
+    "secondName": "Quadrans Muralis"
   },
-  "words": "Marcus Aurelius",
-  "image": null,
-  "url": "https://earthlyhours.com/days/01-01/",
+  "words": "Daniel Kirkwood",
+  "image": "Sidney Hall",
+  "url": "https://earthlyhours.com/days/01-02/",
   "picture": {
-    "url": "https://earthlyhours.com/images/web/days_met_hourglass-800.webp",
-    "alt": "An hourglass in a dark lacquered frame of turned posts between two round plates, its two glass bulbs joined at a narrow waist, the sand settled in the lower one.",
+    "url": "https://earthlyhours.com/images/web/days_hall_quadrans_muralis-800.webp",
+    "alt": "A hand-coloured star card. A muscular, red-bearded man in a red loincloth and red boots strides across it holding a spear in one hand and, in the raised other, the leashes of two grey hounds leaping toward the upper right, one wearing a crown on a red heart. Lower right, a mass of flowing golden hair is strewn with stars. Top left, a pinkish wooden quadrant, a quarter-circle measuring instrument, floats in the sky. Stars are drawn as black points pierced with light; dotted lines mark the boundaries, with names around the edges: Draco, Hercules, Corona Borealis, Serpens, Virgo, Leo, Ursa Major. Titled Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis, Pl. 10.",
     "width": 800,
-    "height": 1259
+    "height": 568
   },
   "card": {
     "url": "https://earthlyhours.com/today/card.jpg",
-    "for": "01-01",
-    "alt": "January 1: The Turning Year, the day’s card. An hourglass in a dark lacquered frame of turned posts between two round plates, its two glass bulbs joined at a narrow waist, the sand settled in the lower one.",
-    "page": "https://earthlyhours.com/days/01-01/"
+    "for": "01-02",
+    "alt": "January 2: Quadrantids, the day’s card. A hand-coloured star card. A muscular, red-bearded man in a red loincloth and red boots strides across it holding a spear in one hand and, in the raised other, the leashes of two grey hounds leaping toward the upper right, one wearing a crown on a red heart. Lower right, a mass of flowing golden hair is strewn with stars. Top left, a pinkish wooden quadrant, a quarter-circle measuring instrument, floats in the sky. Stars are drawn as black points pierced with light; dotted lines mark the boundaries, with names around the edges: Draco, Hercules, Corona Borealis, Serpens, Virgo, Leo, Ursa Major. Titled Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis, Pl. 10.",
+    "page": "https://earthlyhours.com/days/01-02/"
   },
   "credit": {
     "text": "From The Earthly Book of Hours by Ryan Weberling, earthlyhours.com. Please credit it and link the page you quote. The book is kept by its readers: the calendar, postcards and editions are at https://earthlyhours.com/editions.html",

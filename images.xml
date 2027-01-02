@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_images_feed.py for 2027-01-01 from data/; edit that, not this. -->
+<!-- Built by scripts/build_images_feed.py for 2027-01-02 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Images — The Earthly Book of Hours</title>
@@ -8,7 +8,31 @@
   <description>Public-domain pictures from The Earthly Book of Hours, a day-by-day year of art, literature and ecology: the image of each day, and the figures of the Lectio Terra essays, each linked to its page.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Fri, 01 Jan 2027 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis — Sidney Hall</title>
+    <link>https://earthlyhours.com/days/01-02/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0199/#2027</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 -0500</pubDate>
+    <description>Sidney Hall, Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis, plate 10 of Urania’s Mirror (1824), hand-coloured etching on card: the mural quadrant, the constellation that names the Quadrantids, hangs above the herdsman’s raised hand
+
+January 2 in The Earthly Book of Hours: Quadrantids.</description>
+    <enclosure url="https://earthlyhours.com/images/days_hall_quadrans_muralis.jpg" length="1174666" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/days_hall_quadrans_muralis.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Common reed and range map: vintage USDA wildlife illustration, 1957</title>
+    <link>https://earthlyhours.com/lectio-terra/common-reed/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/id/i-0074/#2027</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 -0500</pubDate>
+    <description>Tall plumed reeds at the water’s edge with two Canada geese swimming past, above a map of where the reed grows: nearly everywhere in the United States but the Southeast.
+
+From “Lectio Terra: Common Reed” in The Earthly Book of Hours: see it with the essay’s readings and notes.
+
+Habitat illustration and range map for Phragmites communis [sic], from Alex C. Martin, Ray C. Erickson, and John H. Steenis, Improving Duck Marshes by Weed Control (Washington, DC: U.S. Department of the Interior Fish…</description>
+    <enclosure url="https://earthlyhours.com/images/lectio-terra/199196456.week-23-common-reed-rumi-ar-harwood-2-a3e4848cd3d1.jpeg" length="539902" type="image/jpeg"/>
+    <media:content url="https://earthlyhours.com/images/lectio-terra/199196456.week-23-common-reed-rumi-ar-harwood-2-a3e4848cd3d1.jpeg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Antique hourglass: 18th-century lacquered sand timer</title>
     <link>https://earthlyhours.com/days/01-01/</link>
@@ -702,28 +726,6 @@ December 1 in The Earthly Book of Hours: Skim Ice.</description>
 November 30 in The Earthly Book of Hours: American Beaver.</description>
     <enclosure url="https://earthlyhours.com/images/days_allen_ginter_beaver.jpg" length="2188334" type="image/jpeg"/>
     <media:content url="https://earthlyhours.com/images/days_allen_ginter_beaver.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Boletus versicolor — James Sowerby</title>
-    <link>https://earthlyhours.com/days/11-29/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/id/i-0176/#2026</guid>
-    <pubDate>Sun, 29 Nov 2026 09:00:00 -0500</pubDate>
-    <description>James Sowerby, Boletus versicolor (turkey tail), plate 229 from Coloured Figures of English Fungi or Mushrooms (1799), hand-coloured engraving; the pencilled name below, Polystictus versicolor, is a later reader’s
-
-November 29 in The Earthly Book of Hours: Turkey Tail.</description>
-    <enclosure url="https://earthlyhours.com/images/days_sowerby_turkey_tail.jpg" length="505127" type="image/jpeg"/>
-    <media:content url="https://earthlyhours.com/images/days_sowerby_turkey_tail.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Prinos verticillatus (Winter Berry) — D. W. Moody</title>
-    <link>https://earthlyhours.com/days/11-28/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/id/i-0164/#2026</guid>
-    <pubDate>Sat, 28 Nov 2026 09:00:00 -0500</pubDate>
-    <description>D. W. Moody, Prinos verticillatus (Winter Berry; now Ilex verticillata), plate 10 of Asa B. Strong, The American Flora, vol. 4 (1855)
-
-November 28 in The Earthly Book of Hours: Winterberry.</description>
-    <enclosure url="https://earthlyhours.com/images/days_moody_winterberry.jpg" length="1114364" type="image/jpeg"/>
-    <media:content url="https://earthlyhours.com/images/days_moody_winterberry.jpg" medium="image" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

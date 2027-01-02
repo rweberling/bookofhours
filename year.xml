@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by scripts/build_year_feed.py for 2027-01-01 from data/; edit that, not this. -->
+<!-- Built by scripts/build_year_feed.py for 2027-01-02 from data/; edit that, not this. -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>The Year — The Earthly Book of Hours</title>
@@ -8,7 +8,14 @@
   <description>The year a day at a time, as kept in the Boston Basin: a subject of the season each day, with an image and a reading, and each week its Lectio Terra essay. It comes round again every year.</description>
   <language>en</language>
   <copyright>The Earthly Book of Hours by Ryan Weberling (earthlyhours.com). Credit and link when quoting; support the book at https://earthlyhours.com/editions.html</copyright>
-  <lastBuildDate>Fri, 01 Jan 2027 00:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 00:00:00 -0500</lastBuildDate>
+  <item>
+    <title>2 January: Quadrantids</title>
+    <link>https://earthlyhours.com/days/01-02/</link>
+    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=01-02#2027</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_hall_quadrans_muralis-1600.webp&quot; alt=&quot;A hand-coloured star card. A muscular, red-bearded man in a red loincloth and red boots strides across it holding a spear in one hand and, in the raised other, the leashes of two grey hounds leaping toward the upper right, one wearing a crown on a red heart. Lower right, a mass of flowing golden hair is strewn with stars. Top left, a pinkish wooden quadrant, a quarter-circle measuring instrument, floats in the sky. Stars are drawn as black points pierced with light; dotted lines mark the boundaries, with names around the edges: Draco, Hercules, Corona Borealis, Serpens, Virgo, Leo, Ursa Major. Titled Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis, Pl. 10.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sidney Hall, Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis, plate 10 of Urania’s Mirror (1824), hand-coloured etching on card: the mural quadrant, the constellation that names the Quadrantids, hangs above the herdsman’s raised hand&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;The second of January was first designated as a meteoric epoch in 1839, by the late Edward C. Herrick, Esq., of New Haven, Connecticut.&lt;/p&gt;&lt;p&gt;7. 1862. A shower of meteors was seen at New Haven, Connecticut, on the morning of January 2d. About four o’clock, as many as three per minute were seen by one observer.&lt;/p&gt;&lt;p&gt;8. 1863. On the morning of January 2d, Mr. Stillman Masterman, at Weld, Franklin County, Maine, saw meteors falling at the rate of 48 per hour. On the morning of the 1st, also, they were unusually numerous.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Daniel Kirkwood, from “On the Meteors of January 2nd” (1873), p. 501&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/01-02/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>1 January: The Turning Year</title>
     <link>https://earthlyhours.com/days/01-01/</link>
@@ -99,13 +106,6 @@
     <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-20#2026</guid>
     <pubDate>Sun, 20 Dec 2026 00:00:00 -0500</pubDate>
     <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_beston_sunrise_cape_cod-1600.webp&quot; alt=&quot;A misty black-and-white photograph looking out to sea from a dark bank of sand: low cloud across the sky, a bright band of light on the far water, and long pale lines of surf curling toward the shore. Captioned Sunrise from Cape Cod.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Bradford, Sunrise from Cape Cod, plate from Henry Beston, The Outermost House (1928), photograph&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;The sun, this December morning, has come to the end of his southern journey, he climbs the whitish sky to the south over the white fury of the Orleans shoals, and takes on a silvery quality from the pallor of the sky. On such a morning went ancient peoples to their hills, and cried to the pale god to return to their woods and fields . . .&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Henry Beston, “Midwinter,” from The Outermost House (1928), pp. 62–63&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-20/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>19 December: The Longest Nights</title>
-    <link>https://earthlyhours.com/days/12-19/</link>
-    <guid isPermaLink="false">https://earthlyhours.com/seasons.html?day=12-19#2026</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 -0500</pubDate>
-    <description>&lt;p&gt;&lt;img src=&quot;https://earthlyhours.com/images/web/days_browne_quincunx-1600.webp&quot; alt=&quot;A printed diagram: five rows of small open circles joined by straight lines into a lattice of diamonds, each circle at a crossing. Below, in italic script: Quid Quincunce speciosius, qui, in quam cunq; partem spectaueris, rectus est: Quintilian.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;The quincunx, facing the title page of Thomas Browne’s The Garden of Cyrus (1658), with its motto from Quintilian: “What is more beautiful than the quincunx, which, from whatever side you look at it, is straight?”&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;p&gt;But the Quincunx of Heaven runs low, and ’tis time to close the five ports of knowledge; We are unwilling to spin out our awaking thoughts into the phantasmes of sleep, which often continueth præcogitations; making Cables of Cobwebbes and Wildernesses of handsome Groves.&lt;/p&gt;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Thomas Browne, from The Garden of Cyrus (1658), ch. V, p. 200&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://earthlyhours.com/days/12-19/&quot;&gt;The day in The Earthly Book of Hours&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
